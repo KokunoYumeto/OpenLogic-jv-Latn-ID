@@ -11,10 +11,10 @@ lan cara mbuktèkaké pratelan matématika.
 
 ## Wacan lan sumber
 
-- [Waca PDF](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.1/OpenLogic-jv-Latn-ID-v0.4.1.pdf)
-- [Waca EPUB edhisi v0.3.1](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.3.1/OpenLogic-jv-Latn-ID-v0.3.1.epub) (durung ngemot owah-owahan v0.4.0 lan v0.4.1)
-- [Undhuh LaTeX kumulatif](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.1/OpenLogic-jv-Latn-ID-v0.4.1.tex)
-- [Undhuh sumber LaTeX, gambar, gaya lan kapustakan](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.1/OpenLogic-jv-Latn-ID-v0.4.1-source.zip)
+- [Waca PDF](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.2/OpenLogic-jv-Latn-ID-v0.4.2.pdf)
+- [Waca EPUB edhisi v0.3.1](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.3.1/OpenLogic-jv-Latn-ID-v0.3.1.epub) (durung ngemot owah-owahan v0.4.0–v0.4.2)
+- [Undhuh LaTeX kumulatif](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.2/OpenLogic-jv-Latn-ID-v0.4.2.tex)
+- [Undhuh sumber LaTeX, gambar, gaya lan kapustakan](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.2/OpenLogic-jv-Latn-ID-v0.4.2-source.zip)
 - [Pandhuan ngasilaké PDF saka sumber LaTeX](BUILD.md)
 - [Tetembungan lan pilihan terjemahan](translation-decisions/TRANSLATION_DECISIONS_FULL.md)
 - [Tetembungan kang prelu ditimbang](translation-decisions/PRIORITY_REVIEW.md)
@@ -32,10 +32,11 @@ tata aksara diprodhuksi AI OpenAI Codex, kalebu GPT-5.6 Sol, GPT-6 Sol lan GPT-6
 Panyelarasan karo revisi sumber ing ngisor iki diprodhuksi GPT-6.1 Sol
 kanthi upaya nalar Ultra. Wacan lan sumber asli nyebut panulis sarta komponen kang dienggo.
 [Tèks Inggris OpenLogic, revisi 1e960beff9ed7835bf3e3f1335e21af3439cd107](https://github.com/OpenLogicProject/OpenLogic/tree/1e960beff9ed7835bf3e3f1335e21af3439cd107).
-Edhisi v0.4.0 lan v0.4.1 (30 November 2026) nggawa owah-owahan tèks Inggris nganti
+Edhisi v0.4.0, v0.4.1 lan v0.4.2 (30 November 2026) nggawa owah-owahan tèks Inggris nganti
 [revisi 2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) lan 154 koreksi
 tèks Inggris kang diusulaké marang Open Logic Project tanggal 29 November 2026 menyang tèks basa Jawa. Owah-owahan iki
-uga diprodhuksi AI; [cathetané](evidence/sync-20261130/README.md) nyathet saben owah-owahan.
+uga diprodhuksi AI; [cathetané](evidence/sync-20261130/README.md) nyathet saben owah-owahan. v0.4.2 uga mbenerake rong
+kalepatan lawas tèks Inggris kang ditiru tèks basa Jawa ([rinciané](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)).
 
 Tèks lan adaptasiné nganggo Creative Commons Attribution 4.0 International.
 Saben komponen kanthi lisènsi kapisah manut kabar lisènsiné dhéwé.

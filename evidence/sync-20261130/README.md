@@ -38,3 +38,19 @@ ditemokaké nalika nggarap iki (padha kanggo rolas tèks).
 
 Tèks asli anggitané Open Logic Project lan para panyengkuyungé (lisènsi CC BY 4.0); jeneng panulis saben bab ana ing
 wacan.
+
+## v0.4.2: kalepatan lawas ing tèks Inggris
+
+Saka sepuluh cathetan ing [`ENGLISH_ERRATA_NEW.tsv`](ENGLISH_ERRATA_NEW.tsv), enem (EN-002, EN-003, EN-007, EN-008,
+EN-009, EN-010) iku kalepatan tèks Inggris kang wis ana sadurungé koreksi kita; ing Open Logic Project wis dibeneraké
+ing panjaluk gabung [nomer 456](https://github.com/OpenLogicProject/OpenLogic/pull/456) lan [460](https://github.com/OpenLogicProject/OpenLogic/pull/460). Tèks basa Jawa ngetutaké loro ing antarané,
+lan v0.4.2 mbenerake kaya ing basa Inggris, ing bagéan “Nerjemahaké Antarane N2i-bukti Normal lan G2i”:
+
+- saben S_i ing cabang utama, kajaba sekèn pungkasané (sekèn pungkasan bukti), dadi premis utama aturan eliminasi;
+  bukti mung butuh iki tumrap sekèn kapisané (EN-007);
+- ing kasus konjungsi, formula kontèks x : D ∧ E ora owah ing sadawaning cabang utama (EN-008).
+
+Patang liyané wis bener ing basa Jawa. Siji unit diowahi
+(`translation/content/proof-theory/normalization/translations.tex`), uga tèks kumulatif `edition/jv-complete-body.tex`;
+rinciané ana ing [`ENGLISH_ERRATA_CARRIED.tsv`](ENGLISH_ERRATA_CARRIED.tsv). Dibeneraké déning Claude Opus 5.5
+(Anthropic), effort max, 30 November 2026.
