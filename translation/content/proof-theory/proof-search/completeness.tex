@@ -10,6 +10,9 @@
 
 \olsection{Kelengkapan}
 
+Ing saindhenging pérangan iki, $\Gamma\Sequent\Delta$ iku sekèn winates
+kang dumadi saka ukara tataran kapisan tanpa identitas.
+
 Saiki kita nuduhaké yèn algoritma panelusuran bukti bisa
 dipercaya: yèn algoritma mandheg tanpa asil utawa ora tau
 mandheg, ora ana !!{proof} tumrap sekèn wiwitan
@@ -23,21 +26,21 @@ Amarga \Log{G3c} sahih, $\Gamma \Sequent \Delta$ ora nduwèni
 !!{proof}.
 Cathetan notasi: formula ing kuantifikasi marang suksèden iku formula A kang padha karo formula ing kahanan kepuasan.
 
-Kita netepaké $\Struct{M}$ saka pasangan $\Theta, \Xi$
+Kita netepaké $\Struct{M}$ saka pasangan himpunan $\Theta, \Xi$
 kang isiné !!{formula}s lan himpunan~$C$ kang isiné
 !!{constant}s. $\Theta, \Xi$, lan~$C$ dijupuk saka
 \emph{cabang gagal} ing panelusuran bukti kang gagal
 (mandheg tanpa asil utawa ora tau mandheg). Cabang gagal
-iku rerangkéyan sekèn $\Pi_n \Sequent \Lambda_n$ lan
+iku rerangkéyan winates utawa tanpa wates saka sekèn $\Pi_n \Sequent \Lambda_n$ lan
 himpunan !!{constant}s~$C_n$, kanthi
 $\Pi_0 \Sequent \Lambda_0$ minangka sekèn pungkasan
-$\Gamma \Sequent \Delta$, lan
+$\Gamma \Sequent \Delta$, lan, ing saben panggonan kang isih nduwèni panerus,
 $\Pi_{n+1} \Sequent \Lambda_{n+1}$ minangka premis saka
 $\Pi_n \Sequent \Lambda_n$ kang diasilaké ing tataran~$n+1$
 nanging ora ditemokaké !!a{proof} déning algoritma.
 Kanggo saben~$n$ kang nduwèni tataran salajengé, premis
-kaya mangkono mesthi ana; yèn ora, algoritma wis
-nemokaké !!a{proof}. Kita anggep $C_n$ minangka himpunan
+kaya mangkono mesthi ana; yèn ora, subwit panelusuran iku wis
+katutup. Kita anggep $C_n$ minangka himpunan
 !!{constant}s kang gegandhèngan karo~$\Pi_n
 \Sequent \Lambda_n$.
 Cathetan: premis gagal salajengé dibutuhaké mung ing simpul kang durung terminal. Cabang gagal winates bisa mandheg ing sekuèn atomik kang dudu aksioma.
@@ -130,23 +133,18 @@ kabèh !!{formula}s kang !!{depth} luwih cilik tinimbang~$!A$.
 Kita mbuktekaké (1) lan (2) tumrap $!A$ kanthi mbedakaké
 kasus-kasusé.
 
-Gatèkna dhisik: yèn $!A^i$ katon ing
-$\Pi_n \Sequent \Lambda_n$, $!A^i$ uga katon ing
-$\Pi_{n+1} \Sequent \Lambda_{n+1}$ kajaba yèn $i$
-indeks paling cilik ing antarané rumus nonatomik ing
-$\Pi_n \Sequent \Lambda_n$. Amarga indeks paling cilik
-ing antarané rumus nonatomik ing sekèn paling dhuwur
-kang ditambahaké ing saben tataran saya mundhak, pungkasané
-kita tekan $\Pi_n \Sequent \Lambda_n$ kang ngemot $!A^i$
-lan $i$ dadi indeks rumus nonatomik paling cilik.
-Ing tataran~$n+1$,
-algoritma ngreduksi~$!A^i$. Tegesé, yèn $!A \in \Theta$,
-ana $n$ saéngga $\Pi_n = \Pi_n', !A^i$ lan $i$
-indeks rumus nonatomik paling cilik. Semono uga,
-yèn $!A \in \Xi$,
-ana $n$ saéngga $\Lambda_n = \Lambda_n', !A^i$
-lan $i$ indeks rumus nonatomik paling cilik.
-Cathetan: indeks kang dipilih paling cilik ing antarané formula nonatomik. Formula atomik bisa tetep nduwèni indeks lawas kang luwih cilik, nanging ora dadi sasaran reduksi.
+Timbangna kedadéan nonatomik $!A^i$ ing cabang gagal. Nganti kedadéan
+iku dipilih, kedadéan mau tetep ana ing saben sekèn panerus. Algoritma
+milih indeks paling cilik ing antarané kedadéan nonatomik; kedadéan
+atomik kanthi indeks luwih cilik ora diétung. Saben reduksi mbusak
+kedadéan kang dipilih utawa mènèhi indeks anyar marang salinané kang
+ditahan, lan kabèh indeks anyar ngluwihi maksimum nalika iku. Mula,
+mung ana winates kedadéan kang layak dipilih sadurungé~$i$, lan ora ana
+kedadéan anyar kang bisa ndhisiki. Dadi $!A^i$ pungkasané direduksi.
+Cabang gagal winates ora bisa mandheg nalika isih ana kedadéan
+nonatomik. Mliginé, saben formula nonatomik ing~$\Theta$ utawa~$\Xi$
+dipilih ing sisih kang cocog ing sawijining tataran. Ing kasus-kasus
+ngisor, $k$ ateges indeks maksimal pas sadurungé reduksi mau.
 
 \begin{enumerate}
   \item $!A \in \Theta$ lan $!A \ident !B \land !C$.

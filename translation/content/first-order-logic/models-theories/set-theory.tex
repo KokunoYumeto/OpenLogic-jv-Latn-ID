@@ -104,8 +104,8 @@ nggunakake $x \cup y$ utawa $\Pow{x}$ kaya-kaya
 iku terma: kita mung bisa nggunakake sakabehing
 !!{formula}s kang nemtokake relasi
 $X \cup Y = Z$ lan $\Pow{X} = Y$. Nyatane,
-kita durung ngerti apa relasi-relasi iku tau
-dicukupi, yaiku kita durung ngerti apa gabungan
+saka definisi iki wae kita durung ngerti apa relasi-relasi iku
+nduwèni asil kang nyukupi kanggo saben masukan, yaiku apa gabungan
 lan himpunan pangkat tansah ana. Upamane,
 !!{sentence} $\lforall[x][\lexists[y][\Pow{x} = y]]$
 iku aksioma liyane saka~$\Log{ZFC}$
@@ -160,7 +160,7 @@ bisa ditulis minangka:
  \lforall[x][(x \in X \lif {}] &
       (\lexists[y][(y \in Y \land \mathrm{maps}(f, x, y))] \land {}\\
 & (\lforall[y][\lforall[y'][((\mathrm{maps}(f, x, y) \land
-    \mathrm{maps}(f, x, y')) \lif y = y')]]))
+    \mathrm{maps}(f, x, y')) \lif y = y')]])))
 \end{align*}
 ing ngendi $\mathrm{maps}(f, x, y)$ nyepetake
 $\lexists[v][(v \in f \land
@@ -193,7 +193,8 @@ Ana kang bisa ngira yen teori himpunan mbutuhake
 aksioma liyane kang njamin anane himpunan kanggo
 saben sipat kang nemtokake. Yen $!A(x)$ iku formula
 teori himpunan kang variabel~$x$ katon bebas,
-kita bisa nggatekake !!{sentence}
+pilih $y$ kang ora katon ing $!A(x)$. Kita bisa nggatekake penutupan
+universal, tumrap kabèh parameter bébas kang isih ana, saka !!{formula} iki
 \[
 \lexists[y][\lforall[x][(x \in y \liff !A(x))]].
 \]
@@ -212,7 +213,9 @@ kang dudu !!{element}s saka awake dhewe.
 Himpunan kaya mangkono ora bisa ana---
 iki Paradoks Russell. Nyatane, $\Log{ZFC}$
 ngemot versi prinsip iki kang diwatesi---
-ora njalari kontradiksi Russell iki---yaiku prinsip pemisahan:
+ora njalari kontradiksi Russell iki---yaiku prinsip pemisahan
+(kanthi njupuk maneh penutupan universal tumrap kabèh parameter bébas
+kang isih ana):
 \[
 \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land
       !A(x)))]]].

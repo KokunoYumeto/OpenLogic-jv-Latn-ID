@@ -40,8 +40,8 @@ ditemtokake kaya mangkene:
   \]
 \item Yen $\pi$ dipungkasi inferensi kanthi siji utawa loro premis,
   nduweni $\Gamma \Sequent \Delta$ minangka konklusi, lan $\pi_1$
-  lan $\pi_2$ iku subbukti langsung kang pungkasane premis inferensi
-  pungkasan, $\Gn{\pi}$ yaiku
+  (lan $\pi_2$ ing kasus rong premis) iku subbukti langsung kang pungkasane
+  premis inferensi pungkasan manut urutané, $\Gn{\pi}$ yaiku
   \begin{align*}
     & \tuple{1, \Gn{\pi_1}, \Gn{\Gamma \Sequent \Delta}, k} \text{ utawa}\\ 
     & \tuple{2, \Gn{\pi_1}, \Gn{\pi_2}, \Gn{\Gamma \Sequent \Delta}, k}, 
@@ -77,7 +77,7 @@ ditemtokake kaya mangkene:
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  Wilangan G\"odel saka sekuen wiwitan yaiku $p_0 = \tuple{0,
+  Wilangan G\"odel saka !!{derivation} siji simpul yaiku $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$. Wilangan G\"odel saka !!{derivation}
     kang pungkasane konklusi~$\LeftR{\land}$ yaiku $p_1 =
     \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ ($1$ amarga
@@ -115,6 +115,18 @@ iku relasi rekursif primitif saka wilangan G\"odel $\pi$ lan~$!A$.
 Seq nampa kode kosong nol utawa siji. Kode liya kudu nduwèni faktor prima kanthi pangkat positif saka prima kapisan nganti pungkasan tanpa bolong. Iki bisa dites kanthi faktor prima lan divisibilitas winates, mula tesé rekursif primitif.
 \end{explain}
 
+Ing kéné $\fn{SentSeq}(u)$ ngringkes
+$\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$.
+Kita uga nggunakake predikat rekursif primitif $\fn{Node}(p)$:
+\begin{multline*}
+\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
+[((p)_0=0\land\len{p}=2)\lor
+ ((p)_0=1\land\len{p}=4)\lor{}\\
+ ((p)_0=2\land\len{p}=5)].
+\end{multline*}
+Predikat iki mriksa wujud tupel kang ditemtokaké lan sekuen pungkasan;
+bener-orané inferensi lan subderivasiné dipriksa kanthi kapisah.
+
 \begin{prop}\ollabel{prop:followsby}
   Sifat $\fn{Correct}(p)$, kang bener yen lan mung yen inferensi
   pungkasan ing !!{derivation}~$\pi$ kanthi wilangan G\"odel~$p$
@@ -124,16 +136,20 @@ Seq nampa kode kosong nol utawa siji. Kode liya kudu nduwèni faktor prima kanth
 \begin{proof}
   $\Gamma \Sequent \Delta$ iku sekuen wiwitan yen ana
   !!a{sentence}~$!A$ saengga $\Gamma \Sequent \Delta$ padha karo
-  $!A \Sequent !A$, utawa ana suku~$t$ saengga $\Gamma \Sequent
+  $!A \Sequent !A$, utawa ana suku katutup~$t$ saengga $\Gamma \Sequent
   \Delta$ padha karo $\emptyset \Sequent \eq[t][t]$.
   Ing babagan wilangan G\"odel, $\fn{InitSeq}(s)$ bener yen lan mung yen
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
   \lor {}\\
-  \bexists{t<s}{} (\fn{Term}(t) & \land
-  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}}).
+  \bexists{t<s}{} (\fn{ClTerm}(t) & \land
+  s = \tuple{0, \tuple{\Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)}}})
+  \iftag{prvTrue}{\\ {}\lor s &= \tuple{0,\tuple{\Gn{\ltrue}}}}{}
+  \iftag{prvFalse}{\\ {}\lor s &= \tuple{\tuple{\Gn{\lfalse}},0}}{}.
   \end{align*}
+\iftag{prvTrue}{Sekuen wiwitan kanggo $\ltrue$ uga dilebokaké.}{}
+\iftag{prvFalse}{Sekuen wiwitan kanggo $\lfalse$ uga dilebokaké.}{}
 
   Kita uga kudu nuduhake yen kanggo saben aturan inferensi~$R$,
   relasi $\fn{FollowsBy}_R(p)$ iku rekursif primitif.
@@ -167,13 +183,14 @@ Seq nampa kode kosong nol utawa siji. Kode liya kudu nduwèni faktor prima kanth
   mula $(s)_0 = \Gn{\Gamma}$ lan $(s)_1 = \Gn{\Delta}$.
   Mula $\fn{FollowsBy}_{\RightR{\land}}(p)$ bener yen lan mung yen
 \begin{align*}
+& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
 & \qquad \fn{EndSequent}(p) = 
   \tuple{g, d \concat 
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
 & \qquad \fn{EndSequent}((p)_1) = \tuple{g, d \concat \tuple{a}} \land {}\\
 & \qquad \fn{EndSequent}((p)_2) = \tuple{g, d \concat \tuple{b}} \land {}\\
-& \qquad \fn{Seq}(g) \land \fn{Seq}(d) \land \fn{Sent}(a) \land \fn{Sent}(b) \land {}\\
+& \qquad \fn{SentSeq}(g) \land \fn{SentSeq}(d) \land \fn{Sent}(a) \land \fn{Sent}(b) \land {}\\
 & \qquad (p)_0 = 2 \land \fn{LastRule}(p) = 10.
 \end{align*}
 Baris-baris kasebut, miturut urutane, nyatakake ``ana
@@ -189,12 +206,13 @@ $\RightR\land$ (kanthi nomer~$10$).''
 
 Inferensi pungkasan ing~$\pi$ iku pangetrapan $\RightR\lexists$
 kang bener yen lan mung yen ana urutan $\Gamma$ lan $\Delta$,
-!!a{formula}~$!A$, variabel~$x$, lan suku~$t$, saengga sekuen
+!!a{formula}~$!A$, variabel~$x$, lan suku katutup~$t$, saengga sekuen
 pungkasane $\pi$ yaiku $\Gamma \Sequent \Delta, \lexists[x][!A]$
 lan sekuen pungkasane $\pi_1$ yaiku $\Gamma \Sequent \Delta,
 \Subst{!A}{t}{x}$. Dadi, ing babagan wilangan G\"odel,
 $\fn{FollowsBy}_{\RightR\lexists}(p)$ bener yen lan mung yen
 \begin{align*}
+  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
   & \qquad \fn{EndSequent}(p) = 
   \tuple{
@@ -206,8 +224,8 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ bener yen lan mung yen
     g,
     d \concat \tuple{\fn{Subst}(a, t, x)}
   } \land {}\\
-  & \qquad \fn{Seq}(g) \land \fn{Seq}(d) \land \fn{Frm}(a) \land {}\\
-  & \qquad \fn{Var}(x) \land \fn{Term}(t) \land \fn{FreeFor}(a,t,x) \land {}\\
+  & \qquad \fn{SentSeq}(g) \land \fn{SentSeq}(d) \land \fn{Frm}(a) \land {}\\
+  & \qquad \fn{Var}(x) \land \fn{ClTerm}(t) \land \fn{FreeFor}(a,t,x) \land {}\\
   & \qquad (p)_0 = 1 \land \fn{LastRule}(p) = 18.
 \end{align*}
 Sabanjure kita netepake $\fn{Correct}(p)$ minangka
@@ -246,7 +264,7 @@ Klausa eksistensial tengen mriksa jinis kode lan syarat substitusi bebas. Tes wu
 
 \begin{prop}
   \ollabel{prop:deriv}
-  Relasi $\fn{Deriv}(p)$, kang bener yen $p$ iku wilangan G\"odel
+  Relasi $\fn{Deriv}(p)$, kang bener yen lan mung yen $p$ iku wilangan G\"odel
   saka !!{derivation}~$\pi$ kang bener, iku rekursif primitif.
 \end{prop}
 

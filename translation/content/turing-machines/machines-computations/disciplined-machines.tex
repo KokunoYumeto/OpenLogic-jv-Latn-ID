@@ -1,6 +1,6 @@
 % Part: turing-machines
 % Chapter: machines-computations
-% Section: well-behaved-machines
+% Section: disciplined-machines
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -42,8 +42,8 @@ mligi. Carane mung nambah kahanan anyar~$h$, banjur nambah
 instruksi $\delta(q, \sigma) = \tuple{h, \sigma, N}$ kanggo
 saben pasangan $\tuple{q,\sigma}$ kang $\delta$ asale
 ora ditegesi. Instruksi anyar iki mung kanggo kahanan asli; kahanan mandheg anyar ora diwenehi instruksi metu. Pancen saben mesin Turing~$M$ bisa diowahi
-dadi mesin Turing tertib~$M'$ kang mandheg kanggo masukan
-kang padha lan njaga asil kang ditegesi, senajan
+dadi mesin Turing tertib~$M'$ kang ngasilake asil kang padha saben $M$ nduwé asil,
+lan ora mandheg yen $M$ ora mandheg, senajan
 buktine rada dawa lan njlimet. Contone, yen mesin Turing
 mandheg nalika sirah ora ana ing kothak~$1$, kita bisa
 nambah sawetara instruksi supaya sirah obah menyang kiwa
@@ -54,7 +54,7 @@ marang kowe kanggo mikirake carane netepi syarat liyane. Cara mulih iki nggunaka
 
 \begin{ex}
     Ing \olref{fig:adder-disc}, mesin panambah saka
-    \olref[una]{ex:adder} kita owahi dadi mesin tertib.
+    \olref[una]{ex:adder} kita owahi dadi mesin kang tertib kanggo masukan numerik kang ditemtokake.
     \begin{figure}\[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -74,7 +74,7 @@ marang kowe kanggo mikirake carane netepi syarat liyane. Cara mulih iki nggunaka
         (D) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMleft}} (D)
         edge node {\TMtrans{\TMendtape}{\TMendtape}{\TMright}} (H);
 \end{tikzpicture}
-\]\caption{Mesin panambah kang tertib}
+\]\caption{Mesin panambah kang tertib kanggo masukan numerik}
 \ollabel{fig:adder-disc}
 \end{figure}
 \end{ex}
@@ -94,7 +94,7 @@ Wenehana mesin tertib kang ngitung $f(x) = x+1$.
 
 \begin{prob}\label{tur:mac:dis:prob:copier}
 Golekana mesin tertib kang, yen diwiwiti nganggo masukan $\TMstroke^n$,
-ngasilake asil $\TMstroke^n \concat \TMblank \concat \TMstroke^n$.
+ngasilake asil $\TMstroke^n \concat \TMblank \concat \TMstroke^n$ kanggo $n>0$, lan asil kosong kanggo $n=0$.
 \end{prob}
 
 \end{document}

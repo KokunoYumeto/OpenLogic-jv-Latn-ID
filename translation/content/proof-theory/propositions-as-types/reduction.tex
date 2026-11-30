@@ -10,8 +10,8 @@
 
 \olsection{Reduksi}
 
-Ing !!{derivation}s dedhuksi alami, aturan !!a{introduction} sing
-ditututi aturan !!a{elimination} iku dalan mubeng sing bisa ``direduksi''.
+Ing !!{derivation}s dedhuksi alami, aturan !!{introduction} kang konklusiné langsung dienggo
+minangka premis utama aturan !!{elimination} kang cocog iku dalan mubeng sing bisa ``direduksi''.
 Contone, $\Intro{\land}$ sing ditututi $\Elim{\land}$ ``padha mbatalake'',
 amarga konklusi $\Elim{\land}$ tansah salah siji konjung saka konjungsi
 sing diasilake \Intro{\land}, lan premis $\Intro{\land}$ iku loro konjung
@@ -46,7 +46,7 @@ $N_2$ kanggo~$\delta_2$, kita bisa ngarani yèn terma bukti saka bukti
 ing kiwa direduksi (kanthi siji langkah) dadi terma bukti saka bukti
 ing tengen:
 \[
-  \proj{i}{\pair{N_1}{N_2}} \redone N_i
+  \proj{i}{\pair{N_1}{N_2}} \redone[\beta] N_i
 \]
 Ing kalkulus lambda mawa tipe, iki aturan \emph{reduksi beta} kanggo
 tipe prodhuk.
@@ -59,8 +59,15 @@ diarani \emph{redex}, lan terma ing tengen diarani \emph{asil kontraksi}.
 Ing kalkulus lambda tanpa tipe, mung $(\lambd[x][N])Q$ sing dianggep
 redex. Ing kalkulus lambda mawa tipe, sintakse ditambahi terma sing
 nggunakake $\pair{N}{M}$, $\proj{i}{N}$, $\inj[!A]{i}{N}$,
-$\dcase{N}{x_1}{M_1}{x_2}{M_2}$, lan $\abort{!A}{N}$, kanthi
-redex sing cocog.
+$\dcase{N}{x_1}{M_1}{x_2}{M_2}$, lan $\abort{!A}{N}$.
+Kita nulis $\redone[\beta]$ kanggo panutupan kompatibel saka telung
+kontraksi beta utama: aplikasi abstraksi, proyeksi pasangan, lan analisis
+kasus injeksi. Konstruktor abort ora nduwèni kontraksi beta ing oyod.
+Relasi tanpa tandha $\redone$ nuduhaké relasi kang luwih amba kang
+dipindhah saka konversi bukti \Log{N2i} proposisional, kalebu konversi
+permutasi lan falsitas. Mula saben langkah beta iku langkah~$\redone$,
+nanging kosokbalèné durung mesthi. Kabèh substitusi lan konversi ora
+nangkep variabel bébas, kanthi ngganti jeneng variabel kaiket yèn perlu.
 Cathetan notasi: injeksi nganggo anotasi tipe opsional, banjur indeks lan terma minangka rong argumèn.
 
 Kanthi cara sing padha, kita nduwèni reduksi kanggo disjungsi:
@@ -92,7 +99,7 @@ Kanthi cara sing padha, kita nduwèni reduksi kanggo disjungsi:
 \end{gather*}
 Iki cocog karo reduksi tumrap terma bukti:
 \begin{gather*}
-  \dcase{\inj[!A_{3-i}]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone \Subst{N_i}{M}{x_i}
+  \dcase{\inj[!A_{3-i}]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone[\beta] \Subst{N_i}{M}{x_i}
 \end{gather*}
 kanthi $M$ minangka terma bukti saka~$\delta$, lan $N_i$ minangka
 terma bukti saka~$\delta_i$. Iki aturan reduksi beta kanggo tipe gunggung.
@@ -130,7 +137,7 @@ $\Intro\lif$ sing ditututi $\Elim\lif$.
 Kanggo terma bukti, iki padha karo reduksi beta lumrah:
 \begin{gather*}
   (\lambd[\typeof{x}{!A}][N]M)
-  \redone \Subst{N}{M}{x}
+  \redone[\beta] \Subst{N}{M}{x}
 \end{gather*}
 
 Kajaba konversi reduksi tumrap !!{proof}s, kita bisa nimbang konversi
@@ -177,7 +184,8 @@ contone:
   \TrinaryInfC{$!C_i$}
   \DisplayProof
 \end{multline*}
-Yèn terma bukti saka $\delta$, $\delta_1$, lan $\delta_2$ yaiku $M$,
+Yèn terma bukti saka sakabèhé bukti introduksi disjungsi, $\delta_1$,
+lan $\delta_2$ yaiku $M$,
 $N_1$, lan $N_2$, aturan reduksi sing cocog kanggo terma bukti, yaiku
 terma $\lambd$, awujud:
 \[
@@ -187,8 +195,8 @@ terma $\lambd$, awujud:
 
 Kita bisa ngilangi dalan mubeng ora mung ing pungkasan !!{proof}s,
 nanging uga ing sajrone !!{proof}s, kanthi ngetrapaké konversi reduksi
-marang sub-!!{proof} sing pungkasané dalan mubeng. Semono uga, reduksi
-$\beta$ ditrapaké marang subterma saka terma $\lambd$. Yèn $N$ iku
+marang sub-!!{proof} sing pungkasané dalan mubeng. Saben relasi konversi terma kang dinyatakaké katutup tumrap
+panggantos subterma. Yèn $N$ iku
 subterma saka $M$ lan $N \redone N'$, kita bisa ngganti subterma $N$
 ing~$M$ nganggo $N'$ kanggo ngasilaké $M'$. Ing kasus iki kita uga
 nulis $M \redone M'$. Yèn ana urutan $M = M_1 \redone M_2 \redone
@@ -196,9 +204,11 @@ nulis $M \redone M'$. Yèn ana urutan $M = M_1 \redone M_2 \redone
 $M \red M'$.
 Cathetan notasi: dhaptar reduksi umum nganggo jeneng panerus kang runtut. Kasus nol langkah tetep diidinaké kanthi katerangan kang kasebut.
 
-!!{proof} sing ora ngidini konversi ditrapaké marang sub-!!{proof}
-endi waé diarani \emph{normal}. Semono uga, terma $\lambd$ sing ora
-ngidini konversi ditrapaké (marang subterma endi waé) diarani
-\emph{normal}. Terma $\lambd$ normal uga diarani \emph{wujud normal}.
+Tulisen $\red[\beta]$ kanggo nol utawa luwih langkah beta. Terma
+diarani \emph{beta-normal} yèn ora ana langkah $\redone[\beta]$
+kang bisa ditrapaké. Bukti, utawa terma kang cocog, diarani
+\emph{normal jangkep} yèn ora ana konversi bukti jangkep kang bisa
+ditrapaké; kanggo terma, iki ateges ora ana langkah $\redone$.
+Pangertèn loro iki béda nalika ana konversi permutasi utawa falsitas.
 
 \end{document}

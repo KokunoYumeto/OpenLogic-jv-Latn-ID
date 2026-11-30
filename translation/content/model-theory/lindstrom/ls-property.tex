@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: ls-property
 
@@ -22,7 +22,8 @@ $\Gamma_0 \subseteq \Gamma$ kang winates bisa dicukupi.
 
 \begin{defn}
 $\tuple{L, \models_L}$ nduweni \emph{Sipat L\"owenheim--Skolem
-  Mudhun} yen saben $\Gamma$ kang bisa dicukupi nduweni model
+  Mudhun} yen saben himpunan~$\Gamma$ saka !!{sentence}s ing
+!!a{language} kang !!{enumerable}, kang bisa dicukupi, nduweni model
 kang !!a{enumerable}.
 \end{defn}
 
@@ -54,7 +55,11 @@ $!E$ uga $\Struct{M} \models_L !E$ dene $\Struct{N}
 \not\models_L !E$. Miturut Sipat Isomorfisme kita bisa nganggep
 yen $\Domain{M}$ lan $\Domain{N}$ padha pisah, lan miturut Sipat
 Ekspansi kita bisa nganggep yen $!E \in L(\Lang{L})$ kanggo
-!!{language}~$\Lang{L}$ kang winates. Sipat Ekspansi njamin kabeneran gumantung marang reduk menyang basa winates. Kanggo langkah iki uga dibutuhaké ukara kang makili ukara asli ing basa winates mau. Upamana $\mathcal{I}$
+!!{language}~$\Lang{L}$ kang winates. Sipat Ekspansi njamin ukara iki ana ing logika kanggo basa winates mau lan
+kabenerané gumantung marang redukté. Gunakna rong salinan basa iki kang
+pisah lan diganti jenengé, sarta salinan kang ditandhani lan pisah kanggo
+ranah unsur lan runtutan. Struktur komponen ing ngisor iki ateges redukt
+menyang salinan basané dhéwé, kang jenengé dibalèkaké nalika dibandhingaké. Upamana $\mathcal{I}$
 himpunan isomorfisme parsial antarane $\Struct{M}$ lan
 $\Struct{N}$; tanpa nyuda umume pratelan, kita uga nganggep yen
 $p \in \mathcal{I}$ lan $q \subseteq p$ mula $q \in \mathcal{I}$, kanthi syarat q tetep ngemot lan njaga tafsir kabeh konstanta basa asal.
@@ -82,15 +87,16 @@ lan $\Struct{N}^*$ kanthi cara kang padha. Amarga miturut
 hipotesis $\Struct{M} \simeq_p \Struct{N}$, ana relasi $I$
 antarane $\Domain{M}^{<\omega}$ lan $\Domain{N}^{<\omega}$
 saengga $I(\mathbf{a}, \mathbf{b})$ lumaku yen lan mung yen
-$\mathbf{a}$ lan $\mathbf{b}$ isomorfis lan nyukupi syarat
-maju-mundur saka \olref[bas][pis]{defn:partialisom}. Tegese, pemetaan kang diasilake dening pasangan tupel kasebut kalebu ing kulawarga isomorfisme parsial kang wis dipilih; syarat maju-mundur iku sipat kulawarga, dudu pasangan tupel siji wae. Saiki,
-upamakna $\Struct{M}$ minangka !!{structure} kang !!{domain}-e
+pemetaan saka pasangan entri $\mathbf{a}$ lan $\mathbf{b}$ kalebu ing
+$\mathcal{I}$. Kulawarga pemetaan iki kang nyukupi syarat maju-mundur saka
+\olref[bas][pis]{defn:partialisom}. Tegese, pemetaan kang diasilake dening pasangan tupel kasebut kalebu ing kulawarga isomorfisme parsial kang wis dipilih; syarat maju-mundur iku sipat kulawarga, dudu pasangan tupel siji wae. Saiki,
+upamakna $\Struct{A}$ minangka !!{structure} kang !!{domain}-e
 iku gabungan !!{domain}s saka $\Struct{M}^*$ lan
 $\Struct{N}^*$, ngemot $\Struct{M}^*$ lan $\Struct{N}^*$
-minangka sub!!{structure}s, ing !!{language} kanthi tambahan
+minangka sub!!{structure}s saka redukt kang cocog, ing !!{language} kanthi tambahan
 !!{predicate} binèr~$R$ kang ditafsirake dening relasi~$I$,
 lan !!{predicate}s kang nglambangake !!{domain}s
-$\Domain{M}^*$ lan~$\Domain{N}*$. Gabungan rong substruktur kanthi domain pisah mbutuhaké rong salinan simbol kang jenengé béda. Yèn jeneng konstanta padha, tafsiré kudu ana ing loro domain mau.
+$\Domain{M}^*$ lan~$\Domain{N}^*$.
 
 \begin{figure}[h]
   \centering
@@ -100,7 +106,7 @@ $\Domain{M}^*$ lan~$\Domain{N}*$. Gabungan rong substruktur kanthi domain pisah 
     \draw (2,2) circle (1.25cm);
     \draw (6,2) circle (0.5cm);
     \draw (6,2) circle (1.25cm);
-    \path node at (0.75,3.5) {\large $\Struct{M}$};
+    \path node at (0.75,3.5) {\large $\Struct{A}$};
     \path node at (2,2) {\large $\Struct{M}$};
     \path node at (6,2) {\large $\Struct{N}$};
     \path node at (3.5,1) {\large $\Struct{M}^*$};
@@ -109,26 +115,26 @@ $\Domain{M}^*$ lan~$\Domain{N}*$. Gabungan rong substruktur kanthi domain pisah 
     \node (Irng) at (5.2,2) {};
     \draw[<->, bend left] (Idom) to node {\large $I$} (Irng) ;
   \end{tikzpicture}
-  \caption{Iki !!{structure}~$\Struct{M}$ kanthi isomorfisme parsial
+  \caption{Iki !!{structure}~$\Struct{A}$ kanthi isomorfisme parsial
     ing njerone.}
 \end{figure}
 
 Pangamatan kang wigati yaiku ing !!{language} saka
-!!{structure}~$\Struct{M}$ ana !!{sentence} \emph{logika abstrak}
-$!D_1$ kang bener ing $\Struct{M}$ lan nyatakake yen
+!!{structure}~$\Struct{A}$ ana !!{sentence} \emph{logika abstrak}
+$!D_1$ kang bener ing $\Struct{A}$ lan nyatakake yen
 $\Struct{M} \models_L !E$ lan $\Struct{N} \not\models_L !E$
-(iki mbutuhake Sipat Relativisasi). Ukara saka relativisasi ana ing logika abstrak. Ukara kapindho ana ing logika tataran kapisan. Bédakna modèl gabungan kang bisa didhaptar saka substruktur kapisan kang nggunakake jeneng kang padha. Uga ana !!{sentence}
-\emph{tataran kapisan} $!D_2$ kang bener ing $\Struct{M}$ lan
+(iki mbutuhake Sipat Relativisasi). Ukara saka relativisasi ana ing logika abstrak. Ukara kapindho ana ing logika tataran kapisan. Uga ana !!{sentence}
+\emph{tataran kapisan} $!D_2$ kang bener ing $\Struct{A}$ lan
 nyatakake yen $\Struct{M} \simeq_p \Struct{N}$ lumantar
 isomorfisme parsial~$I$. Miturut Sipat L\"owenheim--Skolem,
-$!D_1$ lan $!D_2$ bebarengan bener ing model~$\Struct{M}_0$
-kang !!a{enumerable} lan ngemot substruktur $\Struct{M}_0$
+$!D_1$ lan $!D_2$ bebarengan bener ing model~$\Struct{A}_0$
+kang !!a{enumerable} lan ngemot redukt komponen $\Struct{M}_0$
 lan $\Struct{N}_0$ kang isomorfis parsial, saengga
 $\Struct{M}_0 \models_L !E$ lan $\Struct{N}_0
 \not\models_L !E$. Nanging !!{structure}s kang !!{enumerable}
 lan isomorfis parsial sejatine isomorfis miturut
 \olref[bas][pis]{thm:p-isom1}, kang cengkah karo Sipat
-Isomorfisme kanggo logika abstrak normal. Sketsa iki mbutuhaké aksioma kode kanggo D2, representasi ing basa winates, lan rong salinan basa kang cocog. Pambentukan kode durung dijangkepi ing sketsa iki.
+Isomorfisme kanggo logika abstrak normal. Sketsa iki isih mbutuhaké aksioma kode kanggo D2; pambentukan kode iki durung dijangkepi ing sketsa iki.
 \end{proof}
 
 \end{document}

@@ -90,7 +90,7 @@ G\"odel saka !!{formula}s lan wilangan G\"odel saka
   \begin{multline*}
   \fn{IsAx}_{!B \lif (!C \lif !B)}(n) \defiff
     \bexists{b< n}{\bexists{c < n}{
-      \fn{Sent}(b) \land \fn{Sent}(c) \land {}\\
+      \fn{Frm}(b) \land \fn{Frm}(c) \land {}\\
       n = \Gn{(} \concat b \concat \Gn{\lif} \concat \Gn{(}
       \concat c \concat \Gn{\lif} \concat b \concat \Gn{))}}}.
   \end{multline*}
@@ -112,51 +112,52 @@ G\"odel saka !!{formula}s lan wilangan G\"odel saka
 \item Sawijining baris ing $\delta$ dibenerake dening \QR{} yen
   wujude $!B \lif \lforall[x][!A(x)]$, ana baris sadurunge
   kang awujud $!B \lif !A(c)$ kanggo sawijining !!{constant}~$c$,
-  lan $c$ ora ana ing~$!B$. Iki lumaku yen lan mung yen
+  lan $c$ ora ana ing~$!B$ utawa~$!A(x)$. Iki lumaku yen lan mung yen
   \begin{enumerate}
-  \item ana !!a{sentence}~$!B$ lan
-  \item !!a{formula}~$!A(x)$ kang variabel bebas, yen ana, mung~$x$,
+  \item ana !!a{formula}~$!B$ lan
+  \item !!a{formula}~$!A(x)$ lan variabel~$x$,
     saengga
   \item baris $i$ ngemot $!B \lif \lforall[x][!A(x)]$,
   \item sawijining baris $j < i$ ngemot $!B \lif \Subst{!A}{c}{x}$
     kanggo sawijining konstanta~$c$,
-  \item kang ora ana ing~$!B$.
+  \item kang ora ana ing~$!B$ utawa~$!A(x)$.
   \end{enumerate}
   Kabeh iki bisa dipriksa kanthi rekursif primitif, amarga wilangan
   G\"odel saka $!B$, $!A(x)$, lan $x$ luwih cilik tinimbang
-  wilangan G\"odel saka formula ing baris~$i$, lan wilangan
-  kode saka $c$ luwih cilik tinimbang wilangan G\"odel
-  saka formula ing baris~$j$:
+  wilangan G\"odel saka formula ing baris~$i$. Yen $x$ ana bebas ing
+  $!A(x)$, kode konstanta~$c$ luwih cilik tinimbang kode premis ing baris~$j$.
+  Yen ora, kita bisa milih konstanta anyar $\Obj c_d$, amarga kabeh indeks
+  simbol ing bukti kurang saka~$d$. Mula $c<1+\Gn{\Obj c_d}$ cukup ing
+  rong kasus iki:
   \begin{multline*}
     \fn{QR}_1(d, i) \defiff
-    \bexists{j<i}{\bexists{b < (d)_i}{\bexists{x < (d)_i}{
-      \bexists{a < (d)_i}{\bexists{c < (d)_j}{
+    \bexists{j<i}{}\bexists{b < (d)_i}{}\bexists{x < (d)_i}{}\\
+    \bexists{a < (d)_i}{}\bexists{c < 1+\Gn{\Obj c_d}}{(}
         \fn{Frm}(a) \land \fn{Var}(x) \land \fn{Const}(c) \land {}\\
         (d)_i = \Gn{(} \concat b \concat \Gn{\lif}
         \concat \Gn{\lforall} \concat x \concat a
         \concat \Gn{)} \land {}\\
         (d)_j = \Gn{(} \concat b \concat \Gn{\lif}
         \concat \fn{Subst}(a,c,x) \concat \Gn{)} \land {}\\
-        \fn{Sent}(b) \land \fn{Sent}(\fn{Subst}(a,c,x)) \land {}
-        \bforall{k < \len{b}}{(b)_k \neq (c)_0}}}}}}
+        \fn{Frm}(b) \land {}
+        \bforall{k < \len{b \concat a}}{(b \concat a)_k \neq (c)_0}).
   \end{multline*}
   Ing kene kita nganggep $c$ lan $x$ minangka wilangan G\"odel
   saka konstanta lan variabel kang dianggep suku (dudu kode
-  simbule). Kita mriksa yen $x$ iku siji-sijine variabel bebas
-  ing~$!A(x)$ kanthi mriksa apa $\Subst{!A(x)}{c}{x}$ iku
-  !!a{sentence}, lan mesthekake yen $c$ ora ana ing $!B$
-  kanthi mbutuhake saben simbol ing~$!B$ beda karo~$(c)_0$.
+  simbule). Kita mriksa yen $!B$ lan $!A(x)$ iku formula, lan mesthekake yen
+  $c$ ora ana ing $!B$ utawa $!A(x)$ kanthi mbutuhake saben simbol ing
+  rong formula iku béda karo simbol kang kodéné~$(c)_0$.
 
   Versi liyane saka \QR{} kita pasrahake dadi gladhen.
 \item $d$ iku wilangan G\"odel saka !!{derivation} kang bener
   yen lan mung yen saben barise iku aksioma, utawa dibenerake
   dening modus ponens utawa~\QR. Mula:
   \begin{multline*}
-  \fn{Deriv}(d) \defiff \fn{Seq}(d) \land {}\\
-  \bforall{i < \len{d}}{(\fn{Sent}((d)_i) \land
+  \fn{Deriv}(d) \defiff \fn{Seq}(d) \land \len{d}>0 \land {}\\
+  \bforall{i < \len{d}}{(\fn{Frm}((d)_i) \land
     [\fn{IsAx}((d)_i) \lor \fn{MP}(d,i) \lor \fn{QR}(d, i)])}
   \end{multline*}
-Seq nguji kode rerangken sah, yaiku nol utawa siji kanggo rerangken kosong, utawa produk pangkat positif prima wiwit kapisan tanpa bolong. Tes iki rekursif primitif. Saben baris kudu awujud ukara sadurungé aturan modus ponens ditrapaké.
+Seq nguji kode rerangken sah, yaiku nol utawa siji kanggo rerangken kosong, utawa produk pangkat positif prima wiwit kapisan tanpa bolong. Tes iki rekursif primitif. Saben baris kudu awujud formula sadurungé aturan modus ponens ditrapaké.
 \end{enumerate}
 \end{proof}
 
@@ -192,9 +193,9 @@ kang bener, iku rekursif primitif. Nanging definisi mau durung
 nggatekake himpunan $\Gamma$ minangka cara tambahan kanggo
 mbenerake baris ing !!{derivation}. Tes rekursif primitif kita
 apa sawijining baris dibenerake dening \QR{} uga durung
-nggatekake syarat yen konstanta~$c$ ora kena ana ing~$\Gamma$.
-Definisi bisa didandani supaya langsung nggatekake $\Gamma$,
-nanging luwih gampang nggunakake $\fn{Deriv}$ lan teorema
+nggatekake syarat yen konstanta~$c$ ora kena ana ing himpunan winates
+asumsi kang digunakake saka~$\Gamma$. Himpunan winates iki bisa dikode lan
+dipriksa langsung, nanging luwih gampang nggunakake $\fn{Deriv}$ lan teorema
 deduksi. $\Gamma \Proves !A$ bener yen lan mung yen ana dhaptar
 winates !!{sentence}s $!B_1$, \dots, $!B_n \in \Gamma$
 saengga $\{!B_1, \dots, !B_n\} \Proves !A$. Miturut teorema
@@ -230,7 +231,7 @@ saka !!{derivation}, yaiku luwih cilik tinimbang
 $(x)_{\len{x}-1}$. Cacah anteseden $!B \in \Gamma$, yaiku
 dawane~$s$, luwih cilik tinimbang dawa baris pungkasan
 ing~$x$.
-Sertifikat iki awujud derivasi kondisional tanpa asumsi mbukak. Teorema deduksi njamin anané derivasi mau saka anané bukti kanthi premis. Kanggo njaga urutan anteseden, pambentukan kondisional diwiwiti saka anteseden pungkasan. Tesé mriksa kode rerangken anteseden sah, ukara target lan derivasi kang isi.
+Sertifikat iki awujud derivasi kondisional tanpa asumsi mbukak. Teorema deduksi njamin yen derivasi mau ana yen lan mung yen $\Gamma\Proves !A$. Kanggo njaga urutan anteseden, pambentukan kondisional diwiwiti saka anteseden pungkasan. Tesé mriksa kode rerangken anteseden sah, ukara target lan derivasi kang isi.
 \end{proof}
 
 \end{document}

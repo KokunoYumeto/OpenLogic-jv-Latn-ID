@@ -136,14 +136,15 @@ kang dituduhaké).
 Panelusuran bukti gampang ing tableau. Kita ngasilaké
 tableau tataran demi tataran. Ing tataran~$0$,
 tulis !!{formula}s wiwitan ing pérangan paling dhuwur.
-Ing tataran~$n+1$, tumrap saben simpul godhong ing cabang
-kang durung ketutup, golekana formula nonatomik mawa tandha
-kang paling dhuwur, durung dicèntang, lan dudu kuantor
-kang diproses bola-bali ing langkah mligi sabanjuré. Trapna aturan pamranjangan cabang
-marang rumus iku. Sawisé aturan ditrapaké ing saben
-cabang kang ngemot rumus mawa tandha mau, cèntang
-rumus iku. (Tuladha ing ndhuwur diasilaké nganggo
-algoritma iki.)
+Ing tataran~$n+1$, tumrap saben simpul godhong kabuka, tindakna iki.
+Yèn ana formula nonatomik mawa tandha kang durung dipranjang ing cabang
+iku, saliyané $\sFmla{\True}{\lforall}$ utawa
+$\sFmla{\False}{\lexists}$, pilih kang kapisan (paling dhuwur) lan
+trapna aturan pamranjangan cabangé. Cathet pamranjangan iku ing cabang
+mau. Yèn ora ana, liwati langkah iki lan terusna menyang kuantor kang
+bisa dienggo bola-bali ing ngisor. Sawisé aturan ditrapaké ing saben
+cabang kabuka ing sangisoré kedadéan mawa tandha iku, cèntang kedadéan
+mau. (Tuladha ing ndhuwur diasilaké nganggo algoritma iki.)
 Cathetan: atomik ora nduwèni aturan pamranjangan operator, mula ora dipilih ing langkah iki. Pilih formula nonatomik kang bisa diproses, déné aturan kuantor kang bola-bali ditangani ing giliran mligi. Cabang kang wis ketutup ora perlu dipanjangaké.
 
 !!{formula}s mawa tandha kang awujud
@@ -186,48 +187,45 @@ lan $\Xi =
 \Setabs{!A}{\sFmla{\False}{!A} \text{ ing cabang}}$.)
 Cathetan: kanggo modhèl cabang kabuka, himpunan konstanta ngemot kabèh konstanta cabang; yèn kosong, lebokna siji konstanta parameter seger supaya domain suku ora kosong. Formula wiwitan kabuka diparameteraké dhisik, kaya konvènsi ing pambangunan modhèl suku sadurungé.
 
-Tableau ketutup winates kang diasilaké déning cara panelusuran iki
-gampang diterjemahaké dadi bukti \Log{G3c} kanthi
-menehi label sekèn marang saben simpul. Yèn
-rumus-rumus wiwitan cocog karo sekèn
-$\Gamma \Sequent \Delta$, wènèhana label
-$\Gamma \Sequent \Delta$ marang saben rumus wiwitan.
-Yèn cabang dipanjangaké kanthi ngetrapaké aturan
-pamranjangan cabang marang !!{formula} mawa tandha
-$\sFmla{\True}{!A}$, simpul godhongé diwènèhi label
-$!A, \Pi \Sequent \Lambda$; yèn aturan ditrapaké
-marang !!{formula} mawa tandha $\sFmla{\False}{!A}$,
-simpul godhongé diwènèhi label
-$\Pi \Sequent \Lambda, !A$. Ing papan kang tableau
-ngetrapaké aturan \TRule{\True}{\star}, trapna
-aturan \LeftR{\star} marang sekèn (kanthi $!A$
-minangka rumus utama); ing papan kang ngetrapaké
-aturan \TRule{\False}{\star}, trapna aturan
-\RightR{\star}. Premis aturan iku sekèn-sekèn
-kang dadi label simpul cocog kang ditambahaké ing
-tableau. Nalika tableau ketutup amarga ngemot
-$\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$,
-label simpul godhong pungkasan awujud sekèn
-$!A, \Pi \Sequent \Lambda, !A$. Sawetara simpul
-urut-urutan ing tableau bisa diwènèhi sekèn kang
-padha; busak duplikaté. Tuladhané, tableau ing
-ndhuwur diterjemahaké dadi !!{proof} iki:
+Tableau ketutup kang diasilaké cara panelusuran iki bisa diterjemahaké
+dadi bukti \Log{G3c} kanthi nahan formula-formula kang wis kaklumpukaké
+ing cabang minangka konteks sekèn: formula bener ing kiwa, formula
+salah ing tengen. Anggep simpul-simpul urut-urutan kang diasilaké déning
+siji pamranjangan minangka siji kelompok. Tahan formula utama kang wis
+dipranjang ing konteks, amarga penutupan tableau sabanjuré bisa isih
+ngacu marang formula iku. Miwiti saka cabang-cabang ketutup. Cabang kang
+ketutup déning $\sFmla{\True}{\lfalse}$ mènèhi aksioma falsitas kiwa.
+Pasangan kanthi tandha ngelawan mènèhi sekèn $!A,\Pi\Sequent\Lambda,!A$;
+iki aksioma identitas yèn $!A$ atomik, lan yèn ora, nduwèni bukti
+identitas umum saka \olref[seq][ex]{prop:G3c-axioms}. Kanggo saben
+kelompok pamranjangan, gunakna aturan \LeftR{\star} utawa
+\RightR{\star} kang cocog, kanthi konteks cabang kang ditahan. Yèn
+nahan formula utama njalari salinan tambahan ing konklusi, busak salinan
+iku nganggo kontraksi kang admisibel. Aturan universal kiwa lan
+eksistensial tengen wis nahan formula utamané. Iki mènèhi bukti sekèn
+wiwitan. Kanggo tuladha ing ndhuwur, pola aturan kang padha mènèhi bukti
+iki; papat sekèn paling dhuwur nganggo identitas umum nalika formula
+skematisé ora atomik:
 \begin{maxwidth}
 $
-\Axiom$!A \fCenter !A, !B$
+\AxiomC{}
+\Deduce$!A \fCenter !A, !B$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!A \fCenter !A \lor !B$
-\Axiom$!A \fCenter !A, !C$
+\AxiomC{}
+\Deduce$!A \fCenter !A, !C$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!A \fCenter !A \lor !C$
 \RightLabel{\RightR{\land}}
 \BinaryInf$!A \fCenter (!A \lor !B) \land (!A \lor !C)$
-\Axiom$!B, !C \fCenter !A, !B$
+\AxiomC{}
+\Deduce$!B, !C \fCenter !A, !B$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!B, !C \fCenter !A \lor !B$
 \RightLabel{\LeftR{\land}}
 \UnaryInf$!B \land !C \fCenter !A \lor !B$
-\Axiom$!B, !C \fCenter !A, !C$
+\AxiomC{}
+\Deduce$!B, !C \fCenter !A, !C$
 \RightLabel{\RightR{\lor}}
 \UnaryInf$!B, !C \fCenter !A \lor !C$
 \RightLabel{\LeftR{\land}}
@@ -240,6 +238,6 @@ $
 (!A \lor !C)$
 \DisplayProof$
 \end{maxwidth}
-Cathetan: mung tableau ketutup winates kang menehi bukti sekuèn. Tableau kabuka minangka pérangan panelusuran modhèl lawan, dudu bukti validitas. Cathetan: label sekuèn ngetutaké formula aktif ing panelusuran mundur. Formula kang wis diproses bisa tetep katon ing wit tableau, nanging ora kudu tetep ana ing label sekuèn. Kuantor kang diinstansiasi bola-bali tetep ana kaya aturan G3c. Cabang kang ngemot falsitas mawa tandha bener cocog karo aksioma falsitas kiwa. Kanggo pasangan tandha ngelawan ing formula nonatomik, gunakna derivasi identitas umum tanpa cut; aksioma atomik waé ora cukup minangka siji langkah.
+Cathetan: mung tableau ketutup winates kang menehi bukti sekuèn. Tableau kabuka minangka pérangan panelusuran modhèl lawan, dudu bukti validitas. Cathetan: label sekuèn nahan formula kang wis kaklumpukaké ing cabang. Formula utama kang wis diproses tetep ana ing konteks amarga penutupan sabanjuré bisa isih ngacu marang formula iku. Kuantor kang diinstansiasi bola-bali tetep ana kaya aturan G3c. Cabang kang ngemot falsitas mawa tandha bener cocog karo aksioma falsitas kiwa. Kanggo pasangan tandha ngelawan ing formula nonatomik, gunakna derivasi identitas umum tanpa cut; aksioma atomik waé ora cukup minangka siji langkah.
 
 \end{document}

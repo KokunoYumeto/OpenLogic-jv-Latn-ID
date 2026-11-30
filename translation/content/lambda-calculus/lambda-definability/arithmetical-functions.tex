@@ -32,7 +32,7 @@ fungsi penerus yaiku
     Gatekna:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{Suku sisipan $\num{n}fx$ iku redex,
+   \intertext{Suku sisipan $\num{n}fx$ ngemot redex,
      amarga $\num{n}$ yaiku $\lambd[fx][f^nx]$.
      Mula $\num{n}fx \red f^nx$,
      saéngga kanggo suku sakabèhé kita oleh}
@@ -158,17 +158,25 @@ dibutuhake ing kene wis
 diandharake ing bab sintaksis.
 \end{editorial}
 
-\begin{prob}
-Perkalian bisa
-!!{lambda define}d
-dening suku
-\[
-  \fn{Mult}' \ident \lambd[ab][a (\fn{Add}\, b) \num{0}].
-\]
-Terangna kepriye
-suku iki makarya.
-Ing saben iterasi, tambahna b.\end{prob}
+\begin{prop}\ollabel{prop:mult-exp-ld}
+Perkalian lan pemangkatan bisa !!{lambda define}d dening suku-suku
+\begin{align*}
+  \fn{Mult}' & \ident \lambd[ab][a (\fn{Add}\, b) \num{0}] \text{ lan}\\
+  \fn{Exp}' & \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
+\end{align*}
+\end{prop}
 
+\begin{proof}
+Gladhen.
+\end{proof}
+
+\begin{prob}
+Terangna kepriye definisi perkalian lan pemangkatan ing
+\olref{prop:mult-exp-ld} makarya.
+Kanggo perkalian: Ing saben iterasi, tambahna b.
+\end{prob}
+
+\begin{editorial}
 Definisi pemangkatan
 minangka suku-$\lambd$
 prasaja kanthi cara
@@ -181,16 +189,14 @@ yaiku basis, dene
 argumen kapindho~$e$
 yaiku eksponen.
 Miturut intuisi,
-$e f$ iku $f^e$
+$e b$ iku $b^e$
 miturut pangodean
 wilangan kita.
-Yen iki angel dimangerteni,
-pemangkatan uga bisa
-ditetepake liwat
-perkalian kang dibaleni:
-\[
-  \fn{Exp}' \ident \lambd[be][e (\fn{Mult}\, b) \num{1}].
-\] Kanggo eksponen nol, iterasi menehi f. Sawisé ditrapaké marang x lan diabstraksi marang f lan x, asilé numeral Church siji. Kanggo eksponen positif, induksi nuduhaké yèn saben iterasi ngalikaké cacah aplikasi f karo basis. Miwiti saka siji mula ngasilaké pangkat kang dikarepaké. Iki uga nyakup basis nol. Suku Exp-prima ngiterasi perkalian saka numeral siji lan menehi asil kang padha.
+Tanpa reduksi-$\eta$, wangun cekak kang mung ngetrapake $e$ marang $b$
+ora makarya kanggo eksponen~$0$; wangun kang ditambahi abstraksi ing ndhuwur
+wis ngrampungi kasus iki.
+Kanggo eksponen nol, iterasi menehi f. Sawisé ditrapaké marang x lan diabstraksi marang f lan x, asilé numeral Church siji. Kanggo eksponen positif, induksi nuduhaké yèn saben iterasi ngalikaké cacah aplikasi f karo basis. Miwiti saka siji mula ngasilaké pangkat kang dikarepaké. Iki uga nyakup basis nol. Suku Exp-prima ngiterasi perkalian saka numeral siji lan menehi asil kang padha.
+\end{editorial}
 
 Fungsi sadurunge lan
 pengurangan ing numeral

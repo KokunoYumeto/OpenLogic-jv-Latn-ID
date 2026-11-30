@@ -32,11 +32,14 @@ kang dibangun kanthi cara iki.
   Ing saben langkah, pilih salah siji cabang lan trapna sawijining
   aturan inferensi ing pungkasan cabang iku. Saben langkah nambahaké sakabèhing formula kang diwajibaké
   déning aturan mau. Yèn aturan mbutuhaké pamisahan, tambahna
-  cabang loro-loroné.
+  cabang loro-loroné. Gunakna kabeh !!{signed formula}s kang dibutuhake
+  ing cabang ndhuwuré (ora ana kanggo \Cut{}\iftag{FOL}{ utawa
+  refleksivitas identitas, lan loro kanggo substitusi identitas}{}).
 \end{enumerate}
 Sawijining cabang saka !!a{tableau} iku \emph{katutup} yen lan mung
-yen ngemot $\sFmla{\True}{!A}$ lan~$\sFmla{\False}{!A}$ bebarengan,
-lan \emph{bukak} yen ora mangkono. !!^a{tableau} kang saben cabange
+yen ngemot $\sFmla{\True}{!A}$ lan~$\sFmla{\False}{!A}$ bebarengan\iftag{prvTrue}{,
+utawa ngemot $\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{,
+utawa ngemot $\sFmla{\True}{\lfalse}$}{}, lan \emph{bukak} yen ora mangkono. !!^a{tableau} kang saben cabange
 katutup diarani \emph{!!{tableau} katutup} (kanggo himpunan
 asumsine). Yen !!a{tableau} ora katutup, yaiku yen ngemot saora-orane
 siji cabang bukak, tableau kasebut \emph{bukak}.
@@ -45,9 +48,8 @@ siji cabang bukak, tableau kasebut \emph{bukak}.
 \begin{ex}
   Saben dhaptar winates kang ngemot saora-orané siji asumsi wis dadi
   !!a{tableau}, nanging umume
-  ora katutup. (Temenan, tableau kasebut katutup mung yen asumsi wis
-  ngemot pasangan !!{signed formula}s $\sFmla{\True}{!A}$
-  lan~$\sFmla{\False}{!A}$.)
+  ora katutup. (Tableau kasebut katutup persis nalika asumsi wis ngemot
+  salah siji konfigurasi panutup kang nembe kasebut.)
 
   Saka !!a{tableau} (bukak utawa katutup), kita bisa mbangun tableau
   luwih gedhé kanthi ngetrapaké aturan ing sawijining cabang.

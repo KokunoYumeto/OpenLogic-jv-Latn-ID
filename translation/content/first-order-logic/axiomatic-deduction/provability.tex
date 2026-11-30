@@ -15,6 +15,22 @@
 
 \olsection{Sipat-sipat \usetoken{S}{derivability}}
 
+\begin{editorial}
+Bagean iki nggunakake panyajian aksioma klasik kang kapisah. Ax0 dumadi
+saka kabeh instansi tautologi proposisional. Ax1 dumadi saka
+$\lforall[x][!A] \lif \Subst{!A}{t}{x}$, kanthi $t$ !!{free for} $x$;
+Ax2 yaiku $\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
+lan Ax3 yaiku $!A \lif \lforall[x][!A]$ nalika $x$ ora bébas ing $!A$.
+Kabeh penutupan universal winates saka aksioma iki uga aksioma.
+Yèn kuantor eksistensial primitif, lebokna uga kabeh penutupan universal
+winates saka $\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$.
+Aturan inferensi siji-sijiné yaiku modus ponens. Ing kéné
+$\mathsf{Thm}_\Gamma$ iku himpunan kang diasilaké saka aksioma lan
+$\Gamma$ nganggo aturan iku, mula saben !!{derivation} mung nggunakake
+premis kang cacahé winates. Jeneng Ax0--Ax3 lan bukti ing ngisor iki
+nuding marang panyajian iki, dudu aturan kuantor ing \olref[qua]{sec}.
+\end{editorial}
+
 \begin{prop}[Monotonisitas] Yèn $\Gamma \subseteq \Delta$ lan $\Gamma \Proves !A$,
 mula uga $\Delta \Proves !A$. \end{prop}
 
@@ -26,7 +42,7 @@ kanggo $\Gamma_0 \Proves !A$ uga nuduhaké $\Delta \Proves !A$.
 \begin{prop}\ollabel{prop:provability} $\Gamma \Proves !A$ yèn lan
 mung yèn $\Gamma\cup \{\lnot!A \}$ ora konsisten. \end{prop}
 
-\begin{prop} \begin{enumerate}
+\begin{prop}\ollabel{prop:provability-properties} \begin{enumerate}
 \item \ollabel{prop:provability-contr} Yèn $\Gamma \Proves !A$ lan $\Gamma
 \cup \{ !A\} \Proves \lfalse$, mula $\Gamma$ ora konsisten.
 
@@ -135,7 +151,8 @@ uga nuduhaké yèn $\Gamma \Proves !B$.}}
 
 % prop:provability-mp 
 \tagitem{defIf}{}{ \iftag{probIf}{Gladhen.}{
-Anggepen $\Gamma_0 \Proves !A$ lan $\Gamma_1 \Proves !A \lif !B $.
+Pilih subhimpunan winates $\Gamma_0,\Gamma_1 \subseteq \Gamma$
+saéngga $\Gamma_0 \Proves !A$ lan $\Gamma_1 \Proves !A \lif !B $.
 (Rong himpunan premis winates diwènèhi jeneng béda banjur digabung. Nggunakaké siji himpunan premis umum uga sah; iki nyelarasaké notasi karo larik pungkasan.)
 
 \begin{derivation} 
@@ -169,7 +186,7 @@ Bukti kanggo $\Gamma \Proves !B$ padha carané:
 \end{proof}
 
 \begin{probtag}{probOr,probAnd,probIf} Rampungna bukti kanggo
-\olref[fol][axd][prv]{prop:provability}. 
+\olref[fol][axd][prv]{prop:provability-properties}. 
 \end{probtag}
 
 \begin{thm}[Generalisasi] \ollabel{thm:Generalization} Yèn $\Gamma \Proves

@@ -22,7 +22,11 @@ kang nuduhake jinis inferensi pungkasan.
 \end{explain}
 
 \begin{defn}
-  Yen $\delta$ iku !!a{derivation} ing deduksi natural, $\Gn{\delta}$
+  Sadurungé ngode !!a{derivation} deduksi natural, gantenana label wilangan
+  positif supaya inferensi pambebasan kang béda nduwé label kang béda.
+  Label ing asumsi ngrujuk inferensi kasebut lan mung ana ing premis kang
+  ngidinaké pambebasan miturut aturané. Pangowahan jeneng iki ora ngowahi
+  formula utawa sesambungan pambebasan. Banjur $\Gn{\delta}$
   ditemtokake kanthi induktif kaya mangkene:
   \begin{enumerate}
   \item 
@@ -102,6 +106,16 @@ saka~$!A$ adhedhasar~$\Gamma$'' iku relasi rekursif primitif
 saka wilangan G\"odel $\delta$ lan~$!A$.
 \end{explain}
 
+Upamana $\fn{Node}(d)$ predikat rekursif primitif
+\[
+\fn{Seq}(d)\land
+[((d)_0=0\land\len{d}=3)\lor
+ ((d)_0\leq3\land\len{d}=(d)_0+4)].
+\]
+Predikat iki mriksa wujud tupel kang pas kanggo asumsi utawa inferensi.
+Saben tes aturan ing ngisor iki uga mbutuhake $\fn{Node}(d)$ lan
+$\fn{Node}((d)_i)$ kanggo saben subderivasi langsung, $1\leq i\leq(d)_0$.
+
 \begin{prop}
   Relasi-relasi iki rekursif primitif:
   \begin{enumerate}
@@ -128,15 +142,16 @@ saka wilangan G\"odel $\delta$ lan~$!A$.
     $\fn{SubtreeSeq}(d)$ menehi urutan wilangan G\"odel saka kabeh
     sub-!!{derivation}s saka~$d$ (kanthi dawa kang uga rekursif primitif).
     Dadi kita bisa netepake
-    \[
-    \fn{Assum}(x, d, n) \defiff \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
+    \begin{multline*}
+    \fn{Assum}(x, d, n) \defiff {}\\
+    \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
-    \]
+    \end{multline*}
 Dhaptar saka SubtreeSeq bisa ngemu ulangan. Kanggo wit kang oyodé nduwèni siji anak godhong, sawisé d langkah dawa dhaptaré d tambah siji. Wates ing Assum yaiku dawa dhaptar kang nyata, sawijining wates rekursif primitif.
   \item Kita arep nuduhake yen $\fn{Discharge}(x, d, n)$, kang
     bener yen kabeh asumsi kanthi label~$n$ ing !!{derivation}
     kanthi wilangan G\"odel~$d$ iku !!{formula} kanthi wilangan
-    G\"odel~$x$. Relasi iki bener yen lan mung yen
+    G\"odel~$x$, iku rekursif primitif. Relasi iki bener yen lan mung yen
     $\bforall{y<d}{(\fn{Assum}(y, d, n) \lif y
       = x)}$.
   \end{enumerate}
@@ -189,7 +204,7 @@ Dhaptar saka SubtreeSeq bisa ngemu ulangan. Kanggo wit kang oyodé nduwèni siji
   kudu awujud $\eq[t][t]$ kanggo suku katutup~$t$.
   Ing kene definisi rekursif primitife yaiku
   \begin{multline*}
-    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
+    (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=15 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land 
       \fn{EndFmla}(d) = {}\\
       \Gn{{\eq}(} \concat t \concat \Gn{,} \concat t \concat \Gn{)})}.
@@ -204,10 +219,12 @@ Dhaptar saka SubtreeSeq bisa ngemu ulangan. Kanggo wit kang oyodé nduwèni siji
   dibebasake. Iki bisa
   dinyatakake kanthi rekursif primitif dening
   \begin{multline*}
-    (d)_0 = 1 \land {}\\
+    (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
     \bexists{a<d}{
       \fn{Frm}(a) \land (\fn{DischargeLabel}(d) = 0 \lor
        \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}\\
+      (\fn{DischargeLabel}(d)=0 \lor
+       \fn{Assum}(a,(d)_1,\fn{DischargeLabel}(d))) \land {}\\
       \fn{EndFmla}(d) = (\Gn{(} \concat a \concat \Gn{\lif}
       \concat \fn{EndFmla}((d)_1) \concat \Gn{)})}
   \end{multline*}
@@ -222,7 +239,7 @@ Label nol ngidinaké introduksi implikasi tanpa asumsi kang dibebasaké.
   inferensi pungkasan. Mula
   $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ bener yen lan mung yen
   \begin{multline*}
-    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
+    (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d)=13 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
           (\fn{Frm}(a) \land \fn{ClTerm}(t) \land \fn{Var}(x)  \land {}}}}\\
     \fn{Subst}(a,t,x) = \fn{EndFmla}((d)_1) \land
@@ -266,7 +283,7 @@ Seq mriksa kode rerangken sah kanthi faktorisasi prima winates, kalebu kode koso
 
 \begin{prop}
   \ollabel{prop:deriv}
-  Relasi $\fn{Deriv}(d)$, kang bener yen $d$ iku wilangan G\"odel
+  Relasi $\fn{Deriv}(d)$, kang bener yen lan mung yen $d$ iku wilangan G\"odel
   saka !!{derivation}~$\delta$ kang bener, iku rekursif primitif.
 \end{prop}
 
@@ -276,20 +293,32 @@ Seq mriksa kode rerangken sah kanthi faktorisasi prima winates, kalebu kode koso
   sub-!!{derivation}s-e dipungkasi inferensi kang bener.
   Mula $\fn{Deriv}(d)$ bener yen lan mung yen
   \[
-  \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
+  \fn{Labels}(d)\land\bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}
   \]
+Ing kéné $\fn{Labels}(d)$ mriksa konvensi pelabelan ing definisi
+pangodean. Label inferensi positif mung kena ana ing aturan pambebasan, lan
+saben label iku kagungané siji kemunculan inferensi waé. Saben asumsi kanthi
+label iku kudu ana ing ndhuwur inferensi kasebut, ing premis kang ngidinaké
+pambebasan miturut aturané: kanggo $\Elim{\lor}$ yaiku premis kapindho lan
+katelu, lan kanggo $\Elim{\lexists}$ yaiku premis kapindho. Asumsi kanthi
+label positif kang ora nduwé inferensi cocog ing wit isih kabuka ing
+subderivasi iki. Tes iki rekursif primitif: enumerasikna kemunculan simpul
+nganggo jalur indeks anak kang dawané paling akeh $d$, banjur bandhingna
+label lan jalur leluhuré. Kode anak kang sah luwih cilik tinimbang kode
+induk, mula wates iki nyakup saben kemunculan. Bédané karo dhaptar subwit
+kumulatif, jalur kemunculan mbedakaké salinan kapisah saka sawijining subwit.
 \end{proof}
 
 \begin{prop}
   \ollabel{prop:openassum} Relasi $\fn{OpenAssum}(z, d)$,
-  kang bener yen $z$ iku wilangan G\"odel saka asumsi~$!A$
+  kang bener yen lan mung yen $z$ iku wilangan G\"odel saka asumsi~$!A$
   kang !!a{undischarged} ing !!{derivation}~$\delta$ kanthi
   wilangan G\"odel~$d$, iku rekursif primitif.
 \end{prop}
 
 \begin{proof}
   Sawijining panggonan asumsi iku !!{discharged} yen ana kanthi
-  label~$n$ ing sub-!!{derivation} saka~$\delta$ kang dipungkasi
+  label positif~$n$ ing sub-!!{derivation} saka~$\delta$ kang dipungkasi
   aturan kanthi label pambebasan~$n$. Mula $!A$ iku asumsi kang
   !!a{undischarged} ing~$\delta$ yen paling ora ana siji
   panggonane kang ora !!{discharged} ing~$\delta$. Kita kudu
@@ -309,9 +338,9 @@ Seq mriksa kode rerangken sah kanthi faktorisasi prima winates, kalebu kode koso
   Saben urutan wilangan G\"odel saka sub-!!{derivation}s
   saka~$\delta$ nduweni unsur kang uga ana ing urutan mau.
   Syarat saben unsur iki rekursif primitif: relasi kang ing kene
-  dijenengi $\fn{Subseq}(s, s')$ bener yen lan mung yen
+  dijenengi $\fn{AllIn}(s, s')$ bener yen lan mung yen
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$.
-Subseq ing rumus iki mriksa manawa saben unsur rerangken kapisan uga ana ing rerangken kapindho. Rumus jalur sabanjuré mriksa hubungan anak langsung kanthi kapisah.
+AllIn ing rumus iki mriksa manawa saben unsur rerangken kapisan uga ana ing rerangken kapindho. Rumus jalur sabanjuré mriksa hubungan anak langsung kanthi kapisah.
   Dadi sub-!!{derivation} langsung uga relasi kaya mangkono:
   $\fn{Subderiv}(d, d')$ bener yen lan mung yen
   $\bexists{j<(d')_0}{d = (d')_{j+1}}$. Mula
@@ -319,7 +348,7 @@ Subseq ing rumus iki mriksa manawa saben unsur rerangken kapisan uga ana ing rer
   \begin{multline*}
     \bexists{s\le\fn{SubtreeSeq}(d)}{
       \fn{Seq}(s) \land \len{s}>0 \land {}\\
-      \fn{Subseq}(s, \fn{SubtreeSeq}(d))
+      \fn{AllIn}(s, \fn{SubtreeSeq}(d))
       \land (s)_0 = d \land {}\\
       \bexists{n<d}{(s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}\\
         \bforall{i<(\len{s} \tsub 1)}{
@@ -328,6 +357,10 @@ Subseq ing rumus iki mriksa manawa saben unsur rerangken kapisan uga ana ing rer
   \end{multline*}
 Label nol ora mbebasaké asumsi. Jalur kang labelé nol bisa ngliwati aturan kanthi label nol. Tes kasebut uga mriksa manawa kode jalur sah lan jaluré isi.
 Kode jalur bisa padha karo kode SubtreeSeq yèn kabèh dhaptar iku sawijining jalur.
+Tes $\fn{Subderiv}$ kang kapisah netepaké urutan jalur. Watesé cukup
+amarga saben jalur saka oyod menyang godhong nduwé kemunculan kang njaga
+urutan ing dhaptar subwit kumulatif, mula kode pangkat primané ora ngluwihi
+kode dhaptar kasebut.
 \end{proof}
 
 \begin{prop}

@@ -87,8 +87,8 @@ Mesthi wae, amarga $Yg$ ngemot redex, reduksi bisa terus tanpa wates:
     &\red g(g (g (Y g)))\\
     &\ldots
 \end{align*}
-Mula $Yg$ bisa dibayangake minangka $g$ kang ditrapake marang
-awake dhewe tanpa wates kaping. Yen $g$ ditrapake sepisan maneh,
+Mula $Yg$ bisa dibayangake minangka aplikasi $g$ kang terus disarangake
+tanpa wates. Yen $g$ ditrapake sepisan maneh,
 kaya-kaya ora ana tambahan apa-apa: $g$ kang ditrapake marang~$g$
 kang wis ditrapake tanpa wates kaping marang~$Yg$ isih padha karo
 $g$ kang ditrapake tanpa wates kaping marang~$Yg$.
@@ -139,7 +139,7 @@ ana suku~$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$ kang
 nyukupi}
 G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
 \intertext{Amarga miturut teorema titik tetep,}
-G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red \lambd[g][\lambd[x_1\dots x_n][N]](Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
+G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]]) & \red (\lambd[g][\lambd[x_1\dots x_n][N]])(Y \lambd[g][\lambd[x_1\dots x_n][N]])\\
 & \ident (\lambd[g][\lambd[x_1\dots x_n][N]])\,G
 \intertext{lan mulane}
 G\,x_1 \dots x_n 
@@ -149,12 +149,12 @@ G\,x_1 \dots x_n
 \end{align*} Binder parameter g lan kabeh parameter x dipilih beda-beda. Binder njero N dipilih seger nalika substitusi, lan binder parametere mbusak kemunculan parameter saka G, mula aplikasi G marang parameter asli menehi substitusi kang dimaksud. Persamaan iki menehi solusi nganti beta, nanging ora dhewe menehi totalitas utawa terminasi.
 
 Kombinator $Y$ ing \olref{defn:Turing-Y} asalé saka Alan
-Turing. Alonzo Church ngajokake versi liya kang kita
+Turing. Kombinator paradoks Curry iku versi liya kang kita
 arani~$Y_C$:
 \[
 Y_C \ident \lambd[g][(\lambd[x][g(xx)])(\lambd[x][g(xx)])].
 \]
-Kombinator Church njamin $Y_Cg \equal[\beta] g(Y_Cg)$; unfolding maju kanthi wangun literal kang dijamin Turing ora dijamin umum dening sipat ekuivalensi iki. Kanggo g kang variabel bebas, ora $Y_Cg \bred g(Y_Cg)$.
+Kombinator Curry njamin $Y_Cg \equal[\beta] g(Y_Cg)$; unfolding maju kanthi wangun literal kang dijamin Turing ora dijamin umum dening sipat ekuivalensi iki. Kanggo g kang variabel bebas, ora $Y_Cg \bred g(Y_Cg)$.
 Upamakna $V$ iku suku $\lambd[x][g(xx)]$, saéngga
 $Y_C \ident \lambd[g][VV]$, kanthi cekakan iku dimekarake
 ing sangisore pengiket paramètere. Banjur

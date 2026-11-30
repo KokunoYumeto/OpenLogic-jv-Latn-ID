@@ -38,15 +38,18 @@ Cathetan: G2i ing kéné ora ngemot aturan Cut. Bukti tanpa cut iku wis dadi cak
 
 \begin{proof}
 Iki katon saka bukti \olref[nat][tgi]{prop:G2i-to-N2i}:
-aturan !!{introduction} ditambahaké ing pungkasan !!{proof}s,
-déné aturan !!{elimination} mung ing pérangan ndhuwur
-!!{proof}s. Mula, ora ana aturan !!{introduction} kang
-diselehaké ing sadhuwuré aturan !!a{elimination}.
+aturan !!{introduction} ditambahaké ing pungkasan bukti-bukti
+terjemahan. Aturan eliminasi saka terjemahan aturan kiwa nduwèni
+asumsi seger minangka premis mayor, lan bukti terjemahan kang
+digabungaké ana ing posisi premis minor. Mula ora ana konklusi
+introduksi utawa \FalseInt kang diselehaké ing ranté premis mayor
+eliminasi, lan ora ana segmen eliminasi kasus kang dadi cut.
+Bukti asilé normal.
 \end{proof}
 
 Nanging, panerjemahan aturan~\Cut{} ing
 \olref[nat][tgi]{prop:G2i-to-N2i} bisa ngasilaké cut ing
-\Log{N2i}-!!{proof}~$\delta$. Yèn !!{proof} \Log{G2i} pungkasané
+\Log{N2i}-!!{proof}~$\delta$. Yèn !!{proof} ing $\Log{G2i}+\Cut$ pungkasané
 nganggo~\Cut{}, kanthi sub-!!{proof}s langsung $\pi_1$ lan $\pi_2$
 tumrap $\Gamma_1 \Sequent !A$ lan $!A, \Gamma_2 \Sequent \Delta_2$,
 ~$\delta_1$, yaiku panerjemahan~$\pi_1$, ditempelaké ing aksioma
@@ -60,14 +63,15 @@ ing~$\delta$.
 ing~\Log{G2i}. Ing bukti \olref[nat][tni]{prop:N2-to-G2},
 panerjemahan \Elim{\land}, \Elim{\lif}, \Elim{\lnot}, lan
 \Elim{\lforall} ngasilaké inferènsi~\Cut{} ing !!{proof}
-\Log{G2i}. Nanging, yèn \Log{N2i}-!!{proof} asalé normal,
+ing $\Log{G2i}+\Cut$. Nanging, yèn \Log{N2i}-!!{proof} asalé normal,
 inferènsi cut iki bisa diindhari.
 Cathetan: panyingkiran cut ing arah iki nganggo hipotesis yèn bukti deduksi alami asalé normal.
 
-Dhaptar kedadéan sekèn $S_1$, \dots,~$S_n$ ing
-\Log{N2i}-!!{proof}~$\delta$ diarani \emph{cabang} yèn $S_1$
-minangka aksioma lan, saben $S_i$ dadi premis utama sawijiné
-inferènsi, $S_{i+1}$ minangka konklusiné. Tegesé, cabang
+Dhaptar maksimal kedadéan sekèn $S_1$, \dots,~$S_n$ ing
+\Log{N2i}-!!{proof} $\delta$ diarani \emph{cabang} yèn $S_1$
+minangka aksioma lan, kanggo saben $i<n$, $S_i$ dadi premis utama
+sawijiné inferènsi kang konklusiné~$S_{i+1}$. Mula $S_n$ iku sekèn
+pungkasan utawa premis cilik inferènsi eliminasi. Tegesé, cabang
 nglacak sekèn saka aksioma mudhun ing~$\delta$, nanging mandheg
 ing premis cilik aturan !!{elimination}. \emph{Cabang utama}
 ing~$\delta$ yaiku cabang kang $S_n$ dadi sekèn pungkasan.
@@ -76,20 +80,34 @@ amarga saben aturan nduwèni paling ora siji premis utama
 (mung \Intro{\land} kang nduwèni loro).
 
 
+Kanggo \Log{N2c} klasik, bukti \Log{G2c} tanpa cut ana sanajan
+tanpa asumsi normalitas: gunakna \olref[nat][tni]{prop:N2-to-G2} lan
+eliminasi cut klasik. Simulasi struktural antarané \Log{G2c} lan
+\Log{G3c} ndadèkaké teorema iku bisa digunakaké ing kéné; simulasi iki
+nambah pelemahan lan kontraksi nanging ora nambah cut. Saiki kita
+mènèhi konstruksi langsung kanggo bukti normal intuisionistik.
+
 \begin{prop}\ollabel{prop:normal-N2i-to-G2i} Yèn $\delta$
-minangka $\Log{N2c}$- utawa $\Log{N2i}$-!!{proof} normal tumrap
-$\Gamma \Sequent !A$, ana $\Log{G2c}$-!!{proof} (utawa
-$\Log{G2i}$-!!{proof})~$\pi$ tanpa cut tumrap
+minangka $\Log{N2i}$-!!{proof} normal tumrap
+$\Gamma \Sequent !A$, ana $\Log{G2i}$-!!{proof}~$\pi$ tanpa cut tumrap
 $\Gamma' \Sequent \Delta$. Ing kéné $\Gamma'$ iku multihimpunan
 !!{formula}s kang diasilaké saka~$\Gamma$ kanthi mbusak label;
 $\Delta = \{!A\}$ yèn $!A$ dudu~$\lfalse$, lan
 $\Delta = \emptyset$ yèn mangkono.
 \end{prop}
-Cathetan: bukti ing ngisor ditulis kanggo kalkulus intuisionistik. Pratelan klasik mbutuhaké pangolahan aturan falsitas klasik; kasus kasebut ora diwènèhaké ing argumen cabang utama iki.
+Cathetan: bukti ing ngisor ditulis kanggo kalkulus intuisionistik. Pratelan klasik ditangani ing ndhuwur nganggo panerjemahan lan eliminasi cut klasik.
 
 \begin{proof}
 Saiki induksi ditindakaké miturut cacahé inferènsi ing
-!!{proof}~$\delta$ tumrap $\Gamma \Sequent !A$. Yèn ora ana
+!!{proof}~$\delta$ tumrap $\Gamma \Sequent !A$.
+Sadurungé ngganti cabang utama, wènèhana label seger kang béda
+marang saben kedadéan asumsi kang kabuka sacara global ing~$\delta$,
+lan étungen maneh kontèks saka premis-premis aturan. Kedadéan kang
+dibusak lan pangiketé tetep ora diowahi. Iki ora ngowahi formula utawa
+cacah inferènsi lan njaga normalitas. Ing pungkasan, tindakna kontraksi
+marang salinan tanpa label tambahan saka kedadéan kang wiwitané nganggo
+label padha, supaya tepat~$\Gamma'$ dipulihaké.
+Yèn ora ana
 inferènsi ing~$\delta$, bukti iku aksioma
 $x:!A \Sequent !A$; $\pi$ yaiku aksioma kang cocog,
 $!A \Sequent !A$, utawa $\lfalse \Sequent \ $ yèn
@@ -101,7 +119,7 @@ Yèn $\delta$ pungkasané nganggo aturan inferènsi, kita mbedakaké kasus:
   panerjemahané padha karo ing bukti
   \olref[nat][tni]{prop:N2-to-G2}, lan ora mbutuhaké~\Cut.
 
-  Yèn aturan pungkasan~$R$ ing~$\delta$ iku aturan
+  \item Yèn aturan pungkasan~$R$ ing~$\delta$ iku aturan
   !!a{elimination}, gatèkna prakara-prakara iki:
   \begin{enumerate}
     \item Cabang utama~$\delta$ ora ngliwati aturan
@@ -121,7 +139,8 @@ Yèn $\delta$ pungkasané nganggo aturan inferènsi, kita mbedakaké kasus:
     bukti iku ora normal amarga konversi permutasi bisa
     ditindakaké.)
   \item Ora ana aturan !!{elimination} saliyané \Elim{\lor}
-  lan \Elim{\lexists} kang mbusak asumsi saka kontèks kiwa sekèn. \Elim{\lor} lan \Elim{\lexists}
+  lan \Elim{\lexists} kang mbusak asumsi saka kontèks kiwa sekèn.
+  Eliminasi liyané bisa nambah asumsi kabuka saka premis ciliké. \Elim{\lor} lan \Elim{\lexists}
   mung mbusak asumsi ing
   sadhuwuré premis cilik, mula ora mbusak sumbangan kontèks saka
   premis utamané. Tegesé, yèn sekèn $S_i$ ing cabang
@@ -179,9 +198,9 @@ Cathetan: sadurungé ngganti formula asumsi ing cabang utama, wènèhana label s
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \RightLabel{\LeftR{\land}}
-  \UnaryInf$!D \land !E, \Gamma_1' \fCenter !A$
+  \UnaryInf$!D \land !E, \Gamma_1' \fCenter \Delta$
   \DisplayProof
   \]
   Yèn $!A \ident \lfalse$, suksèdené tetep kosong,
@@ -210,22 +229,25 @@ Cathetan: sadurungé ngganti formula asumsi ing cabang utama, wènèhana label s
   \TrinaryInf$x:!D \lor !E, \Gamma_1, \Gamma_2 \fCenter !A$
   \DisplayProof
   \]
-  Hipotesis induksi lumaku tumrap !!{proof}s $\delta_1$ lan
-  $\delta_2$; kita olèh \Log{G2i}-!!{proof}s $\pi_1$ lan $\pi_2$
-  tumrap $!D, \Gamma_1' \Sequent \Delta$ lan
-  $!E, \Gamma_2' \Sequent \Delta$. Kanthi ngetrapaké
-  $\LeftR{\lor}$, kita olèh~$\pi$:
+  Hipotesis induksi lumaku tumrap !!{proof}s $\delta_1$ lan $\delta_2$,
+  ngasilaké bukti $!D,\Gamma_1'\Sequent\Delta$ lan
+  $!E,\Gamma_2'\Sequent\Delta$. Yèn salah siji asumsi kang dibusak
+  mau ora ana, tambahna dhisik nganggo \LeftR{\Weakening}.
+  Trapna aturan \LeftR{\lor} kanthi suksèden kang padha:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!D, \Gamma_1' \fCenter !A$
+  \Deduce$!D, \Gamma_1' \fCenter \Delta$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta$
   \RightLabel{\LeftR{\lor}}
-  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lor !E, \Gamma_1', \Gamma_2' \fCenter \Delta$
   \DisplayProof
   \]
+  Iki uga lumaku yèn $!A\ident\lfalse$ lan $\Delta$ kosong.
+  Tindakna kontraksi marang salinan antesèden tambahan kaya katerangan ing ndhuwur.
+
   Yèn $\Elim{\lor}$ ora mbusak $y: !D$ utawa $z: !E$
   (yaiku yèn salah sijiné ora ana ing kontèks premis
   tambahan), \LeftR{\Weakening} ditambahaké miturut
@@ -307,9 +329,9 @@ Cathetan notasi: yèn eliminasi implikasi kapisan uga inferènsi pungkasan, frag
   \Deduce$\Gamma_1' \fCenter !D$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!E, \Gamma_2' \fCenter !A$
+  \Deduce$!E, \Gamma_2' \fCenter \Delta_A$
   \RightLabel{\LeftR{\lif}}
-  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter !A$
+  \BinaryInf$!D \lif !E, \Gamma_1', \Gamma_2' \fCenter \Delta_A$
   \DisplayProof
   \]
   Yèn $!D \ident \lfalse$, kita nambah
@@ -332,6 +354,8 @@ Cathetan notasi: yèn eliminasi implikasi kapisan uga inferènsi pungkasan, frag
   \]
 Cathetan: premis kapindho nganggo kontèks Gamma2. Weakening tengen mung dibutuhaké kanggo premis kapisan nalika formula antesèden falsitas; suksèden dudutan falsitas tetep kosong.
 
+  Tindakna kontraksi marang salinan antesèden tambahan kaya katerangan ing ndhuwur.
+
 \end{enumerate}
 Kasus-kasus liyané ditangani kanthi cara kang padha lan
 dipasrahaké dadi gladhen.
@@ -342,7 +366,8 @@ Saben !!{formula} kang katon ing !!{proof} \Log{N1i} utawa
 \Log{N2i} normal iku sub-!!{formula} saka
 !!{formula} pungkasan utawa saka asumsi-asumsi kang isih
 kabuka ing sekèn pungkasan, kalebu instansi panggantos suku
-saka subformula kuantor, utawa falsitas minangka formula tambahan
+saka matriks subformula kuantor kanthi parameter bébas kang wis ana
+tetep ora owah, utawa falsitas minangka formula tambahan
 yèn negasi dienggo minangka operator primitif.
 \end{cor}
 Cathetan: sipat subformula relatif marang asumsi kang isih kabuka uga dudutan, dudu mung formula pungkasan.
@@ -355,7 +380,8 @@ Cathetan: ing logika tataran kapisan, instansi panggantos suku saka subformula k
   saben !!{formula} nonfalsitas ing \Log{N2i}-!!{proof} dilacak
   minangka instansi subformula ing \Log{G2i}-!!{proof}. Falsitas kang
   diwakili suksèden kosong kalebu pangecualian kang kasebut. \Log{G2i}, kang ora nganggo
-  aturan \Cut{}, nduwèni sipat sub-!!{formula}.
+  aturan \Cut{}, nduwèni sipat sub-!!{formula} kanthi instansi matriks
+  kuantor kang lumrah. Iki mbuktèkaké wates mawa katrangan kasebut.
 \end{proof}
 
 \end{document}

@@ -139,7 +139,7 @@ Upamana $\Struct M(\Gamma^*)$ minangka model terma ing
     paling ora siji pamasangan variabel~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Amarga
     $\Domain{M(\Gamma^*)}$ kasusun saka terma-terma katutup
-    ing~$\Lang{L}$, iki bener yen lan mung yen ana paling ora siji
+    ing~$\Lang{L}$, iki bener yen lan mung yen ana pamasangan variabel~$s$ lan
     terma katutup~$t$ saengga $s(x) = t$ lan
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Miturut
     \olref[fol][syn][ext]{prop:ext-formulas},
@@ -257,6 +257,20 @@ mula saben instansi bisa nganggo hipotesis induksi.
     lan mung yen $(!B \lif !C) \in \Gamma^*$ (miturut
     \olref[ccs]{prop:ccs-if}).}}}{}
 
+\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {Miturut aturan proposisional lan
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}, bebarengan karo
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} kanggo loro implikasi,
+    $(!B\liff !C)\in\Gamma^*$ yen lan mung yen $!B$ lan $!C$
+    kalorone kalebu ing~$\Gamma^*$ utawa kalorone ora kalebu.
+    Miturut hipotesis induksi, iki lumaku yen lan mung yen $!B$ lan $!C$
+    nduwèni nilai bebener kang padha ing
+    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$},
+    yaiku persis syarat panyukupan kanggo $!B\liff !C$.}}}{}
+
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
@@ -284,7 +298,7 @@ mula saben instansi bisa nganggo hipotesis induksi.
 \end{proof}
 
 
-\tagprob[FOL]{probOr,probAnd,probIf,probEx,probAll}
+\tagprob[FOL]{probOr,probAnd,probIf,probIff,probEx,probAll}
 
 \begin{prob}
 Rampungna bukti \olref[fol][com][mod]{lem:truth}.
@@ -292,7 +306,7 @@ Rampungna bukti \olref[fol][com][mod]{lem:truth}.
 
 \tagendprob
 
-\tagprob[notFOL]{probOr,probAnd,probIf}
+\tagprob[notFOL]{probOr,probAnd,probIf,probIff}
 
 \begin{prob}
 Rampungna bukti \olref[pl][com][mod]{lem:truth}.

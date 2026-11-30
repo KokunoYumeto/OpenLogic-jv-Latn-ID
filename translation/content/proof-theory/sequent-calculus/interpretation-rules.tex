@@ -11,7 +11,7 @@
 \olsection{Tegesé Aturan}
 
 Elinga interpretasi sekuen: sekuen $\Gamma \Sequent \Delta$ bener
-ing !!a{structure}~$\Struct{M}$ yen paling ora ana siji $!A \in \Gamma$
+ing !!a{structure}~$\Struct{M}$ kanthi pangaji variabel kang tetep yen paling ora ana siji $!A \in \Gamma$
 sing salah utawa paling ora ana siji~$!A \in \Delta$ sing bener.
 Aturan logis~\Log{G3c} bisa diwaca minangka rumusan syarat kabeneran
 kanggo !!{formula}s utamane. Gatekna \RightR{\lif}. !!{formula}
@@ -31,7 +31,9 @@ Ing fragmen kasebut, panguraian aturan saka konklusi menyang premis
 nyuda cacah panyambung ing saben cabang. Sekèn sahih sing wis
 ora ngemot panyambung nduwèni atom sing padha ing loro sisih utawa
 falsitas ing kiwa. Mula saben cabang saka sekèn sahih bisa ditutup
-nganggo aksioma. Kasus kuantor mbutuhaké argumentasi kapisah.
+nganggo aksioma. Aturan kuantor njaga validitas nalika syarat eigenvariabelé
+dituruti. Sipat panguraian aturan kasebut digunakaké ing bukti
+kelengkapan, kanthi argumentasi kapisah kanggo kasus kuantor.
 
 Satemene, syarat kabeneran saben panyambung fungsional-kabeneran
 bisa diterangake kanthi cara iki minangka kumpulan sekuen.
@@ -72,8 +74,9 @@ lan mung yen $!A \downarrow !B$ salah. Iki menehi aturan
 \LeftR{\downarrow}.)
 \end{prob}
 
-Ing \Log{G3c}, saben panyambung lan kuantor duwe persis rong aturan:
-aturan kiwa lan aturan tengen. Nanging ing \Log{G1c}, ana rong aturan
+Ing \Log{G3c}, saben panyambung primitif kang dudu konstanta lan
+saben kuantor duwe persis rong aturan: aturan kiwa lan aturan tengen.
+Falsitas diatur nganggo aksiomané. Nanging ing \Log{G1c}, ana rong aturan
 \LeftR{\land} lan rong aturan \RightR{\lor}. Sebabe yaiku sistem
 asli Gentzen~\Log{LK}, sing dadi tuladha kanggo \Log{G1c}, duwe
 varian~\Log{LJ} kanggo logika nonklasik sing wigati, yaiku logika
@@ -127,13 +130,12 @@ Tanpa kontraksi, aturan pungkasan mung bisa njupuk salah siji
 disjung minangka premis. Ora ana disjung sing sahih dhéwé kanggo
 atom predikat biasa iki.
 Pancen ana sekuen valid sing ora bisa !!{prove} ing~\Log{G1c} tanpa
-pelemahan utawa kontraksi. Upamane, !!a{proof} kanggo sekuen
-$!A \Sequent !B \lif !A$ ing~\Log{G1c} kudu dipungkasi nganggo
-\RightR{\lif}, amarga mung $!B \lif !A$ sing bisa dadi formula utama,
-lan aturan iki mbutuhake $!B, !A \Sequent !A$ minangka premis.
-Ing sekèn iki, kaloro atom sing béda ora bisa ilang mung kanthi
-kontraksi. Mula premisé mbutuhaké \LeftR{\Weakening} supaya bisa
-dijupuk saka aksioma $!A \Sequent !A$.
+pelemahan utawa kontraksi. Upamane, pilih $!A$ lan~$!B$ minangka formula atomik kang béda.
+Bukti $!A \Sequent !B \lif !A$ kang mung nganggo aksioma lan aturan
+logis kudu dipungkasi nganggo \RightR{\lif}, kanthi
+$!B, !A \Sequent !A$ minangka premis. Premis iki dudu aksioma
+lan dudu konklusi aturan logis. Kanthi \LeftR{\Weakening}, kita
+oleh bukti iki:
 \[
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\Weakening}}

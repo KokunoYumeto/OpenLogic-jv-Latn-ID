@@ -1,6 +1,6 @@
 % Part: normal-modal-logic
 % Chapter: frame-definability
-% Section: standard-translation
+% Section: second-order-definability
 
 \documentclass[../../../include/open-logic-section]{subfiles}
 
@@ -25,7 +25,8 @@ kang katon ing~$!A$.
 
 \begin{defn}
   \emph{Translasi standar}~$\ST_x(!A)$ didéfinisikake kanthi
-  induksi kaya mangkene:
+  induksi kaya mangkene. Ing klausa modal, pilih $y$ kang seger, kanthi
+  ngganti jeneng variabel kaiket yen perlu:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
@@ -90,8 +91,8 @@ panyukupan $!A$ ing model modal lan panyukupan $\ST_x(!A)$ ing
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ yen lan mung yen kanggo saben !!{structure}~$\mModel{M'}$
-  kang $\Assign{P_i}{M'} \subseteq W$ kanggo $i = 1$, \dots,~$n$,
+  $\Sat{F'}{!A'}$ yen lan mung yen kanggo saben ekspansi~$\Struct{M'}$ saka $\Struct{F'}$,
+  kanthi $\Domain{M'}=W$ lan $\Assign{Q}{M'}=R$, lan kang $\Assign{P_i}{M'} \subseteq W$ kanggo $i = 1$, \dots,~$n$,
   lan kanggo saben $s$ kang $s(x) \in W$,
   $\Sat{M'}{\ST_x(!A)}[s]$. Miturut \olref{prop:st}, iki bener yen
   lan mung yen kanggo kabeh model~$\mModel{M}$ kang
@@ -135,9 +136,9 @@ iku bener ing !!a{structure}~$\Struct{M}$. Amarga $x$ lan $X$
 dikuwantifikasi universal, bagean kang isih ana kudu bener kanggo
 sembarang $x \in W$ lan himpunan~$X \subseteq W$, upamane himpunan
 $\Setabs{z}{Rxz}$ kang $R = \Assign{Q}{M}$. Dadi, kanggo saben~$s$
-kang $s(x) \in W$ lan $s(X) = \Setabs{z}{Rxz}$, kita duwe
+kang $s(x) \in W$ lan $s(X) = \Setabs{z}{R s(x) z}$, kita duwe
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{X}{y})] \lif \Atom{X}{x}}$. Nanging amarga pilihan
+    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$. Nanging amarga pilihan
 $s(X)$, iki ateges $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$, kang ekuivalen karo
 $\Atom{Q}{x,x}$ amarga antesedene valid. Amarga $s(x)$ dipilih

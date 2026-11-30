@@ -30,9 +30,8 @@ nganggo !!a{proof}~$\pi$, saben premisé uga bisa
 nduwèni rong premis). Kajaba iku,
 (a)~$\pheight{\pi'}\le\pheight{\pi}$
 (lan $\pheight{\pi''}\le\pheight{\pi}$), sarta
-(b)~cacah inferènsi \CutCS{} ing
-~$\pi'$ (lan $\pi''$) ora luwih akèh tinimbang ing~$\pi$,
-lan pangkat cut kang isih ana dijaga.
+(b)~kanggo saben pangkat, cacah inferènsi \CutCS{} ing
+~$\pi'$ (lan ing~$\pi''$) ora luwih akèh tinimbang ing~$\pi$.
 \end{lem}
 (Yèn inversi milih siji cabang saka aturan rong premis, cut ing cabang liyané bisa ilang. Mula cacah lan pangkat cut ora mundhak. Iki cukup kanggo langkah sabanjuré.)
 
@@ -48,8 +47,8 @@ kang dikarepaké. Cacah cut ing cabang kang dipilih ora luwih akèh,
 lan pangkat cut kang kari ora owah; mula (a) sarta~(b) uga kacukupan.
 Ing kahanan liya, hipotesis induksi ditrapaké marang
 sub-!!{proof}s langsung saka~$\pi$, yaiku kang nuju
-premis-premis inferènsi pungkasan~$R$; banjur aturan
-$R$ kang padha ditrapaké marang asilé.
+premis-premis inferènsi pungkasan~$S$; banjur aturan
+$S$ kang padha ditrapaké marang asilé.
 Syarat (a) lan~(b) bener kanggo sub-!!{proof}s langsung
 saka bukti anyar, mula uga bener kanggo sakabèhé bukti.
 Isih kudu dipriksa kahanan nalika inferènsi pungkasané
@@ -140,12 +139,18 @@ Anggepen $!A$ atomik. Miturut syarat yèn kabèh inferènsi
 \depth{!A} = 0$, ora ana inferènsi \CutCS{} ing~$\pi_1$
 utawa~$\pi_2$. Kita nuduhaké yèn
 $\Gamma \Sequent \Delta$ nduwèni bukti tanpa cut
-kanthi induksi tumrap $\pheight{\pi_2}$.
+kanthi induksi tumrap $\pheight{\pi_2}$, kanthi seragam tumrap
+kabèh bukti premis kapisan lan konteks kaya mangkono.
 Yèn $\pheight{\pi_2} = 0$, banjur $!A,
 \Gamma \Sequent \Delta$ iku aksioma. Yèn $!A$ dudu
-formula utama, ana $!C$ atomik kang dadi !!a{element} ing~$\Gamma$
+formula utama, ana $\lfalse$ ing~$\Gamma$ utawa ana $!C$ atomik kang dadi !!a{element} ing~$\Gamma$
 lan $\Delta$, mula $\Gamma \Sequent \Delta$ dhéwé
-iku aksioma. Yèn $!A$ formula utama, banjur
+iku aksioma. Yèn $!A \ident \lfalse$ dadi formula utama, aksioma iku
+minangka instansiasi \LeftR{\lfalse}; busaken kemunculan $\lfalse$
+ing sukseden-sukseden~$\pi_1$ kang nurunaké $\lfalse$ ing sekuen
+pungkasan. Iki ngasilaké bukti tanpa cut kanggo $\Gamma \Sequent \Delta$,
+amarga $\lfalse$ ora tau dadi formula utama ing sisih tengen.
+Yèn $!A$ dadi formula utama ing kasus liyané, banjur
 $\Delta = \Delta', !A$. Ing kahanan iki, $\pi_1$ pungkasané
 $\Gamma \Sequent \Delta', !A, !A$. Kita ngolèhaké
 bukti tanpa cut kanggo $\Gamma \Sequent \Delta', !A$
@@ -261,9 +266,16 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \item $!A \ident \lforall[x][!B(x)]$. !!{proof}s $\pi_1$ lan
   $\pi_2$ pungkasané ana ing
   $\Gamma \Sequent \Delta, \lforall[x][!B(x)]$ lan
-  $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Miturut
+  $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Pilih $c$ kang
+  seger tumrap $\pi_1$ lan~$\pi_2$. Miturut
   \olref{lem:inv-G3c-cut}, ana !!a{proof}~$\pi_1'$ kanggo
-  $\Gamma \Sequent \Delta, !B(c)$.
+  $\Gamma \Sequent \Delta, !B(c)$. Sadurungé nganggo salinan~$\pi_1'$ kanthi terma instans~$t$,
+  ganti jeneng eigenvariabelé supaya ora ana ing~$t$ utawa konteks
+  kang ditambahaké déning pelemahan. Terma~$t$ katutup.
+  Substitusi seragam lan pelemahan njaga inferènsi \CutCS{} lan
+  ora nambah jeroné formula cut. Mula argumentasi substitusi lan
+  pelemahan uga lumaku kanggo bukti-bukti mawa cut pangkat luwih
+  cilik iki.
 
   Saiki gatekna !!{proof}~$\pi_2$. Bukti iki pungkasané ana ing
   $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Saka sekèn
@@ -285,9 +297,7 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \LeftR{\lforall} (mung !!{formula}s aktif saka
   \LeftR{\lforall} kang kena tandha). Busaken kabèh
   kedadéan $\lforall[x][!B(x)]$ kang ditandhani saka $\pi_2$.
-  Yèn asilé tetep !!{proof} kang bener, kedadéan
-  $\lforall[x][!B(x)]$ kang ditandhani mau ora tau aktif;
-  kabèh asalé langsung saka aksioma. !!{proof} iki pungkasané
+  Yèn asilé tetep !!{proof} kang bener, bukti iki pungkasané
   ana ing~$\Gamma \Sequent \Delta$ lan bisa ngganti $\pi$.
   Mangkono siji cut pangkat maksimal wis kabusak.
 
@@ -316,22 +326,31 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \DisplayProof
   \]
   banjur tambahna $\Gamma$ ing sisih kiwa lan $\Delta$ ing sisih
-  tengen saben sekèn ing sangisoré. Balènana nganti kabèh
+  tengen saben sekèn ing sangisoré. Ing saben aturan rong premis,
+  lemahna uga bukti premis pasangané nganggo konteks kang padha supaya
+  konteks bebarengan tetep cocog; dhisik ganti jeneng eigenvariabel
+  supaya ora ana ing konteks tambahan. Balènana nganti kabèh
   ``inferènsi'' \LeftR{\lforall} kang premisé ngandhut
   $!B(t)$ kang ditandhani diganti inferènsi \CutCS{} tumrap
   sawijining~$!B(t)$. Sekèn pungkasan saka !!{proof} asilé
   (kang saiki dadi !!{proof} kang bener) wujudé
   $\Gamma, \dots, \Gamma \Sequent \Delta, \dots, \Delta$.
-  Trapna admisibilitas kontraksi supaya dadi !!a{proof} kanggo
+  Trapna admisibilitas kontraksi (buktiné uga lumaku kanggo !!{proof}s ing
+  $\Log{G3c} + \CutCS$, tanpa nambah cut kang pangkaté luwih dhuwur) supaya dadi !!a{proof} kanggo
   $\Gamma \Sequent \Delta$, banjur gantenana $\pi$ nganggo bukti
   iku. Siji cut tumrap $\lforall[x][!B(x)]$ wis diganti
   (mbokmenawa akèh) cut tumrap $!B(t)$, nanging pangkaté
-  kabèh luwih cilik. Cut kang wis ana ing $\pi_1$ utawa
-  $\pi_2$ tetep ana, nanging pangkaté uga kabèh luwih cilik.
+  kabèh luwih cilik. Saben salinan kang isih ana saka cut ing $\pi_1$ utawa
+  $\pi_2$ uga pangkaté luwih cilik.
+  \item $!A \ident \lexists[x][!B(x)]$. Dual saka kasus sadurungé:
+  trapna \olref{lem:inv-G3c-cut} marang~$\pi_2$, tandhanana kemunculan
+  $\lexists[x][!B(x)]$ ing~$\pi_1$ kang nurunaké formula cut,
+  lan gantenana inferensi \RightR{\lexists} kang premisé ngemot $!B(t)$
+  kang ditandhani nganggo cut tumrap~$!B(t)$, kang pangkaté luwih cilik.
 \end{enumerate}
 \end{proof}
-(Sketsa iki durung nyakup cut ing falsitas utawa kuantor eksistensial primitif. Kasus konjungsi dadi gladhèn.)
-(Panggantos bukti mbutuhaké konstanta seger lan panggantos jeneng variabel eigen supaya bebas saka panangkepan. Pérangan nonatomik nggunakake pelemahan, substitusi lan kontraksi kang kudu njaga pangkat cut. Lema kang dirujuk tumrap kalkulus tanpa cut. Ekstensiné marang bukti mawa cut isih dibutuhaké kanggo njangkepi argumentasi.)
+(Kasus konjungsi dadi gladhèn.)
+(Panggantos bukti mbutuhaké konstanta seger lan panggantos jeneng variabel eigen supaya bebas saka panangkepan. Pérangan nonatomik nggunakake pelemahan, substitusi lan kontraksi kang kudu njaga pangkat cut. Argumentasi ing ndhuwur ngluwihi pelemahan lan substitusi marang bukti mawa cut kanthi pangkat luwih cilik.)
 
 \begin{prob}
 Priksanen kahanan $!A \ident (!B \land !C)$ ing bukti

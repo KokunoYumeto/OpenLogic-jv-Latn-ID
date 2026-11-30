@@ -11,7 +11,7 @@
 \olsection{Lema Maehara lan Teorema Interpolasi Craig}
 
 Teorema interpolasi saka William Craig mratélakaké yèn
-$!A \Entails !B$, banjur ana !!a{sentence}~$!C$
+$!A \Entails !B$, banjur ana !!a{formula}~$!C$
 (\emph{interpolan}) kang marakaké $!A \Entails !C$ lan
 $!C \Entails !B$. Kang wigati, interpolan~$!C$ bisa
 dipilih saéngga kabèh !!{constant}s lan !!{predicate}s
@@ -83,7 +83,8 @@ kaloro pérangan sekèn.
   kanthi induksi tumrap $n=\pheight{\pi}$.
 
   Yèn $n=0$, banjur $\maeh{\Gamma_1}{\Gamma_2} \Sequent
-  \maeh{\Delta_1}{\Delta_2}$ iku aksioma, lan ana
+  \maeh{\Delta_1}{\Delta_2}$ iku aksioma. Dhisik anggepen
+  aksioma iku aksioma identitas atomik, mula ana
   !!{formula}~$!A$ atomik ing $\Gamma_1, \Gamma_2$
   uga ing $\Delta_1, \Delta_2$. Ana patang kahanan,
   manut $!A$~ana ing pérangan kapisan utawa kapindho
@@ -105,8 +106,8 @@ kaloro pérangan sekèn.
     \item $!A \in \Gamma_2$ lan $!A \in \Delta_1$.
     Banjur $!A, \Gamma_1 \Sequent \Delta_1$ lan
     $\Gamma_2 \Sequent \Delta_2, !A$ dadi aksioma,
-    nanging~$!A$ ana ing sisih kang kliru. Mula $!A$
-    dudu interpolané. Nanging nganggo $\RightR{\lnot}$
+    nanging~$!A$ ana ing sisih kang kliru. Aksioma iki ora langsung menehi rong sekèn kang dibutuhaké
+    supaya $!A$ dadi interpolan. Minangka gantiné, nganggo $\RightR{\lnot}$
     lan $\LeftR{\lnot}$ kita bisa !!{prove}
     $\Gamma_1 \Sequent \Delta_1, \lnot!A$ lan
     $\lnot !A, \Gamma_2 \Sequent \Delta_2$.
@@ -158,8 +159,9 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     uga dilebokaké ing pérangan kapisan premis. Iki
     pilihan kang bisa kita gawé. Hipotesis induksi uga
     bisa ditrapaké yèn formula aktif mau dilebokaké
-    ing pérangan liyané, nanging pambangunan langsung iki durung njamin
-    interpolan kanthi watesan basa kang dibutuhaké (gladhen: cobanen).
+    ing pérangan liyané, nanging interpolan saka hipotesis induksi
+    banjur ora langsung menehi rong sekèn kang dibutuhaké ing ngisor
+    (gladhen: cobanen pambangunan iki).
 (Katrangan iki ngenani cara migunakaké hipotesis induksi. Teorema tetep njamin anané interpolan kanggo partisi konklusi.)
 
     Gatekna dhisik kahanan kapisan nalika $\lnot !A$~ana
@@ -574,28 +576,35 @@ Waliké ora langsung cetha, nanging tetep bener:
 \begin{proof}
   Anggepen $\Gamma$ nemtokaké~$R$ kanthi implisit.
   Upama $R'$ lan $\Gamma'$ kaya ing ndhuwur, sarta
-  $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus \{R\}
-  \cup \{R'\}$. Miturut hipotesis, kita nduwèni
+  $\Lang L' = (\Lang L \setminus \{R\}) \cup \{R'\}$
+  minangka basa kang ditetepaké kanthi panggantos jeneng, saéngga
+  $\Lang L(\Gamma') \subseteq \Lang L'$. Miturut hipotesis, kita nduwèni
   \begin{align*}
     \Gamma, \Gamma' & 
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) 
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{Upama $c_1$, \dots,~$c_n$ iku !!{constant}s kang ora ana ing~$\Gamma$. Miturut lema inversibilitas, kita nduwèni}
+  \intertext{Upama $c_1$, \dots,~$c_n$ iku !!{constant}s kang béda saben pasangan lan ora ana ing~$\Gamma$. Miturut lema inversibilitas, kita nduwèni}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
   \intertext{Trapna Lema Maehara marang}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{kanggo nemokaké~$!A \ident !A(x_1, \dots, x_n)$ saéngga}
+  \intertext{kanggo nemokaké interpolan kang kita tulis minangka
+  $!A(c_1,\dots,c_n)$. Formula $!A(x_1,\dots,x_n)$ diasilaké kanthi
+  ngganti konstanta $c_i$ kasebut bebarengan nganggo variabel $x_i$,
+  kanthi ngganti jeneng variabel kaiket dhisik supaya ora ana
+  panangkepan. Banjur sekèn-sekèn}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{nduwèni !!{proof}s. Amarga $\Lang L(!A) \subseteq \Lang L_1 \cap
-  \Lang L_2$, $!A$~ora ngemot~$R$, kang mung ana ing pérangan kapisan.
+  \intertext{nduwèni !!{proof}s. Basa interpolan $!A(c_1,\dots,c_n)$
+  kalebu ing $\bigl(\Lang L(\Gamma) \setminus \{R\}\bigr)
+  \cup \{c_1,\dots,c_n\}$. Mliginé, $!A$ ora ngemot $R$ utawa $R'$.
   Gantenana $R'$ nganggo~$R$ ing saindhenging !!{proof} sekèn kapindho
   kanggo ngolèhaké !!a{proof} kanggo}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
   Trapna \RightR{\lif} marang kaloro sekèn, gabungna kaloro
-  implikasi nganggo \RightR{\land}, banjur trapna \RightR{\lforall} kanggo ngolèhaké
+  implikasi nganggo \RightR{\land} (kanthi definisi lumrah $\liff$),
+  banjur trapna \RightR{\lforall} runtut kanggo ngolèhaké
   !!a{proof} kanggo
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
@@ -608,9 +617,9 @@ Waliké ora langsung cetha, nanging tetep bener:
 Asil katelu kang équivalèn karo interpolasi (lan kaya
 interpolasi, bisa dibuktekaké nganggo Lema Maehara)
 yaiku teorema iki: Yèn rong teori konsistèn~$\Gamma_1$
-lan $\Gamma_2$ ngemot teori komplet $\Gamma$ ing basa
-$\Lang L(\Gamma) = \Lang L(\Gamma_1)
-\cap \Lang L(\Gamma_2)$, banjur
+lan $\Gamma_2$ ngemot teori $\Gamma$ kang komplet tumrap saben
+!!{sentence} ing basa sesarengan kabèh
+$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$, banjur
 $\Gamma_1 \cup \Gamma_2$ konsistèn.
 (Kakompletan dibutuhaké ing kabèh basa sesarengan. Rong ekstènsi konsistèn saka teori komplet ing basa cilik bisa bentrok ing predikat sesarengan kang anyar. Delengen McNulty, cathetan teori modèl, kaca 55.)
 

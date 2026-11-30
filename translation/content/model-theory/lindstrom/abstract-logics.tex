@@ -1,4 +1,4 @@
-% Part: first-order-logic
+% Part: model-theory
 % Chapter: lindstrom
 % Section: abstract-logics
 
@@ -57,11 +57,15 @@ sipat-sipat ing ngisor iki:
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{Sipat Ekspansi}) Kanggo saben $!E \in L(\Lang{L})$
   ana subhimpunan \emph{winates} $\Lang{L'}$ saka $\Lang{L}$
-  saengga relasi $\Struct{M} \models_L !E$ mung gumantung marang
+  saengga $!E \in L(\Lang{L'})$ lan relasi $\Struct{M} \models_L !E$
+  mung gumantung marang
   redukt $\Struct{M}$ menyang $\Lang{L'}$; yaiku, yen
   $\Struct{M}$ lan $\Struct{N}$ nduweni redukt kang padha menyang
   $\Lang{L'}$, mula $\Struct{M} \models_L !E$ yen lan mung yen
   $\Struct{N} \models_L !E$.
+  Luwih umum, yen $!E \in L(\Lang{L'})$ lan $\Lang{L'} \subseteq \Lang{L}$,
+  sawijining $\Lang{L}$-!!{structure} nyukupi~$!E$ yen lan mung yen
+  redukté menyang $\Lang{L'}$ nyukupi~$!E$.
 \item (\emph{Sipat Isomorfisme}) Yen $\Struct{M} \models_L !E$
   lan $\Struct{M} \simeq \Struct{N}$, mula $\Struct{N} \models_L
   !E$ uga.
@@ -74,7 +78,7 @@ sipat-sipat ing ngisor iki:
   $\Struct{M} \models_L !E$ yen lan mung yen
   $\Struct{M}' \models_L !E'$, kanthi $\Struct{M}'$ iku
   !!{structure} kanggo $\Lang{L}'$ kang cocog karo
-  $\Lang{L}$ lan $!E' \in L(\Lang{L}')$.
+  $\Struct{M}$ lan $!E' \in L(\Lang{L}')$.
 \item (\emph{Sipat Boolean}) Logika abstrak $\tuple{L,
   \models_L}$ katutup tumrap konektif Boolean ing teges iki:
   kanggo saben $!E \in L(\Lang{L})$ ana $!F \in
@@ -136,7 +140,7 @@ $\tuple{L_1, \models_{L_1}} \leq \tuple{L_2,
   lumaku kanggo logika tataran kapisan. Kita mung ngelingake yen
   sipat ekspansi mujudake ekstensionalitas, lan relativisasi
   !!a{sentence} $!E$ marang $\Atom{R}{x, c_1, \dots, c_n}$
-  dipikolehi kanthi ngganti saben !!{subformula}
+  dipikolehi kanthi rekursif ngganti saben !!{subformula}
   $\lforall[x][!F]$ dadi
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$. Yèn eksistensial ditulis nganggo negasi lan universal, cukup nerapaké klausa universal. Yèn eksistensial digunakaké minangka primitif, watesana kuantor mau marang domain pilihan. Gantenana jeneng variabel kaiket yèn perlu supaya parameter anyar ora dicekel.
   Kajaba iku, yen $\tuple{L, \models_L}$ normal, mula
@@ -144,7 +148,7 @@ $\tuple{L_1, \models_{L_1}} \leq \tuple{L_2,
   kaya kang bisa dibuktekake kanthi induksi miturut
   !!{formula}s tataran kapisan. Mula, tanpa ngilangake kalumrahan,
   kita bisa nganggep yen saben !!{sentence} tataran kapisan
-  bisa diwakili dening ukara kang ekuivalen ing saben logika normal; iki dudu pratelan yen sintaksis ukara asli mesti dadi anggota harfiah. Sipat ekspansi njamin kabeneran gumantung marang reduk menyang basa winates. Bukti Lindstr\"om ing ngisor uga mbutuhaké representasi ukara ing basa winates mau.
+  bisa diwakili dening ukara kang ekuivalen ing saben logika normal; iki dudu pratelan yen sintaksis ukara asli mesti dadi anggota harfiah. Sipat ekspansi njamin ukara kasebut kalebu ing logika kanggo sawijining basa winates lan kabenerané gumantung marang reduk menyang basa mau.
 \end{rem}
 
 \end{document}

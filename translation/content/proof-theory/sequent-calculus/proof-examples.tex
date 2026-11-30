@@ -12,7 +12,7 @@
 
 Kanggo menehi !!{proof}s sekuen, lumrahe luwih gampang makarya
 munggah saka sekuen pungkasan: pilih !!a{formula} ing sekuen kasebut
-minangka !!{formula} aktif, tulis premis aturan sing cocog ing ndhuwure,
+minangka !!{formula} utama, tulis premis aturan sing cocog ing ndhuwure,
 banjur baleni nganti tekan aksioma. Upamane kita arep mbuktekake sekuen
 \[(!C \land !D) \lif !E \Sequent !C \lif (!D \lif !E)\]
 Gatekna $!C \lif (!D \lif !E)$: formula iki awujud $!A \lif !B$
@@ -29,7 +29,7 @@ Dadi inferensi pungkasan bukti bisa awujud
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-Yen gagasan iki dibaleni, kanthi $!D \lif !E$ minangka formula aktif,
+Yen gagasan iki dibaleni, kanthi $!D \lif !E$ minangka formula utama,
 kita oleh
 \[\Axiom$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
@@ -205,18 +205,18 @@ $!B \land !C \Sequent !B \land !C$ kaya iki:
 \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$!B, \fCenter !B$
+  \Deduce$!B \fCenter !B$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !B$
+  \UnaryInf$!B, !C \fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C\fCenter !B$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !B$
   \AxiomC{}
   \RightLabel{$\pi_2$}
-  \Deduce$!C, \fCenter !C$
+  \Deduce$!C \fCenter !C$
   \RightLabel{\LeftR{\Weakening}}
-  \UnaryInf$!B, !C, \fCenter !C$
+  \UnaryInf$!B, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !C \fCenter !C$
   \RightLabel{\LeftR{\land}}
@@ -270,6 +270,8 @@ Kanggo ancas kita, kita uga bisa nggunakake !!{proof}
 ing kasus nalika $!A \ident \lnot !B$. Nanging ana sistem
 sekuen sing ora ngidini cara iki. Kalkulus sekuen intuisionistik
 Ing \Log{G1i}, suksedèn ngemot paling akèh siji !!{formula}.
+Premis kapisan \LeftR{\lif} uga diowahi dadi $\Gamma \Sequent !A$,
+tanpa suksedèn sisih.
 Yèn derivasi identitas ing pucuk uga ana ing~\Log{G1i},
 loro langkah negasi ing !!{proof} kapisan diidinaké. !!a{proof}
 kapindho nganggo $!B$ lan~$\lnot !B$ ing suksedèn sing padha.
@@ -277,6 +279,7 @@ kapindho nganggo $!B$ lan~$\lnot !B$ ing suksedèn sing padha.
 Gatekna yen sanajan ing \Log{G1c}, kita ora bisa
 nggunakake urutan aturan walikan ing kasus nalika
 $!A \ident \lforall[x][!B(x)]$. Iki \emph{dudu} !!a{proof}
+nalika $x$ ana bébas ing~$!B(x)$
 \[
   \AxiomC{}
   \RightLabel{$\pi_1$}

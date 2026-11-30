@@ -33,8 +33,8 @@ Basa matriks LP diwatesi marang konektif kang wis diwenehi fungsi, tanpa tetapan
 Halld\'en ngenalake \emph{logika tanpa makna}~$\LogHal$ kanthi matriks iki:
 \begin{enumerate}
   \item Perangan tanpa tetapan saka basa proposisional baku
-  $\Lang L_0$ kang ngemot $\lnot$, $\land$, $\lor$, $\lif$
-  lan konektif $1$-argumen~$+$.
+  $\Lang L_0$ kang mung ngemot $\lnot$, $\land$, $\lor$, $\lif$,
+  banjur ditambahi konektif $1$-argumen~$+$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
   \item Fungsi kabenerane padha karo logika Kleene kang ringkih,
@@ -170,7 +170,8 @@ yen $!B$~iku tautologi.) Kesamaan tautologi diwaca ing basa bebarengan tanpa ope
   \end{enumerate}
 \end{prob}
 
-Kepriye yen $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
+Kepriye yen $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$ lan
+fungsi kabeneran kanggo $\lif$ uga diowahi?
 
 \begin{defn}
   \emph{R-Mingle telung nilai}~$\LogRM[3]$ ditetepake nganggo matriks iki:
@@ -179,7 +180,18 @@ Kepriye yen $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
     $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
     \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
     \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
-    \item Fungsi kabenerane padha karo logika \L ukasiewicz~$\LogLuk[3]$.
+    \item Fungsi kabeneran kanggo~$\lif$ diwenehake dening
+    \[
+      \begin{array}{c|ccc}
+        \tf{\lif} & \True & \Undef & \False\\
+        \hline
+        \True & \True & \False & \False\\
+        \Undef & \True & \Undef & \False\\
+        \False & \True & \True & \True
+      \end{array}
+    \]
+    lan fungsi kabeneran liyane padha karo logika \L ukasiewicz~$\LogLuk[3]$
+    (kanthi $\tf{\lfalse} = \False$).
   \end{enumerate}
 \end{defn}
 

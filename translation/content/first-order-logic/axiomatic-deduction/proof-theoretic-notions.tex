@@ -26,6 +26,11 @@ manawa gagasan kasebut cocog siji lan sijine. Kecocogan kasebut dadi isi
 !!^a{formula}~$!A$ iku \emph{!!{derivable}} saka $\Gamma$, ditulis
 $\Gamma \Proves !A$, yen ana !!a{derivation} saka~$\Gamma$ kang
 formula pungkasane~$!A$.
+\iftag{FOL}{Kanggo himpunan premis sembarang, $\Gamma \Proves !A$
+tegesé ana !!{derivation} kaya mangkono saka subhimpunan winates
+$\Gamma_0 \subseteq \Gamma$. Konstanta anyar bisa dipilih ing ekspansi
+winates basa, lan syarat anyar ing aturan kuantor nuding marang himpunan
+premis winates kang dipilih iki.}{}
 \end{defn}
 
 \begin{defn}[Teorema]
@@ -56,25 +61,15 @@ Yen $\Gamma \subseteq \Delta$ lan $\Gamma \Proves !A$, mula $\Delta
 \end{prop}
 
 \begin{proof}
-Induksi miturut cacah larik ing derivasi saka konteks wiwitan.
+\iftag{FOL}{Subhimpunan winates $\Gamma_0 \subseteq \Gamma$ kang dadi saksi
+$\Gamma \Proves !A$ uga subhimpunan winates saka~$\Delta$.
+Mula !!{derivation} kang padha saka~$\Gamma_0$ dadi saksi
+$\Delta \Proves !A$.}{Induksi miturut cacah larik ing derivasi saka konteks wiwitan.
 Saben premis saka $\Gamma$ uga premis saka $\Delta$.
 Yèn larik pungkasan iku instansi aksioma, tetepna larik iku.
 Kanggo modus ponens, gunakna hipotesis induksi marang loro prefiks
 kang pungkasané formula premis inferensi, banjur gabungna derivasi
-saka $\Delta$ lan trapna \MP{}.
-\iftag{FOL}{%
-Kanggo aturan kuantor, jenengna eigenkonstanta ing inferensi
-pungkasan $a$. Yèn $a$ ana ing $\Delta$, gantenana $a$ kanthi seragam ing prefiks premisé nganggo $b$ kang anyar.
-Pilih $b$ kang ora ana ing $\Delta$, prefiks lawas lan kesimpulan.
-Panggantos iki njaga aksioma lan kabeh aturan ing prefiks, amarga
-$a$ absèn saka $\Gamma$ lan $b$ durung tau dienggo ing kono.
-Miturut hipotesis induksi, premis kang wis diganti nduwèni derivasi
-saka $\Delta$. Trapna aturan kuantor nganggo $b$. Kesimpulan tetep
-padha amarga $a$ absèn saka kesimpulan aturan iku. Yèn $a$ wis absèn
-saka $\Delta$, hipotesis induksi ngidini kita tetep nganggo $a$.
-Derivasi bisa nganggo tambahan winates konstanta pambantu kang
-dipilih saka jeneng anyar ing njaba basa wiwitan, kanthi premis lan
-kesimpulan pungkasan tetep ing basa wiwitan.}{}%
+saka $\Delta$ lan trapna \MP{}.}
 \end{proof}
 
 \begin{prop}[Transitivitas]
@@ -84,6 +79,9 @@ Yen $\Gamma \Proves !A$ lan $\{!A\} \cup \Delta \Proves
 \end{prop}
 
 \begin{proof}
+  \iftag{FOL}{Pilih dhisik himpunan premis winates kanggo loro derivasi,
+  lan sebut maneh $\Gamma$ lan $\Delta$. Bukti kanggo himpunan wiwitan
+  banjur ndhèrèk saka monotonisitas.}{}
   Upamana $\{!A\}\cup\Delta\Proves !B$. Kita nganggo induksi miturut
   cacah larik ing derivasi kang pungkasané $!B$ saka konteks iki.
   Yèn larik $!B_i = !A$ dadi premis, anggo derivasi saka $\Gamma$ lan
@@ -93,8 +91,8 @@ Yen $\Gamma \Proves !A$ lan $\{!A\} \cup \Delta \Proves
   pungkasané premis inferensi. Gabungna asilé lan trapna \MP{}.
   \iftag{FOL}{%
   Kanggo aturan kuantor, yèn eigenkonstanta $a$ ora absèn saka
-  $\Gamma\cup\Delta$, pilih konstanta anyar kaya ing bukti
-  Monotonisitas, lan pesthèkna uga konstanta iku absèn saka $!A$.
+  $\Gamma\cup\Delta$, pilih konstanta anyar kang absèn saka gabungan premis winates
+  lan prefiks derivasi, lan pesthèkna uga konstanta iku absèn saka $!A$.
   Ing prefiks kang pungkasané premis aturan kuantor, ganti $a$ nganggo
   konstanta anyar iku. Hipotesis aturan njamin
   $a$ absèn saka $\{!A\}\cup\Delta$ lan saka kesimpulan inferensi.
@@ -149,7 +147,7 @@ Buktekna \olref[pl][axd][ptn]{prop:incons}.
       lan saben $!A_i$ iku aksioma logis, !!a{element} saka~$\Gamma$,
       utawa ndherek saka !!{formula}s sadurunge miturut salah siji
       aturan inferensi kang diidini. Tetepna $\Gamma_0$ minangka
-      himpunan kabeh $!A_i$ kang kalebu ing~$\Gamma$. Banjur
+      himpunan !!{formula}s kang dianggo minangka langkah premis. Banjur
       !!{derivation} kasebut uga dadi !!a{derivation} saka~$\Gamma_0$,
       mula $\Gamma_0
       \Proves !A$. Syarat konstanta anyar tetep lumaku nalika konteks disuda saka

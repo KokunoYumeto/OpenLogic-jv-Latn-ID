@@ -10,6 +10,19 @@
 
 \olsection{Nerjemahaké saka \Log{G2i} menyang \Log{N2i}}
 
+Ing kéné \Log{G2i} iku varian intuisionistik saka \Log{G2c}:
+saben sekèn nduwèni paling akèh siji formula ing sisih tengen.
+Kajaba iku, gantenana aturan \LeftR{\lor} nganggo aturan kang suksèdené padha
+\[
+\Axiom$!A,\Gamma_1 \fCenter \Delta$
+\Axiom$!B,\Gamma_2 \fCenter \Delta$
+\RightLabel{\LeftR{\lor}}
+\BinaryInf$!A\lor !B,\Gamma_1,\Gamma_2 \fCenter \Delta$
+\DisplayProof
+\]
+ing ngendi $\Delta$ kosong utawa himpunan siji anggota. Aksioma lan
+aturan liyane padha karo \Log{G2c}, kanthi watesan suksèden kang padha.
+
 Antesèden sekèn ing \Log{G2i} iku multihimpunan~$\Gamma$
 saka !!{formula}s, déné antesèden sekèn ing \Log{N2i} iku
 himpunan~$\Gamma'$ saka formula mawa label, kanthi saben label
@@ -146,9 +159,13 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \BinaryInf$x: !A \lif !B, \Gamma_1' \fCenter !B$
     \DisplayProof
     \]
-    sarta saben kedadéan $x:!B$ ing~$\delta_2$ nganggo
-    $x:!A \lif !B$, lan tambahaké kontèks saka bukti kang disisipaké
-    marang saben sekèn turunan saka aksioma kang diganti. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
+    sarta gantenana $x:!B$ ing saben kontèks kang kena panggantos
+    ing~$\delta_2$ nganggo $x:!A \lif !B,\Gamma_1'$, kaya ing definisi
+    panyambungan. Sadurungé nyambung, gantenana jeneng variabel eigen
+    saka~$\delta_2$ supaya ora ana ing asumsi kabuka kang disisipaké;
+    label internal kang dibusak lan variabel eigen ing salinan kang
+    disisipaké diganti nganggo jeneng seger, kanthi njaga label asumsi
+    kabukané. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     iku !!a{proof} kanggo
     $x:!A \lif !B, \Gamma_1', \Gamma_2' \Sequent !C$.
     \item Yèn $R$ iku \RightR{\land}, $\pi$ pungkasané
@@ -220,6 +237,14 @@ $\Gamma'$ cocog karo~$\Gamma$.
     supaya ngolèhaké~$\delta$ minangka !!{proof}~$\Subst{\delta_2}{\delta_1}{x:!A}$
     kanggo $\Gamma_1', \Gamma_2' \Sequent !C$.
   \end{enumerate}
+Aturan logis tengen liyane diterjemahaké nganggo introduksi kang
+cocog. Kanggo saben aturan kiwa liyane, gabungna asil induksi karo
+eliminasi kang cocog saka asumsi seger kanggo formula utamané, kanthi
+nyambung ing asumsi aktif kang dienggo lan njaga bukti tanpa owah-owahan
+yèn asumsi iku ora dienggo. Pambusakan bisa kosong. Syarat variabel eigen
+asal tetep lumaku kanggo kontèks terjemahan kang luwih cilik. Sadurungé
+saben panyambungan, gantenana jeneng variabel eigen internal supaya ora
+ana ing asumsi kang disisipaké, lan enggonen konvènsi label kang kasebut.
 \end{proof}
 (Label aturan kang nambah formula ing kiwa yaiku weakening kiwa. Gantenana label ing bukti N2 kang wis diterjemahaké. Bukti premis banjur ditambahi kanggo mbentuk bukti anyar. Premis kapindho introduksi konjungsi pungkasané B. Pangowahan label ditrapaké ing bukti N2. Eliminasi implikasi njaga kontèks bukti delta1. Tambahna kontèks mau marang sekèn turunan saka aksioma kang diganti.)
 

@@ -108,14 +108,14 @@ $!A \in \Gamma$ lan $!B \in \Gamma$:
 
 Kanggo arah maju, anggepen $(!A \land !B) \in \Gamma$.
 Mula $\Gamma \Proves !A \land !B$. Miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-left},prfND/{fol:ntd:prv:prop:provability-land-left}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-left},prfND/{fol:ntd:ppr:prop:provability-land-left}},
 $\Gamma \Proves !A$ lan $\Gamma \Proves !B$. Miturut
 \olref{prop:mcs-prov-in}, $!A \in \Gamma$ lan $!B \in \Gamma$,
 kaya kang dikarepaké.
 
 Kanggo arah walikan, anggepen $!A \in \Gamma$ lan $!B \in
 \Gamma$. Mula $\Gamma \Proves !A$ lan $\Gamma \Proves !B$. Miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-land-right},prfND/{fol:ntd:prv:prop:provability-land-right}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-land-right},prfND/{fol:ntd:ppr:prop:provability-land-right}},
 $\Gamma \Proves !A \land !B$. Miturut \olref{prop:mcs-prov-in},
 $(!A \land !B) \in \Gamma$.}}
 
@@ -128,14 +128,15 @@ Kanggo kontrapositif arah maju, anggepen $!A
 \notin \Gamma$ lan $!B \notin \Gamma$. Kita arep nuduhaké
 $(!A \lor !B) \notin \Gamma$. Amarga $\Gamma$ konsisten maksimal,
 $\Gamma \cup \{!A\} \Proves \lfalse$ lan $\Gamma \cup \{!B\} \Proves \lfalse$.
-Miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
+Uga, \olref{prop:mcs-either-or} mènèhi
+$\lnot !A,\lnot !B \in \Gamma$. Miturut transitivitas lan
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \cup \{(!A \lor !B)\}$ ora konsisten. Mula $(!A \lor !B)
 \notin \Gamma$, kaya kang dikarepaké.
 
 Kanggo arah walikan, anggepen $!A \in \Gamma$ utawa $!B \in
 \Gamma$. Mula $\Gamma \Proves !A$ utawa $\Gamma \Proves !B$. Miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-right},prfND/{fol:ntd:prv:prop:provability-lor-right}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lor},prfND/{fol:ntd:ppr:prop:provability-lor}},
 $\Gamma \Proves !A \lor !B$. Miturut \olref{prop:mcs-prov-in},
 $(!A \lor !B) \in \Gamma$, kaya kang dikarepaké.}}
 
@@ -148,21 +149,21 @@ Kanggo arah maju, anggepen $(!A \lif !B) \in \Gamma$,
 lan kanggo mbantah anggepen $!A \in \Gamma$ sarta
 $!B \notin \Gamma$. Saka anggepan iki,
 $\Gamma \Proves !A \lif !B$ lan $\Gamma \Proves !A$. Miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-mp},prfND/{fol:ntd:prv:prop:provability-mp}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}},
 $\Gamma \Proves !B$. Nanging miturut \olref{prop:mcs-prov-in},
 $!B \in \Gamma$, mbantah anggepan yèn $!B \notin \Gamma$.
 
 Kanggo arah walikan, dhisik delengen kahanan $!A \notin
 \Gamma$. Miturut \olref{prop:mcs-either-or},
 $\lnot !A \in \Gamma$, mula $\Gamma \Proves \lnot !A$. Miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. Miturut \olref{prop:mcs-prov-in}
 sapisan manèh, kita olèh $(!A \lif !B) \in \Gamma$,
 kaya kang dikarepaké.
 
 Saiki delengen kahanan $!B \in \Gamma$. Mula $\Gamma \Proves !B$,
 lan miturut
-\tagrefs{prfSC/{fol:seq:prv:prop:provability-lif},prfND/{fol:ntd:prv:prop:provability-lif}},
+\tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. Miturut \olref{prop:mcs-prov-in},
 $(!A \lif !B) \in \Gamma$.}}
 \end{enumerate}

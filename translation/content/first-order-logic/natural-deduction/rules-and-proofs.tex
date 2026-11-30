@@ -12,6 +12,10 @@
 
 \olsection{Aturan lan \usetoken{P}{derivation}}
 
+Ing bab iki, $\ltrue$ iku cekakan saka $(\lfalse \lif \lfalse)$, lan
+$(!A \liff !B)$ iku cekakan saka $((!A \lif !B) \land (!B \lif !A))$.
+Cekakan iki kudu diudhar kanthi rekursif sadurunge ngetrapake aturan.
+
 \begin{explain}
 Sistem deduksi alami dirancang kanggo nyerupani penalaran informal
 kang digunakake ing bukti matématika (mula rada ``alami'').
@@ -23,13 +27,13 @@ ditrapake. Asumsi ``!!{discharged}'' dening aturan inferensi
 \end{explain}
 
 \begin{defn}[Asumsi]
-\emph{Asumsi} yaiku sembarang !!{sentence}
-ing posisi paling dhuwur ing sembarang cabang.
+\emph{Asumsi} yaiku !!{sentence} ing posisi paling dhuwur ing sawijining
+cabang kang ora dibenerake dening inferensi tanpa premis.
 \end{defn}
 
 !!^{derivation}s ing deduksi alami iku wit winates saka
-!!{sentence}s. Saben godhong iku asumsi. Ing saben simpul kang dudu
-godhong, ukara ing simpul-simpul langsung ing ndhuwuré dadi premis
+!!{sentence}s. Saben godhong iku asumsi utawa kesimpulan inferensi
+tanpa premis. Ing saben simpul kang dudu godhong, ukara ing simpul-simpul langsung ing ndhuwuré dadi premis
 saka siji panrapan aturan inferensi kang bener. Panrapan iki bisa
 nduwèni siji, loro, utawa telung premis. !!{sentence}s ing ndhuwur
 iku \emph{premis}, lan !!{sentence} ing ngisor iku

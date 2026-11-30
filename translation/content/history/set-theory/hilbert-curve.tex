@@ -6,7 +6,7 @@
 
 \olsection{Lampiran: Kurva Hilbert kang Ngebaki Bidang}
 
-Ing bab \olref[pathology]{sec}, wis kita sebutaké yèn buktiné Cantor
+Ing pérangan \olref[pathology]{sec}, wis kita sebutaké yèn buktiné Cantor
 ngenani garis lan kothak kang cacah titiké padha persis
 (\olref[his][set][cantorplane]{thm:cantorplane}) njalari Peano
 takon apa ana \emph{kurva} kang ngebaki bidang. Ing taun 1890
@@ -99,31 +99,68 @@ disambungaké marang wates kothak nganggo garis !!{colorC}.
 	\end{scope}
 	\end{tikzpicture}
 \end{center}
-Saiki katon pola umum kanggo netepaké $h_{n+1}$ saka $h_n$.
-Pungkasané, kurva $h$ \emph{dhéwé} kita tetepaké kanthi nimbang
-limit saben titik saka fungsi-fungsi $h_1$, $h_2$,
-\dots\@ Tegesé, kanggo saben $x \in \unitline$:
+Kita netepaké parameterisasiné kanthi cetha. Wènèhana nomer marang
+$4^n$ petak kisi katutup manut urutan kang diliwati ing gambar minangka
+$C_{n,0},\ldots,C_{n,4^n-1}$. Urutan iki bisa ditetepaké kanthi rekursif:
+wiwiti saka kothak satuan ing tataran $0$, lan ing saben tataran sambungna
+papat citra saka dhaptar terurut sadurungé, kanthi urut, miturut
 \begin{align*}
-	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
-\end{align*} 
-Saiki kita jlèntrèhaké gagasan yèn kurva iki ngebaki bidang.
-Nalika nggambar kurva $h_n$, kita masang kisi $2^n \times 2^n$
-ing $\unitsquare$. Miturut téoréma Pythagoras, dawa diagonal
-saben petak kisi yaiku:
+ S_0(u,v)&=(v/2,u/2), & S_1(u,v)&=(u/2,(v+1)/2),\\
+ S_2(u,v)&=((u+1)/2,(v+1)/2), & S_3(u,v)&=(1-v/2,(1-u)/2).
+\end{align*}
+Mula papat anak saka saben petak dumunung kanthi urut jejer, lan petak
+kang jejer nduwèni sisih bebarengan.
+
+Pasangna petak $C_{n,j}$ karo interval parameter katutup
+$I_{n,j}=[j/4^n,(j+1)/4^n]$, lan tetepna $h_n((j+1/2)/4^n)$ padha karo
+titik tengah petak iku. Ing parameter $0$, gunakna $(2^{-(n+1)},0)$
+kanggo $n$ ganjil lan $(0,2^{-(n+1)})$ kanggo $n$ genep; ing $1$,
+gunakna pencerminané tumrap garis tengah vertikal kothak. Iki pucuk-pucuk
+njaba saka rong segmen !!{colorC} ing gambar. Tindakna interpolasi linear
+ing antarané nilai-nilai kang wis ditemtokaké kanthi urut iki.
+Pilihan iki netepaké pemetaan poligonal kontinu $h_n$ kang jaluré pas
+kaya ing gambar.
+
+Kanggo saben $m\geq n$, $h_m(I_{n,j})\subseteq C_{n,j}$.
+Pancen, kabèh titik tengah petak kang luwih alus lan kalebu interval iki
+ana ing $C_{n,j}$. Ing pucuk kang dienggo bareng karo interval sabanjuré,
+garis panyambung antarané titik tengah petak alus kang jejer ketemu
+sisih bebarengan ing titik tengahé, kang ana ing wates $C_{n,j}$.
+Ing $0$ lan $1$, pucuk !!{colorC} ana ing petak kapisan lan pungkasan.
+Sipat konveks saka petak katutup banjur mènèhi inklusi kang dikarepaké.
+Iki uga ngrampungaké parameter kang ana ing wates antarané petak.
+
+Mula, kanggo kabèh $x\in\unitline$ lan $m\geq n$,
+\[
+ \|h_m(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}.
+\]
+Rerangken iki Cauchy kanthi seragam, mula kelengkapan $\Real^2$
+mènèhi limit $h(x)=\lim_n h_n(x)$, kanthi
+$\sup_x\|h(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}$.
+Dadi limit ana lan konvergensiné seragam.
+
+Saiki kita nuduhaké yèn kurva iki ngebaki bidang. Nalika nggambar
+kurva $h_n$, kita masang kisi $2^n \times 2^n$ ing $\unitsquare$.
+Miturut téoréma Pythagoras, dawa diagonal saben petak kisi yaiku:
 \[
 \sqrt{\left(\nicefrac{1}{2^{n}}\right)^2+\left(\nicefrac{1}{2^{n}}\right)^2} = 2^{(\frac{1}{2}-n)}
 \]
-lan cetha yèn $h_n$ ngliwati saben petak kisi. Mula, saben titik
-ing $\unitsquare$ jaraké \emph{ora ngluwihi}
-$2^{(\frac{1}{2}-n)}$ saka sawatara titik ing $h_n$. Saiki, $h$ wis
-ditetepaké minangka limit saka fungsi-fungsi $h_1$, $h_2$,
-$h_3$, \dots\@ Gagasan sketsa iki yaiku nyedhaki wates jarak saka $h$ kanthi:
+lan $h_n$ ngliwati titik tengah saben petak kisi.
+Kanggo titik tujuan $p\in\unitsquare$, pilih petak kang ngemot titik iku
+lan tetepna $x_n$ minangka parameter titik tengah petak kasebut.
+Mula $\|h_n(x_n)-p\|\leq\sqrt{2}\,2^{-n}$.
+Argumèn kontinuitas ing ngisor iki nuduhaké yèn $h$ kontinu.
+Amarga kekompakan $\unitline$, ana subrerangken $x_{n_k}$ kang nyedhaki
+$x\in\unitline$. Mula
 \[
-\lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
+ \|h(x)-p\|\leq
+ \|h(x)-h(x_{n_k})\|+
+ \|h(x_{n_k})-h_{n_k}(x_{n_k})\|+
+ \|h_{n_k}(x_{n_k})-p\|\longrightarrow0.
 \]
-Ing sketsa iki, saben titik ing $\unitsquare$ nduwèni jarak
-$0$ saka~$h$. Kanthi intuisi iki, saben titik ing $\unitsquare$
-ana \emph{ing} kurva. Mula $h$ ngebaki bidang!{}
+Suku kapisan nyedhaki nol amarga kontinuitas, lan rong suku liyané
+amarga wates seragam lan wates kisi. Dadi $h(x)=p$, mula saben titik
+ing kothak nduwèni praimaji: $h$ ngebaki bidang.
 (Argumèn fungsi ing limit iki kalebu interval satuan, dudu kothak satuan.)
 (Pambuktèn yèn kurva wates ngebaki bidang mbutuhaké kontrol parameterisasi lan limit. Saya cedhaké gambar marang saben titik waé durung cukup.)
 
@@ -137,43 +174,29 @@ diwènèhaké):
 Kurva yaiku pemetaan kontinu saka $\unitline$ menyang $\Real^2$.
 \end{defn}
 
-Definisi iki cukup gampang dibayangaké: sawijining kurva iku
-pemetaan kang ``lancar'' saka garis baku menyang bidang $\Real^2$.
-Fungsi $h$ pancèn pemetaan saka $\unitline$ menyang $\Real^2$.
-Supaya dadi kurva, kita isih kudu mbuktekaké yèn $h$ kontinu.
-Kontinuitas wis kita tetepaké ing \olref[limits]{sec} nganggo
-notasi $\epsilon$/$\delta$. Katrangan ing ngisor iki mung
-nyedhiyakaké gambaran bab carané kurva nyedhaki saben titik ing
-kothak: \emph{Yèn sawijining titik $p$ ing $\unitsquare$ lan
-tingkat katlitèn $\epsilon$ ditemtokaké, kita bisa nemu pérangan
-mbukak saka $\unitline$ saéngga kanggo saben $x$ ing pérangan
-iku, $h(x)$ ana ing sajroning jarak $\epsilon$ saka $p$.}
+Definisi iki cukup gampang dibayangaké: kurva yaiku pemetaan kontinu
+saka interval satuan menyang bidang $\Real^2$. Fungsi $h$ pancèn pemetaan
+saka $\unitline$ menyang $\Real^2$. Dadi kita mung kudu nuduhaké yèn $h$
+kontinu. Kontinuitas wis ditetepaké ing \olref[limits]{sec} nganggo notasi
+$\epsilon$/$\delta$. Tetepna sembarang $x_0\in\unitline$ lan $p=h(x_0)$.
+Kanggo saben $\epsilon>0$, kita kudu nemu $\delta>0$ saéngga saben
+$x\in\unitline$ kang nyukupi $|x-x_0|<\delta$ uga nyukupi
+$\|h(x)-p\|<\epsilon$.
 (Glos kurva ateges pemetaan menyang bidang, ora kudu surjektif marang sakabèhing bidang. Iki cocog karo definisi formal ing ndhuwur.)
 
-Dadi, anggepen $p$ lan $\epsilon$ wis ditemtokaké. Iki padha
-karo nggambar bunderan kang puseuré $p$ lan radiusé $\epsilon$
-ing $\unitsquare$. (Bunderan iki bisa ngliwati wates
-$\unitsquare$, nanging kuwi ora dadi prakara.) Élinga yèn nalika
-njlèntrèhaké fungsi $h_n$, kita nggambar kisi $2^n \times 2^n$
-ing $\unitsquare$. Sepira waé ciliking $\epsilon$, ana $n$
-kang cukup gedhé saéngga sawijining petak ing kisi
-$2^n \times 2^n$ ing $\unitsquare$ iku mapan sakabèhé ing bunderan kang puseuré
-$p$ lan radiusé $\epsilon$.
-
-Dadi, pilih $n$ iku, lan anggep $I$ pérangan mbukak paling gedhé
-saka $\unitline$ kang sakabèhé dipetakké déning $h_n$ menyang
-petak kisi kang dimaksud. (Ing sketsa iki, anané interval
-$(a,b)$ dimangertèni saka kasunyatan yèn $h_n$ ngliwati
-saben petak ing kisi $2^n\times 2^n$.) Saiki kudu dituduhaké
-yèn kanggo saben $x \in I$, titik $h(x)$ tetep ana ing petak
-kisi kang padha. Kanggo \emph{iki}, cukup yèn $h_m(x)$ tetep
-ana ing petak iku kanggo saben $m > n$. Yèn kita deleng
-$h_m$ kanggo $m > n$, miturut pola gambar,
-``pérangan kang padha'' saka interval satuan tetep dipetakké
-menyang petak kisi kang padha, mung jaluré saya dawa lan
-mlengkung. Pangrembug iki nerangaké intuisi pambangunané,
-nanging durung dadi bukti kontinuitas fungsi iki kanthi syarat
-épsilon-dèlta ing saben titik domain.
-(Nemokaké sawatara interval kang asilé cedhak marang titik tujuan ora padha karo njamin kontinuitas ing saben titik domain. Sketsa kisi iki durung mbuktèkaké syarat kang kapindho.)
+Pilih $n$ kang cukup gedhé saéngga $\sqrt{2}\,2^{-n}<\epsilon/3$.
+Amarga pemetaan poligonal $h_n$ kontinu, pilih $\delta>0$ saéngga
+$|x-x_0|<\delta$ njalari $\|h_n(x)-h_n(x_0)\|<\epsilon/3$.
+Wates seragam saiki mènèhi
+\[
+ \|h(x)-h(x_0)\|
+ \leq\|h(x)-h_n(x)\|+\|h_n(x)-h_n(x_0)\|
+       +\|h_n(x_0)-h(x_0)\|<\epsilon.
+\]
+Lingkungan iki relatif marang $\unitline$, mula bukti kang padha uga
+nyakup $x_0=0$ lan $x_0=1$. Kanthi géometris, rong galat seragam asalé
+saka petak kisi kang cilik, lan kontinuitas siji panyedhakan poligonal
+ngontrol galat ing tengah. Dadi $h$ iku kurva kontinu.
+(Nemokaké sawatara interval kang asilé cedhak marang titik tujuan ora padha karo njamin kontinuitas ing saben titik domain. Bukti ing ndhuwur njamin kontinuitas kanthi wates seragam lan kontinuitas panyedhakan poligonal.)
 
 \end{document}

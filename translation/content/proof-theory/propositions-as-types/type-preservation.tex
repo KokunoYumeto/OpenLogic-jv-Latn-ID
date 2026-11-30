@@ -18,7 +18,8 @@ minangka !!{formula}~$!A$ kanthi $\Gamma \Sequent N : !A$ nduweni
 nggambarake konversi reduksi lan permutasi !!{proof}s kanthi pas,
 ana akibat wigati: tipe terma $\lambd$ relatif marang konteks~$\Gamma$
 tetep padha sawise konversi reduksi utawa permutasi. Sipat iki diarani
-\emph{panglèstarèn tipe}. Konversi ing kéné nyakup kontraksi beta lan permutasi aturan eliminasi.
+\emph{panglèstarèn tipe}. Konversi ing kéné nyakup kontraksi beta, permutasi aturan eliminasi, lan
+konversi falsitas. Mula tipe uga dilestarèkaké déning subrelasi reduksi beta.
 
 \begin{prop}
 Yen $N$ nduweni tipe~$!A$ relatif marang $\Gamma$ lan $N \redone N'$,
@@ -88,12 +89,14 @@ $N'$ nduweni tipe~$!A$ relatif marang~$\Gamma$.
   Terma bukti saka !!{proof} ing tengen uga persis asil reduksi
   $\beta$ marang terma bukti saka !!{proof} ing kiwa. Ganti jeneng
   variabel kaiket dhisik supaya variabel sing diuculake anyar tumrap
-  konteks njaba, lan pangiket njero anyar tumrap terma pangganti.
+  konteks njaba, lan pangiket njero anyar tumrap konteks njaba lan terma pangganti.
   Induksi marang dhuwure~$\delta_2$ nuduhake yen saben aksioma
   $\Gamma' \Sequent x:!B_1$ ing~$\delta_2$ diganti nganggo
   !!{proof}~$\delta_3$ saka $\Gamma \Sequent M:!B_1$, sing diwenehi
   pelemahan supaya cocog karo konteks lokal sing isih ana sawisé
-  variabel sing diuculake dibusak. Aksioma variabel liyane tetep,
+  variabel sing diuculake dibusak, yaiku
+  $\Gamma'\setminus\{x:!B_1\}$. Busak $x:!B_1$ saka saben konteks
+  kang kena pangowahan. Aksioma variabel liyane tetep,
   lan saben aturan introduksi utawa eliminasi njaga tipe asile;
   syarat variabel anyar nyegah pangcekelan ing abstraksi lan cabang
   kasus. Iki ngasilake !!a{proof} $\Subst{\delta_2}{\delta_3}{x:!B_1}$
@@ -118,10 +121,10 @@ sing bisa diwenehi konversi. Yen $N \redone N'$ kanthi ngganti $M$
 nganggo asil konversiné, asil sing cocog saka ngetrapaké konversi
 marang~$\delta$ iku !!a{proof} saka $\Gamma \Sequent N' : !A$.
 Mula saben terma $\lambd$ sing tipene bener lan durung awujud normal
-direduksi dadi terma liyane kanthi konversi reduksi utawa permutasi.
+nduwèni langkah konversi terma.
 Sipat iki diarani \emph{kemajuan}.
 
-Kemajuan lan panglèstarèn tipe njamin yen reduksi terma $\lambd$
+Kemajuan lan panglèstarèn tipe njamin yen konversi terma $\lambd$ kang ditetepaké
 ora tau ``mandheg tanpa langkah'': yen sawijining terma tipene bener
 lan durung awujud normal, terma iku direduksi dadi terma liyane sing
 tipene bener (lan nduweni tipe sing padha).

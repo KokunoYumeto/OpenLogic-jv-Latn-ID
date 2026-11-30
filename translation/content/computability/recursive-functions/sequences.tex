@@ -130,6 +130,15 @@ $\tuple{s_0, \dots, s_k}$ kanggo ngringkes
 Gatekna yen dawa $s$ yaiku~$k$, unsur-unsur $s$ yaiku
 $(s)_0$, \dots,~$(s)_{k-1}$.
 
+Ora saben wilangan asli iku kode rerangken. Predikat rekursif primitif
+$\fn{Seq}(s)$ mriksa iki:
+\[
+\fn{Seq}(s) \defiff s=0 \lor s=\prod_{i<\len{s}} p_i^{(s)_i+1}.
+\]
+Asil kali kosong yaiku $1$, mula rong kode rerangken kosong kalebu.
+Kesamaan iki nyingkiraké faktor prima tambahan lan sela ing rerangken
+wiwitan wilangan prima.
+
 \begin{prop}
 Fungsi $\fn{concat}(s,t)$, kang nyambungake rong
 rerangken, iku rekursif primitif.
@@ -185,12 +194,13 @@ Umpamane, kita bisa netepake $\fn{concat}$
 kanthi panggolekan mawa wates. Kita mung perlu
 nulis \emph{spesifikasi} rekursif primitif kanggo
 obyek kang digoleki (kode numerik rerangken
-gandhengan), lan wates panggolekane. Iki kang
-nyukupi:
+gandhengan), lan wates panggolekane. Yen $\len{t}=0$, tetepna
+$\fn{concat}(s,t)=s$. Kanggo $\len{t}>0$, iki kang nyukupi:
 \begin{align*}
   \fn{concat}(s,t) = {} & \bmin{v \leq \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
     & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
       & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
@@ -221,7 +231,7 @@ kang nyukupi
   \ollabel{prop:subseq}
   Fungsi $\fn{subseq}(s, i, n)$ kang ngasilake
   rerangken bagean saka $s$ kang dawane~$n$ wiwit
-  unsur kaping~$i$, iku rekursif primitif. Kanggo interval kang ana ing rerangken asli, iki subrerangken biasa. Supaya fungsi total lan dawane tetep n nalika interval ngluwihi pucuk, unsur kang ora ana diisi nol miturut konvensi fungsi element.
+  unsur kaping~$i$ nalika $i+n\leq\len{s}$, lan ngasilake $0$ yen ora, iku rekursif primitif.
 \end{prop}
 
 \begin{proof}

@@ -35,7 +35,7 @@ manèh. Kita tetepaké definisi iki.
 \begin{lem}\ollabel{lem:subst-regular}
 Yèn $\delta$ reguler lan pungkasané ana ing~$!C$,
 $c$ iku !!a{constant} kang ora dadi variabel eigen
-ing~$\delta$, sarta $t$~suku kang ora ngemot variabel
+ing~$\delta$, sarta $t$~suku katutup kang ora ngemot variabel
 eigen saka~$\delta$, banjur
 $\Subst{\delta}{t}{c}$, kang diolèhaké saka~$\delta$
 kanthi ngganti saben kedadéan~$c$ nganggo~$t$,
@@ -142,7 +142,7 @@ $\Subst{!A}{t}{c}^x$ asumsi kabuka ing
     \]
     iku bener: $\Subst{!A(x,t)}{a}{x} \ident
     \Subst{!A(a,c)}{t}{c}$, lan konklusi
-    ~$\Subst{!C}{t}{c}$ sarta kabèh asumsi kabuka
+    ~$\Subst{!C}{t}{c}$ sarta kabèh asumsi kang isih kabuka
     ora ngemot~$a$.
   \end{enumerate}
 \end{proof}
@@ -153,10 +153,16 @@ Yèn $\delta$ iku !!a{proof} ing \Log{N1c} utawa
 \Log{N1i}, banjur ana !!{proof} reguler~$\delta'$
 kanthi struktur kang padha (mliginé !!{height} kang
 padha), kang béda saka $\delta$ mung amarga ngganti
-variabel eigen.
+variabel eigen lan ngganti jeneng label asumsi kang dibusak kanthi
+konsisten.
 \end{prop}
 
 \begin{proof}
+Dhisik gantenana jeneng label asumsi kang dibusak kanthi konsisten,
+supaya label pambusakan ora dienggo manèh ing sanjabané asumsi kang
+dibusak déning inferènsiné. Iki njaga kabèh asumsi kabuka lan
+struktur bukti, sarta nyegah substitusi lokal sabanjuré ngasilaké
+formula kang ora cocog nanging labelé padha.
 Kanggo bukti iki waé, sebut inferènsi variabel eigen
 ing~$\delta$ \emph{resik} yèn variabel eigené ora dadi
 variabel eigen inferènsi liya lan ora ana ing pérangan
@@ -184,7 +190,9 @@ wujudé
 Amarga $c$ variabel eigen, ora ana ing
 ~$\lforall[x][!A(x)]$ utawa asumsi kabuka.
 Bukti $\delta_2$ reguler, amarga saben inferènsi
-variabel eigen ing kono resik. Upama $a$ iku
+variabel eigen ing kono resik. Kajaba iku, $c$ dudu variabel eigen
+ing $\delta_2$, amarga inferènsi ndhuwur kaya mangkono uga bakal reged.
+Upama $a$ iku
 !!a{constant} kang ora ana ing~$\delta$.
 Miturut \olref{lem:subst-regular},
 $\Subst{\delta_2}{a}{c}$ iku bukti reguler kanggo

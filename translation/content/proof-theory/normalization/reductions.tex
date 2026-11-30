@@ -10,11 +10,10 @@
 
 \olsection{Konversi Reduksi}
 
-Ing kasus introduksi biasa, yèn cut ing !!a{proof} \Log{N1i}
-dawané~$1$, cut mau segmen
-kang mung ngemot siji kedadéan !!{formula}; !!{formula} iku
-sekaligus konklusi inferènsi !!a{introduction} lan premis utama
-inferènsi !!a{elimination}. Ing bukti normalisasi, cut kaya iki
+Yèn cut ing !!a{proof} \Log{N1i} dawané~$1$, cut mau segmen kang
+mung ngemot siji kedadéan !!{formula}; !!{formula} iku sekaligus
+konklusi inferènsi !!{introduction} utawa~\FalseInt, lan premis utama
+inferènsi !!{elimination}. Dhisik kita ngrembug kasus introduksi. Ing bukti normalisasi, cut kaya iki
 ``direduksi'' kanthi ngganti sub-!!{proof} kang pungkasané pasangan
 !!{introduction}/!!{elimination} mau nganggo !!{proof} anyar
 kang ora ngemot pasangan inferènsi iku. Panggantian iki bisa
@@ -51,30 +50,28 @@ diganti mangkéné:
 \DisplayProof
 \]
 Kanthi $\Subst{\delta_2}{\delta_3}{!B^x}$ kita maksudaké !!{proof}
-asil saka~$\delta_2$ nalika saben asumsi~$!B$ kang
-mawa label~$x$ diganti kabèh !!{proof}~$\delta_3$. !!{proof} iki
-ora nduwèni manèh asumsi kabuka awujud~$!B$ mawa label~$x$.
-Ora ana asumsi liya mawa label~$x$, amarga kaya lumrahé kita
-nganggep ora ana rong !!{formula}s kang béda dadi asumsi mawa label padha.
-Mula, !!{proof} anyar mung nduwèni asumsi kabuka saka~$\delta_1$;
-yèn label kang diganti ora digunakaké, asumsi saka bukti kang ora
-disisipaké bisa ilang;
-saben inferènsi ing~$\delta_2$ kang mbusak asumsi isih mbusak
-asumsi kang padha ing~$\Subst{\delta_2}{\delta_3}{!B^x}$;
-lan saben inferènsi ing~$\delta_3$ kang mbusak asumsi bisa
-ngasilaké sawetara salinan kang mbusak asumsi cocog
-ing~$\Subst{\delta_2}{\delta_3}{!B^x}$.
+asil saka~$\delta_2$ kanthi ngganti saben asumsi kabuka~$!B^x$ kang
+dibusak déning introduksi kang ditampilaké nganggo !!{proof}~$\delta_3$
+kabèh. Dhisik gantenana jeneng label asumsi kang dibusak ing bukti kang
+nampa sisipan supaya ora nangkep label kabuka saka~$\delta_3$, lan
+gantenana jeneng variabel eigené supaya ora ana ing asumsi kabuka iku.
+Label kaiket internal lan variabel eigen ing salinan kang disisipaké
+diwènèhi jeneng seger kanthi mandhiri, kanthi njaga label asumsi
+kabukané. !!{proof} anyar nduwèni konklusi kang padha karo~$\delta_1$
+lan mung asumsi kabuka kang wis ana ing~$\delta_1$. Himpunan asumsi
+kabukané bisa luwih cilik: yèn introduksi kang ditampilaké ora mbusak
+asumsi, ora ana salinan~$\delta_3$ kang disisipaké. Kanthi jeneng seger
+kasebut, inferènsi pambusakan kang kari nutup persis asumsi kang
+karepaké. Mliginé, asumsi saka bukti kang disisipaké ora dibusak tanpa disengaja mung amarga sawijining label dienggo manèh.
 (Reduksi njaga dudutan lan ora nambah asumsi anyar, nanging asumsi kang ora dienggo bisa ilang, mula ora mesthi padha persis. Label kaiket ing subbukti kang nampa sisipan dipilih seger saka label asumsi kabuka bukti kang disisipaké. Variabel kaiket lan konstanta eigen uga dipilih seger sadurungé substitusi, lan konstanta eigen ing salinan dipilih béda.)
 
-Saben cut kang kabèh ana ing $\delta_2$ utawa $\delta_3$,
-kang ora nyakup wates panggantos, utawa kabèh ana ing sanjabané
-~$\delta_1$ ing~$\delta$, njaga pangkat lan dawa ing saben salinan kang kari:
-cut mau isih nglibataké !!{formula}s kang padha lan ngliwati
-inferènsi kang padha, mula pangkat lan dawané padha karo cut
-kang cocog ing~$\delta$. Kita wis mbusak cut maksimal dawa~$1$,
-mula, kanthi strategi cut maksimal kang diterangaké ing ngisor,
-dawa cut utawa pangkat cut suda (yèn dawa cut~$\delta$
-mauné~$1$ lan iki siji-sijiné cut maksimal).
+Salinan cut kang kari, kang kabèh ana ing $\delta_2$ utawa $\delta_3$
+lan ora kena wates panyambungan, nduwèni pangkat lan dawa kang padha
+karo asliné. Cut kang kabèh ana ing sanjabané~$\delta_1$ ora owah.
+Nanging, salinan bisa diduplikasi utawa dibuwang, lan segmen kang kena
+wates panyambungan bisa owah. Mula pambusakan cut maksimal kang dipilih
+mènèhi panyudaning ukuran kang dibutuhaké mung sawisé pamriksan
+duplikasi lan wates ing ngisor iki.
 (Delta4 ora ana ing tuladha iki. Pangkat lan dawa cut kang ora kena wates panggantos dijaga ing saben salinan; cacah salinan bisa owah. Kasus FalseInt ditangani ing ngisor, lan penurunan ukuran nganggo strategi cut maksimal kang ngindhari duplikasi maksimal.)
 
 Nanging, ana rong prakara kang bisa kelakon:
@@ -83,13 +80,18 @@ Nanging, ana rong prakara kang bisa kelakon:
   kita uga ndadèkaké kabèh cut ing~$\delta_3$ dadi luwih akèh.
   Yèn sawatara iku cut maksimal, dawa cut !!{proof} anyar bisa
   luwih gedhé tinimbang dawa cut !!{proof} lawas. Iki kudu
-  dicegah. Mula konversi reduksi mung kita trapaké marang cut
-  maksimal kang \emph{paling tengen}, yaiku cut kang ora nduwèni
-  cut maksimal liya ing cabang~$\delta$ ing sisih tengené.
-  Yèn ana cut ing~$\delta_3$, cut iku ana ing sisih tengené
-  cut kang lagi direduksi, mula cut kang dipilih dudu kang paling
-  tengen. Kanthi tansah milih cut paling tengen, kita njamin
-  yèn dawa cut !!{proof} suda, utawa malah pangkat cuté suda.
+  dicegah. Enggonen urutan pamilihan kang padha karo permutasi: ing antarané cut
+  maksimal, pilihen kang kedadéan kapisané paling awal ing urutan anak
+  sadurungé induk, kanthi mbukak sub-!!{proof} premis minor sadurungé
+  sub-!!{proof} premis mayor ing saben eliminasi. Ing tuladha implikasi
+  iki, kabèh~$\delta_3$ dibukak sadurungé konklusi introduksi kang
+  dipilih. Umumé, saben sub-!!{proof} kang disalin déning reduksi ana
+  ing sadhuwuré konklusi introduksi iku utawa ing premis minor kang
+  dibukak luwih dhisik. Mula ora ana cut maksimal kang wiwit ing
+  sub-!!{proof} kang disalin, sanajan pungkasané ana ing sanjabané.
+  Iki nyegah duplikasi cut maksimal kanthi seragam kanggo kabèh
+  wujud aturan; cut anyar ing wates kang dirembug sabanjuré nduwèni
+  pangkat luwih cilik.
   \item Yèn asumsi $!B^x$ ing $\delta_2$ dadi premis utama
   inferènsi !!a{elimination}, lan inferènsi pungkasan~$\delta_3$
   iku \Elim{\lor}, \Elim{\lexists}, \FalseInt, utawa inferènsi
@@ -116,6 +118,11 @@ Proses nyuda cut dawa~$1$ diarani \emph{konversi reduksi}
 (utawa \emph{konversi liku-liku}). Pola kanggo sawetara pasangan
 aturan kacetha ing~\olref{tab:reduction-conversions}.
 (Pasangan liyané dadi gladhen.) 
+
+Sadurungé substitusi kuantor kang ditampilaké, gantenana jeneng kabèh
+variabel eigen internal supaya ora ana ing suku saksi katutup~$t$.
+Trapna konvènsi panyambungan tanpa panangkepan ing ndhuwur marang
+bukti asilé lan saben salinan kang disisipaké.
 
 \begin{table}
 \begin{multline*}

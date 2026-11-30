@@ -44,7 +44,9 @@ yèn aturan \Intro{\lif}, \Intro{\lnot}, \Elim{\lor}, lan \Elim{\lexists}
 bisa mbusak asumsi nanging ora kudu nglakoni, panrapan aturan kang
 cocog ing \Log{N2c} lan~\Log{N2i} uga dianggep bener sanajan
 !!{formula}s kontèks kang cocog, $!A$, $!B$, lan $!A(a)$,
-ora ana ing kontèks premis kang gegayutan.
+ora ana ing kontèks premis kang gegayutan. Konvènsi kang padha ditrapaké
+marang \FalseCl ing~\Log{N2c}: asumsi négasi kang dituduh bisa ora
+ana ing kontèks premis.
 
 \begin{prop}
 Yèn $\delta$ iku !!a{proof} ing~\Log{N1c} utawa \Log{N1i}
@@ -140,14 +142,14 @@ lan asumsi kabuka $!B^x$ kanggo saben $x:!B \in \Gamma$.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  Miturut hipotesis induksi, ana !!a{proof} ing~\Log{N1c}
+  Miturut hipotesis induksi, ana !!a{proof}~$\delta_1'$ ing~\Log{N1c}
   (\Log{N1i}) kanggo~$!C$. Ing kasus kapisan, $!B^x$ iku
-  asumsi kabuka ing subbukti ndhuwur~$\delta'$;
+  asumsi kabuka ing~$\delta_1'$;
   ing kasus kapindho ora. !!{proof}~$\delta'$ bisa dipilih dadi
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1\prime$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -155,7 +157,7 @@ lan asumsi kabuka $!B^x$ kanggo saben $x:!B \in \Gamma$.
   \quad\text{ utawa }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1$}
+  \RightLabel{$\delta_1\prime$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}

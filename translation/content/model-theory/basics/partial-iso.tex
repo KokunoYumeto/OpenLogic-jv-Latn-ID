@@ -1,5 +1,5 @@
-% Part: first-order-logic
-% Chapter: model-theory
+% Part: model-theory
+% Chapter: basics
 % Section: partial-iso
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -32,12 +32,12 @@
     $\langle p(a_1), \dots, p(a_n) \rangle
     \in \Assign P N$;
   \item kanggo saben $n$-panggonan
-    !!{function} $f$: yen $a_1$, \dots, $a_n$
-    ana ing ranah $p$, mula
+    !!{function} $f$: yen $a_1$, \dots, $a_n$ lan
+    $\Assign f M (a_1, \dots,a_n)$ ana ing ranah $p$, mula
     $p(\Assign f M (a_1, \dots,a_n))
     = \Assign f N (p(a_1), \dots, p(a_n))$.
   \end{enumerate}
-  $p$ winates tegesé $\dom{p}$ winates. Miturut klausa fungsi, domain p katutup tumrap fungsi kang ditrapaké marang tupel saka domainé. Kanggo fungsi mawa orbit tanpa wates, ora ana domain winates kang ngemot unsur ing orbit mau.
+  $p$ winates tegesé $\dom{p}$ winates. Klausa fungsi mung ditrapaké nalika argumen lan asil fungsi wis ana ing ranah $p$; klausa iki ora nuntut ranahé katutup tumrap fungsi.
 \end{defn}
 
 Gatekna yen fungsi kosong~$\emptyset$
@@ -197,7 +197,8 @@ isomorfisme parsial kang dibutuhake.
 \end{prop}
 
 \begin{proof}
-  Kanthi induksi tumrap $n$.
+  Kanthi induksi tumrap~$n$, kanggo !!{formula}s kang !!{variable}s bebasé
+  kalebu ing sawijining himpunan !!{variable}s winates kang tetep.
 \end{proof}
 
 \begin{defn}
@@ -238,7 +239,7 @@ isomorfisme parsial kang dibutuhake.
      kanthi kabeh !!{variable}s
      ana ing antarane
      $x_1$, \dots,~$x_k$,
-     mula $\Sat{M}{!A}[s_1]$
+     kanthi $k$ dawane $\mathbf{a}$ lan~$\mathbf{b}$, mula $\Sat{M}{!A}[s_1]$
      yen lan mung yen~
      $\Sat{N}{!A}[s_2]$.
    \item $I_{n+1} (\mathbf{a},\mathbf{b})$
@@ -340,7 +341,7 @@ isomorfisme parsial kang dibutuhake.
   kang disukupi dening
   $\mathbf{a}a$ ing $\Struct{M}$.
   $!T^a_n$ mung nduweni
-  winates kelas ekuivalensi logis;
+  winates kelas ekuivalensi logis (\olref{prop:qr-finite});
   kita bisa milih wakil
   winates cacahé saka
   himpunan iki lan nganggep

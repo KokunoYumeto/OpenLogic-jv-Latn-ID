@@ -10,12 +10,14 @@
 
 \olsection{Normalisasi}
 
-Ing bagean iki kita mbuktekaké yen, kanthi sawijining urutan reduksi,
-saben dedhuksi bisa direduksi dadi dedhuksi normal, sing diarani
-\emph{sipat normalisasi}. Kita bakal nggunakake korespondhensi
-proposisi minangka tipe: kita nuduhaké yèn saben terma bukti sing tipené bener bisa
-direduksi dadi wujud normal; banjur normalisasi tumrap
-!!{derivation}s dedhuksi alami bisa dipikolehi.
+Bagean iki ngrembug terma kang tipené bener ing fragmen proposisional
+kanthi $\land$, $\lor$, $\lif$, lan $\lfalse$. Kita mbédakaké relasi
+beta utama $\redone[\beta]$ saka relasi konversi terma jangkep $\redone$,
+kang uga makili permutasi bukti lan konversi falsitas. Wiwitané kita
+nliti pangkat redex beta lokal. Normalisasi ringkih jangkep ndhèrèk saka
+teorema normalisasi deduksi alami sadurungé lan korespondhensi proposisi
+minangka tipe. Sipat normalisasi beta kuwat kang lumrah diandharaké
+kapisah nalika ngrembug komputasi lan konfluensi.
 
 Sepisanan kita netepaké sawetara fungsi kanggo ngukur kerumitan terma.
 \emph{Dawa}~$\len{!A}$ sawijining !!a{formula}s ditetepake kanthi
@@ -33,16 +35,16 @@ Kerumitan redex~$M$ diukur kanthi \emph{pangkat
   \len{!A} + \len{!B} + 1 \\
   \cutrank{\ande{i}{\andi{\typeof{M}{!A}}{\typeof{N}{!B}}}} &=
   \len{!A} + \len{!B} + 1 \\
-  \cutrank{\ore{\ori{i}{!A_{i}}{\typeof{M}{!A_i}}}
+  \cutrank{\ore{\ori{i}{!A_{3-i}}{\typeof{M}{!A_i}}}
     {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
     {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
   \len{!A_1} + \len{!A_2} + 1
 \end{align*}
-Kerumitan terma bukti diukur kanthi redex sing paling ruwet ing terma
-kasebut, lan regane $0$ yèn terma iku normal:
+Kerumitan terma bukti diukur kanthi redex beta utama sing paling ruwet ing terma
+kasebut, lan regane $0$ yèn terma iku beta-normal:
 \[
   \maxrank{M} = \max (\{0\} \cup \{\cutrank{N} | N \text{ iku subterma saka } M \text{
-    lan minangka redex}\})
+    lan minangka redex beta utama}\})
 \]
 Cathetan ukuran: falsitas nduwèni dawa nol, pangkat redex disjungsi nganggo kaloro tipe summand, lan maksimum kanggo terma normal nol. Pangkat kang kasebut mung kanggo pola redex introduksi-eliminasi ing rumus iki; konversi permutasi mbutuhaké pangolahan liyane.
 
@@ -56,7 +58,7 @@ Cathetan ukuran: falsitas nduwèni dawa nol, pangkat redex disjungsi nganggo kal
   \item $M$ awujud $\ore{x}{x_1}{P_1}{x_2}{P_2}$, lan $N$
     awujud $\ori{i}{}{Q}$
   \item $M$ awujud $x Q$, lan $N$ awujud
-    $\lambd[x][P]$
+    $\lambd[y][P]$, sawisé milih pangiket seger yèn perlu
   \end{enumerate}
   Ing kasus kapisan, $\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$; ing
   kasus liyane, $\cutrank{\Subst{M}{N}{x}} = \len{!A}$.
@@ -133,45 +135,29 @@ Cathetan notasi: pangkat redex anyar padha karo dawa tipe variabel kang diganti;
 \end{proof}
 Cathetan bukti: redex kang disalin saka argumèn substitusi uga kalebu. Pangkaté luwih cilik miturut hipotesis subterma sejati.
 
-\begin{thm}
-  Saben terma bukti sing tipené bener direduksi dadi wujud normal; saben !!{derivation}s
-  direduksi dadi !!{derivation}s normal.
+\begin{thm}[Normalisasi ringkih jangkep]
+  Saben terma bukti kang tipené bener ing fragmen proposisional kasebut
+  nduwèni wujud normal jangkep. Saben deduksi intuisionistik kang cocog
+  nduwèni wujud normal miturut konversi bukti jangkep.
 \end{thm}
 Cathetan cakupan: normalisasi ing pratelan iki kanggo terma bukti kang tipené bener. Sintaksis terma bukti waé uga ngidinaké terma aplikasi-dhiri kang ora bisa dinormalisasi.
 
 \begin{proof}
-  Pratelan kapindho minangka akibat saka pratelan kapisan. Kita mbuktekaké
-  pratelan kapisan kanthi induksi lengkap marang $m=\maxrank{M}$,
-  kanthi $M$ minangka terma bukti sing tipené bener.
-  \begin{enumerate}
-
-  \item Yèn $m=0$, $M$ wis normal.
-  \item
-    Yèn ora, kita nggunakake induksi marang~$n$, yaiku cacah redex
-    ing $M$ sing pangkat cute padha karo~$m$.
-    \begin{enumerate}
-    \item Yèn $n=1$, pilih redex $N$ kanthi $m = \cutrank{N} >
-      \cutrank{P}$ kanggo saben subterma sejati $P$ sing uga redex.
-      Redex kaya mangkono mesthi ana, amarga saben terma mung nduwèni
-      subterma sing cacahe winates.
-
-      Upamane $N'$ nuduhaké asil kontraksi $N$. Miturut lema,
-      $\maxrank{N'} < \maxrank{N}$, mula kita bisa ndeleng yèn $n$,
-      yaiku cacah redex kanthi $\cutrank=m$, suda. Mula $m$ suda
-      (paling ora $1$), lan kita bisa nggunakake hipotesis induksi
-      kanggo~$m$.
-    \item Kanggo langkah induksi, upamane $n>1$. Prosese padha,
-      nanging $n$ mung suda dadi cacah positif, mula $m$ ora owah.
-      Kita banjur nggunakake hipotesis induksi kanggo~$n$.
-    \end{enumerate}
-\end{enumerate}
-\footnote{Cakupan bukti: argumen iki mung matesi redex ing subterma kang dikontraksi. Redex anyar ing kontèks njaba, mliginé nalika eliminasi disjungsi ngasilaké tipe asil sembarang, durung dikendhalèni. Ukuran kanggo konversi permutasi uga durung ditetepaké. Mula argumen iki durung dadi bukti normalisasi lengkap kanggo kabèh konversi kang kasebut.}
+  Rekonstruksikna deduksi alami terma nganggo kontèks variabel bébasé.
+  Trapna teorema normalisasi sadurungé kanggo \Log{N2i}, banjur wènèhana
+  terma marang deduksi-deduksi asilé. Miturut dhefinisi konversi terma
+  jangkep, saben konversi bukti diwakili konversi terma kang cocog.
+  Deduksi pungkasan lan termané normal jangkep. Konversi bisa mbuwang
+  asumsi kang ora dienggo; pelemahan mulihaké kontèks tipe lingkungan
+  kang luwih gedhé. Iki nganggo teorema normalisasi bukti sadurungé,
+  dudu lema pangkat lokal.
 \end{proof}
 
-Kasunyatan yèn terma $\lambd$ mawa tipe bisa dinormalisasi tegesé saben
-terma kasebut \emph{nduwèni wujud normal}. Yèn kita nganggep reduksi
-$\beta$ tumrap terma $\lambd$ menyang wujud normale minangka nindakake
-komputasi, lan wujud normal minangka nilai komputasi kasebut, iki tegesé
+Terma $\lambd$ mawa tipe bisa dinormalisasi beta yèn
+\emph{nduwèni wujud normal beta}. Yèn kita nganggep reduksi
+$\beta$ tumrap terma $\lambd$ menyang wujud normal beta minangka nindakake
+komputasi, lan wujud normal minangka nilai komputasi kasebut, normalisasi
+beta ringkih tegesé
 ana cara komputasi ing kalkulus $\lambd$ mawa tipe kang mandheg lan
 ngasilaké nilai. Kajaba iku, panglestaren tipe njamin yèn nilai kasebut
 nduwèni tipe sing bener. Contone, yèn $N$ nduwèni tipe $!A \lif !B$
@@ -189,29 +175,24 @@ subterma pungkasané mandheg ing wujud normal. Sipat iki diarani
 komputasi pungkasané mandheg lan ngasilaké nilai, nanging \emph{saben}
 cara nindakake komputasi pungkasané ngasilaké nilai.
 
-Kepiye kita ngerti yèn cara-cara nindakake komputasi sing béda ngasilaké
-nilai sing \emph{padha}? Nganti saiki kita mung ngerti (saka panglestaren
-tipe) yèn kabèh nilai sing diasilake nduwèni tipe sing padha. Kalkulus
-$\lambd$ mawa tipe nduwèni sipat wigati liyane: kalkulus iki
-\emph{konfluen}, utawa \emph{Church-Rosser}. Yèn $N \red N_1$ lan $N \red
-N_2$, ana terma~$N'$ kanthi $N_1 \red N'$ lan $N_2 \red N'$. Elinga
-yèn $N \red N'$ tegesé $N'$ diasilake saka nol utawa luwih langkah
-reduksi $\redone$. Yèn $N_1$ awujud normal, siji-sijine terma $N'$
-kanthi $N_1 \red N'$ iku $N_1$ dhewe (kanthi nol langkah reduksi
-$\redone$). Mula yèn $N_1$ lan $N_2$ kalorone awujud normal, kita
-nduwèni $N_1 = N' = N_2$. Kanthi tembung liya, amarga $\red$
-nduwèni normalisasi kuwat, saben cara ngreduksi terma pungkasané
-ngasilaké wujud normal. Amarga $\red$ nduwèni sipat Church-Rosser,
-saben rong wujud normal padha. Mula komputasi ing kalkulus $\lambd$
-mawa tipe tansah mandheg, lan nilai (wujud normal) sing diasilake
-padha, sanajan cara komputasine béda.
+Komputasi beta kang béda saka terma kang padha lan tipené bener
+ngasilaké wujud normal kang padha, nganti panggantos jeneng variabel
+kaiket. Relasi siji langkah $\redone[\beta]$ nduwèni normalisasi kuwat,
+lan panutupan refleksif transitifé $\red[\beta]$ konfluen: yèn
+$N\red[\beta]N_1$ lan $N\red[\beta]N_2$, ana $N'$ kanthi
+$N_1\red[\beta]N'$ lan $N_2\red[\beta]N'$. Yèn kaloro asil iku
+beta-normal, reduksi pungkasan iki njupuk nol langkah, mula kaloro wujud
+normal padha nganti panggantos jeneng variabel kaiket. Mandhegé reduksi
+iku ngenani relasi siji langkah, dudu panutupan refleksifé. Ing ngisor
+iki kita mbuktèkaké konfluensi mung kanggo reduksi beta; ora perlu
+pratelan konfluensi kanggo relasi konversi bukti jangkep kang luwih amba.
 
 Mbuktekaké yèn sawijining relasi konfluen lumrahe angel. Nanging,
 kita bisa netepaké syarat sing luwih ringkih ing ngisor iki:
 
-\begin{prop}[Sipat Church-Rosser Ringkih]
-Yèn $N \redone N_1$ lan $N \redone N_2$, ana terma $N'$ kanthi
-$N_1 \red N'$ lan $N_2 \red N'$.
+\begin{prop}[Sipat Church-Rosser Ringkih kanggo reduksi beta]
+Yèn $N \redone[\beta] N_1$ lan $N \redone[\beta] N_2$, ana terma $N'$ kanthi
+$N_1 \red[\beta] N'$ lan $N_2 \red[\beta] N'$.
 \end{prop}
 
 \begin{proof}
@@ -237,18 +218,19 @@ $N_1 \red N'$ lan $N_2 \red N'$.
 Cathetan: loro urutan reduksi proyeksi kapisan ketemu ing komponen kapisan kang wis direduksi, dudu komponen kapindho. Yèn redex njero ana ing komponen kang dibuwang, komponen kapisan ora owah.
 
 \begin{lem}[Lema Newman]
-Yèn $\red$ nduwèni normalisasi kuwat lan sipat Church-Rosser ringkih,
-relasi iki konfluen.
+Yèn relasi siji langkah $\redone[\beta]$ nduwèni normalisasi kuwat
+lan sipat Church-Rosser ringkih, panutupan refleksif transitifé
+$\red[\beta]$ konfluen.
 \end{lem}
 
 \begin{proof}
-  Amarga $\red$ nduwèni normalisasi kuwat, saben urutan reduksi
-  ngasilaké wujud normal. Wujud normal tunggal yèn lan mung yèn $\red$
+  Normalisasi kuwat saka $\redone[\beta]$ njamin yèn saben terma
+  nduwèni wujud normal. Wujud normal tunggal yèn lan mung yèn $\red[\beta]$
   konfluen. Mula upamane sawijining terma $N$ nduwèni rong wujud normal
   sing béda, yaiku $N'$ lan $N''$, minangka asil saka urutan reduksi
   \begin{align*}
-  N & = N_0' \redone N_1' \redone N_2' \redone \dots \redone N_k' = N' \text{ lan}\\
-  N & = N_0'' \redone N_1'' \redone N_2'' \redone \dots \redone N_l'' = N''
+  N & = N_0' \redone[\beta] N_1' \redone[\beta] N_2' \redone[\beta] \dots \redone[\beta] N_k' = N' \text{ lan}\\
+  N & = N_0'' \redone[\beta] N_1'' \redone[\beta] N_2'' \redone[\beta] \dots \redone[\beta] N_l'' = N''
   \end{align*}
   (Urutan reduksi kudu nduwèni dawa $>0$, amarga yèn ora, $N$ wis
   awujud normal.)
@@ -257,14 +239,14 @@ Cathetan notasi: urutan diwiwiti saka N0 supaya N1 minangka panerus siji langkah
   Yèn $N_1' = N_1''$, terma iki nduwèni rong wujud normal sing béda
   ($N'$ lan $N''$). Yèn $N_1' \neq N_1''$, miturut sipat Church-Rosser
   ringkih ana asil reduksi bebarengan. Kanthi normalisasi kuwat, asil
-  kasebut nduwèni wujud normal $N'''$, mula $N_1' \red N'''$ lan
-  $N_1'' \red N'''$. Amarga $N' \neq N''$, salah siji saka
+  kasebut nduwèni wujud normal $N'''$, mula $N_1' \red[\beta] N'''$ lan
+  $N_1'' \red[\beta] N'''$. Amarga $N' \neq N''$, salah siji saka
   $N''' \neq N'$ utawa $N''' \neq N''$ bener. Mula salah siji saka
   $N_1'$ utawa $N_1''$ nduwèni rong wujud normal sing béda. Kita wis
   nuduhaké yèn nalika $N$ nduwèni rong wujud normal sing béda, ana
-  $N_1$ kanthi $N \redone N_1$ lan $N_1$ nduwèni rong wujud normal
-  sing béda. Kita bisa nerusake lan ngasilaké $N \redone N_1
-  \redone N_2 \redone \dots$, nanging iki mokal amarga $\redone$
+  $N_1$ kanthi $N \redone[\beta] N_1$ lan $N_1$ nduwèni rong wujud normal
+  sing béda. Kita bisa nerusake lan ngasilaké $N \redone[\beta] N_1
+  \redone[\beta] N_2 \redone[\beta] \dots$, nanging iki mokal amarga $\redone[\beta]$
   nduwèni normalisasi kuwat.
 \end{proof}
 Cathetan bukti: Church-Rosser ringkih nyedhiyakaké asil reduksi bebarengan. Normalisasi kuwat banjur menehi wujud normal kanggo asil iku, kang bisa dibandhingaké karo kaloro wujud normal kang dipilih.

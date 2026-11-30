@@ -240,6 +240,8 @@ saka !!{formula} klasik~$!A$):
 (!A \land !B)^N & \ident (!A^N \land !B^N) \\
 (!A \lor !B)^N & \ident  \lnot\lnot (!A^N \lor !B^N) \\
 (!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lnot !A)^N & \ident \lnot !A^N \\
+(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\
 (\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\
 (\lexists[x][!A])^N & \ident \lnot\lnot\lexists[x][!A^N]
 \end{align*}
@@ -379,6 +381,10 @@ dipasangake marang~$u$
 iku proposisi kang
 diweruhi bener
 ing kahanan~$u$.
+Kanggo klausa pemaksaan ing ngisor, wacanen $\lnot !A$ minangka
+$!A\lif\lfalse$, $!A\liff !B$ minangka
+$(!A\lif !B)\land(!B\lif !A)$, lan $\ltrue$ minangka
+$\lfalse\lif\lfalse$.
 Relasi pemaksaan
 $\mSat{M}{!A}[w]$
 banjur njembarake
