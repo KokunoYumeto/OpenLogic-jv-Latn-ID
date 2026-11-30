@@ -28,7 +28,9 @@ basa Jawa, lan ora ana liyané.
   saben berkas. Dandanan nalika nyusun ana ing [`BUILD_REPAIRS.tsv`](BUILD_REPAIRS.tsv): rujukan `\olref[qua]{}` saka
   koreksi Inggris kita ora nuduhaké label apa-apa (uga wis didandani ing hulu); rujukan bagéan alpha, beta lan eta
   dibeneraké; larik kang nglebokaké téori bukti ing buku lengkap, kang ditambahaké hulu, ora dijupuk, amarga wacan iki
-  wis ngemot pérangan-pérangan mau.
+  wis ngemot pérangan-pérangan mau. Ing tèks lengkap, pérangan provabilitas kang lawas (OLP-0643) nganggo jeneng
+  `prv-alt`, mula rujukan gladhen marang proposisi anyar `provability-properties` dadi `[fol][axd][prv-alt]` ing
+  kana; ing v0.4.0 rujukan iki durung katemtokaké, v0.4.1 mbenerake.
 
 Pangilon Inggris ing `upstream/` tetep revisi 1e960bef, dhasaré terjemahan iki.
 [`ENGLISH_ERRATA_NEW.tsv`](ENGLISH_ERRATA_NEW.tsv) ngemot sepuluh cathetan bab tèks Inggris kang wis dikoreksi, kang
