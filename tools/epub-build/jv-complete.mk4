@@ -1,0 +1,16 @@
+package.loaded["domfilters.make4ht-mathmlfixes"] = dofile("make4ht-mathmlfixes.lua")
+if mode == "post" then
+  Make:add("jvpost", function() return 0 end)
+  Make:jvpost()
+  Make.no_dvi_process = true
+elseif mode == "convert" then
+  Make:add("jvconvert", function() return 0 end)
+  Make:jvconvert()
+else
+Make:htlatex{latex_par="-jobname=jv-complete -halt-on-error"}
+Make:bibtex()
+Make:htlatex{latex_par="-jobname=jv-complete -halt-on-error"}
+Make:bibtex()
+Make:htlatex{latex_par="-jobname=jv-complete -halt-on-error"}
+Make:htlatex{latex_par="-jobname=jv-complete -halt-on-error"}
+end

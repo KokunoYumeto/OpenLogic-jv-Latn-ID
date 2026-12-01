@@ -12,7 +12,7 @@ lan cara mbuktèkaké pratelan matématika.
 ## Wacan lan sumber
 
 - [Waca PDF](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.2/OpenLogic-jv-Latn-ID-v0.4.2.pdf)
-- [Waca EPUB edhisi v0.3.1](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.3.1/OpenLogic-jv-Latn-ID-v0.3.1.epub) (durung ngemot owah-owahan v0.4.0–v0.4.2)
+- [Waca EPUB (v0.4.3, tèks v0.4.2)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.3/OpenLogic-jv-Latn-ID-v0.4.3.epub)
 - [Undhuh LaTeX kumulatif](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.2/OpenLogic-jv-Latn-ID-v0.4.2.tex)
 - [Undhuh sumber LaTeX, gambar, gaya lan kapustakan](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/download/v0.4.2/OpenLogic-jv-Latn-ID-v0.4.2-source.zip)
 - [Pandhuan ngasilaké PDF saka sumber LaTeX](BUILD.md)
@@ -36,7 +36,8 @@ Edhisi v0.4.0, v0.4.1 lan v0.4.2 (30 November 2026) nggawa owah-owahan tèks Ing
 [revisi 2e19d095](https://github.com/OpenLogicProject/OpenLogic/tree/2e19d0957dca5effe1e739efb13018573bbc41ce) lan 154 koreksi
 tèks Inggris kang diusulaké marang Open Logic Project tanggal 29 November 2026 menyang tèks basa Jawa. Owah-owahan iki
 uga diprodhuksi AI; [cathetané](evidence/sync-20261130/README.md) nyathet saben owah-owahan. v0.4.2 uga mbenerake rong
-kalepatan lawas tèks Inggris kang ditiru tèks basa Jawa ([rinciané](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)).
+kalepatan lawas tèks Inggris kang ditiru tèks basa Jawa ([rinciané](evidence/sync-20261130/ENGLISH_ERRATA_CARRIED.tsv)). v0.4.3 ngemot EPUB kanthi tèks mau
+([cathetané](evidence/epub-20261201/README.md)).
 
 Tèks lan adaptasiné nganggo Creative Commons Attribution 4.0 International.
 Saben komponen kanthi lisènsi kapisah manut kabar lisènsiné dhéwé.

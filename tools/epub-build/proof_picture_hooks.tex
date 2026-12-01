@@ -1,0 +1,57 @@
+% Model: GPT-6 Astra Pro (OpenAI), ChatGPT Pro mode.
+% Reasoning effort: not exposed by the runtime.
+% Build-only TeX4ht hooks. Load in the preamble after bussproofs/OpenLogic.
+% The picture must start before premises and labels are boxed. A picture
+% opened only at DisplayProof captures boxes already enlarged by MathML hooks.
+\newif\ifJVProofPictureActive
+\newcount\JVProofPictureCount
+\JVProofPictureCount=0
+\def\JVProofPictureStart{%
+  \ifJVProofPictureActive\else
+    \global\JVProofPictureActivetrue
+    \global\advance\JVProofPictureCount by 1
+    \Picture*[Diagram wit bukti]{}%
+  \fi
+}
+\def\JVProofPictureStop{%
+  \ifJVProofPictureActive
+    \EndPicture
+    \global\JVProofPictureActivefalse
+  \else
+    \PackageError{jv-proof-pictures}{DisplayProof without a captured premise}%
+      {Every proof must start with Axiom or AxiomC.}%
+  \fi
+}
+% Retain the explicit paragraph sentinel required by the upstream one-argument
+% TeX4ht DisplayProof adapter and the existing prooftree closing behavior.
+\renewcommand\endprooftree{\DisplayProof\par\proofSkipAmount\end{center}}
+\AtBeginDocument{%
+  \Configure{DisplayProof}{}{}%
+  \let\JVProofSavedAxiom\Axiom
+  \let\JVProofSavedAxiomC\AxiomC
+  \let\JVProofSavedLeftLabel\LeftLabel
+  \let\JVProofSavedRightLabel\RightLabel
+  \let\JVProofSavedDisplayProof\DisplayProof
+  \def\Axiom{\JVProofPictureStart\JVProofSavedAxiom}%
+  \def\AxiomC{\JVProofPictureStart\JVProofSavedAxiomC}%
+  % A label may precede the first premise; capture that label's box as well.
+  \def\LeftLabel{\JVProofPictureStart\JVProofSavedLeftLabel}%
+  \def\RightLabel{\JVProofPictureStart\JVProofSavedRightLabel}%
+  \def\DisplayProof{%
+    \ifmmode
+      \JVProofSavedDisplayProof\par
+    \else
+      \JVProofSavedDisplayProof\relax
+    \fi
+    \JVProofPictureStop
+  }%
+  \ifdefined\AXC\let\AXC\AxiomC\fi
+  \ifdefined\DP\let\DP\DisplayProof\fi
+}
+\AtEndDocument{%
+  \ifJVProofPictureActive
+    \PackageError{jv-proof-pictures}{Unclosed proof picture at end of document}%
+      {Check the final proof's DisplayProof command.}%
+  \fi
+  \typeout{JV-PROOF-PICTURES=\the\JVProofPictureCount}%
+}
