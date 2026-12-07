@@ -3,6 +3,22 @@
 
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 from collections import Counter
 import hashlib
@@ -258,7 +274,7 @@ def audit(args: argparse.Namespace) -> dict:
     coverage_values: list[float] = []
     for unit in units:
         unit_id = unit["unit_id"]
-        source_path = repo / "translation" / unit["source_path"]
+        source_path = _olp_live_path(repo, unit["source_path"])
         source_bytes = source_path.read_bytes()
         require(sha256(source_bytes) == unit["translation_sha256"], "translation-source-hash", unit_id)
         require(unit["upstream_sha256"] == source_manifest[unit_id]["source_sha256"], "upstream-source-hash", unit_id)

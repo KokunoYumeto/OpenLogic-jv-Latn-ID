@@ -8,6 +8,22 @@ build evidence.  It does not use the PDF as an input.
 
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import argparse
 import hashlib
 import html
@@ -936,7 +952,7 @@ def build(args: argparse.Namespace) -> dict:
         row = manifest_by_id[unit_id]
         if row["source_path"] != expected_path or row["source_commit"] != UPSTREAM_REVISION:
             raise ValueError(f"Source manifest drift for {unit_id}")
-        path = repo / "translation" / expected_path
+        path = _olp_live_path(repo, expected_path)
         payload = path.read_bytes()
         source = resolve_tokens(payload.decode("utf-8-sig"))
         source = source.replace(r"\chapter*{", r"\jvchapterstar{")

@@ -13,30 +13,30 @@ import subprocess
 
 
 READER_BODY_PATHS = [
-    "translation/content/open-logic-about.tex",
-    "translation/content/sets-functions-relations/sets/sets.tex",
-    "translation/content/sets-functions-relations/sets/basics.tex",
-    "translation/content/sets-functions-relations/sets/subsets.tex",
-    "translation/content/sets-functions-relations/sets/important-sets.tex",
-    "translation/content/sets-functions-relations/sets/unions-and-intersections.tex",
-    "translation/content/sets-functions-relations/sets/pairs-and-products.tex",
-    "translation/content/sets-functions-relations/sets/russells-paradox.tex",
-    "translation/content/sets-functions-relations/relations/relations-complete.tex",
-    "translation/content/sets-functions-relations/relations/relations-as-sets.tex",
-    "translation/content/sets-functions-relations/relations/reflections.tex",
-    "translation/content/sets-functions-relations/relations/special-properties.tex",
-    "translation/content/sets-functions-relations/relations/equivalence-relations.tex",
-    "translation/content/sets-functions-relations/relations/orders.tex",
-    "translation/content/sets-functions-relations/relations/graphs.tex",
-    "translation/content/sets-functions-relations/relations/trees.tex",
-    "translation/content/sets-functions-relations/relations/operations.tex",
-    "translation/content/sets-functions-relations/functions/functions.tex",
-    "translation/content/sets-functions-relations/functions/function-basics.tex",
-    "translation/content/sets-functions-relations/functions/function-kinds.tex",
-    "translation/content/sets-functions-relations/functions/functions-relations.tex",
-    "translation/content/sets-functions-relations/functions/inverses.tex",
-    "translation/content/sets-functions-relations/functions/composition.tex",
-    "translation/content/sets-functions-relations/functions/partial-functions.tex",
+    "content/open-logic-about.tex",
+    "content/sets-functions-relations/sets/sets.tex",
+    "content/sets-functions-relations/sets/basics.tex",
+    "content/sets-functions-relations/sets/subsets.tex",
+    "content/sets-functions-relations/sets/important-sets.tex",
+    "content/sets-functions-relations/sets/unions-and-intersections.tex",
+    "content/sets-functions-relations/sets/pairs-and-products.tex",
+    "content/sets-functions-relations/sets/russells-paradox.tex",
+    "content/sets-functions-relations/relations/relations-complete.tex",
+    "content/sets-functions-relations/relations/relations-as-sets.tex",
+    "content/sets-functions-relations/relations/reflections.tex",
+    "content/sets-functions-relations/relations/special-properties.tex",
+    "content/sets-functions-relations/relations/equivalence-relations.tex",
+    "content/sets-functions-relations/relations/orders.tex",
+    "content/sets-functions-relations/relations/graphs.tex",
+    "content/sets-functions-relations/relations/trees.tex",
+    "content/sets-functions-relations/relations/operations.tex",
+    "content/sets-functions-relations/functions/functions.tex",
+    "content/sets-functions-relations/functions/function-basics.tex",
+    "content/sets-functions-relations/functions/function-kinds.tex",
+    "content/sets-functions-relations/functions/functions-relations.tex",
+    "content/sets-functions-relations/functions/inverses.tex",
+    "content/sets-functions-relations/functions/composition.tex",
+    "content/sets-functions-relations/functions/partial-functions.tex",
 ]
 DOCUMENT_WRAPPER = re.compile(
     r"(?m)^\s*\\documentclass(?:\[[^\]]*\])?\{subfiles\}\s*$|"
@@ -114,9 +114,9 @@ class Assembler:
                 suffix = Path(raw).suffix
                 candidate = normalize(master.parent / (raw if suffix else raw + ".tex"))
             relative = repo_relative(self.repo, candidate)
-            if relative.startswith("translation/content/"):
+            if relative.startswith("content/"):
                 return self.expand_body(candidate)
-            if relative == "edition/jv-errata.tex":
+            if relative == "edition/previous-drivers/edition/jv-errata.tex":
                 self.dependencies.append(relative)
                 return (
                     f"% >>> BEGIN INCLUDED FILE: {relative}\n"
@@ -135,7 +135,7 @@ def verify_reader_scope(
     repo: Path, master: Path, body_files: list[str], scope_file: Path | None
 ) -> dict[str, object]:
     if scope_file is None:
-        if repo_relative(repo, master) != "edition/jv-sets.tex":
+        if repo_relative(repo, master) != "edition/previous-drivers/edition/jv-sets.tex":
             raise ValueError("A nonlegacy reader requires --scope-file")
         if body_files != READER_BODY_PATHS:
             raise ValueError("Reader import order differs from the declared 24-unit scope")
@@ -155,7 +155,7 @@ def verify_reader_scope(
     if any(row["source_commit"] != scope["source_revision"] for row in manifest):
         raise ValueError("Reader scope source revision differs from the manifest")
     by_target_path = {
-        "translation/" + row["source_path"]: row["unit_id"] for row in manifest
+        '' + row["source_path"]: row["unit_id"] for row in manifest
     }
     unknown = [path for path in body_files if path not in by_target_path]
     if unknown:
@@ -195,7 +195,7 @@ def verify_reader_scope(
 def main() -> int:
     parser = argparse.ArgumentParser()
     parser.add_argument("--repo", default=".")
-    parser.add_argument("--master", default="edition/jv-sets.tex")
+    parser.add_argument("--master", default="edition/previous-drivers/edition/jv-sets.tex")
     parser.add_argument("--scope-file")
     parser.add_argument("--output", required=True)
     parser.add_argument("--receipt", required=True)
@@ -220,8 +220,8 @@ def main() -> int:
     )
     bound_paths = [
         args.master,
-        "edition/jv-localization.sty",
-        "edition/jv-errata.tex",
+        "edition/previous-drivers/edition/jv-localization.sty",
+        "edition/previous-drivers/edition/jv-errata.tex",
         *assembler.body_files,
     ]
     if scope_path is not None:
@@ -256,7 +256,7 @@ def main() -> int:
         "reader_body_units": len(assembler.body_files),
         "scope": scope_result,
         "reader_body_files": body_records,
-        "inlined_editorial_files": ["edition/jv-errata.tex"],
+        "inlined_editorial_files": ["edition/previous-drivers/edition/jv-errata.tex"],
         "retained_dependencies": sorted(set(assembler.dependencies)),
         "output": {
             "filename": output.name,

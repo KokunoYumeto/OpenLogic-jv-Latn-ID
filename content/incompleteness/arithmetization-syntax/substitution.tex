@@ -1,0 +1,57 @@
+% Part: incompleteness
+% Chapter: arithmetization-syntax
+% Section: substitution
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{inc}{art}{sub}
+\olsection{Substitusi}
+
+Elinga yen substitusi iku operasi ngganti kabeh panggonan bebas
+saka !!a{variable}~$u$ ing !!a{formula}~$!A$ nganggo suku~$t$,
+ditulis $\Subst{!A}{t}{u}$. Operasi iki, nalika ditindakake marang
+wilangan G\"odel saka !!{variable}s, !!{formula}s, lan suku,
+iku rekursif primitif.
+
+\begin{prop}\ollabel{prop:subst-primrec}
+Ana fungsi rekursif primitif $\fn{Subst}(x, y, z)$ kang nduweni
+sifat yen
+\[
+\fn{Subst}(\Gn{!A}, \Gn{t}, \Gn{u}) = \Gn{\Subst{!A}{t}{u}}.
+\]
+\end{prop}
+
+\begin{proof}
+Kita banjur bisa netepake fungsi $\fn{hSubst}$ kanthi rekursi
+primitif kaya mangkene:
+\begin{multline*}
+\begin{aligned}
+\fn{hSubst}(x, y, z, 0) & = \emptyseq \\
+\fn{hSubst}(x, y, z, i+1) & =
+\end{aligned}\\
+\begin{cases}
+\fn{hSubst}(x, y, z, i) \concat y & \text{yen $\fn{FreeOcc}(x, z, i)$} \\
+\fn{append}(\fn{hSubst}(x, y, z, i), (x)_{i}) & \text{yen ora.}
+\end{cases}
+\end{multline*} Ing rumus iki, kasus kapisan ditrapake yen variabel ing posisi iku muncul bebas; kasus kapindho ditrapake yen ora.
+Saiki $\fn{Subst}(x, y, z)$ bisa ditemtokake minangka
+$\fn{hSubst}(x, y, z, \len{x})$.
+\end{proof}
+
+\begin{prop}
+\ollabel{prop:free-for}
+Relasi $\fn{FreeFor}(x, y, z)$, kang bener yen lan mung yen suku
+kanthi wilangan G\"odel~$y$ iku !!{free for} variabel kanthi
+wilangan G\"odel~$z$ ing formula kanthi wilangan G\"odel~$x$,
+iku rekursif primitif.
+\end{prop}
+
+\begin{proof} Gladhen. \end{proof}
+
+\begin{prob}
+Buktekna \olref[inc][art][sub]{prop:free-for}.
+\end{prob}
+
+\end{document}

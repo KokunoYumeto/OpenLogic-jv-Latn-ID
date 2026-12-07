@@ -94,7 +94,7 @@ def target_locations(row: dict) -> list[dict]:
 
 def section_for(path: str) -> str:
     normalized = path.replace("\\", "/")
-    for prefix in ("translation/content/", "upstream/content/"):
+    for prefix in ("content/", "upstream/content/"):
         if normalized.startswith(prefix):
             normalized = normalized[len(prefix):]
     return normalized.removesuffix(".tex")

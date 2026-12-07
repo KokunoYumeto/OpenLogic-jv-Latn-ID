@@ -1,0 +1,137 @@
+% Sixty exact Javanese debug source-boundary guards; section76.4 added for observed F5-JV004.
+% New code MIT. Original source bytes and command arguments are retained.
+\ProvidesFile{jv-debug-boundary-v10.sty}[2026/12/06 OLP Javanese finite debug reserves V10]
+\makeatletter
+\newcommand*\OLPJvBoundaryUnitTF[5]{%
+ \ifboolexpr{test {\ifdefstring{\theolpart}{#1}} and
+  test {\ifdefstring{\theolchapter}{#2}} and
+  test {\ifdefstring{\theolsection}{#3}}}{#4}{#5}}
+\newcommand*\OLPJvBoundaryReserve[3]{%
+ \ifcsname OLPJvBoundaryDone:#1\endcsname\else
+  \expandafter\gdef\csname OLPJvBoundaryDone:#1\endcsname{1}%
+  \typeout{OLP-JV-BOUNDARY #1 page=\thepage}%
+  \ifnum#3=1\relax
+   \vadjust pre{\Needspace{#2\baselineskip}}%
+  \else
+   \Needspace{#2\baselineskip}%
+  \fi
+ \fi}
+\newcommand*\OLPJvBoundaryAt[7]{%
+ \OLPJvBoundaryUnitTF{#1}{#2}{#3}{%
+  \ifnum\inputlineno=#4\relax
+   \OLPJvBoundaryReserve{#5}{#6}{#7}%
+  \fi}{}%
+}
+\AddToHook{begindocument/end}[olp-jv-finite-boundary-reserve]{%
+ \@ifpackageloaded{marginnote}{%
+  \AddToHook{para/begin}[olp-jv-finite-source-paragraphs]{%
+   \OLPJvBoundaryAt{pl}{ntd}{der}{101}{f2p0109}{10}{1}%
+   \OLPJvBoundaryAt{sfr}{siz}{enm}{207}{p0044}{7}{1}%
+   \OLPJvBoundaryAt{sfr}{arith}{check}{127}{p0068}{11}{1}%
+   \OLPJvBoundaryAt{pl}{prf}{int}{49}{p0087}{18}{1}%
+   \OLPJvBoundaryAt{pl}{tab}{pro}{358}{p0125}{28}{1}%
+   \OLPJvBoundaryAt{fol}{syn}{fol}{30}{p0156}{12}{1}%
+   \OLPJvBoundaryAt{fol}{tab}{pro}{358}{p0240}{28}{1}%
+   \OLPJvBoundaryAt{lam}{cr}{pbe}{91}{p0494}{8}{1}%
+   \OLPJvBoundaryAt{sth}{ordinals}{ordtype}{57}{p0666}{9}{1}%
+  }%
+  \BeforeBeginEnvironment{explain}{%
+   \OLPJvBoundaryAt{pl}{syn}{val}{59}{p0084}{12}{0}%
+  }%
+  \AddToHook{cmd/olsection/before}[olp-jv-finite-olsection]{%
+   \OLPJvBoundaryAt{sol}{met}{spa}{11}{f2p0458}{16}{0}%
+   \OLPJvBoundaryAt{pl}{prf}{axd}{13}{p0090}{14}{0}%
+   \OLPJvBoundaryAt{his}{set}{mythology}{7}{f5p0756}{14}{0}%
+  }%
+  \AfterEndEnvironment{prooftree}{%
+   \OLPJvBoundaryAt{pl}{seq}{pro}{206}{p0097}{14}{0}%
+   \OLPJvBoundaryAt{pl}{ntd}{pro}{212}{p0111}{18}{0}%
+   \OLPJvBoundaryAt{fol}{seq}{pro}{206}{p0200}{14}{0}%
+   \OLPJvBoundaryAt{fol}{ntd}{pro}{114}{p0218}{14}{0}%
+  }%
+  \BeforeBeginEnvironment{proof}{%
+   \OLPJvBoundaryAt{pl}{seq}{ppr}{116}{p0102}{12}{0}%
+   \OLPJvBoundaryAt{pl}{ntd}{ptn}{79}{p0113}{24}{0}%
+   \OLPJvBoundaryAt{pl}{ntd}{prv}{28}{p0114}{16}{0}%
+   \OLPJvBoundaryAt{fol}{tab}{ptn}{73}{p0245}{12}{0}%
+   \OLPJvBoundaryAt{fol}{tab}{ppr}{137}{p0249}{20}{0}%
+  }%
+  \AddToHook{cmd/subsection/before}[olp-jv-finite-subsection]{%
+   \OLPJvBoundaryAt{fol}{ntd}{prl}{66}{f2p0214}{14}{0}%
+   \OLPJvBoundaryAt{pl}{ntd}{prl}{82}{p0107}{14}{0}%
+   \OLPJvBoundaryAt{fol}{ntd}{prl}{82}{p0214}{14}{0}%
+  }%
+  \AfterEndEnvironment{oltableau}{%
+   \OLPJvBoundaryAt{pl}{tab}{pro}{208}{p0124}{28}{0}%
+   \OLPJvBoundaryAt{fol}{tab}{pro}{208}{p0239}{28}{0}%
+  }%
+  \AddToHook{cmd/item/before}[olp-jv-finite-item]{%
+   \OLPJvBoundaryAt{fol}{ntd}{sou}{70}{f2v5p0230}{14}{0}%
+   \OLPJvBoundaryAt{pl}{ntd}{ppr}{46}{f2p0116}{7}{0}%
+   \OLPJvBoundaryAt{fol}{ntd}{ppr}{46}{f2p0227}{7}{0}%
+   \OLPJvBoundaryAt{pl}{tab}{ppr}{151}{p0131}{24}{0}%
+   \OLPJvBoundaryAt{fol}{seq}{sou}{172}{p0209}{12}{0}%
+   \OLPJvBoundaryAt{fol}{ntd}{ppr}{83}{p0227}{12}{0}%
+   \OLPJvBoundaryAt{mvl}{thr}{mul}{113}{p0519}{10}{0}%
+  }%
+  \BeforeBeginEnvironment{enumerate}{%
+   \OLPJvBoundaryAt{fol}{seq}{sou}{81}{p0208}{15}{0}%
+  }%
+  \BeforeBeginEnvironment{ex}{%
+   \OLPJvBoundaryAt{fol}{tab}{prq}{98}{p0242}{18}{0}%
+  }%
+  \BeforeBeginEnvironment{defn}{%
+   \OLPJvBoundaryAt{fol}{ntd}{der}{24}{f2p0216}{15}{0}%
+   \OLPJvBoundaryAt{inc}{art}{pnd}{24}{p0409}{14}{0}%
+   \OLPJvBoundaryAt{aml}{el}{trw}{21}{p0605}{10}{0}%
+   \OLPJvBoundaryAt{con}{min}{sph}{87}{p0641}{16}{0}%
+  }%
+  \BeforeBeginEnvironment{prop}{%
+   \OLPJvBoundaryAt{fol}{ntd}{qpr}{35}{f2p0228}{9}{0}%
+   \OLPJvBoundaryAt{fol}{tab}{ptn}{177}{f2p0246}{8}{0}%
+   \OLPJvBoundaryAt{mvl}{syn}{sub}{25}{p0511}{12}{0}%
+  }%
+  \AddToHook{cmd/]/after}[olp-jv-finite-display-end]{%
+   \OLPJvBoundaryAt{lam}{int}{pr}{134}{p0472}{12}{0}%
+   \ignorespaces%
+  }%
+  \BeforeBeginEnvironment{prob}{%
+   \OLPJvBoundaryAt{fol}{tab}{prq}{320}{f2p0244}{14}{0}%
+  }%
+  \AfterEndEnvironment{proof}{%
+   \OLPJvBoundaryAt{sth}{ordinals}{opps}{44}{f2p0671}{15}{0}%
+  }%
+  \NewCommandCopy\OLPJvBoundaryOriginalChapter\olchapter
+  \RenewDocumentCommand\olchapter{o m m m}{%
+   \ifboolexpr{test {\ifstrequal{#2}{fol}} and test {\ifstrequal{#3}{sem}}}
+    {\OLPJvBoundaryReserve{p0168}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{fol}} and test {\ifstrequal{#3}{com}}}
+    {\OLPJvBoundaryReserve{p0266}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{inc}} and test {\ifstrequal{#3}{req}}}
+    {\OLPJvBoundaryReserve{p0416}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{inc}} and test {\ifstrequal{#3}{inp}}}
+    {\OLPJvBoundaryReserve{p0437}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sol}} and test {\ifstrequal{#3}{met}}}
+    {\OLPJvBoundaryReserve{p0456}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{mvl}} and test {\ifstrequal{#3}{thr}}}
+    {\OLPJvBoundaryReserve{p0512}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{spine}}}
+    {\OLPJvBoundaryReserve{f2v5p0673}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{ord-arithmetic}}}
+    {\OLPJvBoundaryReserve{f5p0688}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{cardinals}}}
+    {\OLPJvBoundaryReserve{f5p0694}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{sth}} and test {\ifstrequal{#3}{choice}}}
+    {\OLPJvBoundaryReserve{f5p0707}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{mth}} and test {\ifstrequal{#3}{prf}}}
+    {\OLPJvBoundaryReserve{f5tail-mth-prf}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{mth}} and test {\ifstrequal{#3}{ind}}}
+    {\OLPJvBoundaryReserve{f5tail-mth-ind}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{his}} and test {\ifstrequal{#3}{bio}}}
+    {\OLPJvBoundaryReserve{f5tail-his-bio}{24}{0}}{}%
+   \ifboolexpr{test {\ifstrequal{#2}{his}} and test {\ifstrequal{#3}{set}}}
+    {\OLPJvBoundaryReserve{f5tail-his-set}{24}{0}}{}%
+   \IfNoValueTF{#1}{\OLPJvBoundaryOriginalChapter{#2}{#3}{#4}}{\OLPJvBoundaryOriginalChapter[#1]{#2}{#3}{#4}}}%
+ }{}%
+}
+\makeatother

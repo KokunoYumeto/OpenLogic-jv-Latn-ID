@@ -1,9 +1,9 @@
 # Build the complete Javanese reader
 
-The main file is `edition/jv-complete.tex`. It loads the complete Javanese
-text in `edition/jv-complete-body.tex` and the front matter in
-`edition/jv-complete-about.tex`. The source archive also contains the 722
-translated modules under `translation/content/`, the original English source,
+The main file is `edition/previous-drivers/edition/jv-complete.tex`. It loads the complete Javanese
+text in `edition/previous-drivers/edition/jv-complete-body.tex` and the front matter in
+`edition/previous-drivers/edition/jv-complete-about.tex`. The source archive also contains the 722
+translated modules under `content/`, the original English source,
 and the OpenLogic styles, figures and bibliography inputs used by the
 reader.
 

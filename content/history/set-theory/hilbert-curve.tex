@@ -1,0 +1,202 @@
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{his}{set}{hilbertcurve}
+
+\olsection{Lampiran: Kurva Hilbert kang Ngebaki Bidang}
+
+Ing pérangan \olref[pathology]{sec}, wis kita sebutaké yèn buktiné Cantor
+ngenani garis lan kothak kang cacah titiké padha persis
+(\olref[his][set][cantorplane]{thm:cantorplane}) njalari Peano
+takon apa ana \emph{kurva} kang ngebaki bidang. Ing taun 1890
+dhèwèké olèh wangsulan iya. Ing pérangan iki kita njlèntrèhaké,
+kanthi cara kang durung gumathok banget, carané mbangun kurva Hilbert
+kang ngebaki bidang (kanthi sithik owah-owahan).\footnote{Kanggo
+panjlèntrèhan kang luwih ketat, delengen \cite{Rose2010}.
+Owah-owahan iku arupa tambahan pérangan abang ing kurva-kurva
+ing ngisor iki. Kanthi mangkono, kontinuitas kurva rada luwih
+gampang dipriksa.}
+
+Kita bakal netepaké fungsi $h$ minangka limit runtutan fungsi
+$h_1$, $h_2$, $h_3$, \dots\@ Dhisik kita njlèntrèhaké pambanguné.
+Sabanjuré kita tuduhaké yèn fungsi iki ngebaki bidang, banjur
+yèn fungsi iki pancèn sawijining kurva.
+
+Himpunan asil $h$ kita tetepaké kothak satuan, $\unitsquare$.
+Iki panyedhakan kapisan marang $h$, yaiku $h_1$:
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 40pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[oldiagcolorC, thick] (20pt, 0)--(20pt, 20pt);
+	\draw[oldiagcolorC, thick] (60pt, 0)--(60pt, 20pt);		
+	\begin{scope}[xshift=20pt, yshift=20pt]
+	\draw [black, thick, l-system={Hilbert curve, step=40pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+Supaya gampang ngetutaké, kothak iki kita pérang nganggo kisi
+$2 \times 2$. Kurvané bisa kita anggep diwiwiti saka seprapat
+kiwa ngisor, banjur menyang kiwa ndhuwur, tengen ndhuwur, lan
+pungkasané tengen ngisor. Iki tataran pambangunan kapindho, yaiku $h_2$:
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 20pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[oldiagcolorC, thick] (0pt, 10pt)--(10pt, 10pt);
+	\draw[oldiagcolorC, thick] (70pt, 10pt)--(80pt, 10pt);
+	\draw[thick, oldiagcolorE] (10pt, 30pt)--(10pt, 50pt); 
+	\draw[thick, oldiagcolorE] (30pt, 50pt)--(50pt, 50pt); 
+	\draw[thick, oldiagcolorE] (70pt, 50pt)--(70pt, 30pt); \begin{scope}[xshift=10pt, yshift=30pt]
+	\draw [thick, rotate=270,black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=10pt, yshift=50pt]
+	\draw [thick, black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=50pt, yshift=50pt]
+	\draw [thick, black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=70pt, yshift=10pt]
+	\draw [thick, rotate=90,black, l-system={Hilbert curve, step=20pt, angle=90, axiom=L, order=1}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+Werna-werna kang béda mbiyantu njlèntrèhaké carané mbangun $h_2$.
+Dhisik, salinan pérangan $h_1$ kang dudu !!{colorC}, kanthi ukuran
+dicilikaké, kita pasang ing kiwa ngisor, kiwa ndhuwur, tengen
+ndhuwur, lan tengen ngisor kothak (digambar ireng). Banjur
+patang gambar iku kita gandhèng nganggo garis !!{colorE}.
+Pungkasané, gambar iki kita sambungaké marang wates kothak
+nganggo garis !!{colorC}.
+
+Saiki delengen $h_3$. Kaya déné $h_2$ dumadi saka patang salinan
+pérangan $h_1$ kang dudu abang, kang dicilikaké lan digandhèng,
+$h_3$ uga dumadi saka patang salinan pérangan $h_2$ kang dudu abang,
+kanthi ukuran dicilikaké (digambar ireng). Salinan-salinan iku
+banjur digandhèng nganggo garis !!{colorE}, lan pungkasané
+disambungaké marang wates kothak nganggo garis !!{colorC}.
+\begin{center}
+	\begin{tikzpicture}
+	\draw[gray] (0pt, 0pt) rectangle (80pt, 80pt);
+	\draw[step = 10pt, gray, very thin] (0pt, 0pt) grid (80pt, 80pt);
+	\draw[thick, oldiagcolorC](5pt, 0pt)--(5pt, 5pt); 
+	\draw[thick, oldiagcolorC] (75pt, 0pt)--(75pt, 5pt); 
+	\draw[thick, oldiagcolorE] (75pt, 45pt)--(75pt, 35pt);
+	\draw[thick, oldiagcolorE] (5pt, 35pt)--(5pt, 45pt); 
+	\draw[thick, oldiagcolorE] (35pt, 45pt)--(45pt, 45pt); 
+	\draw[thick, oldiagcolorE] (75pt, 45pt)--(75pt, 35pt); \begin{scope}[xshift=5pt, yshift=35pt]
+	\draw [rotate=270, thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=5pt, yshift=45pt]
+	\draw [thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=45pt, yshift=45pt]
+	\draw [thick, black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\begin{scope}[xshift=75pt, yshift=5pt]
+	\draw [thick, rotate=90,black, l-system={Hilbert curve, step=10pt, angle=90, axiom=L, order=2}]  lindenmayer system;
+	\end{scope}
+	\end{tikzpicture}
+\end{center}
+Kita netepaké parameterisasiné kanthi cetha. Wènèhana nomer marang
+$4^n$ petak kisi katutup manut urutan kang diliwati ing gambar minangka
+$C_{n,0},\ldots,C_{n,4^n-1}$. Urutan iki bisa ditetepaké kanthi rekursif:
+wiwiti saka kothak satuan ing tataran $0$, lan ing saben tataran sambungna
+papat citra saka dhaptar terurut sadurungé, kanthi urut, miturut
+\begin{align*}
+ S_0(u,v)&=(v/2,u/2), & S_1(u,v)&=(u/2,(v+1)/2),\\
+ S_2(u,v)&=((u+1)/2,(v+1)/2), & S_3(u,v)&=(1-v/2,(1-u)/2).
+\end{align*}
+Mula papat anak saka saben petak dumunung kanthi urut jejer, lan petak
+kang jejer nduwèni sisih bebarengan.
+
+Pasangna petak $C_{n,j}$ karo interval parameter katutup
+$I_{n,j}=[j/4^n,(j+1)/4^n]$, lan tetepna $h_n((j+1/2)/4^n)$ padha karo
+titik tengah petak iku. Ing parameter $0$, gunakna $(2^{-(n+1)},0)$
+kanggo $n$ ganjil lan $(0,2^{-(n+1)})$ kanggo $n$ genep; ing $1$,
+gunakna pencerminané tumrap garis tengah vertikal kothak. Iki pucuk-pucuk
+njaba saka rong segmen !!{colorC} ing gambar. Tindakna interpolasi linear
+ing antarané nilai-nilai kang wis ditemtokaké kanthi urut iki.
+Pilihan iki netepaké pemetaan poligonal kontinu $h_n$ kang jaluré pas
+kaya ing gambar.
+
+Kanggo saben $m\geq n$, $h_m(I_{n,j})\subseteq C_{n,j}$.
+Pancen, kabèh titik tengah petak kang luwih alus lan kalebu interval iki
+ana ing $C_{n,j}$. Ing pucuk kang dienggo bareng karo interval sabanjuré,
+garis panyambung antarané titik tengah petak alus kang jejer ketemu
+sisih bebarengan ing titik tengahé, kang ana ing wates $C_{n,j}$.
+Ing $0$ lan $1$, pucuk !!{colorC} ana ing petak kapisan lan pungkasan.
+Sipat konveks saka petak katutup banjur mènèhi inklusi kang dikarepaké.
+Iki uga ngrampungaké parameter kang ana ing wates antarané petak.
+
+Mula, kanggo kabèh $x\in\unitline$ lan $m\geq n$,
+\[
+ \|h_m(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}.
+\]
+Rerangken iki Cauchy kanthi seragam, mula kelengkapan $\Real^2$
+mènèhi limit $h(x)=\lim_n h_n(x)$, kanthi
+$\sup_x\|h(x)-h_n(x)\|\leq\sqrt{2}\,2^{-n}$.
+Dadi limit ana lan konvergensiné seragam.
+
+Saiki kita nuduhaké yèn kurva iki ngebaki bidang. Nalika nggambar
+kurva $h_n$, kita masang kisi $2^n \times 2^n$ ing $\unitsquare$.
+Miturut téoréma Pythagoras, dawa diagonal saben petak kisi yaiku:
+\[
+\sqrt{\left(\nicefrac{1}{2^{n}}\right)^2+\left(\nicefrac{1}{2^{n}}\right)^2} = 2^{(\frac{1}{2}-n)}
+\]
+lan $h_n$ ngliwati titik tengah saben petak kisi.
+Kanggo titik tujuan $p\in\unitsquare$, pilih petak kang ngemot titik iku
+lan tetepna $x_n$ minangka parameter titik tengah petak kasebut.
+Mula $\|h_n(x_n)-p\|\leq\sqrt{2}\,2^{-n}$.
+Argumèn kontinuitas ing ngisor iki nuduhaké yèn $h$ kontinu.
+Amarga kekompakan $\unitline$, ana subrerangken $x_{n_k}$ kang nyedhaki
+$x\in\unitline$. Mula
+\[
+ \|h(x)-p\|\leq
+ \|h(x)-h(x_{n_k})\|+
+ \|h(x_{n_k})-h_{n_k}(x_{n_k})\|+
+ \|h_{n_k}(x_{n_k})-p\|\longrightarrow0.
+\]
+Suku kapisan nyedhaki nol amarga kontinuitas, lan rong suku liyané
+amarga wates seragam lan wates kisi. Dadi $h(x)=p$, mula saben titik
+ing kothak nduwèni praimaji: $h$ ngebaki bidang.
+(Argumèn fungsi ing limit iki kalebu interval satuan, dudu kothak satuan.)
+(Pambuktèn yèn kurva wates ngebaki bidang mbutuhaké kontrol parameterisasi lan limit. Saya cedhaké gambar marang saben titik waé durung cukup.)
+
+Isih perlu dituduhaké yèn $h$ pancèn sawijining \emph{kurva}.
+Kanggo kuwi, kita kudu netepaké pangertèné. Definisi modhèren
+adhedhasar definisi kang diwènèhaké Jordan ing taun 1887
+(mung sawetara taun sadurungé kurva kapisan kang ngebaki bidang
+diwènèhaké):
+
+\begin{defn}
+Kurva yaiku pemetaan kontinu saka $\unitline$ menyang $\Real^2$.
+\end{defn}
+
+Definisi iki cukup gampang dibayangaké: kurva yaiku pemetaan kontinu
+saka interval satuan menyang bidang $\Real^2$. Fungsi $h$ pancèn pemetaan
+saka $\unitline$ menyang $\Real^2$. Dadi kita mung kudu nuduhaké yèn $h$
+kontinu. Kontinuitas wis ditetepaké ing \olref[limits]{sec} nganggo notasi
+$\epsilon$/$\delta$. Tetepna sembarang $x_0\in\unitline$ lan $p=h(x_0)$.
+Kanggo saben $\epsilon>0$, kita kudu nemu $\delta>0$ saéngga saben
+$x\in\unitline$ kang nyukupi $|x-x_0|<\delta$ uga nyukupi
+$\|h(x)-p\|<\epsilon$.
+(Glos kurva ateges pemetaan menyang bidang, ora kudu surjektif marang sakabèhing bidang. Iki cocog karo definisi formal ing ndhuwur.)
+
+Pilih $n$ kang cukup gedhé saéngga $\sqrt{2}\,2^{-n}<\epsilon/3$.
+Amarga pemetaan poligonal $h_n$ kontinu, pilih $\delta>0$ saéngga
+$|x-x_0|<\delta$ njalari $\|h_n(x)-h_n(x_0)\|<\epsilon/3$.
+Wates seragam saiki mènèhi
+\[
+ \|h(x)-h(x_0)\|
+ \leq\|h(x)-h_n(x)\|+\|h_n(x)-h_n(x_0)\|
+       +\|h_n(x_0)-h(x_0)\|<\epsilon.
+\]
+Lingkungan iki relatif marang $\unitline$, mula bukti kang padha uga
+nyakup $x_0=0$ lan $x_0=1$. Kanthi géometris, rong galat seragam asalé
+saka petak kisi kang cilik, lan kontinuitas siji panyedhakan poligonal
+ngontrol galat ing tengah. Dadi $h$ iku kurva kontinu.
+(Nemokaké sawatara interval kang asilé cedhak marang titik tujuan ora padha karo njamin kontinuitas ing saben titik domain. Bukti ing ndhuwur njamin kontinuitas kanthi wates seragam lan kontinuitas panyedhakan poligonal.)
+
+\end{document}

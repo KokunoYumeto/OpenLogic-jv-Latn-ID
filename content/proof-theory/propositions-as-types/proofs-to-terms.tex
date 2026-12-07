@@ -1,0 +1,99 @@
+% part: intuitionistic-logic
+% chapter: propositions-as-types
+% section: proofs-to-terms
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{int}{pty}{pt}
+
+\olsection{Ngowahi \usetoken{P}{derivation} dadi Terma Bukti}
+
+Proses ngowahi !!{proof}s dedhuksi alami dadi terma bukti, yaiku
+nerjemahaké !!{proof}s ing~\Log{N2i} dadi !!{proof}s ing~\Log{tN2i},
+prasaja banget. Kita mung nulis terma bukti ing sisih kiwa saben
+!!{formula} ing sisih tengen sekèn ing !!{derivation}, supaya
+ngasilaké sekèn awujud $\Gamma \Sequent M : !A$. Kita banjur
+ngarani $M$ \emph{nyekseni}~$!A$ ing kontèks~$\Gamma$. Terma bukti
+sing kudu ditulis ditemtokake sakabèhé dening aturan \Log{tN2i}.
+
+\begin{prop}
+Saben !!{proof}~$\delta$ proposisional saka $\Gamma \Sequent !A$ ing \Log{N2i}
+cocog karo !!a{proof}~$\delta'$ saka $\Gamma \Sequent N : !A$ ing
+\Log{tN2i}. Terma bukti $N$ ditemtokaké kanthi tunggal dening~$\delta$
+nganti panggantos jeneng variabel kaiket kanthi konsisten; netepaké
+kabèh label pambusakan, kalebu kang kosong, netepaké sawijining wakil.
+\end{prop}
+Cathetan cakupan: korespondhensi ing bab iki kanggo fragmen proposisional saka deduksi intuisionistik, nganggo konjungsi, disjungsi, implikasi lan falsitas. Aturan kuantor ora kalebu ing konstruktor lan aturan tipe kang ditetepaké ing kéné. Cathetan: keunikan terma ing kéné nganti panggantos jeneng variabel kaiket. Ing discharge kosong, binder seger bisa dipilih kanthi jeneng béda tanpa ngowahi terma nganti ekuivalènsi alfa. Konvènsi discharge kosong saka sistem N2 uga dienggo ing sistem mawa label terma.
+
+\begin{proof}
+Kita nggunakake induksi marang dhuwuré~$\delta$. Yèn $\delta$ iku
+aksioma $x:!A \Sequent !A$, $\delta'$ iku aksioma~$x:!A \Sequent
+x:!A$. Yèn $\delta$ pungkasané kanthi aturan inferènsi, hipotesis
+induksi menehi terma bukti kanggo saben premis, lan !!{proof}s
+\Log{tN2i} saka sekèn sing ngandhut terma bukti kasebut lan cocog
+karo saben premis. Kita ngetrapaké aturan \Log{tN2i} sing cocog;
+terma buktine ditemtokake dening aturan inferènsi \Log{tN2i} kasebut.
+\end{proof}
+
+\begin{ex}
+  Gatèkna !!{proof} prasaja banget ing \Log{N1i} saka $(!A \land !B)
+  \lif (!B \land !A)$:
+  \[
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[2]}
+  \UnaryInfC{$!B$}
+  \AxiomC{$\Discharge{!A\land !B}{x}$}
+  \RightLabel{\Elim\land[1]}
+  \UnaryInfC{$!A$}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$!B \land !A$}
+  \DischargeRule{\Intro\lif}{x}
+  \UnaryInfC{$(!A \land !B) \lif (!B \land !A)$}
+  \DisplayProof
+  \]
+  Ing \Log{N2i}, wujude kaya mangkéné:
+  \[
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter !B$
+  \Axiom$x : !A\land !B \fCenter !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]
+  Kita masang terma bukti saka ndhuwur menyang ngisor. Terma bukti
+  kanggo aksioma padha karo variabel ing kontèks, yaiku~$x$.
+  Terma bukti sing digandhengake karo $\Elim\land[i]$ banjur
+  ditemtokake minangka $\proj{2}{x}$ lan~$\proj{1}{x}$.
+  Nalika ngetrapaké \Intro{\land}, kita nggabungake rong terma
+  bukti kasebut: $\pair{\proj{2}{x}}{\proj{1}{x}}$.
+  Pungkasan, aturan \Intro{\lif} ngetrapaké abstraksi $\lambd$,
+  ngiket~$x$ lan nyathet yèn $x$ menehi label asumsi~$!A \land
+  !B$: $\lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]$.
+  Mula !!{proof} ing \Log{tN2i} iku:
+  \[
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[2]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{2}{x} : !B$
+  \Axiom$x : !A\land !B \fCenter x: !A\land !B$
+  \RightLabel{\Elim\land[1]}
+  \UnaryInf$x : !A\land !B \fCenter \proj{1}{x} : !A$
+  \RightLabel{\Intro\land}
+  \BinaryInf$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
+    !B \land !A$
+  \RightLabel{\Intro\lif}
+  \UnaryInf$\fCenter \lambd[\typeof{x}{!A \land
+  !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!B \land !A)$
+  \DisplayProof
+  \]
+\end{ex}
+
+
+\end{document}

@@ -1,0 +1,57 @@
+% Part: first-order-logic
+% Chapter: axiomatic-deduction
+% Section: provability-quantifiers
+
+% pamriksan sipat-sipat provabilitas kang dibutuhake kanggo himpunan
+% konsisten maksimal ing bab kelengkapan.
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{fol}{axd}{qpr}
+
+\olsection{\usetoken{S}{derivability} lan Kuantor}
+
+\begin{explain}
+  Teorema kelengkapan uga mbutuhake supaya deduksi aksiomatik
+  ngasilake kasunyatan ngenani~$\Proves$ kang ditetepake ing bagean
+  iki.
+\end{explain}
+
+\begin{thm}
+\ollabel{thm:strong-generalization} Yen $c$ iku !!a{constant} kang ora
+muncul ing $\Gamma$ utawa $!A(x)$ lan $\Gamma \Proves !A(c)$, mula
+$\Gamma \Proves \lforall[x][!A(x)]$.
+\end{thm}
+
+\begin{proof}
+Saka $\Gamma\Proves !A(c)$, instansi \olref[prp]{ax:lif1}
+$!A(c)\lif(\ltrue\lif !A(c))$ lan modus ponens mènèhi
+$\Gamma \Proves \ltrue \lif !A(c)$.
+Trapna \QR{} amarga
+konstanta $c$ absèn saka $\Gamma$, $\ltrue$, lan matriks $!A(x)$,
+supaya entuk $\Gamma\Proves\ltrue\lif\lforall[x][!A(x)]$.
+Kita uga nduwèni $\Gamma \Proves \ltrue$ lan \olref[ded]{prop:mp} banjur
+mènèhi $\Gamma\Proves\lforall[x][!A(x)]$,
+nganggo aksioma kabeneran \olref[prp]{ax:ltrue}.
+\end{proof}
+
+\begin{prop}
+\ollabel{prop:provability-quantifiers}
+Kanggo saben term katutup $t$, perkara-perkara iki lumaku.
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
+
+\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}
+\end{tagenumerate}
+\end{prop}
+
+\begin{proof}
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{Miturut \olref[qua]{ax:q2} lan modus ponens saka premis kang ditulis ing proposisi.}{}
+\tagitem{prvAll}{Miturut \olref[qua]{ax:q1} lan modus ponens saka premis kang ditulis ing proposisi.}{}
+\end{tagenumerate}
+\end{proof}
+
+\end{document}

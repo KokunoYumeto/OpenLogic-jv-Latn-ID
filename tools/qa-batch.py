@@ -1,3 +1,19 @@
+
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
 import pathlib,hashlib,json,re,datetime,collections,argparse,sys
 sys.path.insert(0, str(pathlib.Path(__file__).resolve().parent/'source_views'))
 from olp0339_source_view import repaired_olp0339_source
@@ -353,7 +369,7 @@ def repaired_olp0288_source(txt):
     return txt
 rows=[];align=[];failures=[]
 for u in units:
-    dest=R/'translation'/u['source_path']
+    dest=_olp_live_path(R, u['source_path'])
     if not dest.exists():continue
     src=R/'upstream'/u['source_path'];b=src.read_bytes();tb=dest.read_bytes()
     assert sha(b)==u['source_sha256']

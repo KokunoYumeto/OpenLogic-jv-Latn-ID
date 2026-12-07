@@ -1,5 +1,21 @@
 from __future__ import annotations
 
+def _olp_live_path(base, *parts):
+    """Resolve edition-relative inputs after the audited locale migration."""
+    import json as _olp_json
+    from pathlib import Path as _olp_Path
+    relative = _olp_Path(*parts).as_posix()
+    mapping = _olp_json.loads((base / 'LIVE_PATH_MAP.json').read_text(encoding='utf-8'))
+    destination = mapping['relative_files'].get(relative)
+    if destination is None:
+        destination = relative
+        for old, new in sorted(mapping['relative_directories'].items(), key=lambda item: len(item[0]), reverse=True):
+            if relative == old or relative.startswith(old + '/'):
+                destination = new + relative[len(old):]
+                break
+    return base / destination
+
+
 import csv
 import datetime
 import hashlib
@@ -410,7 +426,7 @@ def best_segment(row: dict, source_term: str, chosen: str) -> dict:
         )
         target_text = visible(
             line_excerpt(
-                REPO / "translation" / segment["source_path"],
+                _olp_live_path(REPO, segment["source_path"]),
                 segment["translation_line_start"],
                 segment["translation_line_end"],
             )
