@@ -22,7 +22,7 @@ kang nuduhake jinis inferensi pungkasan.
 \end{explain}
 
 \begin{defn}
-  Sadurungé ngode !!a{derivation} deduksi natural, gantenana label wilangan
+  Sadurungé ngode !!a{derivation}~$\delta$ ing deduksi natural, gantenana label wilangan
   positif supaya inferensi pambebasan kang béda nduwé label kang béda.
   Label ing asumsi ngrujuk inferensi kasebut lan mung ana ing premis kang
   ngidinaké pambebasan miturut aturané. Pangowahan jeneng iki ora ngowahi
@@ -147,7 +147,7 @@ $\fn{Node}((d)_i)$ kanggo saben subderivasi langsung, $1\leq i\leq(d)_0$.
     \bexists{i<\len{\fn{SubtreeSeq}(d)}}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
     \end{multline*}
-Dhaptar saka SubtreeSeq bisa ngemu ulangan. Kanggo wit kang oyodé nduwèni siji anak godhong, sawisé d langkah dawa dhaptaré d tambah siji. Wates ing Assum yaiku dawa dhaptar kang nyata, sawijining wates rekursif primitif.
+Dhaptar saka SubtreeSeq bisa ngemu ulangan. Wates ing Assum yaiku dawa dhaptar kang nyata, sawijining wates rekursif primitif.
   \item Kita arep nuduhake yen $\fn{Discharge}(x, d, n)$, kang
     bener yen kabeh asumsi kanthi label~$n$ ing !!{derivation}
     kanthi wilangan G\"odel~$d$ iku !!{formula} kanthi wilangan
@@ -221,7 +221,7 @@ Dhaptar saka SubtreeSeq bisa ngemu ulangan. Kanggo wit kang oyodé nduwèni siji
   \begin{multline*}
     (d)_0 = 1 \land \fn{LastRule}(d)=5 \land {}\\
     \bexists{a<d}{
-      \fn{Frm}(a) \land (\fn{DischargeLabel}(d) = 0 \lor
+      \fn{Sent}(a) \land (\fn{DischargeLabel}(d) = 0 \lor
        \fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d))) \land {}\\
       (\fn{DischargeLabel}(d)=0 \lor
        \fn{Assum}(a,(d)_1,\fn{DischargeLabel}(d))) \land {}\\
@@ -336,11 +336,9 @@ kumulatif, jalur kemunculan mbedakaké salinan kapisah saka sawijining subwit.
   Fungsi rekursif primitif $\fn{SubtreeSeq}(d)$ menehi urutan
   wilangan G\"odel saka kabeh sub-!!{derivation}s saka~$\delta$.
   Saben urutan wilangan G\"odel saka sub-!!{derivation}s
-  saka~$\delta$ nduweni unsur kang uga ana ing urutan mau.
-  Syarat saben unsur iki rekursif primitif: relasi kang ing kene
-  dijenengi $\fn{AllIn}(s, s')$ bener yen lan mung yen
+  saka~$\delta$ iku suburutan saka urutan mau. Dadi suburutan iku
+  relasi rekursif primitif: $\fn{Subseq}(s, s')$ bener yen lan mung yen
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$.
-AllIn ing rumus iki mriksa manawa saben unsur rerangken kapisan uga ana ing rerangken kapindho. Rumus jalur sabanjuré mriksa hubungan anak langsung kanthi kapisah.
   Dadi sub-!!{derivation} langsung uga relasi kaya mangkono:
   $\fn{Subderiv}(d, d')$ bener yen lan mung yen
   $\bexists{j<(d')_0}{d = (d')_{j+1}}$. Mula
@@ -348,7 +346,7 @@ AllIn ing rumus iki mriksa manawa saben unsur rerangken kapisan uga ana ing rera
   \begin{multline*}
     \bexists{s\le\fn{SubtreeSeq}(d)}{
       \fn{Seq}(s) \land \len{s}>0 \land {}\\
-      \fn{AllIn}(s, \fn{SubtreeSeq}(d))
+      \fn{Subseq}(s, \fn{SubtreeSeq}(d))
       \land (s)_0 = d \land {}\\
       \bexists{n<d}{(s)_{\len{s} \tsub 1} = \tuple{0, z, n} \land {}\\
         \bforall{i<(\len{s} \tsub 1)}{

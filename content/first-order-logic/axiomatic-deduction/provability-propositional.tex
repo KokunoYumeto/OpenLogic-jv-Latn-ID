@@ -47,14 +47,13 @@
 
 \begin{proof}
   \begin{enumerate}
-  \item Tetepna $\Delta=\{!A\lor !B,\lnot !A,\lnot !B\}$.
-    Miturut \olref[prp]{ax:lnot2}, kita nduwèni $\lnot !A\lif(!A\lif\lfalse)$
-    lan $\lnot !B\lif(!B\lif\lfalse)$ minangka instansi aksioma.
-    Kanthi modus ponens lan rong premis negasi mau, kita entuk
-    $!A\lif\lfalse$ lan $!B\lif\lfalse$ saka $\Delta$.
-    Trapna modus ponens kaping pindho nganggo instansi \olref[prp]{ax:lor3} kanggo entuk
-    $(!A\lor !B)\lif\lfalse$. Gunakna premis $!A\lor !B$
-    lan modus ponens kanggo entuk $\lfalse$.
+  \item Saka \olref[prp]{ax:lnot2}, kita olèh $\Proves\lnot !A\lif(!A
+    \lif\lfalse)$ lan $\Proves\lnot !B\lif(!B\lif\lfalse)$. Mula,
+    miturut teorema deduksi, kita nduwèni $\{\lnot !A\}\Proves !A\lif
+    \lfalse$ lan $\{\lnot !B\}\Proves !B\lif\lfalse$. Saka
+    \olref[prp]{ax:lor3}, kita olèh $\{\lnot !A,\lnot !B\}\Proves(!A
+    \lor !B)\lif\lfalse$. Miturut teorema deduksi, $\{!A\lor !B,
+    \lnot !A,\lnot !B\}\Proves\lfalse$.
   \item Saka \olref[prp]{ax:lor1} lan \olref[prp]{ax:lor2} nganggo
     modus ponens.
   \end{enumerate}

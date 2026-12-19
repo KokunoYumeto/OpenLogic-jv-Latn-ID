@@ -34,17 +34,16 @@ Nanging bab iki ora lumaku kanggo definisi rekursif kaya
 $\fn{Fac}$ ing ndhuwur. Yen kedadeyan $\fn{Fac}$ ing sisih tengen
 kita ganti nganggo definisi $\fn{Fac}$ dhewe, kita entuk:
 \begin{align*}
-  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}\,
-    (\fn{Mult}\, n\,
-      ((\lambd[n][\fn{IsZero}\, n\, \num{1}\,
-        (\fn{Mult}\, n\, (\fn{Fac}(\fn{Pred}\, n)))])
-       (\fn{Pred}\, n)))]
+  \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
+    & \qquad (\fn{Mult}\, n
+  ((\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult}\, n\, (\fn{Fac}
+    (\fn{Pred}\, n)))]) (\fn{Pred}\, n)))
 \end{align*}
 lan $\fn{Fac}$ isih durung ilang saka sisih tengen.
 Cetha yen proses iki dibaleni, definisine dadi saya dawa
 lan ora bakal ngasilake suku lambda murni. Mula cara iki
 ora bisa digunakake kanggo netepake faktorial, utawa
-fungsi rekursif umume. Cabang salah tetep ing awak abstraksi njaba nalika cithakan rekursif diembangake.
+fungsi rekursif umume.
 
 Nanging definisi rekursif mau isih menehi pituduh. Yen f suku kang makili faktorial ing input numeral, suku
 \[
@@ -146,7 +145,7 @@ G\,x_1 \dots x_n
 & \red (\lambd[g][\lambd[x_1\dots x_n][N]])\,G\,x_1\dots x_n\\
 & \red (\lambd[x_1\dots x_n][\Subst{N}{G}{g}])\,x_1\dots x_n\\
   & \red \Subst{N}{G}{g}.
-\end{align*} Binder parameter g lan kabeh parameter x dipilih beda-beda. Binder njero N dipilih seger nalika substitusi, lan binder parametere mbusak kemunculan parameter saka G, mula aplikasi G marang parameter asli menehi substitusi kang dimaksud. Persamaan iki menehi solusi nganti beta, nanging ora dhewe menehi totalitas utawa terminasi.
+\end{align*} Persamaan iki menehi solusi nganti beta, nanging ora dhewe menehi totalitas utawa terminasi.
 
 Kombinator $Y$ ing \olref{defn:Turing-Y} asalé saka Alan
 Turing. Kombinator paradoks Curry iku versi liya kang kita
@@ -166,6 +165,6 @@ ing sangisore pengiket paramètere. Banjur
 \end{align*}
 Tegese, $Y_Cg$ lan $g(Y_Cg)$ loro-lorone direduksi dadi
 suku kang padha, yaiku $g(VV)$; mula $Y_Cg \equal[\beta] g(Y_Cg)$.
-Sipat iki asring cukup kanggo panganggone. Label perbandingan yaiku Y-subC, dudu Y Turing. Cithakan V dikembangaké ing sangisoré pangiket parameter. Kanggo g minangka variabel bebas, kabeh reduct sadurunge kontraksi binder njaba awujud $(\lambd[g][g^j(VV)])g$, kanthi V ing awak minangka cithakan; sawise kontraksi, kabeh reduct awujud $g^j(V_gV_g)$, kanthi $V_g=\lambd[x][g(xx)]$ lan j wilangan asli. Awak V ora duwe redex nalika g variabel. Wangun target $g(Y_Cg)$ ora ana ing rong kulawarga iki: aplikasi binder fungsi asli isih ana ing argumen target, nanging ilang sawise kontraksi njaba. Kasus variabel iki nuduhaké yèn reduksi maju ora dijamin kanggo saben suku g.
+Sipat iki asring cukup kanggo panganggone. Label perbandingan yaiku Y-subC, dudu Y Turing. Cithakan V dikembangaké ing sangisoré pangiket parameter.
 
 \end{document}

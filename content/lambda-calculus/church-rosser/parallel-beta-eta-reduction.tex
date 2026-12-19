@@ -56,7 +56,7 @@ reduksi-$\beta\eta$.
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x} \ollabel{defn:becd4} \\
     \becd{(\lambd[x][Nx])} &= \becd{N} && \text{yen $x\notin\FV{N}$} \ollabel{defn:becd5}
   \end{align}
-  Klausa redex eta nduwèni prioritas. Kabèh pangembangan ing sisih tengen nggunakake subsuku kang luwih cilik. Kanggo mbuktèkaké yèn pangembangan netepaké fungsi ing kelas alfa, induksi ukuran nggarap loro sipat, yaiku invariansi alfa lan komutativitas panggantos variabel. Ing ukuran saiki, invariansi renaming pangiket nggunakake komutativitas ing awak kang luwih cilik. Sawisé invariansi ing ukuran saiki, pilih pangiket seger kanggo mbuktèkaké komutativitas. Ing klausa eta, pilihan iki njaga wujud awak kanthi argumen pangiket pungkasan lan njaga syarat pangiket ora bebas ing fungsi. Kanggo fungsi kasebut, gunakna hipotesis induksi.
+  Klausa redex eta nduwèni prioritas. Kabèh pangembangan ing sisih tengen nggunakake subsuku kang luwih cilik.
 \end{defn}
 
 \begin{lem}\ollabel{lem:comp}
@@ -70,13 +70,15 @@ reduksi-$\beta\eta$.
   Gunakake induksi ing !!{derivation}
   saka $M \beredpar M'$.
 
-  Patang kasus kapisan ngetutake bukti \olref[pb]{lem:comp}, nggunakake hukum komposisi substitusi kang wis diwenehake ing kana lan binder seger ing abstraksi lan kontraksi. Yen aturan pungkasan \olref{defn:beredpar5}, $M=\lambd[x][Nx]$, $M'=N'$, $x\notin\FV{N}$ lan $N\beredpar N'$. Pilih binder x saengga $x\neq y$ lan $x\notin\FV{R}\cup\FV{R'}$ kanthi teorema substitusi nganti alfa. Hipotesis induksi menehi $\Subst{N}{R}{y}\beredpar\Subst{N'}{R'}{y}$. Rumus variabel bebas menehi $\FV{\Subst{N}{R}{y}}\subseteq(\FV{N}\setminus\{y\})\cup\FV{R}$, mula x ora bebas ing suku fungsi sawise substitusi. Aturan eta paralel saiki menehi
-  \[
-    \Subst{(\lambd[x][Nx])}{R}{y}
-    =\lambd[x][\Subst{N}{R}{y}x]
-    \beredpar\Subst{N'}{R'}{y}.
-  \]
-  Kesegaran lan rumus FV iki ngrampungake dependensi syarat eta; ora perlu nganggep substitusi mesthi njaga kesegaran tanpa mriksa suku pangganti.
+  Patang kasus kapisan padha karo kasus ing \olref[pb]{lem:comp}.
+  Yen aturan pungkasan \olref{defn:beredpar5}, $M=\lambd[x][Nx]$,
+  $M'=N'$ kanggo sawijining $x$, $N$, lan $N'$ kanthi
+  $x\notin\FV{N}$ lan $N\beredpar N'$.
+  Kita arep nuduhake yen
+  $\Subst{(\lambd[x][Nx])}{R}{y}\beredpar\Subst{N'}{R'}{y}$,
+  yaiku $\lambd[x][\Subst{N}{R}{y}x]\beredpar\Subst{N'}{R'}{y}$.
+  Iki ndherek saka \olref{defn:beredpar}\olref{defn:beredpar5}
+  lan hipotesis induksi.
 \end{proof}
 
 \begin{lem}\ollabel{lem:cont}

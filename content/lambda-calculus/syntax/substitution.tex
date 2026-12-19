@@ -33,14 +33,9 @@ suku lambda diarani substitusi.
     \item $\Subst{PQ}{N}{x}  = (\Subst{P}{N}{x}) (\Subst{Q}{N}{x})$.
       \ollabel{def:substitution-3}
     \item $\Subst{(\lambd[y][P])}{N}{x} = \lambd[y][\Subst{P}{N}{x}]$,
-      yen $x \neq y$ lan $y \notin \FV{N}$.
+      yen $x \neq y$ lan $y \notin \FV{N}$; saliyané iku ora katetepake.
       \ollabel{defn:substitution-4}
-    \item $\Subst{(\lambd[x][P])}{N}{x} = \lambd[x][P]$.
-    \item Yen $x \notin \FV{P}$,
-      $\Subst{(\lambd[y][P])}{N}{x} = \lambd[y][P]$.
   \end{enumerate}
-  Ing kasus abstraksi liyane kang ora nyukupi
-  syarat kasebut, substitusi ora katetepake.
 \end{defn}
 
 \begin{explain}
@@ -96,12 +91,7 @@ variabel~$y$ kang kaiket.
   \item $M$ iku variabel: latihan.
   \item $M$ awujud $(PQ)$: latihan.
   \item $M$ awujud $\lambd[y][P]$.
-    Yen $x=y$ utawa
-    $x \notin \FV{P}$, substitusi
-    ora ngowahi abstraksi iki,
-    mula pratelan cetha.
-    Yen $x \neq y$ lan
-    aturan rekursif lumaku,
+    Amarga
     $\Subst{\lambd[y][P]}{N}{x}$
     katetepake, asile
     $\lambd[y][\Subst{P}{N}{x}]$.
@@ -203,14 +193,7 @@ variabel~$y$ kang kaiket.
 \end{thm}
 
 \begin{proof}
-  Yen $x=y$, loro substitusi iku
-  identitas, mula pratelan cetha.
-  Yen $x \notin \FV{M}$, aturan
-  substitusi nuduhake yen loro-lorone
-  uga ora ngowahi $M$.
-  Saiki anggep $x \neq y$ lan
-  $x \in \FV{M}$, banjur gunakna
-  induksi tumrap pambentukan $M$.
+  Gunakake induksi tumrap pambentukan $M$.
   \begin{enumerate}
   \item $M$ iku variabel $z$: latihan.
   \item $M$ awujud $(PQ)$. Mula:
@@ -222,7 +205,7 @@ variabel~$y$ kang kaiket.
     \end{align*}
   \item $M$ awujud $\lambd[z][N]$.
     Amarga $\Subst{\lambd[z][N]}{y}{x}$
-    katetepake lan $x \in \FV{M}$,
+    katetepake,
     $z \neq x$ lan $z \neq y$.
     Saka $y \notin \FV{M}$ lan
     $z \neq y$, uga oleh

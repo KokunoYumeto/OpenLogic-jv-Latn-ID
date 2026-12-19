@@ -67,6 +67,37 @@ $\cardeq{(\cardfont{a} \times \cardfont{b})}{(\cardfont{b} \times
 Buktekna yèn $\cardplus$ lan $\cardtimes$ asosiatif.
 \end{prob}
 
+\begin{prop}\ollabel{cardopsmonotone}
+Upamané $\cardfont{a}, \cardfont{b}, \cardfont{c}$ iku kardinal.
+\begin{enumerate}
+	\item\ollabel{cardopsmonotone1} Yèn $\cardfont{b} \leq \cardfont{c}$,
+	mula $\cardfont{a} \cardplus \cardfont{b} \leq \cardfont{a}
+	\cardplus \cardfont{c}$ lan $\cardfont{a} \cardtimes \cardfont{b}
+	\leq \cardfont{a} \cardtimes \cardfont{c}$.
+	\item\ollabel{cardopsmonotone2} Yèn $2 \leq \cardfont{b} \leq
+	\cardfont{a}$, mula $\cardfont{a} \cardplus \cardfont{b} \leq
+	\cardfont{a} \cardtimes \cardfont{b}$.
+\end{enumerate}
+\end{prop}
+
+\begin{proof}
+Kanggo \olref{cardopsmonotone1}, anggepen $\cardfont{b} \leq
+\cardfont{c}$. Amarga kardinal iku ordinal, $\cardfont{b} \subseteq
+\cardfont{c}$, saéngga $\cardfont{a} \disjointsum \cardfont{b}
+\subseteq \cardfont{a} \disjointsum \cardfont{c}$ lan $\cardfont{a}
+\times \cardfont{b} \subseteq \cardfont{a} \times \cardfont{c}$. Pratelan
+iki ndhèrèk saka
+\olref[cardinals][cardsasords]{lem:CardinalsBehaveRight}.
+
+Kanggo \olref{cardopsmonotone2}, anggepen $2 \leq \cardfont{b} \leq
+\cardfont{a}$. Miturut \olref{cardopsmonotone1}, $\cardfont{a} \cardplus
+\cardfont{b} \leq \cardfont{a} \cardplus \cardfont{a}$. Amarga
+$2 = \{0, 1\}$, kita nduwèni $\cardfont{a} \disjointsum \cardfont{a} =
+\cardfont{a} \times 2$, saéngga $\cardfont{a} \cardplus \cardfont{a} =
+\cardfont{a} \cardtimes 2$. Pungkasané, $\cardfont{a} \cardtimes 2 \leq \cardfont{a} \cardtimes
+\cardfont{b}$, miturut \olref{cardopsmonotone1} manèh.
+\end{proof}
+
 \begin{prop}
 $A$ tanpa wates yen lan mung yen $\card{A} \cardplus 1 = 1 \cardplus \card{A} = \card{A}$.
 \end{prop}

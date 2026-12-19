@@ -193,12 +193,14 @@ def main():
     parser.add_argument("--host-font-report", type=Path, help="Optional destination for the host-font preflight JSON")
     parser.add_argument("--cache", type=Path, help="Verified download cache; defaults to PREFIX/downloads")
     parser.add_argument("--offline", action="store_true", help="Require all needed archives already in cache")
-    parser.add_argument("--system-texlive", type=Path, default=Path("/usr/share/texlive/texmf-dist"))
-    parser.add_argument("--system-texmf", type=Path, default=Path("/usr/share/texmf"))
+    parser.add_argument("--system-texlive", type=Path, help="Existing TeX Live distribution tree; required for installation")
+    parser.add_argument("--system-texmf", type=Path, help="Existing supplementary TeX tree; required for installation")
     parser.add_argument("--python-mode", choices=["check", "venv"], default="check")
     args = parser.parse_args()
     if not args.check_host_fonts and args.prefix is None:
         parser.error("--prefix is required unless --check-host-fonts is selected")
+    if not args.check_host_fonts and (args.system_texlive is None or args.system_texmf is None):
+        parser.error("Supply --system-texlive and --system-texmf for the installed baseline trees")
     font_report = check_host_fonts()
     if args.check_host_fonts and args.host_font_report:
         args.host_font_report.parent.mkdir(parents=True, exist_ok=True)

@@ -1,4 +1,4 @@
-Model: GPT-6 Astra Pro (OpenAI). Mode: ChatGPT Pro. Reasoning effort: not exposed by this runtime.
+Model: GPT-6 Astra (ChatGPT Pro mode).
 
 # Recreating the reader build environment
 
@@ -14,6 +14,7 @@ The release directory contains `records/`, `ta/`, `pnb/`, `id/` and `jv/`. Keep 
 python3.12 records/bootstrap_environment.py \
   --prefix /absolute/path/olp-tools \
   --cache /absolute/path/olp-download-cache \
+  --system-texlive TEXLIVE_TREE --system-texmf TEXMF_TREE \
   --python-mode venv
 
 . /absolute/path/olp-tools/env.sh
@@ -29,6 +30,7 @@ For an existing verified archive cache and an interpreter that already has the r
 python3.12 records/bootstrap_environment.py \
   --prefix /absolute/path/new-olp-tools \
   --cache /absolute/path/verified-download-cache \
+  --system-texlive TEXLIVE_TREE --system-texmf TEXMF_TREE \
   --offline --python-mode check
 ```
 
@@ -49,7 +51,7 @@ Every archive is checked for both exact size and SHA-256 before extraction. A ch
 | LuaHBTeX | Host executable behind `lualatex`; the corresponding LuaHBTeX engine is required |
 | kpathsea | 6.4.0/dev |
 | TeX4ht executable | `tex4ht.c (2023-10-13-15:32 kpathsea)`; this executable has no conventional `--version` option |
-| Base TeX trees | `/usr/share/texlive/texmf-dist` and `/usr/share/texmf`; override their paths with the two `--system-…` arguments |
+| Base TeX trees | The installed TeX Live distribution and supplementary TeX trees; supply their locations explicitly with `--system-texlive` and `--system-texmf` |
 | Forest | 2.1.5, dated 2017-07-14; used with the pinned prooftrees 0.9 |
 | Supporting host tools | `dpkg-deb`, `bibtex`, `texlua`, `tex4ht`, `t4ht`, `kpsewhich`, `mktexlsr`, `vftovp`, `tftopl`, `pdftotext`, Ghostscript; Fontconfig `fc-match` (observed version 2.15.0) and `fc-cache` for a new user-font installation |
 | Engine entry points | `latex`, `pdflatex`, `xelatex`, `dvilualatex`, `lualatex`, plus `pdftex`, `xetex`, `luatex`, `luahbtex` |

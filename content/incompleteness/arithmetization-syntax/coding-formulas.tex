@@ -26,8 +26,8 @@ Wilangan $x$ iku wilangan G\"odel saka
 !!{formula} atomik yen lan mung yen
 salah siji saka kahanan iki bener:
 \begin{enumerate}
-\item Ana $n < x$, $j < x$, lan $z \le p_x^{x(x+1)}$
-  kang dadi kode urutan kanthi $\len{z}=n$, saengga kanggo saben $i < n$,
+\item Ana $n$, $j < x$, lan $z \le \fn{sequenceBound}(x,k)$, ing ngendi
+  $k = \len{x}$, kanthi $\len{z}=n$, saengga kanggo saben $i < n$,
   $\fn{Term}((z)_i)$ lan $x = $
 \[
 \Gn{\Obj P^n_j(} \concat \fn{flatten}(z) \concat \Gn{)}.
@@ -40,7 +40,7 @@ salah siji saka kahanan iki bener:
 \]
   \tagitem{prvFalse}{$x = \Gn{\lfalse}$.}{}
   \tagitem{prvTrue}{$x = \Gn{\ltrue}$.}{}
-\end{enumerate} Kode argumentasi kudu dadi kode rerangken sah kanthi pas n suku. Kode rerangken suku bisa ngluwihi kode formula, senajan kode saben suku luwih cilik tinimbang kode formula.
+\end{enumerate} Kode argumentasi kudu dadi kode rerangken sah kanthi pas n suku.
 \end{proof}
 
 \begin{prop}
@@ -60,8 +60,7 @@ pambentukan. Pilihen urutan kang mung dumadi saka subformula saka~$s$.
 Kode saben $s_i$ ora ngluwihi kode~$x$ saka~$s$. Kanthi milih
 urutan pambentukan kang dawané $k\leq\len{x}$, kode urutan
 $\tuple{\Gn{s_0}, \dots, \Gn{s_{k-1}}}$ ora ngluwihi
-$p_{k-1}^{k(x+1)}$. Tes rerangken simbol sah kang ora kosong
-ditindakake dhewe.
+$p_{k-1}^{k(x+1)}$.
 \end{proof}
 
 \begin{prob}

@@ -77,7 +77,7 @@ ditemtokake kaya mangkene:
     \RightLabel{\RightR{\lif}}
     \UnaryInf$\fCenter (!A \land !B) \lif !A$
   \end{prooftree}
-  Wilangan G\"odel saka !!{derivation} siji simpul yaiku $p_0 = \tuple{0,
+  Wilangan G\"odel saka sekuen wiwitan yaiku $p_0 = \tuple{0,
     \Gn{!A \Sequent !A}}$. Wilangan G\"odel saka !!{derivation}
     kang pungkasane konklusi~$\LeftR{\land}$ yaiku $p_1 =
     \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ ($1$ amarga
@@ -112,20 +112,8 @@ sekuen kang dumadi saka !!{sentence}s. Sawetara sifat liyane luwih
 angel. Kita bakal menehi sketsa carane. Tujuane yaiku nuduhake
 yen relasi ``$\pi$ iku !!a{derivation} saka~$!A$ adhedhasar~$\Gamma$''
 iku relasi rekursif primitif saka wilangan G\"odel $\pi$ lan~$!A$.
-Seq nampa kode kosong nol utawa siji. Kode liya kudu nduwèni faktor prima kanthi pangkat positif saka prima kapisan nganti pungkasan tanpa bolong. Iki bisa dites kanthi faktor prima lan divisibilitas winates, mula tesé rekursif primitif.
+Seq nampa kode kosong nol utawa siji. Kode liya kudu nduwèni faktor prima kanthi pangkat positif saka prima kapisan nganti pungkasan tanpa bolong.
 \end{explain}
-
-Ing kéné $\fn{SentSeq}(u)$ ngringkes
-$\fn{Seq}(u)\land\bforall{i<\len{u}}{\fn{Sent}((u)_i)}$.
-Kita uga nggunakake predikat rekursif primitif $\fn{Node}(p)$:
-\begin{multline*}
-\fn{Seq}(p)\land\fn{Sequent}(\fn{EndSequent}(p))\land{}\\
-[((p)_0=0\land\len{p}=2)\lor
- ((p)_0=1\land\len{p}=4)\lor{}\\
- ((p)_0=2\land\len{p}=5)].
-\end{multline*}
-Predikat iki mriksa wujud tupel kang ditemtokaké lan sekuen pungkasan;
-bener-orané inferensi lan subderivasiné dipriksa kanthi kapisah.
 
 \begin{prop}\ollabel{prop:followsby}
   Sifat $\fn{Correct}(p)$, kang bener yen lan mung yen inferensi
@@ -183,14 +171,12 @@ bener-orané inferensi lan subderivasiné dipriksa kanthi kapisah.
   mula $(s)_0 = \Gn{\Gamma}$ lan $(s)_1 = \Gn{\Delta}$.
   Mula $\fn{FollowsBy}_{\RightR{\land}}(p)$ bener yen lan mung yen
 \begin{align*}
-& \fn{Node}(p)\land\fn{Node}((p)_1)\land\fn{Node}((p)_2)\land{}\\
 & \bexists{g < p}{\bexists{d < p}{\bexists{a < p}{\bexists{b < p}{\quad}}}} \\
 & \qquad \fn{EndSequent}(p) = 
   \tuple{g, d \concat 
     \tuple{\Gn{(} \concat a \concat \Gn{\land} \concat b \concat \Gn{)}}} \land {} \\
 & \qquad \fn{EndSequent}((p)_1) = \tuple{g, d \concat \tuple{a}} \land {}\\
 & \qquad \fn{EndSequent}((p)_2) = \tuple{g, d \concat \tuple{b}} \land {}\\
-& \qquad \fn{SentSeq}(g) \land \fn{SentSeq}(d) \land \fn{Sent}(a) \land \fn{Sent}(b) \land {}\\
 & \qquad (p)_0 = 2 \land \fn{LastRule}(p) = 10.
 \end{align*}
 Baris-baris kasebut, miturut urutane, nyatakake ``ana
@@ -212,7 +198,6 @@ lan sekuen pungkasane $\pi_1$ yaiku $\Gamma \Sequent \Delta,
 \Subst{!A}{t}{x}$. Dadi, ing babagan wilangan G\"odel,
 $\fn{FollowsBy}_{\RightR\lexists}(p)$ bener yen lan mung yen
 \begin{align*}
-  & \fn{Node}(p)\land\fn{Node}((p)_1)\land{}\\
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
   & \qquad \fn{EndSequent}(p) = 
   \tuple{
@@ -224,8 +209,8 @@ $\fn{FollowsBy}_{\RightR\lexists}(p)$ bener yen lan mung yen
     g,
     d \concat \tuple{\fn{Subst}(a, t, x)}
   } \land {}\\
-  & \qquad \fn{SentSeq}(g) \land \fn{SentSeq}(d) \land \fn{Frm}(a) \land {}\\
-  & \qquad \fn{Var}(x) \land \fn{ClTerm}(t) \land \fn{FreeFor}(a,t,x) \land {}\\
+  & \qquad \fn{Frm}(a) \land {}\\
+  & \qquad \fn{Var}(x) \land \fn{ClTerm}(t) \land {}\\
   & \qquad (p)_0 = 1 \land \fn{LastRule}(p) = 18.
 \end{align*}
 Sabanjure kita netepake $\fn{Correct}(p)$ minangka
@@ -242,7 +227,7 @@ Sabanjure kita netepake $\fn{Correct}(p)$ minangka
 Tes sekuen mesthekake yen sekuen pungkasane~$p$ pancen
 sekuen kang dumadi saka !!{sentence}s. Baris pungkasan nyakup
 kasus nalika $p$ mung sekuen wiwitan.
-Klausa eksistensial tengen mriksa jinis kode lan syarat substitusi bebas. Tes wujud tupel ing Correct mriksa dawa pas miturut cacah anak.
+Klausa eksistensial tengen mriksa jinis kode. Tes wujud tupel ing Correct mriksa dawa pas miturut cacah anak.
 \end{proof}
 
 \begin{prob}
