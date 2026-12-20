@@ -1,0 +1,46 @@
+% Part: first-order-logic
+% Chapter: tableaux
+% Section: soundness-identity
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{fol}{tab}{sid}
+
+\olsection{Kasahihan mawa \usetoken{S}{identity}}
+
+\begin{prop}
+Yèn $\Gamma$ nduwèni !!{tableau} katutup nganggo aturan identitas,
+ora ana struktur kang nyukupi kabèh formula mawa tandha ing $\Gamma$.
+\end{prop}
+
+\begin{proof}
+Kaya sadurungé, kita mung perlu nuduhaké yèn !!a{tableau} nduwèni
+cabang kang bisa dicukupi, cabang asil ngetrapaké salah siji aturan
+kanggo~$\eq$ ing cabang iku uga bisa dicukupi. Tetepna $\Gamma$
+minangka himpunan !!{formula}s mawa tandha ing cabang mau lan
+$\Struct{M}$ minangka !!a{structure} kang nyukupi~$\Gamma$.
+
+Upamana cabang diambakake nganggo~$\eq$, yaiku kanthi nambahake
+!!{formula} mawa tandha~$\sFmla{\True}{\eq[t][t]}$. Mesthi wae,
+$\Sat{M}{\eq[t][t]}$, mula $\Struct{M}$ uga nyukupi $\Gamma \cup
+\{\sFmla{\True}{\eq[t][t]}\}$.
+
+Yèn cabang diambakaké nganggo $\TRule{\True}{\eq}$, kita nambahaké
+!!{formula} mawa tandha~$\sFmla{\True}{!A(t_2)}$, déné $\Gamma$ ngemot
+$\sFmla{\True}{\eq[t_1][t_2]}$ lan $\sFmla{\True}{!A(t_1)}$.
+Mula $\Sat{M}{\eq[t_1][t_2]}$ lan $\Sat{M}{!A(t_1)}$. Tetepna
+pangaji variabel $s$ kanthi $s(x)=\Value{t_1}{M}$. Miturut
+\olref[syn][ass]{prop:sentence-sat-true}, $\Sat{M}{!A(t_1)}[s]$.
+Amarga $\varAssign{s}{s}{x}$, miturut
+\olref[syn][ext]{prop:ext-formulas} kita nduwèni $\Sat{M}{!A(x)}[s]$.
+Amarga $\Sat{M}{\eq[t_1][t_2]}$, kita nduwèni
+$\Value{t_1}{M}=\Value{t_2}{M}$, mula $s(x)=\Value{t_2}{M}$.
+Kanthi ngetrapaké \olref[syn][ext]{prop:ext-formulas} sapisan manèh,
+kita uga olèh $\Sat{M}{!A(t_2)}[s]$. Miturut
+\olref[syn][ass]{prop:sentence-sat-true}, $\Sat{M}{!A(t_2)}$.
+Kasus $\TRule{\False}{\eq}$ digarap kanthi cara kang padha.
+\end{proof}
+
+\end{document}

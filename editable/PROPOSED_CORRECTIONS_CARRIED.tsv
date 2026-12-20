@@ -1,0 +1,942 @@
+file	english_lines	english_a699128f	javanese_lines	javanese	proposal	scope
+content/first-order-logic/beyond/higher-order-logic.tex	78	\Obj{R}_{st}(x+1) & = t(x, R_{st}(x)),	100	\Obj{R}_{st}(x+1) & = t(x)(R_{st}(x)),	E121	The step applies t to x and then to the preceding value.
+content/first-order-logic/beyond/higher-order-logic.tex	87	for any~$x$ of type~$\sigma$; so item (6) gives us a form of	112	kanggo saben~$x$ kanthi tipe~$\tau$;	#473 E120 E122	The bound input variable has type tau.
+content/first-order-logic/beyond/higher-order-logic.tex	100	\emph{simple theory of types} set forth by Alonzo Church in the 1930s.	133	Alonzo Church ing taun 1940.	#473 E123	The date given for the simple theory of types of Church is 1940.
+content/first-order-logic/beyond/intuitionistic-logic.tex	143-144	"(!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\"	243	(\lnot !A)^N & \ident \lnot !A^N \\	#473 E124	Negation is translated by negating the translation of the matrix. This is the explicit negation part of the proposal.
+content/first-order-logic/beyond/intuitionistic-logic.tex	143-144	"(!A \lif !B)^N & \ident (!A^N \lif !B^N) \\
+(\lforall[x][!A])^N & \ident \lforall[x][!A^N] \\"	244	(!A \liff !B)^N & \ident ((!A^N \lif !B^N) \land (!B^N \lif !A^N)) \\	#473	The biconditional translates into the conjunction of the two translated implications.
+content/first-order-logic/beyond/intuitionistic-logic.tex	207	known to be true in state~$u$. The forcing relation $\mSat{M}{!A}[w]$	384-385	"Kanggo klausa pemaksaan ing ngisor, wacanen $\lnot !A$ minangka
+$!A\lif\lfalse$, $!A\liff !B$ minangka"	#473	Negation abbreviates implication to falsity for the forcing clauses.
+content/first-order-logic/beyond/intuitionistic-logic.tex	207	known to be true in state~$u$. The forcing relation $\mSat{M}{!A}[w]$	385-386	"$!A\lif\lfalse$, $!A\liff !B$ minangka
+$(!A\lif !B)\land(!B\lif !A)$, lan $\ltrue$ minangka"	#473	The biconditional abbreviates the conjunction of its two directed implications.
+content/first-order-logic/beyond/intuitionistic-logic.tex	207	known to be true in state~$u$. The forcing relation $\mSat{M}{!A}[w]$	386-387	"$(!A\lif !B)\land(!B\lif !A)$, lan $\ltrue$ minangka
+$\lfalse\lif\lfalse$."	#473	Truth abbreviates the implication from falsity to itself.
+content/first-order-logic/beyond/many-sorted-logic.tex	24	objects they can take as arguments. Otherwise, one keeps the usual	93	akeh jinis. Aksioma kudu njamin yèn saben jinis ngemot unsur, saben obyèk kagolong ing sawijining jinis, saben konstanta ana ing jinis kang ditetepaké, lan fungsi njupuk lan ngasilaké unsur saka jinis kang ditetepaké. Ranah gabungan saka kabèh jinis njamin yèn saben obyèk kagolong ing salah siji jinis.	#473	The later paragraph supplies both restrictions for the example, namely nonempty sorts and specified function output sorts.
+content/first-order-logic/beyond/many-sorted-logic.tex	58	$\Atom{\Obj{French}}{x}$, etc. With these conventions and axioms, it	93	akeh jinis. Aksioma kudu njamin yèn saben jinis ngemot unsur, saben obyèk kagolong ing sawijining jinis, saben konstanta ana ing jinis kang ditetepaké, lan fungsi njupuk lan ngasilaké unsur saka jinis kang ditetepaké. Ranah gabungan saka kabèh jinis njamin yèn saben obyèk kagolong ing salah siji jinis.	#473 E125 E126	The encoding requires an element of each sort, coverage of the domain and properly sorted constants and function values.
+content/first-order-logic/beyond/second-order-logic.tex	54-56	"where $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$ denotes the result
+of replacing every atomic !!{formula} of the form
+$\Atom{R}{t_1,\dots,t_k}$ in~$!A$ by $!B(t_1, \dots, t_k)$. This last"	66-70	"ing ngendi $\Subst{!A}{\lambd[\vec x][!B(\vec x)]}{R}$
+nuduhake asil ngganti saben !!{formula}
+atomik kang variabel relasine katon bebas, kanthi wujud
+$\Atom{R}{t_1,\dots,t_k}$ ing~$!A$
+nganggo $!B(t_1, \dots, t_k)$. Yèn perlu, gantenana jeneng variabel kaiket supaya variabel bebas ing formula panggantos tetep bebas."	E127	Substitute only at free relation occurrences, renaming binders to avoid capture.
+content/first-order-logic/beyond/second-order-logic.tex	142	\item $\lforall[x][\lforall[y][(s(x) = s(y) \lif x = y)]]$	230	\item $\lforall[x][\lforall[y][(x' = y' \lif x = y)]]$	#473 E128	Successor injectivity is expressed with primes on x and y.
+content/first-order-logic/completeness/compactness-direct.tex	138-139	"matter), but just on the fact that $\Struct{M(\Gamma^*)}$ is covered.}{}
+The proof of the Truth Lemma (\olref[mod]{lem:truth}) goes through if"	145-147	"Yèn basané ngemot identitas, gunakna konstruksi model asil bagi kaya
+ing \olref[ide]{defn:term-model-factor}. Kanggo terma katutup $t$ lan
+$t'$, tetepna $t\approx t'$ yèn lan mung yèn $\eq[t][t']\in\Gamma^*$."	#473 E129 E130 E131	Identity is handled on the quotient of closed terms by the equality sentences in the completion.
+content/first-order-logic/completeness/compactness-direct.tex	138-139	"matter), but just on the fact that $\Struct{M(\Gamma^*)}$ is covered.}{}
+The proof of the Truth Lemma (\olref[mod]{lem:truth}) goes through if"	148-153	"Amarga $\Gamma^*$ jangkep lan bisa dicukupi kanthi winates, relasi
+iki refleksif, simètris, transitif lan kompatibel karo fungsi lan
+predikat. Yèn salah siji sipat iki ora kawujud, ing $\Gamma^*$ bakal
+ana sawatara ukara identitas kang cacahé winates bebarengan karo
+negasi akibat semantisé. Subhimpunan winates iku ora bisa dicukupi.
+Mula interpretasi ing model asil bagi katetepaké kanthi becik. Saben"	#473 E129 E130	A finite unsatisfiable subset would witness any failure of the equivalence or compatibility conditions.
+content/first-order-logic/completeness/compactness-direct.tex	138-139	"matter), but just on the fact that $\Struct{M(\Gamma^*)}$ is covered.}{}
+The proof of the Truth Lemma (\olref[mod]{lem:truth}) goes through if"	153-158	"Mula interpretasi ing model asil bagi katetepaké kanthi becik. Saben
+unsuré iku nilai sawijining terma katutup, lan kanggo identitas atomik
+kita nduwèni $\equivrep{t}{\approx}=\equivrep{t'}{\approx}$ yèn lan
+mung yèn $\eq[t][t']\in\Gamma^*$. Ing Lema Bebener
+\olref[ide]{lem:truth}, kita banjur nganggo panggantos kang padha
+babagan kahanan bisa dicukupi kanthi winates kaya ing ngisor iki.}{}"	#473 E129 E130	Coverage by closed terms and the identity case for classes allow the factored truth lemma to be used.
+content/first-order-logic/completeness/compactness.tex	35	The following hold for any sentences $\Gamma$ and $!A$:	39-40	"Pratelan-pratelan sabanjure bener kanggo saben himpunan ukara
+$\Gamma$ lan saben ukara~$!A$."	#473 E132	Compactness is quantified over sets of sentences Gamma and individual sentences A.
+content/first-order-logic/completeness/compactness.tex	92-95	"In every model~$\Struct{M}$ of a theory~$\Gamma$, each term~$t$ of
+course picks out !!a{element} of~$\Domain{M}$. Can we guarantee that
+it is also true that every !!{element} of~$\Domain{M}$ is picked out
+by some term or other? In other words, are there theories~$\Gamma$ all"	98-102	"Ing saben model~$\Struct{M}$ saka sawijining teori~$\Gamma$, saben
+terma katutup~$t$ mesthi nuduhake !!a{element} saka~$\Domain{M}$. Apa kita bisa
+njamin yen saben !!{element} saka~$\Domain{M}$ uga dituduhake dening
+sawijining terma katutup? Kanthi tembung liya, apa ana teori~$\Gamma$ kang
+kabeh ranahé dicakup dening terma katutup? Teorema kekompakan nuduhake yen jawabane ora yen"	#473 E133 E134	Both the naming observation and the coverage question are about closed terms.
+content/first-order-logic/completeness/compactness.tex	100-103	"set of all sentences $\eq/[c][t]$ for $t$ a term in the
+language~$\Lang{L}$ of~$\Gamma$, i.e.,
+  \[
+  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}."	106-109	"$\Delta$ minangka himpunan kabeh ukara $\eq/[c][t]$ kanggo saben terma katutup
+$t$ ing basa~$\Lang{L}$ saka~$\Gamma$.
+  \[
+  \Delta = \Setabs{\eq/[c][t]}{t \in {\Trm[L]}_0}."	#473 E133 E134	The conditions on c in Delta quantify only over closed terms of the original language, in words and in the display.
+content/first-order-logic/completeness/compactness.tex	118-120	"models~$\Sat{M}{\Gamma \cup \Delta}$. Every such $\Struct{M}$ is a
+model of~$\Gamma$, but is not covered, since $\Value{c}{M} \neq
+\Value{t}{M}$ for all terms~$t$ of~$\Lang{L}$."	126-130	"ana sawijining modèl~$\Struct{M}$ kanthi $\Sat{M}{\Gamma \cup \Delta}$.
+Saben reduk saka model kuwi menyang~$\Lang{L}$ minangka model
+saka~$\Gamma$. Unsur $\Value{c}{M}$ ana ing ranah reduk, nanging
+ora ana terma katutup~$t$ saka~$\Lang{L}$ kang njenengi unsur kuwi,
+amarga $\Value{c}{M} \neq \Value{t}{M}$ kanggo saben terma mau."	#473 E135	The reduct to the original language has an element named by c in the expansion and by no closed term of the original language.
+content/first-order-logic/completeness/compactness.tex	145	subset~$\Delta_0$ of~$\Delta$ there is a~$K$ such that for all the	157-159	"Kanggo saben subhimpunan winates~$\Delta_0$ saka~$\Delta$,
+pilihen wilangan wutuh positif~$K$ supaya $k<K$ kanggo saben ukara
+$c \times \num{k} < \Obj{1}$ ing~$\Delta_0$. Yèn"	#473 E136 E137	The common strict upper bound K is a positive integer.
+content/first-order-logic/completeness/compactness.tex	190-191	"\subseteq \Lambda$. Let $n$ be the largest number such that $!A_{\ge n}
+\in \Delta'$. $\Lambda$, being satisfied in all finite structures, has"	205-206	"$n$ minangka indeks paling gedhé kanggo $!A_{\ge n} \in \Delta'$,
+utawa $n=1$ yèn $\Delta'$ kosong. Amarga $\Lambda$ bisa"	#473 E138 E139	The index defaults to one if the subset is empty.
+content/first-order-logic/completeness/complete-consistent-sets.tex	41	consistent set\iftag{FOL}{ in a language suitably expanded by	44-45	"konsisten kang !!a{complete}\iftag{FOL}{ ing basa kang wis digedhèkaké nganggo
+!!{constant}s, lan jenuh}{}, kita bisa mbangun"	#473	The first-order construction requires the complete consistent set to be saturated in the expanded language.
+content/first-order-logic/completeness/completeness-thm.tex	33	  !!{formula}~$!A(x)$, $\Gamma^*$ contains !!a{sentence} of the form	33-34	"  !!{formula}~$!A(x)$ kang variabel bebasé mung bisa $x$,
+  $\Gamma^*$ ngemot !!a{sentence} kanthi wujud"	E140	At most x can be free in the witness formula.
+content/first-order-logic/completeness/completeness-thm.tex	38-39	"  does not contain~$\eq$, then by}{By}
+\olref[mod]{lem:truth},"	39	  kanggo saben !!{sentence}~$!A$ kang ora ngemot~$\eq$, miturut}{Miturut}	E141	The no-identity branch ranges over sentences without equality.
+content/first-order-logic/completeness/construction-of-model.tex	79-80	"\ollabel{lem:val-in-termmodel} Let $\Struct M(\Gamma^*)$ be the term model
+of \olref{defn:termmodel}, then $\Value{t}{M(\Gamma^*)} = t$."	82-84	"\ollabel{lem:val-in-termmodel} Upamana $\Struct M(\Gamma^*)$ minangka
+model terma ing \olref{defn:termmodel}, banjur kanggo saben terma katutup
+$\Value{t}{M(\Gamma^*)} = t$."	E142	The term-model value lemma is explicitly for closed terms.
+content/first-order-logic/completeness/construction-of-model.tex	134	    this is the case iff there is at least one closed term~$t$ such	142-144	"    ing~$\Lang{L}$, iki bener yen lan mung yen ana pamasangan variabel~$s$ lan
+    terma katutup~$t$ saengga $s(x) = t$ lan
+    $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Miturut"	#473	Both the assignment s and the closed witness t are bound in the existential case.
+content/first-order-logic/completeness/construction-of-model.tex	146-147	"    so for every closed term~$t$, $s(x) = t$ is such a variable
+    assignment, and for any variable assignment, $s(x)$ is some closed"	156-158	"    ing~$\Lang{L}$, mula kanggo saben terma katutup~$t$ ana pangaji variabel $s$ kanthi $s(x)=t$,
+    lan saben pangaji menehi sawijiné terma katutup~$t$ minangka
+    nilai $s(x)$."	#473 E143	For each closed term there exists an assignment taking x to that term. Every assignment supplies such a term.
+content/first-order-logic/completeness/construction-of-model.tex	169	We prove both directions simultaneously, and by induction on $!A$.	182-184	"Kita mbuktekaké rong arah bebarengan kanthi induksi miturut cacah konektif lan kuantor ing $!A$,
+sawisé cekakan dijembaraké. Ing kasus kuantor, ngganti variabel
+nganggo terma katutup ora nambah cacah simbol logis ing matriks,"	E144	The induction parameter counts logical connectives and quantifiers, unaffected in the matrix by closed term substitution.
+content/first-order-logic/completeness/construction-of-model.tex	236-238	"    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}).}}}{}
+
+\iftag{FOL}{%"	260-272	"\tagitem{prvIff}{%
+\iftag{probIff}{%
+  \indcase!{!A}{!B \liff !C}{}}{%
+  \indcase{!A}{!B \liff !C}
+    {Miturut aturan proposisional lan
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}, bebarengan karo
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} kanggo loro implikasi,
+    $(!B\liff !C)\in\Gamma^*$ yen lan mung yen $!B$ lan $!C$
+    kalorone kalebu ing~$\Gamma^*$ utawa kalorone ora kalebu.
+    Miturut hipotesis induksi, iki lumaku yen lan mung yen $!B$ lan $!C$
+    nduwèni nilai bebener kang padha ing
+    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$},
+    yaiku persis syarat panyukupan kanggo $!B\liff !C$.}}}{}"	#473 E148	The primitive biconditional has its own proof and exercise variants. Its two implications yield equal membership and thus equal truth values.
+content/first-order-logic/completeness/construction-of-model.tex	243-245	"      $\Sat{M(\Gamma^*)}{!B(t)}$ for all terms~$t$
+      (\olref{prop:quant-termmodel}).  By induction hypothesis, this
+      is the case iff $!B(t) \in \Gamma^*$ for all terms~$t$, by"	279-282	"      lan mung yen $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo kabeh terma
+      katutup~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
+      induksi, iki bener yen lan mung yen $!B(t) \in \Gamma^*$ kanggo
+      kabeh terma katutup~$t$; miturut"	#473 E146	Both semantic and membership clauses range over all closed terms.
+content/first-order-logic/completeness/construction-of-model.tex	247	      iff $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}	284	      mung yen $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}	#473 E145 E147	The final universal membership uses the same matrix B as the instances.
+content/first-order-logic/completeness/construction-of-model.tex	253-255	"      $\Sat{M(\Gamma^*)}{!B(t)}$ for at least one term~$t$
+      (\olref{prop:quant-termmodel}).  By induction hypothesis, this
+      is the case iff $!B(t) \in \Gamma^*$ for at least one term~$t$."	290-293	"      lan mung yen $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo paling ora siji
+      terma katutup~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
+      induksi, iki bener yen lan mung yen $!B(t) \in \Gamma^*$ kanggo
+      paling ora siji terma katutup~$t$. Miturut"	#473 E146	Both existential conditions require at least one closed term.
+content/first-order-logic/completeness/downward-ls.tex	21-22	"\ollabel{thm:downward-ls} If $\Gamma$ is consistent then it has
+!!a{enumerable} model, i.e., it is satisfiable in !!a{structure}"	21-22	"\ollabel{thm:downward-ls} Yèn $\Gamma$ konsisten lan basané bisa dietung, himpunan kasebut
+nduweni model !!a{enumerable}, yaiku, bisa dicukupi ing"	E149	The downward theorem makes the countable-language hypothesis explicit.
+content/first-order-logic/completeness/downward-ls.tex	28-30	"the proof of the completeness theorem has a domain $\Domain{M}$ that
+is no larger than the set of the terms of the language~$\Lang L$. So
+$\Struct M$ is at most !!{denumerable}."	28-30	"déning bukti teorema kelengkapan nduwèni ranah $\Domain{M}$ kang
+ukurané ora ngluwihi ukuran himpunan terma katutup ing basa
+Henkin~$\Lang{L'}$. Mula ranah $\Struct M$ paling akèh bisa kaétung."	E150	The cardinality bound is by the closed terms of the Henkin expansion.
+content/first-order-logic/completeness/downward-ls.tex	34-35	"\ollabel{noidentity-ls} If $\Gamma$ is a consistent set of !!{sentence}s
+in the language of first-order logic without identity, then it has"	34-35	"\ollabel{noidentity-ls} Yen $\Gamma$ minangka himpunan
+!!{sentence}s konsisten ing basa logika sepisanan kang bisa dietung lan tanpa identitas,"	E149	The no-identity version also specifies countability of the language.
+content/first-order-logic/completeness/downward-ls.tex	43-45	"the completeness theorem has a domain $\Domain{M}$ identical to the set
+of terms of the language~$\Lang L'$. So $\Struct{M}$ is
+!!{denumerable}, since $\Trm[L']$ is."	43-46	"nduwèni ranah $\Domain{M}$ kang padha karo ${\Trm[L']}_0$, yaiku
+himpunan terma katutup ing basa Henkin~$\Lang{L'}$. Mula $\Struct{M}$
+iku !!{denumerable}, amarga himpunan terma katutup mau bisa dietung
+lan ngemot tanpa wates konstanta Henkin anyar kang béda-béda."	#473 E151 E153	The identity-free case counts closed terms of the expanded language, which include infinitely many distinct new constants.
+content/first-order-logic/completeness/downward-ls.tex	49	Zermelo--Fraenkel set theory~$\Log{ZFC}$ is a very powerful framework	50	Teori himpunan Zermelo--Fraenkel mawa aksioma pilihan~$\Log{ZFC}$ minangka kerangka kang	E152	The full name of ZFC explicitly includes choice.
+content/first-order-logic/completeness/henkin-expansions.tex	141-142	"{$\lforall[x_n][\lnot !A_n]$ is defined as
+  $\lnot\lexists[x_n][\lnot\lnot !A_n(x_n)]$ and"	145-148	"{$\lforall[x_n][\lnot !A_n(x_n)]$ ditetepake minangka
+  $\lnot\lexists[x_n][\lnot\lnot !A_n(x_n)]$ lan
+  $\lnot\lexists[x_n][\lnot\lnot !A_n(x_n)] \Proves
+  \lnot\lexists[x_n][!A_n(x_n)]$}.)}{}"	E154 E155	The matrix of the defined universal displays its argument x sub n.
+content/first-order-logic/completeness/identity.tex	89-93	"previous definition. Then:
+\[
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
+\]
+and $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$."	91-95	"definisi sadurunge. Tulisen ${\Trm[L]}_0$ kanggo himpunan terma katutup.
+\[
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in {\Trm[L]}_0, t \approx t'}
+\]
+lan $\equivclass{{\Trm[L]}_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in {\Trm[L]}_0}$."	#473 E156 E157	The notation for closed terms is declared locally and both the class and quotient definitions use this carrier.
+content/first-order-logic/completeness/identity.tex	102	\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.	104	\item $\Domain{\equivclass{M}{\approx}} = \equivclass{{\Trm[L]}_0}{\approx}$.	#473 E157	The factored model has the closed-term quotient as domain.
+content/first-order-logic/completeness/identity.tex	116	$\equivclass{\Trm[L]}{\approx}$ by referring to them as	118-119	"$\equivclass{{\Trm[L]}_0}{\approx}$ kanthi ngrujuk unsur kasebut minangka
+$\equivrep{t}{\approx}$, yaiku lumantar"	#473 E157	Representatives are taken in that same closed-term quotient.
+content/first-order-logic/completeness/identity.tex	163-165	"\ollabel{lem:val-in-termmodel-factored} Let $\Struct M = \Struct M
+ (\Gamma^*)$, then $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}
+ {\approx}$."	166-169	"\ollabel{lem:val-in-termmodel-factored} Upamana $\Struct M = \Struct M
+ (\Gamma^*)$, banjur kanggo saben terma katutup
+$\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}
+ {\approx}$."	E158	The factored value lemma quantifies over closed terms.
+content/first-order-logic/completeness/identity.tex	194-195	"Note that while $\Struct{M(\Gamma^*)}$ is always !!{enumerable} and
+infinite, $\Struct{\equivclass{M}{\approx}}$ may be finite, since it"	198-201	"Elinga yèn ing basa Henkin kang bisa dietung lan ngemot konstanta anyar tanpa wates,
+$\Struct{M(\Gamma^*)}$ iku !!{enumerable} lan
+tanpa wates, $\Struct{\equivclass{M}{\approx}}$ bisa winates, amarga
+bisa wae mung ana winates akeh kelas $\equivrep{t}{\approx}$. Iki"	E159	Infinitely many new constants explain infinitude of the countable unquotiented model, even when the quotient is finite.
+content/first-order-logic/completeness/introduction.tex	60-63	"via the detour through !!{derivation}s, it is also possible to use
+\emph{the proof of} the completeness theorem to establish it
+directly. For what the proof does is take a set of !!{sentence}s with
+a certain property---consistency---and constructs !!a{structure} out"	65-68	"dalan ora langsung lumantar !!{derivation}s, \emph{bukti} teorema
+kelengkapan uga bisa digunakake kanggo mbuktekake kekompakan kanthi
+langsung. Bukti kasebut njupuk himpunan !!{sentence}s
+kanthi sipat tartamtu---konsistensi---lan mbangun \iftag{FOL}{!!a{structure}}{!!a{valuation}} saka"	#473 E160	The language switch chooses a structure in first-order logic and a valuation otherwise.
+content/first-order-logic/completeness/lindenbaums-lemma.tex	78	in~$\Gamma_i$ for some~$i$. Let $n$ be the largest of these. Since	80-81	"$!B \in \Gamma'$, pilih indeks $i$ kanthi $!B\in\Gamma_i$. Pilih
+$n$ minangka indeks paling gedhé, utawa pilih $n=0$ yèn subhimpunan iki kosong."	#473 E161 E162	An empty finite subset uses stage zero, avoiding the maximum of an empty index set.
+content/first-order-logic/completeness/outline.tex	68	(b)~make sure that for every possible atomic !!{sentence}~$!A$, either	70-71	"(b)~kanggo saben !!{sentence}~$!A$ ing basa kasebut, $!A$ utawa
+$\lnot !A$ ana ing himpunan asil kasebut, lan (c)~yen $!A \land !B$"	#473 E165 E166	The decision requirement is for every sentence.
+content/first-order-logic/completeness/outline.tex	72-73	"We keep doing this (potentially forever).  Call the set of all
+!!{formula}s so added~$\Gamma^*$.  Then our construction above would"	74-75	"lan sateruse. Proses iki bisa diterusaké tanpa wates.
+$\Gamma^*$ yaiku gabungan $\Gamma$ lan kabèh formula kang ditambahaké."	#473 E167	The completed set includes the original Gamma together with all additions.
+content/first-order-logic/completeness/outline.tex	107	$\Domain{M}$ be all \emph{terms} of the language!{} If we do this,	110	sakabehe: tetepna $\Domain{M}$ minangka kabeh \emph{terma katutup} ing basa	#473 E168	The carrier consists of closed terms.
+content/first-order-logic/completeness/outline.tex	110	!!{function}~$\Obj f^n_i$ the function which, given $n$ terms $t_1$,	114-116	"!!{function}~$\Obj f^n_i$ fungsi kang, yen diwenehi $n$ terma katutup
+$t_1$, \dots,~$t_n$ minangka masukan, ngasilake terma
+$\Obj f^n_i(t_1, \dots, t_n)$ minangka nilai."	#473 E168	The inputs to the constructor are n closed terms.
+content/first-order-logic/completeness/outline.tex	117	!!{value} of a term~$t$ is $t$ itself, then this !!{structure}	121-122	"\Value{t'}{M}$. Yen konstruksi digawe supaya !!{value} terma katutup~$t$
+yaiku $t$ dhewe, !!{structure} iki ora bakal ndadekake"	#473 E168	The value under discussion is that of a closed term.
+content/first-order-logic/completeness/outline.tex	124-126	"this problem, we change the domain of~$\Struct M$: instead of using terms as
+the objects in~$\Domain{M}$, we use sets of terms, and each set is so
+that it contains all those terms which the sentences in~$\Gamma$"	128-131	"ngrampungake masalah iki, ranah~$\Struct M$ diowahi: tinimbang
+nganggo terma katutup minangka objek ing~$\Domain{M}$, kita nganggo
+kelas ekuivalensi terma katutup miturut pepadhan kang ditetepaké déning $\Gamma^*$.
+Saben kelas ngemot terma kang padha miturut pepadhan mau. Umpamane, yen"	#473 E168	The domain is changed from closed terms to their classes under the equalities in the completed set Gamma star.
+content/first-order-logic/introduction/models-theories.tex	24-25	"\emph{characterize} these !!{structure}s in the sense that they, and
+only they, are true in them? These kinds of questions are the domain"	24-26	"!!{sentence}s kang \emph{menehi ciri} marang !!{structure}s iki kanthi
+pangerten yen ukara-ukara kasebut bener ing struktur-struktur iki, lan
+mung ing struktur-struktur iki? Pitakon-pitakon kaya mangkono"	#473	All the chosen sentences hold together in exactly the intended structures.
+content/first-order-logic/introduction/models-theories.tex	32-34	"As a very simple example, consider preorders. A preorder is a
+relation~$R$ on some set~$A$ which is both reflexive and transitive.
+A set~$A$ with a two-place relation $R \subseteq A \times A$ on it is"	34-37	"Minangka tuladha kang prasaja banget, timbangana pratatanan. Sawijining
+pratatanan yaiku relasi~$R$ ing himpunan~$A$ kang ora kosong. Relasi iki
+refleksif lan transitif. Himpunan~$A$ kanthi relasi rong panggonan $R \subseteq A
+\times A$ ing himpunan kasebut persis kaya kang dibutuhake kanggo"	#473 E169	The preorder example takes A nonempty from the outset.
+content/first-order-logic/introduction/satisfaction.tex	24	and !!{constant}s, the !!{constant}s can have more than one place, and	24-25	"rumit, amarga bakal ana akeh !!{predicate}s lan !!{constant}s,
+!!{predicate}s bisa nduweni luwih saka siji papan, lan uga bakal ana"	#473 E170	It is the predicates that can take multiple arguments.
+content/first-order-logic/introduction/satisfaction.tex	63	of $1$, $2$, or~$3$).  Since we don't know beforehand which	63	marang salah siji saka $0$, $1$, utawa~$2$). Amarga	#473 E171	The example uses precisely the domain elements zero, one and two.
+content/first-order-logic/introduction/substitution.tex	40	relies on the fact that whether or not $\Sat{M}{!A(t)}$ holds depends	43-45	"nindakake iki?'' Kasunyatan yen $\lforall[x][!A(x)]$ ngakibatake~$!A(t)$
+gumantung marang kasunyatan yèn bener orané $\Sat{M}{!A(t)}[s]$
+mung gumantung marang nilai terma~$t$ miturut pangaji~$s$. Yèn $m$"	E172	Satisfaction of the instance is evaluated under s.
+content/first-order-logic/introduction/substitution.tex	41-44	"only on the value of the term~$t$, i.e., if we let $m$ be whatever
+!!{element} of~$\Domain{M}$ is picked out by~$t$, then
+$\Sat{M}{!A(t)}[s]$ iff $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$. This holds
+even when $t$ contains !!{variable}s, but we'll have to be careful"	47-49	"mau, banjur $\Sat{M}{!A(t)}[s]$ yen lan mung yen
+$\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$. Iki uga lumaku yèn $t$ ngemot
+!!{variable}s, kanthi syarat substitusi bebas kaya ing ndhuwur. Nanging kita kudu ngati-ati anggoné ngrumusaké asil iki."	E172	The equivalence for a term with variables is subject to free substitution.
+content/first-order-logic/models-theories/expressing-props-of-structures.tex	29	there is no sentence of~$\Lang L_A$ which is only true in a	33-34	"ora ana ukara ing~$\Lang L_A$ kang bisa dicukupi lan mung bener
+ing sawijining !!{structure}~$\Struct M$ yen"	#473 E173	The characterizing sentence is required to be satisfiable.
+content/first-order-logic/models-theories/expressing-relations.tex	85-86	"\item $n$ is a prime number (i.e., no number other than $1$ and $n$ evenly
+  divides~$n$)."	108-109	"\item $n$ iku wilangan prima (yaiku, luwih gedhe tinimbang siji lan ora ana
+  wilangan saliyane $1$ lan $n$ kang mbagi~$n$"	#473 E174	Primality includes the condition n greater than one.
+content/first-order-logic/models-theories/set-theory.tex	87-88	"that these relations are ever satisfied, i.e., we do not know that
+unions and power sets always exist. For instance, the !!{sentence}"	107-109	"saka definisi iki wae kita durung ngerti apa relasi-relasi iku
+nduwèni asil kang nyukupi kanggo saben masukan, yaiku apa gabungan
+lan himpunan pangkat tansah ana. Upamane,"	#473	Definitions alone do not ensure an output for every input in the union and power set relations.
+content/first-order-logic/models-theories/set-theory.tex	151-152	"formula of set theory with the variable~$x$ free, we can consider the
+!!{sentence}"	191-193	"teori himpunan kang variabel~$x$ katon bebas,
+pilih $y$ kang ora katon ing $!A(x)$. Kita bisa nggatekake penutupan
+universal, tumrap kabèh parameter bébas kang isih ana, saka !!{formula} iki"	#473 E175 E176	The new variable y does not occur in the formula. Its remaining parameters are universally closed.
+content/first-order-logic/models-theories/set-theory.tex	167	consistent---version of this principle, the separation principle:	212-214	"ora njalari kontradiksi Russell iki---yaiku prinsip pemisahan
+(kanthi njupuk maneh penutupan universal tumrap kabèh parameter bébas
+kang isih ana):"	#473 E177	Universal closure also applies to the remaining parameters of Separation.
+content/first-order-logic/models-theories/size-of-structures.tex	44-49	"  (\eq/[x_1][x_2] \land {}
+  \eq/[x_1][x_3] \land \eq/[x_1][x_4] \land \dots \land \eq/[x_1][x_n] \land {}\\
+\eq/[x_2][x_3] \land \eq/[x_2][x_4] \land \dots \land {} \eq/[x_2][x_n] \land {} \\
+\vdots\\
+\eq/[x_{n-1}][x_n] \land {} \\
+\lforall[y][(\eq[y][x_1] \lor \dots \lor \eq[y][x_n]]))"	61-63	"nduweni pasangan variabel beda perlu diwaca
+kanthi konjungsi kosong kang trep, dudu
+kanthi nganggep indeks ing pola mau tetep ana. Nalika cacah siji, konjungsi pasangan beda iku bener kanthi vakum nanging syarat kabeh unsur padha karo paseksi tunggal tetep perlu."	E178	The text makes the empty conjunction for one witness explicit. Coverage still requires equality with that witness.
+content/first-order-logic/models-theories/theories.tex	23-26	"It completely captures the intended !!{structure}s: every strict
+linear order is a model of this axiom system, and vice versa, if $R$
+is a linear order on a set $X$, then the structure $\Struct M$ with
+$\Domain M = X$ and $\Assign{<}{M} = R$ is a model of this theory."	23-28	"Iki nyakup kanthi pas !!{structure}s kang dikarepake:
+yen $R$ iku urutan linear ketat ing himpunan $X$ kang ora kosong,
+mula struktur $\Struct M$ kanthi $\Domain M = X$ lan
+$\Assign{<}{M} = R$ iku model saka teori iki; lan kosok balene,
+yen $\Struct M$ iku model saka teori iki, mula $\Assign{<}{M}$
+iku urutan linear ketat ing~$\Domain M$."	#473 E179	The construction uses a strict linear order on a nonempty set. Conversely every model interprets the symbol by a strict linear order.
+content/first-order-logic/models-theories/theories.tex	59	The last axiom is an \emph{explicit definition} of~$<$.	61-62	"Aksioma kang dumunung sadurunge skema induksi iku
+\emph{definisi eksplisit} saka~$<$."	#473 E180	The last axiom before induction gives the explicit definition of the order symbol.
+content/first-order-logic/models-theories/theories.tex	81	\intertext{plus all sentences of the form} &	85-87	"\intertext{ditambah penutupan universal kabèh formula awujud kaya ing ngisor iki,
+kanthi $x$ ora katon ing $!A(y)$} &
+\lexists[x][\lforall[y][(y \in x \liff !A(y))]]"	#473 E182	The schema takes universal closures with x absent from the matrix.
+content/first-order-logic/natural-deduction/derivations.tex	19	on its own, or consists of one, two, or three !!{derivation}s followed	19-20	"asumsi dhewe, kesimpulan inferensi kang bener tanpa premis, utawa dumadi
+saka siji, loro, utawa telung"	#474	An inference with no premises is a possible derivation by itself.
+content/first-order-logic/natural-deduction/derivations.tex	28-29	"\item The topmost !!{sentence}s of the tree are either in $\Gamma$ or
+  are !!{discharged} by an inference in the tree."	29-31	"\item Saben !!{sentence} ing godhong iku kesimpulan inferensi kang
+  bener tanpa premis utawa asumsi. Saben asumsi kalebu ing $\Gamma$
+  utawa !!{discharged} dening inferensi ing cabangé."	#474	Leaves distinguish zero-premise conclusions from assumptions. An assumption outside Gamma must be discharged on its own branch.
+content/first-order-logic/natural-deduction/derivations.tex	31-34	"\item Every !!{sentence} in the tree except the sentence~$!A$ at
+  the bottom is a premise of a correct application of an inference
+  rule whose conclusion stands directly below that !!{sentence} in the
+  tree."	33-36	"\item Ing saben simpul kang duwe premis, dhaptar jangkep simpul
+  langsung ing ndhuwuré bebarengan karo simpul iku mbentuk siji
+  panrapan aturan inferensi kang bener, kalebu syarat pambubaran
+  asumsi lan eigenvariabel aturan iku."	#474	All immediate predecessors jointly supply one rule application, subject to discharge and eigenvariable conditions.
+content/first-order-logic/natural-deduction/derivations.tex	36-37	"We then say that $!A$ is the \emph{conclusion} of the !!{derivation}
+and $\Gamma$ its !!{undischarged} assumptions."	38-39	"Ukara $!A$ iku \emph{kesimpulan} saka !!{derivation}. Asumsi kang
+!!{undischarged} bisa arupa sapérangan saka $\Gamma$."	#474	The undischarged assumptions can be a subset of Gamma.
+content/first-order-logic/natural-deduction/identity.tex	66	We develop the !!{derivation} backwards:	67-68	"Pilih konstanta $a$, $b$, lan $c$ béda-béda lan absèn saka premis
+ing ndhuwur lan saka $!A(x)$. Kita ngembangaké !!{derivation} iki saka kesimpulan."	#474	Three distinct constants are chosen fresh for the displayed premise and matrix.
+content/first-order-logic/natural-deduction/propositional-rules.tex	113	!!{sentence}~$\lnot !A$ but $\FalseCl$ a positive !!{sentence}~$!A$.	112-113	"Bédané, $\Intro{\lnot}$ ngasilaké !!{sentence} negasi~$\lnot !A$,
+déné $\FalseCl$ ngasilaké !!{sentence}~$!A$ iku dhéwé."	#474	The second rule concludes A itself without restricting its form.
+content/first-order-logic/natural-deduction/provability-consistency.tex	68-70	"  \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lfalse$}"	73-75	"  \DeduceC{$\lfalse$}
+  \DischargeRule{\FalseCl}{1}
+  \UnaryInfC{$!A$}"	E184	The displayed proof has only the classical discharge label.
+content/first-order-logic/natural-deduction/provability-quantifiers.tex	35-36	"\ollabel{prop:provability-quantifiers}
+\begin{tagenumerate}{prvEx,prvAll}"	36-40	"\ollabel{prop:provability-quantifiers}
+Kanggo saben terma katutup $t$, pratelan iki lumaku.
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
+"	E185	The natural deduction proposition specifies closed terms.
+content/first-order-logic/natural-deduction/proving-things-quant.tex	39-40	"$\lexists[x][!A(x)]$ or any assumptions that it depends on.
+(Since no !!{constant}s appear, however, any choice will do fine.)"	38-41	"syarat eigenvariabel. Konstanta $a$ kudu anyar tumrap premis utama,
+yaiku $\lexists[x][\lnot !A(x)]$, kesimpulan $\lnot \lforall[x][!A(x)]$,
+lan kabeh asumsi kang tetep mbukak. Sanadyan matriks $!A(x)$ ngemot
+!!{constant}s, kita bisa milih konstanta kang ora muncul ing kono."	#474 E186 E187	The existential premise has the negated matrix. Freshness extends to the conclusion, the matrix and all remaining assumptions.
+content/first-order-logic/natural-deduction/proving-things-quant.tex	69	conditions. Since we can use any term we want to replace the	70-72	"eigenvariabel. Amarga kita bisa ngganti $x$ kang dikuantifikasi
+universal nganggo sembarang terma katutup, luwih trep yen kita
+tetep nggunakake~$a$ supaya bisa nggayuh kontradiksi."	E188	Instantiation uses an arbitrary closed term.
+content/first-order-logic/natural-deduction/proving-things-quant.tex	91-92	"eigenvariable condition was \Elim{\exists}, and the eigenvariable~$a$
+does not occur in any assumptions it depends on, this is a"	92-93	"\Elim{\lexists}, lan eigenvariabel~$a$ ora ana ing premis eksistensial,
+kesimpulan utawa kabèh asumsi kang isih mbukak sawisé inferensi iki,"	#474 E189	The elimination symbol is the logical existential and freshness is checked for its premise, the conclusion and each assumption left open.
+content/first-order-logic/natural-deduction/proving-things-quant.tex	115-116	"an eigenvariable condition, we will apply that rule first. We get the
+following:"	115-117	"Amarga ana syarat eigenvariabel, aturan iki kita trapaké luwih dhisik.
+Pilih $a$ béda saka $b$ lan absèn saka asumsi loro lan kesimpulan.
+Kita éntuk wit ing ngisor iki."	#474	The constant a differs from b and is absent from both assumptions and the conclusion.
+content/first-order-logic/natural-deduction/proving-things.tex	67	!!{sentence} in the end-sequent, while $\lnot$, $\lor$ and the second	66	!!{main operator} saka !!{sentence} pungkasan, dene $\lnot$, $\lor$,	#474 E190	The operator belongs to the final conclusion of the natural deduction.
+content/first-order-logic/natural-deduction/proving-things.tex	118	from $!A$ and $!B$ on the left.  Let's take the former first. $\lnot	118	tengah, lan adhedhasar $!A$ lan $!B$ ing cabang tengen. Ayo luwih dhisik njupuk cabang tengah.	#474 E191	The A and B case is located on the right branch.
+content/first-order-logic/natural-deduction/quantifier-rules.tex	58-61	"The condition that an eigenvariable neither occur in the premises nor
+in any assumption that is !!{undischarged} in the !!{derivation}s
+leading to the premises for the \Intro{\lforall} or \Elim{\lexists}
+inference is called the \emph{eigenvariable condition}."	58-62	"Ing \Intro{\lforall}, eigenvariabel kudu absèn saka kesimpulan lan
+asumsi kang !!{undischarged} ing derivasi premis. Ing
+\Elim{\lexists}, eigenvariabel kudu absèn saka premis eksistensial,
+kesimpulan, lan asumsi kang tetep mbukak sawisé inferensi.
+Kaloro watesan mau diarani \emph{syarat eigenvariabel}."	#474 E192 E193	Universal introduction restricts the conclusion and open assumptions. Existential elimination also restricts its existential premise, allowing the discharged assumption.
+content/first-order-logic/natural-deduction/quantifier-rules.tex	86-87	"In \Intro{\lexists} and \Elim{\lforall} there are no restrictions, and
+the term~$t$ can be anything, so we do not have to worry about any"	87-89	"Ing \Intro{\lexists} lan \Elim{\lforall} ora ana syarat eigenvariabel,
+lan $t$ bisa awujud sembarang terma katutup, mula kita ora perlu
+kuwatir bab syarat kasebut."	E194	Existential introduction and universal elimination take any closed term without an eigenvariable restriction.
+content/first-order-logic/natural-deduction/quantifier-rules.tex	100	  \RightLabel{\Elim{\lexists}}	101	  \DischargeRule{\Elim{\lexists}}{1}	#474 E195	Existential elimination carries discharge index one.
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	13-15	"\olsection{Rules and \usetoken{P}{derivation}}
+
+\begin{explain}"	15-17	"Ing bab iki, $\ltrue$ iku cekakan saka $(\lfalse \lif \lfalse)$, lan
+$(!A \liff !B)$ iku cekakan saka $((!A \lif !B) \land (!B \lif !A))$.
+Cekakan iki kudu diudhar kanthi rekursif sadurunge ngetrapake aturan."	#474	The chapter expands truth and biconditional recursively before rule application.
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	20-21	"by the \Intro{\lnot}, \Intro{\lif}, \iftag{FOL}{\Elim{\lor} and
+  \Elim{\lexists}}{ and \Elim{\lor}} inference rules, and the label of"	24-25	"\Intro{\lnot}, \Intro{\lif}, \FalseCl, \iftag{FOL}{\Elim{\lor} lan
+  \Elim{\lexists}}{lan \Elim{\lor}}, lan label asumsi kang"	#474	The list of rules discharging assumptions includes the classical falsity rule.
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	27-28	"An \emph{assumption} is any !!{sentence}
+in the topmost position of any branch."	30-31	"\emph{Asumsi} yaiku !!{sentence} ing posisi paling dhuwur ing sawijining
+cabang kang ora dibenerake dening inferensi tanpa premis."	#474	A topmost sentence counts as an assumption only when it is not the conclusion of a rule with no premises.
+content/first-order-logic/natural-deduction/rules-and-proofs.tex	31-34	"!!^{derivation}s in natural deduction are certain trees of
+!!{sentence}s, where the topmost !!{sentence}s are assumptions, and if
+!!a{sentence} stands below one, two, or three other sequents, it must
+follow correctly by a rule of inference. The !!{sentence}s at the top"	34-39	"!!^{derivation}s ing deduksi alami iku wit winates saka
+!!{sentence}s. Saben godhong iku asumsi utawa kesimpulan inferensi
+tanpa premis. Ing saben simpul kang dudu godhong, ukara ing simpul-simpul langsung ing ndhuwuré dadi premis
+saka siji panrapan aturan inferensi kang bener. Panrapan iki bisa
+nduwèni siji, loro, utawa telung premis. !!{sentence}s ing ndhuwur
+iku \emph{premis}, lan !!{sentence} ing ngisor iku"	#474 E196	Leaves allow zero-premise conclusions. The premises at an internal node are exactly the immediately preceding sentences.
+content/first-order-logic/natural-deduction/soundness-identity.tex	44-45	"$\Sat{M}{!A(t_1)}$, we have $\Sat{M}{!A(t_2)}$.
+\end{proof}"	45-46	"$\Sat{M}{!A(t_2)}[s]$. Amarga $\Sat{M}{!A(t_1)}$, kita duwe
+$\Sat{M}{!A(t_2)}$. Ekuivalensi iki uga mènèhi kasahihan kanggo arah walikan."	#474 E197 E198	The reverse orientation of identity elimination follows by the same equivalence.
+content/first-order-logic/natural-deduction/soundness.tex	98	  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}. We need to	103	  \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Kita kudu	#474 E199	The first-order case uses a structure and the propositional case uses a valuation.
+content/first-order-logic/natural-deduction/soundness.tex	191	  \olref[syn][sat]{defn:satisfaction}.  Let $\Struct{M'}$ be like	200	  \olref[syn][ass]{defn:sat} lan \olref[syn][ass]{defn:satisfaction}. Tetepna $\Struct{M'}$ minangka	#474 E200	Both the assignment and sentence satisfaction definitions in the assignment section are cited.
+content/first-order-logic/natural-deduction/soundness.tex	207	\item The last inference is \Elim{\forall}: Exercise.	217	\item Inferensi pungkasan iku \Elim{\lforall}: Gladhen.	E201	The elimination exercise uses the logical universal token.
+content/first-order-logic/natural-deduction/soundness.tex	212	\Elim{\lor}, \Intro{\land}, \iftag{FOL}{\Elim{\lif}, and	222-223	"\Elim{\lor}, \Intro{\land}, \Elim{\lnot},
+\iftag{FOL}{\Elim{\lif}, lan \Elim{\lexists}}{lan \Elim{\lif}}."	#474 E202	Negation elimination is included among the multiple-premise rules.
+content/first-order-logic/proof-systems/axiomatic-deduction.tex	15-16	"Axiomatic !!{derivation}s are the oldest and simplest logical
+!!{derivation} systems. Its !!{derivation}s are simply sequences of"	15-16	"Sistem !!{derivation} aksiomatik iku sistem !!{derivation} logis kang paling
+tuwa lan paling prasaja. !!{derivation}s ing sistem iki arupa"	#474	The chapter introduces axiomatic systems of derivation.
+content/first-order-logic/proof-systems/axiomatic-deduction.tex	48-49	"!!{sentence}~$!A$ as its last formula (and $\Gamma$ is taken as the
+set of !!{sentence}s in that !!{derivation} which are justified by~(2) above).  $!A$"	51-53	"kang nduwèni !!{sentence}~$!A$ minangka formula pungkasan lan
+saben premis miturut syarat~(2) dijupuk saka $\Gamma$. Kanthi mangkono, !!{sentence}s ing !!{derivation}
+iku bisa nganggo sawatara premis saka himpunan kang diwènèhaké. $!A$ iku teorema yen~$!A$"	#474 E203	Premise lines are drawn from the given Gamma without requiring all its sentences to be used.
+content/first-order-logic/proof-systems/natural-deduction.tex	25-27	"natural inferences.  Each of the logical connectives and quantifiers
+comes with two rules, an introduction and an elimination rule, and
+they each correspond to one such natural inference pattern. For"	24-26	"alami iku formalisasi sawetara inferensi alami iki. Kanggo saben konektif logis kang nduwèni argumèn\iftag{FOL}{ lan saben kuantor}{},
+ana aturan introduksi lan eliminasi kang cocog karo pola inferensi
+alami. Tuladhane, $\Intro{\lif}$ cocog karo bukti kondisional, lan"	#474	The introduction and elimination account is restricted to connectives with arguments and, in first-order mode, quantifiers.
+content/first-order-logic/proof-systems/sequent-calculus.tex	19	!A_1, \dots, !A_m \Sequent !B_1, \dots, !B_m,	19	!A_1, \dots, !A_m \Sequent !B_1, \dots, !B_n,	#474 E204	The right sequence ends with B subscript n.
+content/first-order-logic/proof-systems/tableaux.tex	24-26	"and continues with !!{signed formula}s which result from one of the
+!!{signed formula}s above it by applying one of the rules of
+inference. Each rule allows us to add one or more !!{signed formula}s"	24-27	"\emph{asumsi}, banjur diterusake kanthi panrapan jangkep aturan inferensi
+marang sawijining cabang, nganggo !!{signed formula}s kang dibutuhake lan
+wis ana ing cabang iku (ora ana kanggo \Cut{}\iftag{FOL}{ utawa
+refleksivitas identitas, lan loro kanggo substitusi identitas}{}). Saben aturan ngidini kita"	#474	Complete branch expansions use the required signed premises, including the zero-premise and two-premise cases.
+content/first-order-logic/proof-systems/tableaux.tex	31-33	"A rule applied to a complex !!{signed formula} results in the addition
+of !!{signed formula}s which are immediate sub-!!{formula}s. They come
+in pairs, one rule for each of the two signs.  For instance, the"	33-37	"Aturan kanggo konektif proposisional nambahaké formula mawa tandha kang asalé saka
+subformula langsung ing !!{signed formula} kompleks.
+\iftag{FOL}{Aturan kuantor nambahake instansi substitusi kang cocog saka
+matriks kang dikuantifikasi. }{}
+Saben konektif nduwèni pasangan aturan, siji kanggo saben tandha."	#474	Immediate subformulas pertain to propositional rules. Quantifier rules give substitution instances.
+content/first-order-logic/proof-systems/tableaux.tex	38	$\TRule{\False}{!A \land !B}$ allows a branch to be split by adding	42	$\TRule{\False}{\land}$ ngidini sawijining cabang dipecah kanthi	#474 E205	The false conjunction rule label names the connective only.
+content/first-order-logic/proof-systems/tableaux.tex	57-58	"        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]"	61-62	"        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]"	#474 E206	Both conclusions are labelled with true conjunction applied at line two.
+content/first-order-logic/proof-systems/tableaux.tex	80	systems. !!^{tableau}s also help us to find !!{structure}s that	83	logika duwe sistem !!{tableau}. !!^{tableau}s uga mbiyantu kita nemokaké \iftag{FOL}{!!{structure}s}{!!{valuation}s}	#474	The satisfying objects sought are structures or valuations according to the logic.
+content/first-order-logic/proof-systems/tableaux.tex	83-84	"open branch. The satisfying !!{structure} can be ``read off'' an open
+branch, provided every rule it is possible to apply has been applied"	87-89	"Yèn kabèh aturan kang bisa ditrapaké ing cabang bukak wis ditindakake,
+cabang iku bisa dadi dhasar kanggo mbangun
+\iftag{FOL}{!!{structure}}{!!{valuation}} kang nyukupi."	#474	The object obtained from a fully expanded open branch uses the corresponding selection as well.
+content/first-order-logic/sequent-calculus/derivations.tex	29-31	"\item Every sequent in the tree except $S$ is a premise of a correct
+  application of an inference rule whose conclusion stands directly
+  below that sequent in the tree."	29-32	"\item Saben simpul kang dudu godhong iku kesimpulan saka siji panrapan
+  aturan inferensi kang bener. Sekuen-sekuen ing simpul langsung
+  ing ndhuwuré iku persis premis-premis panrapan aturan iku, miturut
+  urutané, kalebu syarat eigenvariabelé."	#474	A nonleaf has the complete ordered list of premises of one rule, including its eigenvariable requirements.
+content/first-order-logic/sequent-calculus/proof-theoretic-notions.tex	11	  consistency for natural deduction.	11	kanggo kalkulus sekuen.	#474 E207	The local note identifies the sequent calculus.
+content/first-order-logic/sequent-calculus/provability-consistency.tex	51-54	"First suppose $\Gamma \Proves !A$, i.e., there is
+!!a{derivation}~$\pi_0$ of $\Gamma \Sequent !A$. By adding a
+$\LeftR{\lnot}$ rule, we obtain !!a{derivation} of~$\lnot !A, \Gamma
+\Sequent \quad$, i.e., $\Gamma \cup \{\lnot !A\}$ is inconsistent."	53-57	"Sepisan, upamakna $\Gamma \Proves !A$. Ana !!a{derivation}
+$\pi_0$ kanggo $\Gamma_0 \Sequent !A$, kanthi $\Gamma_0$ subhimpunan
+winates saka $\Gamma$. Kanthi aturan $\LeftR{\lnot}$, kita entuk
+!!a{derivation} saka $\lnot !A, \Gamma_0 \Sequent \quad$.
+Mula $\Gamma \cup \{\lnot !A\}$ ora konsisten."	#474 E208	The first direction starts from a finite subset Gamma zero and adds negation on the left.
+content/first-order-logic/sequent-calculus/provability-consistency.tex	55-59	"
+If $\Gamma \cup \{\lnot !A\}$ is inconsistent, there is
+!!a{derivation}~$\pi_1$ of $\lnot !A, \Gamma \Sequent \quad$. The
+following is !!a{derivation} of $\Gamma \Sequent !A$:
+\begin{prooftree}"	59-62	"Yèn $\Gamma \cup \{\lnot !A\}$ ora konsisten, jupuken subhimpunan
+winates $\Gamma_1$ saka $\Gamma$ lan !!a{derivation} $\pi_1$ saka
+$\lnot !A, \Gamma_1 \Sequent \quad$ banjur sawisé pelemahan lan pertukaran kiwa
+yèn perlu. Wit iki mènèhi $\Gamma_1 \Sequent !A$."	#474 E208	The inconsistent extension supplies a finite witness Gamma one with the negation on the left, after weakening and exchange as needed.
+content/first-order-logic/sequent-calculus/provability-consistency.tex	65-68	"  \Deduce$\lnot !A, \Gamma \fCenter$
+  \RightLabel{\Cut}
+  \BinaryInf$\Gamma \fCenter !A$
+\end{prooftree}"	69-73	"  \Deduce$\lnot !A, \Gamma_1 \fCenter$
+  \RightLabel{\Cut}
+  \BinaryInf$\Gamma_1 \fCenter !A$
+\end{prooftree}
+Amarga $\Gamma_1 \subseteq \Gamma$, kita éntuk $\Gamma \Proves !A$."	#474 E208	Cut discharges the negation while retaining Gamma one. Inclusion gives derivability from Gamma.
+content/first-order-logic/sequent-calculus/provability-propositional.tex	50-51	"      \Axiom$!A \fCenter !A$
+      \Axiom$!B \fCenter !B$"	50-54	"      \Axiom$!A \fCenter !A$
+      \RightLabel{\LeftR{\Weakening}}
+      \UnaryInf$!B, !A \fCenter !A$
+      \RightLabel{\LeftR{\Exchange}}
+      \UnaryInf$!A, !B \fCenter !A$"	#474 E209 E210	Left weakening and exchange make the first antecedent A,B.
+content/first-order-logic/sequent-calculus/provability-propositional.tex	51-53	"      \Axiom$!B \fCenter !B$
+      \RightLabel{\RightR{\land}}
+      \BinaryInf$!A, !B \fCenter !A \land !B$"	55-59	"      \Axiom$!B \fCenter !B$
+      \RightLabel{\LeftR{\Weakening}}
+      \UnaryInf$!A, !B \fCenter !B$
+      \RightLabel{\RightR{\land}}
+      \BinaryInf$!A, !B \fCenter !A \land !B$"	#474 E209 E210	Weakening gives the second branch the identical antecedent before right conjunction.
+content/first-order-logic/sequent-calculus/provability-quantifiers.tex	33-34	"\ollabel{prop:provability-quantifiers}
+\begin{tagenumerate}{prvEx,prvAll}"	33-37	"\ollabel{prop:provability-quantifiers}
+Kanggo saben terma katutup $t$, pratelan iki lumaku.
+\begin{tagenumerate}{prvEx,prvAll}
+\tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
+\tagitem{prvAll}{$\lforall[x][!A(x)] \Proves !A(t)$.}{}"	E211	The sequent proposition also specifies closed terms.
+content/first-order-logic/sequent-calculus/proving-things-quant.tex	26	term---what we will call $a$---for both the $\lforall$ and the	23-25	"kasus iki, wujude kudu kaya $!A(a) \Sequent !A(a)$. Pilih konstanta $a$ kang ora muncul ing sekuen-pungkasan.
+Konstanta iku dadi eigenvariabel kanggo aturan $\lexists$ lan terma
+katutup kanggo aturan $\lforall$. Kanthi milih terma kang padha, kita"	#474	The constant common to the universal and existential steps is fresh for the end sequent, which contains the matrix.
+content/first-order-logic/sequent-calculus/proving-things-quant.tex	107	(These all require the $\RightR{\Contraction}$~rule.)	105-106	"Nalika nggoleki bukti kanggo sekuen-sekuen iki, coba gunakna
+$\RightR{\Contraction}$ kanggo njaga salinan formula ing sukseden."	#474	Right contraction is suggested as a way to retain a succedent formula during search.
+content/first-order-logic/sequent-calculus/proving-things.tex	86	\RightLabel{\RightR{\Exchange}}	86	\RightLabel{\LeftR{\Exchange}}	#474 E213 E214	The first partial proof exchanges the antecedent formulas.
+content/first-order-logic/sequent-calculus/proving-things.tex	104	\RightLabel{\RightR{\Exchange}}	104	\RightLabel{\LeftR{\Exchange}}	#474 E213 E214	The second tree uses the same left exchange before its next expansion.
+content/first-order-logic/sequent-calculus/proving-things.tex	125	\RightLabel{\RightR{\Exchange}}	125	\RightLabel{\LeftR{\Exchange}}	#474 E213 E214	The third tree again labels the exchange on the antecedent side.
+content/first-order-logic/sequent-calculus/proving-things.tex	147	\RightLabel{\RightR{\Exchange}}	147	\RightLabel{\LeftR{\Exchange}}	#474 E213 E214	The completed proof uses left exchange at that node.
+content/first-order-logic/sequent-calculus/proving-things.tex	177-178	"rule: we have a choice to start with either the sequent $!A,
+\lnot !A \lor !B \Sequent \quad$ or the sequent $!B, \lnot !A"	176	miwiti saka sekuen $!A, \lnot !A \lor \lnot !B \Sequent \quad$ utawa	#474 E215	In the choice beginning with A, the second disjunct is the negation of B.
+content/first-order-logic/sequent-calculus/proving-things.tex	178-179	"\lnot !A \lor !B \Sequent \quad$ or the sequent $!B, \lnot !A
+\lor !B \Sequent \quad$. Since the !!{derivation} is symmetric with"	177	sekuen $!B, \lnot !A \lor \lnot !B \Sequent \quad$. Amarga	#474 E215	The symmetric choice beginning with B keeps the same disjunction of negations.
+content/first-order-logic/sequent-calculus/proving-things.tex	340	(These all require the $\RightR{\Contraction}$~rule.)	340-341	"Nalika nggoleki bukti, aturan~$\RightR{\Contraction}$ bisa mbiyantu kanggo
+njaga salinan formula ing sukseden."	#474 E216	The exercise mentions contraction as useful in retaining the succedent formula.
+content/first-order-logic/sequent-calculus/quantifier-rules.tex	80-81	"In \RightR{\lexists} and \LeftR{\lforall} there are no restrictions on
+the term~$t$. On the other hand, in the \LeftR{\lexists} and"	81	Ing \RightR{\lexists} lan \LeftR{\lforall}, $t$ kudu dadi terma katutup.	E217	The two instantiation rules use closed terms.
+content/first-order-logic/sequent-calculus/quantifier-rules.tex	82-84	"\RightR{\lforall} rules, the eigenvariable condition requires that the
+!!{constant}~$a$ does not occur anywhere outside of~$!A(a)$ in the
+upper sequent. It is necessary to ensure that the system is sound,"	82-83	"Ing \LeftR{\lexists} lan \RightR{\lforall}, !!{constant}~$a$ kudu
+absèn saka kesimpulan kabèh, kalebu matriks $!A(x)$ lan konteks."	E217 E218	The eigenconstant is absent from the whole lower sequent.
+content/first-order-logic/sequent-calculus/rules-and-proofs.tex	13-15	"\olsection{Rules and \usetoken{P}{derivation}}
+
+For the following, let $\Gamma, \Delta, \Pi, \Lambda$ represent finite"	15-17	"Ing bab iki, $(!A \liff !B)$ iku cekakan saka
+$((!A \lif !B) \land (!B \lif !A))$. Cekakan iki kudu diudhar kanthi
+rekursif sadurunge ngetrapake aturan sekuen."	#474	The chapter defines the biconditional by the two implications and requires recursive expansion.
+content/first-order-logic/sequent-calculus/sequent-calculus.tex	14-16	"  classical first-order logic.  It could use more examples and
+  exercises. To include or exclude material relevant to the sequent
+  calculus as a proof system, use the ``prfSC'' tag."	14-16	"kanggo logika \iftag{FOL}{tataran kapisan}{proposisional} klasik. Isih bisa ditambahi tuladha lan
+gladhen. Gunakna tag \texttt{prfSC} kanggo milih apa bahan ngenani
+kalkulus sekuen minangka sistem bukti arep dilebokaké."	#474	The logic named in the chapter opening depends on the active language.
+content/first-order-logic/sequent-calculus/soundness-identity.tex	23	Suppose the last inference in !!a{derivation} is $=$. Then the premise	23	Upamana inferensi pungkasan ing !!a{derivation} iku aturan $=$ kapisan. Banjur premis	#474 E219	The proof identifies the first of the identity rules.
+content/first-order-logic/sequent-calculus/soundness-identity.tex	41-42	"$\Sat{M}{!A(t_2)}$.
+\end{proof}"	45-47	"$\Sat{M}{!A(t_2)}$. Loro instansi padha karo matriks kang padha ing penetapan iki.
+Mula alesan iki uga lumaku kanggo aturan kang ngganti $!A(t_2)$
+nganggo $!A(t_1)$."	#474 E219 E220	The other identity rule follows by exchanging the two terms.
+content/first-order-logic/sequent-calculus/soundness.tex	61-65	"If the number of inferences is~$0$, then $\pi$ consists only of an
+initial sequent. Every initial sequent $!A \Sequent !A$ is obviously
+valid, since for every \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, either
+$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ or
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$."	64-71	"Yen cacah inferensine~$0$, mula $\pi$ mung dumadi saka sekuen
+wiwitan. Saben sekuen wiwitan $!A \Sequent !A$ mesthi sah, amarga
+kanggo saben \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, salah siji
+$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ utawa
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
+\iftag{prvTrue}{Sekuen $\quad\Sequent \ltrue$ uga sah amarga $\ltrue$ tansah bener.}{}
+\iftag{prvFalse}{Sekuen $\lfalse\Sequent \quad$ uga sah amarga
+$\lfalse$ tansah salah.}{}"	E221 E222	The basis includes the truth and falsity initial sequents when their symbols are primitive.
+content/first-order-logic/sequent-calculus/soundness.tex	98	  then $!C \in \Theta$ as well since $\Theta = !A, \Gamma$, and so	105-106	"  mula $!C \in \Theta$ uga, amarga $\Theta = !A, \Gamma$ kanggo pelemahan
+  kiwa lan $\Theta = \Gamma$ kanggo pelemahan tengen. Dadi"	#474 E223	The antecedent gains A under left weakening and stays Gamma under right weakening.
+content/first-order-logic/syntax-and-semantics/assignments.tex	91	    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle	93	    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle	#473 E227	The tuple for the second assignment begins with t subscript one.
+content/first-order-logic/syntax-and-semantics/assignments.tex	107-108	"Now assume $\Sat{M}{!B}[s_1]$ iff $\Sat{M}{!B}[s_2]$ for all
+!!{formula}s $!B$ less complex than~$!A$. The induction step proceeds"	110-113	"Saiki upamakna, kanggo kabeh !!{formula}s~$!B$ kang kurang rumit
+tinimbang~$!A$ lan kabeh pangaji variabel $s_1$, $s_2$ kang padha
+ing variabel bebas ing~$!B$, yen $\Sat{M}{!B}[s_1]$ yen lan mung
+yen $\Sat{M}{!B}[s_2]$. Langkah induksi dipérang"	#473 E228	The hypothesis ranges over every smaller formula and every pair of assignments agreeing on its free variables.
+content/first-order-logic/syntax-and-semantics/assignments.tex	181-182	"      arbitrary, and consider $s_1' = \Subst{s}{m}{x}$ and $s_2' =
+      \Subst{s}{m}{x}$. We have that $\Sat{M}{!B}[s_1']$. The free"	195-196	"      $s_1' = \Subst{s_1}{m}{x}$ lan $s_2' =
+      \Subst{s_2}{m}{x}$. Kita nduweni $\Sat{M}{!B}[s_1']$."	#473 E230	The two x-variants replace x in s1 and s2 respectively.
+content/first-order-logic/syntax-and-semantics/assignments.tex	280-283	"Suppose $\Lang L$ is a language without !!{function}s. Given a
+!!{structure}~$\Struct M$, $c$ !!a{constant} and $a \in \Domain M$,
+define $\Struct M[a/c]$ to be the !!{structure} that is just
+like~$\Struct M$, except that $\Assign{c}{M[a/c]} = a$. Define"	303-307	"Upamakna $\Lang L$ iku basa tanpa !!{function}s. Yen basa iki durung nduweni cukup simbol konstanta kang ora katon ing formula, gunakna perluasan basa kanthi konstanta anyar cacah tanpa wates. Kanggo
+!!{structure}~$\Struct M$, $c$ !!a{constant}, lan
+$a \in \Domain M$, tetapna $\Struct M[a/c]$ minangka
+!!{structure} kang padha karo~$\Struct M$ kajaba
+$\Assign{c}{M[a/c]} = a$. Tetepna $\Struct M \VDash !A$"	#473	The language is first expanded with fresh constants whenever the original supply is insufficient. Assigning the value to c takes place in that expansion.
+content/first-order-logic/syntax-and-semantics/assignments.tex	332	$c_1$, \dots, $c_n$ constant symbols not in~$!A$,	362-363	"ing~$!A$, $c_1$, \dots, $c_n$ simbol konstanta kang béda-béda lan ora ana
+ing~$!A$, $a_1$, \dots, $a_n \in \Domain M$, lan"	#473	The fresh constants are pairwise distinct.
+content/first-order-logic/syntax-and-semantics/assignments.tex	349	$\lforall[x][!A(x,f(x))]$ is called a \emph{Skolem normal form} of	382-384	"(Masalah iki kasus mligi saka kang diarani Teorema Skolem;
+$\lforall[x][!A(x,f(x))]$ diarani \emph{skolemisasi}
+saka $\lforall[x][\lexists[y][!A(x,y)]]$.)"	#473 E232	The term Skolemization describes this step without assuming a quantifier-free matrix.
+content/first-order-logic/syntax-and-semantics/covered-structures.tex	48	example, $\Assign{+}{M}(2,3)$ maps to~$5$, and similarly for the	50	kanthi cara lumrah---upamane, $\Assign{+}{M}(2,3)$ yaiku~$5$,	#473	The value of the binary operation at the displayed pair is five.
+content/first-order-logic/syntax-and-semantics/covered-structures.tex	54	\Value{\times(\Obj{two}, +(\Obj{three},\Obj{zero}))}{M} =\\	58-60	"\Value{\times(\Obj{two}, +(\Obj{three},\Obj{zero}))}{M} \\
+\begin{aligned}
+& =\Assign{\times}{M}(\Value{\Obj{two}}{M}, \Value{+(\Obj{three}, \Obj{zero})}{M})\\"	#473 E233	The equality sign occurs once, on the second line.
+content/first-order-logic/syntax-and-semantics/extensionality.tex	17	relative to !!a{variable} assignment~$s$, are the size of the	17-20	"!!a{structure}~$\Struct M$ relatif marang pangaji
+!!a{variable}~$s$ yaiku !!{domain} dhewe lan
+nilai kang diwenehake~$\Struct M$ lan~$s$ marang
+unsur-unsur basa kang pancen katon ing~$!A$."	#473 E234	The domain itself is among the data that determine satisfaction.
+content/first-order-logic/syntax-and-semantics/extensionality.tex	40	  First prove (by induction on~$t$) that for every term,	44-46	"  Kaping pisan, buktèkna (kanthi induksi miturut~$t$)
+  yen kanggo saben terma kang kawangun saka simbol-simbol
+  kang katon ing formula kasebut,"	#473 E235	The term induction is restricted to terms formed with symbols present in the formula.
+content/first-order-logic/syntax-and-semantics/extensionality.tex	88	  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\	104-106	"  \Value{\Subst{t}{t'}{x}}{M}[s] \\
+  \begin{aligned}[b]
+& = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\"	#473 E236	The first equality sign comes after the line break.
+content/first-order-logic/syntax-and-semantics/extensionality.tex	104-106	"
+\begin{prop}\ollabel{prop:ext-formulas} Let $\Struct M$ be
+!!a{structure}, $!A$ !!a{formula}, $t'$~a term, and $s$~a variable"	121-124	"\begin{prop}\ollabel{prop:ext-formulas}
+Upamakna $\Struct M$ iku !!a{structure},
+$!A$ iku !!a{formula}, $t'$~terma kang bebas kanggo variabel kang diganti ing formula kasebut, lan $s$~pangaji
+variabel. Mula $\Sat{M}{\Subst{!A}{t'}{x}}[s]$"	E237	The replacement term must be free for the variable being replaced.
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	46	$m_0,\dotsc,m_k < i$ such that $t_i \ident f(t_{m_0},\dotsc,t_{m_k})$.	45-46	"lan ana $m_1,\dotsc,m_k < i$ saengga
+$t_i \ident f(t_{m_1},\dotsc,t_{m_k})$. Yen perlu mbedakake,"	#473 E238	There are k earlier indices in both lists, numbered one through k.
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	184-185	"Our induction hypothesis is that every string of symbols with a
+formation sequence of length $m < n$ is in $\Frm[L]$."	185-187	"Hipotesis induksi kita yaiku saben rerangken simbol kang nduweni
+urutan pambentukan kanthi indeks pungkasan $m < n$ ana ing
+$\Frm[L]$. Miturut definisi urutan pambentukan,"	#473 E239 E241	The zero-based formation sequence uses final index m strictly below n, equivalently length at most n.
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	199	$!A_n \in \Frm[L_0]$. Suppose instead that	201	$!A_n \in \Frm[L]$. Yen ora, upamana	#473 E240 E242	The atomic case uses the language L.
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	200	$!A \equiv (!A_j \land !A_k)$. By 	202	$!A \ident (!A_j \land !A_k)$. Miturut	#473 E241	The conjunction is introduced by syntactic identity.
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	204-205	"these are proper initial subsequences of the formation sequence
+for~$!A$, they both have length less than~$n$. Therefore by"	206-207	"Amarga loro-lorone minangka bagean wiwitan sejati saka urutan
+pambentukan kanggo~$!A$, indeks pungkasané luwih cilik tinimbang~$n$."	#473	Both proper initial sequences have last index below n, hence length at most n.
+content/first-order-logic/syntax-and-semantics/formation-sequences.tex	206	the induction hypothesis, $!A_j$ and~$!A_k$ are in~$\Frm[L_0]$,	208	Mula miturut hipotesis induksi, $!A_j$ lan~$!A_k$ ana ing~$\Frm[L]$,	#473 E240 E242	The induction conclusion for the two components also uses L.
+content/first-order-logic/syntax-and-semantics/intro-semantics.tex	19	functions from the !!{domain} to itself, and !!{predicate}s are	18	fungsi kang njupuk tupel unsur saka !!{domain} miturut aritase lan ngasilake unsur ing ranah iku, lan !!{predicate}s diwenehi	#473 E243	Inputs are tuples of domain elements of the stated arity, and the output lies in the domain.
+content/first-order-logic/syntax-and-semantics/main-operator.tex	59	This is a \emph{recursive} definition of a function which maps all	59	Iki definisi eksplisit miturut kasus saka sawijining fungsi kang nggayutake kabeh	#473	The definition is explicit by cases.
+content/first-order-logic/syntax-and-semantics/main-operator.tex	90	$\land$ & conjunction & $(!A \land !B$) \\	91	$\land$ & konjungsi & $(!A \land !B)$ \\	E245	The closing parenthesis belongs to the displayed conjunction in math mode.
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	33	immediate !!{subformula} of a quantified !!{formula} has a free	32-33	"Kasus kuantor ing kene rada ruwet, amarga !!{subformula} kang
+langsung saka !!{formula} mawa kuantor bisa nduweni !!{variable} bebas,"	#473 E246	The matrix may have a free variable. Vacuous quantification is allowed.
+content/first-order-logic/syntax-and-semantics/satisfaction.tex	216-217	"clauses in the inductive definition that applies to the main
+connective. For instance, the main connective in $R(a, a) \lif (R(b,"	232-233	"gunakna klausa ing definisi induktif kang cocog karo
+operator utama (konektif utawa kuantor). Upamane, konektif utama ing"	#473	The selected clause is the one for the main operator, whether connective or quantifier.
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	56	= \{ \ltrue \}$, since $\ltrue$ is valid, $\Sat{M}{\Gamma}$. Hence,	60-61	"$\Sat/{M}{!A}$. Nalika $\Gamma = \emptyset$,
+kita nduwé $\Sat{M}{\Gamma}$."	#473	The countermodel satisfies the empty set of premises independently of a truth symbol.
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	82-84	"\begin{prob}
+\begin{enumerate}
+\item Show that $\Gamma \Entails \bot$ iff $\Gamma$ is unsatisfiable."	96-98	"\begin{prob}
+Yen falsitas iku simbol kang ditetepake, gunakna negasi penutupan
+universal sawijining tautologi minangka cekakane ing masalah iki."	#473	Defined falsity in the exercise abbreviates the negation of the universal closure of a tautology.
+content/first-order-logic/syntax-and-semantics/semantic-notions.tex	86-88	"\item Suppose $c$ does not occur in $!A$ or $\Gamma$.  Show that
+  $\Gamma \Entails \lforall[x][!A]$ iff $\Gamma \Entails
+  \Subst{!A}{c}{x}$."	99	Ing butir kaping telu, formula mung bisa nduweni variabel bebas kang dikuantifikasi, supaya loro sisih relasi akibat semantis iku ukara.	E247	For the third item the only possible free variable of the matrix is x, leaving sentences on both sides. This is the free-variable part of the erratum.
+content/first-order-logic/syntax-and-semantics/terms-formulas.tex	167	$\Obj f^2_0(t_1, t_2)$, $\Atom{\Obj A^2_0}{t_1, t_2}$ and $f^1_0(t)$,	168	$\Obj f^2_0(t_1, t_2)$, $\Atom{\Obj A^2_0}{t_1, t_2}$ lan $\Obj f^1_0(t)$,	#473 E250	The last unary function symbol is also typeset as an object-language symbol.
+content/first-order-logic/syntax-and-semantics/unique-readability.tex	52	!!{formula}, i.e., every !!{formula} must have exactly one !!{main	50-53	"ngersakake supaya !!{main operator} dadi \emph{fungsi} saka
+!!{formula} nonatomik, yaiku saben !!{formula} nonatomik kudu duwe pas siji muncule
+!!{main
+  operator}."	#473 E251	Both the domain of the main operator function and uniqueness of the main occurrence are limited to nonatomic formulas.
+content/methods/induction/induction-on-N.tex	31	again, now taking $1$ for~$n$, we have: if $P(1)$ then~$P(2)$. Since	41-42	"Saka (2) maneh, kanthi masang~$1$ ing panggonan~$k$,
+kita olèh: yèn $P(1)$ mula~$P(2)$."	#471 E571	The step substitutes one for k in the induction implication.
+content/methods/induction/inductive-definitions.tex	30	surrounded by a pair of parentheses.	41-42	"ana ekspresi kang ``trep'' ing
+loro sisihé, dikurung sapasang kurung siku."	#471	Kurung siku specifies the square brackets enclosing the expression.
+content/methods/induction/relations.tex	34	= [\mathrm{b} \circ \mathrm{a}]$, or $\mathrm{a} \sqsubseteq b$, or	52-54	"= [\mathrm{b} \circ \mathrm{a}]$,
+utawa $\mathrm{a} \sqsubseteq \mathrm{b}$,
+utawa $\mathrm{a} \sqsubseteq \mathrm{a}$."	#471 E573	The subterm disjunct sets the object-language b in roman type.
+content/methods/induction/strong-induction.tex	43	hence ``for all $l<0$, $P(0)$'' is true, whatever $P$ is.  A proof of	73-74	"mula ``kanggo saben $l<0$,
+$P(l)$'' bener, apa waé $P$."	#471 E574	The vacuous induction premise quantifies over l below zero and uses P(l).
+content/methods/induction/structural-induction.tex	69-76	"segment of a string~$t$ of symbols is any string~$s$ that agrees with
+$t$ symbol by symbol, read from the left, but $t$ is longer. So,
+e.g., $[a \circ {}$ is a proper initial segment of $[a \circ b]$, but
+neither are $[b \circ {}$ (they disagree at the second symbol) nor $[a
+\circ b]$ (they are the same length).
+
+\begin{prop}\ollabel{prop:initial}
+  Every proper initial segment of a nice term~$t$ has more $[$'s than"	127-134	"(Definisi umum pérangan wiwitan sejati kalebu rerangken kosong. Teorema sabanjuré lan kasus-kasus buktiné diwatesi marang pérangan kang ora kosong, amarga rerangken kosong nduwèni cacah loro jinis kurung padha karo nol.)
+
+\begin{prop}\ollabel{prop:initial}
+  Saben bagéan wiwitan sejati
+  kang ora kosong saka terma
+  trep~$t$ ngemot $[$ luwih
+  akèh tinimbang $]$.
+\end{prop}"	E576	The definition permits empty prefixes. The proposition and its proof use the nonempty restriction explicitly allowed by the erratum.
+content/methods/proofs/inference-patterns.tex	223-224	"  E$. (Here we've made the inference discussed in the preceding
+  subsection!)"	221-222	"  utawa $x \in E$. Iki inferensi kang wis dirembug ing
+  pérangan ``Mbuktekaké Disjungsi''."	#471	The reference names the subsection on proving a disjunction.
+content/methods/proofs/inference-patterns.tex	292	follows just from the assumption ``for some $x$, $x \in A$.''	293-294	"saéngga katut saka anggepan ``kanggo sawijining $x$, $x \in A$''
+bareng karo hipotesis liya kang digunakaké."	#471	The conclusion retains the other hypotheses used alongside the existential assumption.
+content/methods/proofs/inference-patterns.tex	310	    \notin \emptyset$'' reduces to just $x \in A$. So $x \neq	316-318	"    lan $x \notin \emptyset$'' mung dadi $x \in A$.
+    Dadi $A \neq \emptyset$ yèn lan mung yèn ana $x$
+    kang $x \in A$. Iki pratelan eksistensial. Saiki"	#471 E577	It is A that is nonempty exactly when an x belongs to it.
+content/methods/proofs/proof-by-contradiction.tex	134	    A \cup B$ iff there is \emph{some}~$x \in A$ that is $\notin C$.	158-159	"    \emph{sawijining}~$x \in A$ kang
+    $x \notin A \cup B$."	#471 E578	The witness belongs to A and is said to fall outside the union of A and B.
+content/sets-functions-relations/functions/function-basics.tex	70-71	"only returning the positive square root: $\sqrt{\phantom{X}} \colon
+\Nat \to \Real$. "	86-89	"Pemetaan iki bisa digawe fungsi kanthi
+mulihake oyod kuadrat utama kang ora negatif:
+$\sqrt{\phantom{X}} \colon\Nat \to \Real$.
+Oyod utama nol yaiku nol."	#472 E1171	The principal square root is nonnegative, with zero explicitly included.
+content/sets-functions-relations/functions/function-basics.tex	105	outputs natural numbers. Given a natural number~$n$, $g$ will output	136-137	"Kanggo wilangan asli~$x$, $g$ bakal
+menehi pandhisik saka panerus saka"	#472 E1172	The argument used to describe the natural-number output of g is x.
+content/sets-functions-relations/functions/functions-relations.tex	61-62	"Every function $f\colon A \to B$ has a graph, i.e., a relation on $A
+\times B$ defined by $f(x) = y$. On the other hand, every relation~$R"	62-63	"Saben fungsi $f\colon A \to B$ duwé graf, yaiku relasi saka $A$
+menyang~$B$ kang ditetepaké kanthi $f(x) = y$. Kosok baliné, saben relasi~$R"	#472 E1173	A graph is presented as a relation from A to B.
+content/sets-functions-relations/functions/functions-relations.tex	95-97	"\oliflabeldef{sfr:rel:ops:sec}{These notions are exactly as one would
+expect, given the definitions in \olref[sfr][rel][ops]{sec} and our
+identification of functions with relations. But two other"	95-100	"\oliflabeldef{sfr:rel:ops:sec}{Rong pangerten iki analog karo
+definisi ing \olref[sfr][rel][ops]{sec} lan anggone kita
+nganggep fungsi padha karo relasi, nanging ora persis padha:
+watesan fungsi ing kene mung nyaring koordinat masukan, dene
+watesan relasi ing kana nyaring loro koordinat. Rong operasi liyané,
+yaiku invers lan produk relatif, mbutuhake katrangan luwih jangkep."	#472 E1174 E1175	The restricted function tests only the input coordinate. Restricting the relation this way would test both coordinates.
+content/sets-functions-relations/functions/inverses.tex	149	it has a unique inverse by \olref{prop:bijection-inverse}. By a very	154-155	"duwe invers miturut \olref{prop:bijection-inverse}, kang tunggal miturut
+\olref{prop:inverse-unique}. Kanthi"	#472 E1176 E1177	Existence and uniqueness of the inverse have distinct proposition references.
+content/sets-functions-relations/relations/equivalence-relations.tex	65	For any $a$, $b$, and $n \in \PosInt$, say that $a \equiv_n b$ iff	81-82	"Kanggo wilangan asli $a$ lan $b$ sarta modulus $n \in \PosInt$,
+kita nyebut $a \equiv_n b$ yen lan mung yen"	#472 E1190 E1191	The natural-number qualification governs both a and b. The modulus is separately positive.
+content/sets-functions-relations/relations/orders.tex	78	extension relation on $A^*$ is a partial order but not a linear order,	90-95	"Relasi ekstensi ing $A^*$ iku tatanan parsial.
+Yèn alfabeté ngemot paling ora rong lambang, tatanan iki
+ora linear, amarga yèn
+$a \neq b$, mula $ab \not\sqsubseteq ba$ lan
+$ba \not\sqsubseteq ab$. Yèn alfabeté kosong, mung ana tembung kosong.
+Yèn mung ana siji lambang, saben loro tembung bisa dibandhingaké"	#472 E1192 E1193	The order need not be linear. The two-letter counterexample is distinguished from the empty and one-letter alphabets.
+content/sets-functions-relations/relations/relations-as-sets.tex	98-100	"of $L$ with $I$, which we might call $K=L\cup I$, is the \emph{less
+than or equal to} relation: $Knm$ iff $n \le m$. Similarly, $H=G \cup
+I$ is the \emph{greater than or equal to relation.} These relations"	105-109	"Gabungan $L$ karo $I=\Id{\Nat}$, kang bisa kita jenengi $K=L\cup I$,
+iku relasi \emph{kurang saka utawa padha karo}:
+$Knm$ yen lan mung yen $n \le m$.
+Semono uga, $H=G \cup I$ iku \emph{relasi luwih saka
+utawa padha karo}. Relasi $L$, $G$, $K$, lan $H$ iki"	#472 E1194	The local I is explicitly defined as the identity on the naturals and used for both weak comparisons.
+content/sets-functions-relations/relations/special-properties.tex	81	anti-symmetric. However, there are $R \subseteq A^2$ that are not	89-90	"Yèn ranahé paling ora rong anggota, ana $R \subseteq A^2$ kang
+ora refleksif lan uga ora irrefleksif. Umpamané, wènèhana gelung marang"	#472 E1196 E1197	The existence of a counterexample relation assumes a domain with at least two members.
+content/sets-functions-relations/relations/trees.tex	114-115	"infinitely many successors~$sn$, one for every $n \in \Nat$. Every $A
+\subseteq \Nat^*$ which is closed under~$\sqsubseteq$ is a"	148-150	"Saben $A\subseteq \Nat^*$ kang ora kosong lan katutup
+tumrap~$\sqsubseteq$ iku \emph{subwit}
+saka~$\Nat^*$."	#472 E1198 E1199	The prefix-closed subset called a subtree is required to be nonempty.
+content/sets-functions-relations/sets/basics.tex	87-90	"And, more generally, extensionality guarantees that there is always
+only one set of $x$'s such that $\phi(x)$.
+So, extensionality justifies calling 
+$\Setabs{x}{\phi(x)}$ \emph{the} set of $x$'s such that~$\phi(x)$."	88-93	"ditemtokake. Kanthi luwih umum, ekstensionalitas njamin paling akèh ana
+siji himpunan kabèh $x$ kang nduwèni sipat~$\phi(x)$.
+Yèn himpunané ana, $\Setabs{x}{\phi(x)}$ iku \emph{himpunan siji-sijiné} kang
+ngemot kabèh $x$ kang nduwèni sipat~$\phi(x)$.
+Anané himpunan perlu dhasar, upamané milih anggota saka sawijining
+himpunan kang wis ana."	E1200	Extensionality gives at most one such set. The example of selection from an existing set explains the separate existence issue.
+content/sets-functions-relations/sets/pairs-and-products.tex	121-125	"computer science. By convention, we count !!{element}s of~$A$ as
+sequences of length~$1$, and $\emptyset$ as the sequence of length~$0$.
+The set of \emph{all} words over~$A$ then is
+\[
+A^* = \{\emptyset\} \cup A \cup A^2 \cup A^3 \cup \dots"	135-142	"Tembung dawané~$n$ dikodhe minangka fungsi saka
+$\{1,\ldots,n\}$ menyang~$A$. Nalika $n=0$, ranahé kosong
+lan fungsi kosong $\emptyset$ dadi tembung kosong. Kode
+iki mbedakaké tembung kang dawané béda lumantar ranahé.
+Himpunan kabèh tembung ing~$A$ yaiku
+\[
+A^* = \bigcup_{n\in\Nat} \Setabs{w}{w:\{1,\ldots,n\}\to A}.
+\]"	E1201	Distinct lengths are distinguished by domains of functions, including the empty domain. This realizes the disjoint-length alternative in the erratum without adding the ordered-pair notation.
+content/sets-functions-relations/sets/unions-and-intersections.tex	121	If $A$ is a set of sets, then $\bigcap A$ is the set of objects which	131-132	"Yèn $A$ iku himpunan ora kosong kang ngemot himpunan-himpunan,
+mula $\bigcap A$ yaiku himpunan objek kang padha-padha diduweni"	#472 E1202	The family to be intersected is expressly nonempty.
+content/sets-functions-relations/size-of-sets/comparing-size.tex	44-45	"can say that a set $A$ is !!{enumerable} iff $\cardle{A}{\Nat}$, and
+that $A$ is !!{nonenumerable} iff $\cardless{\Nat}{A}$. This allows us"	45-48	"yen himpunan $A$ iku !!{enumerable} yen lan mung yen $\cardle{A}{\Nat}$.
+Kanthi Aksioma Pilihan, saben himpunan tanpa wates ngemot subhimpunan kang
+padha cacahé karo himpunan wilangan asli. Mula kanthi Aksioma Pilihan,
+$A$ iku !!{nonenumerable} yen lan mung yen $\cardless{\Nat}{A}$."	#472 E1203	The use of Choice is attached to the comparison for nonenumerability.
+content/sets-functions-relations/size-of-sets/comparing-size.tex	85-90	"  and so by the definition of~$\overline{A}$, we have $x \notin
+  \overline{A}$.  If $x \in \overline{A}$, it must satisfy the
+  defining property of~$\overline{A}$, i.e., $x \in A$ and $x \notin
+  g(x)$. Since $x$ was arbitrary, this shows that for each $x \in
+  \overline{A}$, $x \in g(x)$ iff $x \notin \overline{A}$, and so
+  $g(x) \neq \overline{A}$.  In other words, $\overline{A}$ cannot be"	91-96	"  Yen $x \in g(x)$, mula ora nyukupi $x \notin g(x)$, dadi
+  miturut definisi~$\overline{A}$, kita duwe $x \notin
+  \overline{A}$. Yèn $x \notin g(x)$, mula $x \in \overline{A}$
+  amarga $x \in A$ lan nyukupi syarat ing definisi.
+  Mula, amarga $x$ sembarang, kanggo saben $x \in A$, $x \in g(x)$ yèn lan mung yèn
+  $x \notin \overline{A}$, saéngga $g(x) \neq \overline{A}$."	#472 E1204 E1205 E1206	Both cases use a fixed x in A and the second starts with x absent from g(x), giving membership in the diagonal complement.
+content/sets-functions-relations/size-of-sets/enumerability.tex	39-41	"  !!{element} immediately preceding it.  In other words, there are
+  only finitely many elements between the first !!{element} of the
+  list and any other !!{element}. In particular, this means that every"	37-41	"\item Saben papan ing dhaptar kang isi nduwèni posisi winates. Ing dhaptar iku, !!{element} kapisan
+  ana ing posisi~$1$, kapindho ing posisi~$2$, lan saterusé.
+  Saben !!{element} sawisé kang kapisan nduwèni siji !!{element}
+  kang langsung ndhisiki, lan mung ana cacah winates !!{element}s
+  sadurungé saben papan ing dhaptar."	#472 E1207	Only finitely many entries precede each position. This is a separate condition from the unique immediate predecessor.
+content/sets-functions-relations/size-of-sets/enumerability.tex	45-46	"  differ by the order in which the !!{element}s appear: $4$, $1$,
+  $25$, $16$,~$9$ enumerates the (set of the) first five square"	42-45	"\item Himpunan~$A$ kang padha bisa duwe enumerasi beda
+  miturut urutan muncule !!{element}s: $4$, $1$,
+  $25$, $16$,~$9$ padha-padha ngenumerasi himpunan limang
+  wilangan kuadrat positif kapisan kaya $1$, $4$, $9$, $16$,~$25$."	#472 E1208	The list beginning at one consists of the first five positive squares.
+content/sets-functions-relations/size-of-sets/enumerability.tex	151	0 & 1 & -1 & 2 & -2 & 3 & \dots	150	0 & 1 & -1 & 2 & -2 & 3 & -3 & \dots	#472 E1209 E1210	The alternating enumeration includes minus three immediately after three.
+content/sets-functions-relations/size-of-sets/equinumerous-sets.tex	75	  A$ with $g(x) = y$). If, on the other hand, $g\colon \PosInt \to A$	74	  kanthi $f(x) = y$. Nanging yen $g\colon \PosInt \to A$	#472 E1211	The first surjectivity witness satisfies f(x) equal to y before g is introduced.
+content/sets-functions-relations/size-of-sets/equinumerous-sets.tex	91	  \in A$ such that $g(x) = y$). So suppose we have our	90	  saéngga $f(x) = y$. Mula upamakna ana	#472 E1212 E1213	The second witness is also the image under f.
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	17	  than the version in \olref[enm-alt]{sec}	15-17	"  $\Pow{\PosInt}$ ora bisa didhaptar, nganggo definisi ing \olref[enm]{sec}.
+  Bagean iki dirancang supaya rada luwih dhasar lan luwih rinci
+  tinimbang versi ing \olref[nen-alt]{sec}."	#472 E1222	The editorial points to the alternative nonenumerability section nen-alt.
+content/sets-functions-relations/size-of-sets/non-enumerability.tex	26	!!{nonenumerable} sets.  For any !!{enumerable} set~$A$ there is	25-27	"Kapisan, anane himpunan kang !!{nonenumerable} bisa uga wis nggumunake.
+Kanggo saben himpunan~$A$ kang ora kosong lan !!{enumerable}, ana
+fungsi !!a{surjective} $f \colon \PosInt \to A$. Yen sawijining himpunan"	#472 E1223 E1224	The surjection is asserted for a nonempty enumerable set.
+content/sets-functions-relations/size-of-sets/pairing.tex	30	if the $n$th row and $m$th column contains value~$v$, then the	30-31	"yèn baris kaping $n$ lan kolom kaping $m$ ngemot nilai~$v$ lan $m>0$,
+mula baris kaping $(n+1)$ lan kolom kaping $(m-1)$ ngemot nilai $v + 1$."	#472 E1225	The move to the preceding column requires m positive.
+content/sets-functions-relations/size-of-sets/pairing.tex	34	the sum of the natural numbers $< k$, which can be computed as	33-35	"wiwit $0$, $1$, $3$, $6$, lan sateruse. Wilangan segitiga kaping $k$
+yaiku gunggung wilangan asli kang $\leq k$, kang bisa dietung kanthi
+$k(k+1)/2$. Kanthi nggabungake rong pangamatan iki, gatekna"	#472 E1226	The kth triangular number sums through k inclusively.
+content/sets-functions-relations/size-of-sets/pairing.tex	93	complement of a finite set $\Nat$; that is, $A \subseteq \Nat$ is	93	komplemen ing $\Nat$ saka sawijining subhimpunan winates ing kono; yaiku $A \subseteq \Nat$	#472 E1227	The complement and the finite subset are both taken inside the naturals.
+content/sets-functions-relations/size-of-sets/pairing.tex	108	Show that the inverse of $f$ is an enumeration of $A \times B$.	108	Gunakna invers saka $f$ kanggo nuduhaké yèn $A \times B$ iku !!{enumerable}.	#472 E1228	The inverse is used to establish enumerability of the product. The exercise does not assert that the inverse itself enumerates it.
+content/sets-functions-relations/size-of-sets/reduction.tex	52-53	"$f(Z)$ be the sequence $s_{k}$ such that $s_{k}(n) = 1$ iff $n \in Z$,
+and $s_k(n) = 0$ otherwise.  This clearly defines a function, since"	54-55	"$f(Z)$ dadi rerangken $s$ saéngga $s(n) = 1$ yen lan mung yen $n \in Z$,
+lan $s(n) = 0$ yèn ora mangkono. Iki netepaké sawijining fungsi,"	#472 E1236	Both value clauses use s for the characteristic sequence of Z.
+content/sets-functions-relations/size-of-sets/reduction.tex	96-98	"\[
+h(n) = \underbrace{000\dots0}_{\text{$n$ $0$'s}}
+\]"	97-99	"\[
+h(n) = \underbrace{00\dots0}_{\text{$n$ wilangan $0$}}111\dots
+\]"	#472 E1237	The n initial zeroes are followed by an infinite tail of ones.
+content/turing-machines/machines-computations/combining-machines.tex	34-36	"    \item The tape alphabet is $\Sigma \cup \Sigma'$.
+    \item The start state is~$q_0$.
+    \item The transition function is the function $\delta''$ given by:"	44	 Yèn alfabeté béda, tambahna transisi kang tetep ing kahanan lan posisi sirah kang padha nalika nemoni simbol asing, tanpa ngowahi simbol. Kanggo kahanan mandheg, ora ana tambahan transisi. Gunakna transisi kang wis dijembarake menyang alfabet gabungan.	E1242	The edition uses the union-alphabet option, adding stationary self-loops for foreign symbols in nonhalting states.
+content/turing-machines/machines-computations/combining-machines.tex	39	      \delta(q,\sigma) & \text{if $q \in Q$}\\	48	      \delta(q,\sigma) & \text{yen $q \in Q$ lan transisine ditegesi}\\	#475 E1240	The original transition must be defined in the first case, separating it from handover to the second machine.
+content/turing-machines/machines-computations/combining-machines.tex	75	            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)	88	            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)	E1241	The first component machine loops from state A back to A on a stroke while moving right.
+content/turing-machines/machines-computations/combining-machines.tex	98	            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)	112	            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)	E1241	In the second component the stroke transition above A returns to A.
+content/turing-machines/machines-computations/combining-machines.tex	128	            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)	143	            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)	E1241	The combined diagram likewise loops at A on a stroke.
+content/turing-machines/machines-computations/configuration.tex	54-56	"\tuple{\TMendtape \frown I, 1, q_0}.
+\]
+\end{defn}"	63-69	"\[
+\begin{cases}
+\tuple{\TMendtape \frown I, 1, q_0} & \text{yen masukan ora kosong},\\
+\tuple{\TMendtape \frown \TMblank, 1, q_0} & \text{yen masukan kosong}.
+\end{cases}
+\]
+Kanggo masukan kosong, lebokna kothak kosong kapisan ing sisih tengen panandha supaya posisi sirah nomer siji sah. \end{defn}"	E1243 E1244	The empty-input branch appends a blank so square one is available. The nonempty case already supplies that square.
+content/turing-machines/machines-computations/configuration.tex	59-60	"The~$\frown$ symbol is for \emph{concatenation}---the input string
+begins immediately to the left end marker."	73-75	" Simbol~$\frown$ nuduhake \emph{pangandhengan
+rerangken}---rerangken masukan diwiwiti langsung
+ing sisih tengen panandha pucuk kiwa."	#475 E1243 E1245	Input starts immediately to the right of the left marker.
+content/turing-machines/machines-computations/configuration.tex	85-87	"A \emph{run of $M$ on input~$I$} is a sequence $C_i$ of configurations
+of $M$, where $C_0$ is the initial configuration of $M$ for input~$I$,
+and each $C_i$ yields $C_{i+1}$ in one step."	100-104	"\emph{Lumakune $M$ kanthi masukan~$I$}
+yaiku rerangken maksimal konfigurasi $C_i$ saka $M$,
+kanthi $C_0$ konfigurasi wiwitan $M$
+kanggo masukan~$I$, lan saben $C_i$ kang duwe konfigurasi sabanjure
+ngasilake $C_{i+1}$ ing siji langkah. Rerangken konfigurasi bisa winates utawa tanpa wates. Yèn winates, ing konfigurasi pungkasan ora ana instruksi kang ditegesi."	E1246	A run can be finite or infinite. Only configurations with a successor have to yield it in one step.
+content/turing-machines/machines-computations/configuration.tex	91-94	"\sigma)$ is undefined.  In that case, the \emph{output} of~$M$ for
+input~$I$ is~$O$, where $O$ is a string of symbols not ending
+in~$\TMblank$ such that $C = \TMendtape \concat O \concat \TMblank^j$
+for some~$j \in \Nat$. ($\TMblank^j$ is a sequence of $j$ $\TMblank$'s.)"	110-116	"\sigma)$ ora ditegesi. Ing kahanan iku, yen panandha pucuk kiwa isih ana,
+\emph{asil}~$M$ kanggo masukan~$I$ yaiku~$O$,
+ing ngendi $O$ rerangken simbol kang ora dipungkasi
+dening~$\TMblank$ lan $C = \TMendtape \concat O \concat \TMblank^j$
+kanggo sawijining~$j \in \Nat$. ($\TMblank^j$
+yaiku rerangken $j$ simbol $\TMblank$.)
+Asil mung ditegesi nalika panandha pucuk kiwa isih ana ing kothak nol. Asil bisa kosong. Yèn isi, simbol pungkasan kudu béda karo simbol kosong. \end{defn}"	E1247	Output requires the left marker in square zero, with the empty output also possible.
+content/turing-machines/machines-computations/disciplined-machines.tex	44-45	"turned into a disciplined Turing machine~$M'$ which halts on the same
+inputs and produces the same output. For instance, if the Turing"	45-47	"dadi mesin Turing tertib~$M'$ kang ngasilake asil kang padha saben $M$ nduwé asil,
+lan ora mandheg yen $M$ ora mandheg, senajan
+buktine rada dawa lan njlimet. Contone, yen mesin Turing"	#475	The converted machine preserves outputs when defined and divergence where the original diverges.
+content/turing-machines/machines-computations/disciplined-machines.tex	45-48	"inputs and produces the same output. For instance, if the Turing
+machine halts and is not on square~$1$, we can add some instructions
+to make the head move left until it finds the tape-end marker, then
+move one square to the right, then halt.  We'll leave you to think"	48-52	"mandheg nalika sirah ora ana ing kothak~$1$, kita bisa
+nambah sawetara instruksi supaya sirah obah menyang kiwa
+nganti nemokake panandha pucuk pita, banjur obah siji
+kothak menyang tengen, banjur mandheg. Kita masrahake
+marang kowe kanggo mikirake carane netepi syarat liyane. Cara mulih iki nggunakake panandha asli kang tetep ana lan béda saka panandha ing masukan. Yèn mesin bisa nimpa panandha, luwih dhisik gunakna simulasi kang njaga lan ngenali wates kiwa asli."	E1248	The return procedure presupposes preservation and recognition of the original left marker.
+content/turing-machines/machines-computations/disciplined-machines.tex	54	    from \olref[una]{ex:adder} into a disciplined machine.	57	    \olref[una]{ex:adder} kita owahi dadi mesin kang tertib kanggo masukan numerik kang ditemtokake.	#475 E1249	The discussion specifies the relevant numerical inputs for the modified addition machine.
+content/turing-machines/machines-computations/disciplined-machines.tex	67	           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)	70	           edge [loop below] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)	E1250	The stroke and right movement loop below state A returns to A.
+content/turing-machines/machines-computations/disciplined-machines.tex	74	\]\caption{A disciplined addition machine}	77	\]\caption{Mesin panambah kang tertib kanggo masukan numerik}	#475	The caption likewise limits discipline to numerical inputs.
+content/turing-machines/machines-computations/disciplined-machines.tex	93	produces output $\TMstroke^n \concat \TMblank \concat \TMstroke^n$.	97	ngasilake asil $\TMstroke^n \concat \TMblank \concat \TMstroke^n$ kanggo $n>0$, lan asil kosong kanggo $n=0$.	#475 E1251	The two blocks describe the result for positive n, with empty output specified separately at zero.
+content/turing-machines/machines-computations/introduction.tex	42-43	"of \emph{states}. At the outset, the head scans the leftmost square
+and in a specified \emph{initial state}. At each step of the"	49-50	"sirah maca kothak masukan kapisan ing sisih tengen panandha pucuk pita lan mekanisme ana
+ing \emph{kahanan wiwitan} kang wis ditemtokake."	#475 E1252	The head starts at the first square of input right of the marker, in the designated initial state.
+content/turing-machines/machines-computations/introduction.tex	120-121	"years before Turing and his colleagues at Bletchley Park built the
+code-breaking Colossus (1943), nine years before the American ENIAC"	146-147	"tuwané). Iki uga pitung taun sadurungé Tommy Flowers nggawé
+Colossus kanggo mecahaké sandhi ing Bletchley Park (1943), sangang"	#475 E1253	Tommy Flowers is identified as the builder of Colossus for Bletchley Park.
+content/turing-machines/machines-computations/introduction.tex	125-127	"tested the BINAC (1949). The Manchester SSEM has the distinction of
+being the first stored-program computer---previous machines had to be
+rewired by hand for each new task."	152-155	"Kaluwihan Manchester SSEM yaiku dadi komputer kapisan kang
+nyimpen program ing memori. Mesin-mesin sadurungé maca program saka
+pita kang dibolongi utawa kudu disambung ulang nganggo tangan kanggo
+saben tugas anyar."	#475 E1253	The two ways of programming earlier machines include reading a perforated tape as well as manual rewiring.
+content/turing-machines/machines-computations/representing-tms.tex	69-70	"For any machine and input, it is possible to trace through the 
+\emph{configurations} of the machine in order to determine the output. "	75-78	"tanpa wates. Kanggo mesin lan masukan
+sembarang, kita bisa nelusuri
+\emph{konfigurasi} mesin kanggo nemtokake
+asile yen mesin mandheg. Kita bakal menehi definisi formal"	E1255	Output is determined if the machine halts.
+content/turing-machines/machines-computations/representing-tms.tex	88	machine starts in state one, scanning the leftmost~$\TMstroke$. This	102-103	" Kaya kang katon, mesin diwiwiti ing kahanan
+nol lan maca~$\TMstroke$ paling kiwa."	#475 E1256	The configuration is described as starting in state zero.
+content/turing-machines/machines-computations/representing-tms.tex	173	rest of the instruction---the new state, new symbol, and direction of	201-202	"---simbol anyar, kahanan anyar, lan arah
+obah. Tabel mesin nggampangake nemtokake"	#475	The instruction fields occur in the order used in the table, namely new symbol, new state and movement.
+content/turing-machines/machines-computations/unary-numbers.tex	56	           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)	60	           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)	E1258	In the unary addition diagram the loop above A on a stroke returns to A.
+content/turing-machines/machines-computations/unary-numbers.tex	232-233	"    \item $M$ does not halt at all, or with an output that is not a
+    single block of~$\TMstroke$'s if $f(n_1, \dots, n_k)$ is undefined."	261-265	"    \item $M$ ora mandheg babar pisan, utawa mandheg kanthi
+    asil kang dudu siji blok~$\TMstroke$, yen
+    $f(n_1, \dots, n_k)$ ora ditegesi.
+  \end{enumerate}
+Mandheg tanpa asil kang ditegesi miturut konvensi panandha kiwa uga kalebu ora menehi asil sah."	#475 E1259	When the number function is undefined the possibilities also include halting without any defined output.
+content/turing-machines/machines-computations/variants.tex	53	that halts when it attempts to move left from square~$0$ by deleting	66-71	"obah kiwa nalika maca~$\TMendtape$, mesin mandheg.\footnote{Cara iki
+ora \emph{sakabehe} lumaku, amarga kita ora dilarang
+nulis lan maca $\TMendtape$ ing kothak saliyane
+kothak~$0$ (delengen \olref[una]{ex:mover}). Iki bisa
+diatasi kanthi nambah simbol~$\TMendtape'$ kapindho
+kanggo digunakake ing kahanan kaya mangkono. Cara iki mbutuhaké panandha asli kang tetep ana ing kothak nol. Yèn panandha bisa ditimpa, gunakna simulasi kang ngenali wates kiwa asli.}"	#475 E1260	The footnote reserves the original marker for square zero, distinguishes a copy elsewhere and calls for boundary-preserving simulation if overwritten.
+content/turing-machines/undecidability/decision-problem.tex	30-34	"proved that the function~$h(e,w)$ that halts with output~$1$ if the
+Turing machine described by~$e$ halts on input~$w$ and outputs~$0$
+otherwise, is not Turing computable.  We will show that if there were
+a Turing machine that decides validity of first-order sentences, then
+there is also a Turing machine that computes~$h$.  Since $h$ cannot be"	37-41	"kita wis mbuktekake yen fungsi~$h(e,w)$,
+kang nduwé nilai~$1$ yen mesin Turing
+kang diterangake dening~$e$ mandheg kanggo
+masukan~$w$ lan nilai~$0$ yen ora, ora
+bisa diitung dening mesin Turing. Kita"	#475 E1261	The halting function is specified by its values one and zero without presuming an algorithm.
+content/turing-machines/undecidability/enumerating-tms.tex	149	  something about why every Turing machine can be computed by a	178-180	" Terangna apa sebabe tumindake saben mesin Turing
+  bisa ditiru dening mesin ``standar'' miturut
+  pangerten anyar iku."	#475 E1262	The exercise asks for simulation of the machine behavior.
+content/turing-machines/undecidability/halting-problem.tex	67-69	"computes~$s$. We may assume, without loss of generality, that when $S$
+halts, it does so while scanning the first square (i.e., that it is
+disciplined).  This machine can be ``hooked up'' to another"	74-78	"ana mesin Turing~$S$ kang ngitung~$s$.
+%
+ Tanpa nyuda umume, kita bisa milih mesin
+iki kang tertib. Mula nalika $S$ mandheg,
+sirah maca kothak masukan kapisan ing tengen panandha. Mesin iki bisa"	#475	The chosen machine is disciplined so that it halts scanning the first input square.
+content/turing-machines/undecidability/representing-tms.tex	114	For the following, let $!A(x, y)$ be the conjunction of all !!{sentence}s	135-136	"Kanggo bagean sabanjure, $!A(x, y)$ yaiku
+konjungsi kabeh rumus kanthi wujud"	#475 E1264 E1265	The open expressions forming the conjunction are formulas.
+content/turing-machines/undecidability/representing-tms.tex	145	!A(x, y))) \land {}\\	168-170	"    ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
+& \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
+!A(x', y))) \land {}\\"	#475 E1266 E1267	For a left move the frame condition exempts the written square x prime. The boundary clause keeps zero.
+content/turing-machines/undecidability/trakhtenbrot.tex	37	  larger of~$k$ and the length of~$w$, and let	45-46	"  $\{0, \dots, n\}$, ing ngendi $n$ iku nilai
+  paling gedhé saka~$k$ lan dawa~$w$, ditambah siji,"	#475 E1271 E1272	The endpoint is one beyond the maximum of k and the length of w.
+content/turing-machines/undecidability/trakhtenbrot.tex	70	    instruction $\delta(q_0,\TMblank) = \tuple{q,\TMblank,\TMstay}$.	89	    $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$.	#475 E1268	The single transition returns to the unique state q zero.
+content/turing-machines/undecidability/trakhtenbrot.tex	72	    \Assign{\prime}{M'}(1) = 1$ and $\Assign{\prime}{M''}(2) = 2$, and	91-93	"    $\Assign{\prime}{M''}(0) =
+    \Assign{\prime}{M''}(1) = 1$ lan
+    $\Assign{\prime}{M''}(2) = 2$, lan"	#475 E1268	All three successor values belong to the double-primed structure.
+content/turing-machines/undecidability/trakhtenbrot.tex	118	!A(x, y))) \land {}\\	143-145	"    ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
+& \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
+!A(x', y) \land !B(y'))) \land {}\\"	#475 E1269 E1270	The modified left transition exempts x prime and includes B at the successor time.
+content/turing-machines/undecidability/trakhtenbrot.tex	182	  where $n = \max(k,\len{w})$ and $k$~is the least number such that	212	  ing ngendi $n = \max(k,\len{w})+1$ lan $k$~iku	#475 E1271 E1272	The finite model proof also adds one to the maximum.
+content/turing-machines/undecidability/trakhtenbrot.tex	189	  proving that $\Sat{M'}{!T(M,w) \land E(M,w)}$.	223	  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$.	#475 E1273	The exercise uses both the modified theory and the formula marker on E, as in the proof.
+content/turing-machines/undecidability/trakhtenbrot.tex	200	  So assume $\Struct{M}$ is a model of~$!T(M,w) \land !E(M, w)$. We	236	  model saka~$!T'(M,w) \land !E(M, w)$.	#475 E1274	The assumed model satisfies the modified theory together with E.
+content/turing-machines/undecidability/trakhtenbrot.tex	203-205	"  We can prove, just like in \olref[ver]{lem:config}, that if~$M$,
+  started on input~$w$, has not halted after~$n$ steps, then $!T'(M,w)
+  \Entails !C(M, w, n) \land !B(\num{n})$. Since $M$ started on"	239-243	"  Kita bisa mbuktekake, kaya ing
+  \olref[ver]{lem:config}, yen~$M$ kang diwiwiti
+  nganggo masukan~$w$ durung mandheg sawisé~$n$
+  langkah kanthi n positif, mula $!T'(M,w) \Entails !C(M, w, n)
+  \land !B(\num{n})$. Amarga $M$ kang diwiwiti"	#475 E1275	The entailment of B is only claimed for positive times in the nonhalting argument.
+content/turing-machines/undecidability/trakhtenbrot.tex	206-207	"  input~$w$ does not halt, $!T'(M,w) \Entails !C(M, w, n) \land
+  !B(\num{n})$ for all~$n \in \Nat$. Note that by"	243-246	"  \land !B(\num{n})$. Amarga $M$ kang diwiwiti
+  nganggo masukan~$w$ ora mandheg, mula
+  $!T'(M,w) \Entails !C(M, w, n) \land
+  !B(\num{n})$ kanggo kabeh~$n \in \Nat$ kang positif."	#475 E1275	The quantified conclusion uses every positive time, starting with the first transition.
+content/turing-machines/undecidability/trakhtenbrot.tex	220	  steps, then $!T'(M,w) \Entails !B(\num{n})$.	264-265	"  nganggo masukan~$w$ durung mandheg sawisé~$n$
+  langkah kanthi n positif, mula $!T'(M,w) \Entails !B(\num{n})$."	#475 E1275	The exercise also assumes positive n.
+content/turing-machines/undecidability/trakhtenbrot.tex	240-241	"  There can be no !!{derivation} system that is sound and complete for
+  \emph{finite} validity, i.e., !!a{derivation} system which has $\Proves !B$"	292-294	"  Ora mungkin ana sistem !!{derivation} efektif kang ngemu
+  jaminan semantis lan jangkep tumrap kasahihan
+  \emph{winates}, yaiku"	E1276	The corollary expressly concerns effective derivation systems.
+content/turing-machines/undecidability/trakhtenbrot.tex	254-256	"  \olref[tur][und][uns]{thm:valid-ce}. Use this to argue that if
+  there were !!a{derivation} system for finite validity, then finite
+  satisfiability would be decidable."	312-314	"  iki kanggo nuduhake yen seandhane ana
+  sistem !!a{derivation} efektif tumrap kasahihan winates,
+  panyukupan sacara winates bakal bisa diputusake."	E1276	The exercise also assumes effectiveness of the derivation system for finite validity. Soundness and completeness are explicit in the corollary.
+content/turing-machines/undecidability/universal-tm.tex	21-22	"enumeration, it now makes sense to talk of the $1$st, $2$nd, \dots,
+$e$th Turing machine.  These numbers are called \emph{indices}."	24-26	"kita bisa nyebut mesin Turing kapangka-$1$,
+kapangka-$2$, \dots, kapangka-$e$. Wilangan
+iki diarani \emph{indeks}. Indeks nol uga sah; enumerasi kanggo ranah wilangan asli iki diwiwiti saka nol."	E1277	The following sentence explicitly permits index zero and says the enumeration begins at zero.
+content/turing-machines/undecidability/universal-tm.tex	71-72	"  To actually produce~$U$ is basically impossible, since it is an
+  extremely complicated machine. But we can describe in outline how it"	82-83	"  Amarga mesin iki rumit banget, ing kene kita ora menehi kabeh instruksi kanggo mbangun~$U$ kanthi nyata. Nanging kita bisa
+  njlentrehake garis gedhé carane makarya, banjur"	E1278	The passage explains why the instructions are omitted and gives the outline. It avoids suggesting that the machine cannot be produced.
+content/turing-machines/undecidability/universal-tm.tex	87	  single~$\TMstroke$, the code for~$\TMendtape$.	102	  siji~$\TMstroke$, yaiku kode kanggo~$\TMendtape$. Saben cathetan diwatesi panandha mligi supaya komponen kosong ora kecampur. Kothak virtual dinomeri wiwit nol; simbol kosong kapisan kanggo masukan kosong lan simbol kosong ing saben kothak anyar diwakili kode loro.	#475 E1280	The simulated first blank on empty input and further new squares are represented by the two-stroke code.
+content/turing-machines/undecidability/universal-tm.tex	112-113	"    erase a~$\TMstroke$ or add a~$\TMstroke$ (if the instruction says
+    to move left or right, respectively)."	133-135	"    siji~$\TMstroke$ utawa tambah siji~$\TMstroke$
+    (yen instruksine obah kiwa utawa tengen,
+    miturut urutane). Kanggo obah kiwa, kurangana penghitung yèn positip lan tetepna nol yèn wis nol. Yèn sirah tetep ing panggonan, penghitung tetep. Yèn posisi anyar ngluwihi pérangan pita virtual kang kacathet, tambahna kode simbol kosong."	#475 E1282	The head counter stops at zero on left moves and stays unchanged on stationary moves. Newly reached squares receive the blank code.
+content/turing-machines/undecidability/universal-tm.tex	123-125	"  If in step~\olref{find-inst} it turns out that the description
+  of~$M_e$ contains no instruction for the current
+  ``state''/``symbol'' pair, then $M_e$ would halt. If this happens,"	146-149	"  Yen ing langkah~\olref{find-inst} katemu yen
+  andharan~$M_e$ ora ngemot instruksi kanggo
+  pasangan ``kahanan''/``simbol'' saiki,
+  $M_e$ bakal mandheg. Priksa manawa kothak virtual nomer nol ngemot panandha. Buwangen panandha saka calon asil lan buwangen kabèh simbol kosong ing pucuk tengen. Isi kosong ngasilaké nol. Isi liyane sah yèn saben simbol awujud guratan. Yen iki kedadeyan lan isi sah,"	#475 E1283	The decoder checks the marker, removes it and trailing blanks, then accepts a run of strokes including the empty run for zero.
+content/turing-machines/undecidability/universal-tm.tex	126-130	"  $U$ erases the part of its tape to the left of the ``tape.'' For
+  each block of three~$\TMstroke$'s (representing a~$\TMstroke$ on
+  $M_e$'s tape), it writes a $\TMstroke$ on the left end of its own
+  tape, and successively erases the ``tape.'' When this is done,
+  $U$'s~tape contains a single block of~$\TMstroke$'s of length~$m$."	150-156	"  $U$ mbusak cathetan pakaryan ing sisih kiwa
+  ``pita,'' kanthi tetep njaga panandha fisik ing kothak nomer nol. Kanggo saben blok telung~$\TMstroke$
+  (kang nggambarake siji~$\TMstroke$ ing pita~$M_e$),
+  mesin nulis siji $\TMstroke$ ing pucuk kiwa
+  pitane dhewe lan mbusak ``pita'' sithik-sithik.
+  Yen wis rampung, pita~$U$ ngemot siji blok
+  $\TMstroke$ kang dawane~$m$."	#475 E1283	Working data are cleared while the physical marker is kept. Each remaining triple contributes one output stroke.
+content/turing-machines/undecidability/universal-tm.tex	132-136	"  If $U$ encounters something other than a block of
+  three~$\TMstroke$'s on the ``tape,'' it immediately halts. Since
+  $U$'s~tape in this case does not contain a single block
+  of~$\TMstroke$'s, its output is not a natural number, i.e., $f(e,n)$
+  is undefined in this case."	159-163	"  Yen $U$ nemoni bab saliyane blok telung~$\TMstroke$
+  ing isi ``pita'' sawise panandha lan simbol kosong pungkasan dibuwang, utawa panandha virtual nomer nol wis ilang, mesin mbusak kabeh cathetan pakaryan, nulis simbol mligi kang dudu guratan ing kothak siji, banjur mandheg. Amarga
+  ing kahanan iki pita~$U$ ora ngemot siji blok
+  $\TMstroke$, asilé dudu wilangan asli,
+  yaiku $f(e,n)$ ora ditegesi ing kahanan iki."	#475 E1283	An invalid block or missing virtual marker still leads to a halt with nonnumerical output. This version uses a distinguished nonstroke symbol to indicate the failure.
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	26	scanning the leftmost square on the tape.  The machine $E \concat D$	27-31	"kang cocog, banjur mandheg karo sirah kang maca kothak
+masukan kapisan ing tengen panandha pucuk pita. Mula mesin $E \concat D$, yen diwenehi
+masukan $e$ lan $w$, mula-mula ngitung~$!T(M_e, w) \lif
+!E(M_e, w)$, banjur nglakokake mesin masalah putusan~$D$
+nganggo asil iku minangka masukan. $D$ mandheg kanthi asil~$1$"	#475 E1284	The encoding machine leaves its head at square one for D to read the first square of the output.
+content/turing-machines/undecidability/unsolvability-decision-problem.tex	44	  Suppose satisfiability were decidable by a Turing machine~$S$. Then	52-53	"  Upamane apa sawijining ukara bisa dicukupi iku bisa diputusake
+  dening mesin Turing~$S$. Pilih S kang tertib, supaya asil biner ana ing kothak siji lan sirah bali menyang kono. Banjur kita bisa ngrampungake"	E1285	The machine is chosen disciplined, with its binary output at square one and the head returned there. There is no separate cross-reference.
+content/turing-machines/undecidability/verification.tex	52	$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$ iff $T$, when run on input~$w$	73-75	"$\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$
+yen lan mung yen $M$, sawisé lumaku
+nganggo masukan~$w$ nganti $n$ langkah,"	#475 E1286	The state interpretation describes the machine M running on w.
+content/turing-machines/undecidability/verification.tex	69-71	"\le i \le k$ and $k$ is the right-most non-blank square of the tape at
+time~$0$, or the right-most square the tape head has visited after $n$
+steps, whichever is greater."	99-103	"$0 \le i \le k$, lan $k$ yaiku kothak paling
+tengen kang dicakup masukan awal, kalebu simbol kosong pungkasan, ing wektu~$0$,
+utawa kothak paling tengen kang wis ditekani
+sirah maca-nulis sawisé $n$ langkah, endi
+wae kang luwih gedhé. Kothak masukan kapisan wis ditekani ing wektu nol, mula wates prefiks paling sithik siji. Simbol kosong ing pucuk masukan ora nyuda wates iki."	#475 E1287	The represented prefix covers the full input including trailing blanks, and every visited square including the initial head position.
+content/turing-machines/undecidability/verification.tex	95-98	"since $\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
+\num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$, as
+$\tuple{q',\sigma'} \in X$. "	132-135	"amarga $\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$,
+amarga $\tuple{q,\sigma} \in X$."	#475 E1288	The state and symbol in the antecedent are the fixed witnesses q and sigma. The disjunction binds a separate pair.
+content/turing-machines/undecidability/verification.tex	109	For each $n$, if $M$ has not halted after $n$ steps, $!T(M, w)	148-150	"Kanggo saben $n$, yen $M$ durung
+mandheg sadurunge $n$ langkah, mula
+$!T(M, w) \Entails !C(M, w, n)$."	#475 E1289 E1290	The lemma includes the first halting configuration, assuming no halt before step n.
+content/turing-machines/undecidability/verification.tex	114-115	"Induction basis: If $n = 0$, then the conjuncts of $!C(M, w, 0)$ are
+also conjuncts of $!T(M, w)$, so entailed by it."	154-156	"Landhesan induksi: Yen $n = 0$ lan $w$ ora kosong, konjungsi-konjungsi
+ing $!C(M, w, 0)$ uga ana ing $!T(M, w)$,
+mula bisa didudut saka iku. Kanggo masukan kosong, simbol kosong ing kothak siji ndhèrèk saka aksioma penerus lan klausa pita kosong. Saka transitivitas dipikolehi klausa tumrap kothak sawisé kothak siji. Induksi uga tekan konfigurasi mandheg kapisan. Saben langkah nggunakake hipotesis manawa mesin durung mandheg ing wektu sadurungé."	#475 E1291	The direct conjunct argument is restricted to nonempty input. For empty input the successor, blank tail and transitivity give the first square and remaining tail.
+content/turing-machines/undecidability/verification.tex	122	Suppose $n > 0$ and after $n$ steps, $M$ started on $w$ is in	166-167	"Upamane $n \ge 0$ lan sawisé $n$ langkah,
+$M$ kang diwiwiti nganggo $w$ ana ing"	#475 E1290 E1292	The inductive step starts at n greater than or equal to zero.
+content/turing-machines/undecidability/verification.tex	165-166	"& \qquad\Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\"	214	& \qquad \bigwedge_{\substack{0\le i\le k\\ i\neq m}}\Obj S_{\sigma_i}(\num{i},\num{n}') \land {}\\	#475	The conjunction of unchanged symbols excludes the cell m that was just overwritten. The later prose makes the same exclusion.
+content/turing-machines/undecidability/verification.tex	207	  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\	266	  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\	#475 E1293	In the general left-move implication the frame condition is applied at the old position x prime.
+content/turing-machines/undecidability/verification.tex	208-210	"& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+    y)) \lif {}]\\
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')"	267-269	"& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+    y)) \lif {}]\\
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')"	#475 E1294 E1295	The left-edge transition at zero uses q as its current state and q prime as its new state.
+content/turing-machines/undecidability/verification.tex	218	\num{n}') \land !A(\num{l}, \num{n}))	278-279	"& \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
+\num{n}') \land !A(\num{l}', \num{n}))"	#475 E1293	The specialized condition at a positive starting position uses the successor of the numeral for l.
+content/turing-machines/undecidability/verification.tex	221-222	"& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land"	284-285	"& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land"	#475 E1294 E1295	The instantiated left-edge implication repeats q and q prime at position zero.
+content/turing-machines/undecidability/verification.tex	227-228	"&\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\"	290	& \qquad \bigwedge_{\substack{0\le i\le k\\ i\neq m}}\Obj S_{\sigma_i}(\num{i},\num{n}') \land {}\\	#475	Only unchanged symbol positions i different from m appear in this conjunction.
+content/turing-machines/undecidability/verification.tex	248-249	"$\Obj S_{\sigma_i}(\num{i}, \num{n})$ and $!A(m, n)$ (assuming $i \neq
+m$, i.e., either $i < m$ or $m < i$)."	313-315	"saka $\Obj S_{\sigma_i}(\num{i}, \num{n})$
+lan $!A(\num{m}, \num{n})$, bebarengan karo aksioma tuwuhe penerus lan transitivitas kanggo $<$ ing $!T(M,w)$ (kanthi nganggep $i \neq m$,
+yaiku $i < m$ utawa $m < i$)."	#475 E1296	The frame formula uses numerals. Successor growth and transitivity provide the required comparability at distinct positions.
+content/turing-machines/undecidability/verification.tex	305-307	"In other words, we construct the !!{structure}~$\Struct{M}$ so that it
+describes what $M$ started on input~$w$ actually does, step by step.
+Clearly, $\Sat{M}{!T(M, w)}$. If $\Entails !T(M, w) \lif !E(M, w)$,"	390	saben langkah. Yen mesin wis mandheg, gunakna konfigurasi pungkasan kang padha kanggo interpretasi wektu sabanjure; ora ana instruksi kang cocog, mula klausa transisi ora njaluk owah anyar. Kanthi klausa iki,	E1297	After halting the final configuration remains fixed for the interpretation of all later times.

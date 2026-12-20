@@ -1,0 +1,59 @@
+% Part: first-order-logic
+% Chapter: natural-deduction
+
+\documentclass[../../../include/open-logic-chapter]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olchapter{fol}{ntd}{Deduksi Alami}}
+      {\olchapter{pl}{ntd}{Deduksi Alami}}
+
+\begin{editorial}
+Bab iki nyuguhaké sistem deduksi alami kanthi gaya Gentzen lan
+Prawitz. Gunakna tag \texttt{prfND} kanggo milih apa bahan ngenani
+deduksi alami minangka sistem bukti arep dilebokaké.
+\end{editorial}
+
+Bab iki nepungaké deduksi alami kanthi gaya Gentzen lan Prawitz.
+
+Bab iki nerangaké carané ngenalaké asumsi lan mbubaraké asumsi,
+kanthi tuladha bukti lan teorema kasahihan.
+% Tag kanggo milih sistem bukti iki yaiku prfND.
+
+\olimport{rules-and-proofs}
+
+\olimport{propositional-rules}
+
+\iftag{FOL}{%
+  \olimport{quantifier-rules}
+}{}
+
+\olimport{derivations}
+
+\olimport{proving-things}
+
+\iftag{FOL}{%
+  \olimport{proving-things-quant}
+}{}
+
+\olimport{proof-theoretic-notions}
+
+\olimport{provability-consistency}
+
+\olimport{provability-propositional}
+
+\iftag{FOL}{%
+  \olimport{provability-quantifiers}
+}{}
+
+\olimport{soundness}
+
+\iftag{FOL}{%
+  \olimport{identity}
+  \olimport{soundness-identity}
+}{}
+
+\OLEndChapterHook
+
+\end{document}

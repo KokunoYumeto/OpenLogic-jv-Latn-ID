@@ -1,0 +1,139 @@
+% open-logic-complete.tex
+% master file to produce a complete release version
+% without references, markup, etc.
+
+\documentclass[openany]{memoir}
+
+% we're compiling from main directory
+% \newcommand{\olpath}{.}
+
+% For a localization, put this file in `locale/<langid>/`
+% Comment out the line above, and uncomment the following line
+\newcommand*{\olpath}{../..}
+
+% For a localization, uncomment the following lines and replace
+% <langid> by the two-character language code and <language> by the
+% babel language name of your translation
+\newcommand*{\ollangid}{jv}
+\newcommand*{\ollanguage}{english}
+
+\usepackage{mathpazo}
+\usepackage{helvet}
+\usepackage{courier}
+\linespread{1.05} % Palatino looks better with this
+
+\usepackage{gitinfo2}
+
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
+\providecommand*{\oljobname}{open-logic-complete}
+\input{\olpath/sty/open-logic.sty}
+\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
+
+\input{\olpath/sty/open-logic-defer.sty}
+
+\includeenv{editorial}
+
+\problemsperchapter
+
+\let\cleardoublepage\clearpage
+
+\pagestyle{plain}
+
+\input{open-logic-coverage.sty}
+
+\AtBeginDocument{\iftag{defIff}{\typeout{OLP-COMPLETE-TAG-defIff=TRUE}}{\typeout{OLP-COMPLETE-TAG-defIff=FALSE}}}
+
+\hypersetup{pdftitle={The Open Logic Text. Basa Jawa},
+  pdfauthor={Open Logic Project},pdflang={jv-Latn-ID},
+  pdfsubject={Terjemahan AI. Tèks Open Logic Project a699128f.}}
+\AtBeginEnvironment{table}{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{aml}} and test {\ifdefstring{\theolsection}{acc}}}
+    {\setlength{\tabcolsep}{3.7pt}}{}}
+\makeatletter
+\newcommand{\JvRelationLine}[1]{%
+  \noindent\hyperref[sfr:rel:#1:sec]{\ref*{sfr:rel:#1:sec}\quad\nameref*{sfr:rel:#1:sec}}%
+  \quad\dotfill\quad\pageref{sfr:rel:#1:sec}\par}
+\olpcovafter{OLP-0719}{%
+  \par\noindent Rembugan ngenani relasi ana ing Bab~\ref{sfr:rel::chap},
+  wiwit kaca~\pageref{sfr:rel::chap}.\par\medskip
+  \JvRelationLine{set}%
+  \JvRelationLine{ref}%
+  \JvRelationLine{prp}%
+  \JvRelationLine{eqv}%
+  \JvRelationLine{ord}%
+  \JvRelationLine{grp}%
+  \JvRelationLine{tre}%
+  \JvRelationLine{ops}}
+\makeatother
+\NewCommandCopy\JvVolumeSection\olsection
+\RenewDocumentCommand\olsection{o m}{%
+  \ifdefstring{\theolchapter}{ntd}{%
+    \ifstrequal{#2}{Aturan Proposisional}{%
+      \par
+      \ifdim\dimexpr\pagegoal-\pagetotal\relax<12\baselineskip
+        \newpage
+      \fi
+    }{}%
+  }{}%
+  \IfNoValueTF{#1}{\JvVolumeSection{#2}}{\JvVolumeSection[#1]{#2}}}
+\begin{document}
+
+\begin{titlingpage}
+\begin{raggedleft}
+\HUGE
+\selectfont\bfseries\sffamily
+\MakeUppercase{\OLTname}
+\vskip 3ex
+\normalfont\huge
+Basa Jawa
+\ifdefined\ollangid
+  \quad (\texttt{\ollangid})
+\fi
+\vskip 4ex
+\textbf{\href{http://openlogicproject.org/}{\OLPname}}
+\vskip 4ex
+\Large
+Sumber basa Inggris:
+\href{https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877}{\gitDescribe{} (\gitBranch)}\\
+\gitAuthorDate
+
+\end{raggedleft}
+
+\vfill
+\begingroup\small\raggedright
+\textbf{Terjemahan AI ing basa Jawa nganggo aksara Latin}\par\medskip
+Tèks anggitané Open Logic Project.
+\href{https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/4066b3df15e90c76a9a05eaf41d76ac8f3d2e824}{Terjemahan basa Jawa}
+diprodhuksi nganggo OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol lan GPT-6.1 Sol,
+upaya nalar Ultra). GPT-6.0 Astra lan GPT-6 Astra (ChatGPT Pro) nyelarasaké
+tèks lan nata buku. Claude Opus 5.5 (Anthropic, max) nggabungaké bahan
+lan nyiapaké edhisi sadurungé. OpenAI Codex (GPT-6.3 Astra, upaya nalar max)
+nerjemahaké pérangan tambahan, nyunting lan nata edhisi iki.\par
+\medskip
+Lisènsi tèks CC BY 4.0. Foto manut katemtuan saben sumber.\par
+\endgroup
+
+\vfill
+
+\ollicense
+
+\end{titlingpage}
+
+\pagestyle{headings}
+
+\OLCoverageAbout{OLP-0001}
+
+\tableofcontents*
+
+\olimport[content]{content}
+
+\OLCoverageRemaining
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\end{document}
+

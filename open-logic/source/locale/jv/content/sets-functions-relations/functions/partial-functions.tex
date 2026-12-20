@@ -1,0 +1,74 @@
+% Part: sets-functions-relations
+% Chapter: functions
+% Section: partial-functions
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+
+\begin{document}
+
+\olfileid[jv]{sfr}{fun}{par}
+
+\olsection{Fungsi Parsial}
+
+\begin{explain}
+Kadhangkala migunani yen definisi fungsi dilonggari, saengga
+ora kudu ditetepake asile kanggo kabeh
+masukan kang bisa diwenehake. Pemetaan kaya mangkono diarani \emph{fungsi parsial}.
+\end{explain}
+
+\begin{defn}
+\emph{Fungsi parsial} $f \colon A \pto B$ yaiku pemetaan kang
+masangake saben !!{element} saka~$A$ karo paling akeh siji !!{element} saka~$B$.
+Yen $f$ menehi sawijining anggota saka~$B$ minangka asil tumrap $x \in A$, kita nyebut $f(x)$
+\emph{ditetepake}, lan yen ora, \emph{ora ditetepake}. Yen $f(x)$ ditetepake,
+kita nulis $f(x) \fdefined$; yen ora, $f(x) \fundefined$.
+\emph{Ranah} fungsi parsial~$f$ yaiku subhimpunan saka~$A$ kang
+ing kono fungsi iku ditetepake, yaiku $\dom{f} = \Setabs{x \in A}{f(x) \fdefined}$.
+\end{defn}
+
+\begin{ex}
+Saben fungsi $f\colon A \to B$ uga fungsi parsial. Fungsi parsial
+kang ditetepake kanggo saben masukan ing~$A$, yaiku kang nganti saiki
+mung diarani fungsi, uga diarani fungsi \emph{total}.
+\end{ex}
+
+\begin{ex}
+Fungsi parsial $f \colon \Real \pto \Real$ kang diwenehake dening $f(x) = 1/x$
+ora ditetepaké kanggo $x = 0$, lan katetepaké kanggo saben masukan
+real saliyané nol.
+\end{ex}
+
+\begin{prob}
+Yen diwenehi $f\colon A \pto B$, tetepna fungsi parsial $g\colon B \pto
+A$ kanthi: kanggo saben $y \in B$, yen ana siji-sijine $x \in A$ kanthi
+$f(x) = y$, mula $g(y) = x$; yen ora, $g(y) \fundefined$. Tuduhna yen
+$f$ injektif ing ranahé, mula $g(f(x)) = x$ kanggo kabeh $x \in \dom{f}$, lan
+$f(g(y)) = y$ kanggo kabeh $y \in \ran{f}$.
+\end{prob}
+
+\begin{defn}[Graf fungsi parsial]
+Upamakna $f\colon A \pto B$ sawijining fungsi parsial. \emph{Graf} saka~$f$
+yaiku relasi $R_f \subseteq A \times B$ kang ditetepake kanthi
+\[
+R_f = \Setabs{\tuple{x,y}}{f(x) = y}.
+\]
+\end{defn}
+
+\begin{prop}
+Upamakna $R \subseteq A \times B$ duwe sipat iki: yen $Rxy$
+lan $Rxy'$ lumaku bebarengan, mula $y = y'$. Banjur $R$ iku graf fungsi parsial
+$f\colon A \pto B$ kang ditetepake kanthi: yen ana $y$ kanthi
+$Rxy$, mula $f(x) = y$; yen ora, $f(x) \fundefined$. Yen $R$ uga
+\emph{serial}, yaiku kanggo saben $x \in A$ ana $y \in B$ kanthi
+$Rxy$, mula $f$ iku total.
+\end{prop}
+
+\begin{proof}
+Upamana ana $y$ kanthi $Rxy$. Yèn ana $y' \neq y$ liya kanthi
+$Rxy'$, syarat kanggo $R$ bakal dilanggar. Mula yèn ana $y$ kanthi
+$Rxy$, $y$ iku tunggal, saéngga $f$ katetepaké kanthi becik.
+Cetha yèn $R_f = R$ lan $f$ total yèn~$R$ serial.
+\end{proof}
+
+\end{document}

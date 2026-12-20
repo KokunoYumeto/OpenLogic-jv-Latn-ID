@@ -1,0 +1,113 @@
+% Part: first-order-logic
+% Chapter: natural-deduction
+% Section: quantifier-rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{fol}{ntd}{qrl}
+
+\olsection{Aturan Kuantor}
+
+\subsection{Aturan kanggo $\lforall$}
+
+\begin{defish}
+\AxiomC{$!A(a)$}
+\RightLabel{\Intro{\lforall}}
+\UnaryInfC{$\lforall[x][\Atom{!A}{x}]$}
+\DisplayProof
+\hfill
+\AxiomC{$\lforall[x][\Atom{!A}{x}]$}
+\RightLabel{\Elim{\lforall}}
+\UnaryInfC{$!A(t)$}
+\DisplayProof
+\end{defish}
+
+Ing aturan kanggo~$\lforall$, $t$ iku terma katutup (terma kang ora
+ngemot variabel), lan $a$~iku !!a{constant} kang ora muncul ing
+kesimpulan~$\lforall[x][!A(x)]$, utawa ing sembarang asumsi kang
+!!{undischarged} ing !!{derivation} kang pungkasane premis~$!A(a)$.
+Kita ngarani $a$ \emph{eigenvariabel} saka inferensi
+\Intro{\lforall}.\footnote{Kita nggunakake istilah ``eigenvariabel''
+senajan $a$ ing aturan ndhuwur iku konstanta. Iki amarga alesan
+sajarah.}
+
+\subsection{Aturan kanggo $\lexists$}
+
+\begin{defish}
+\AxiomC{$\Atom{!A}{t}$}
+\RightLabel{\Intro{\lexists}}
+\UnaryInfC{$\lexists[x][\Atom{!A}{x}]$}
+\DisplayProof
+\hfill
+\AxiomC{$\lexists[x][\Atom{!A}{x}]$}
+\AxiomC{[$\Atom{!A}{a}$]$^n$}
+\DeduceC{$!C$}
+\DischargeRule{\Elim{\lexists}}{n}
+\BinaryInfC{$!C$}
+\DisplayProof
+\end{defish}
+
+Maneh, $t$ iku terma katutup, lan $a$ iku !!a{constant} kang ora
+muncul ing premis $\lexists[x][!A(x)]$, ing kesimpulan~$!C$, utawa ing
+sembarang asumsi kang !!{undischarged} ing !!{derivation}s kang
+pungkasane premis loro mau. Pangecualiané mung asumsi $!A(a)$
+kang dipilih kanggo dibubaraké ing derivasi premis cilik. Kita ngarani $a$ \emph{eigenvariabel} saka inferensi \Elim{\lexists}.
+
+Ing \Intro{\lforall}, eigenvariabel kudu absèn saka kesimpulan lan
+asumsi kang !!{undischarged} ing derivasi premis. Ing
+\Elim{\lexists}, eigenvariabel kudu absèn saka premis eksistensial,
+kesimpulan, lan asumsi kang tetep mbukak sawisé inferensi.
+Kaloro watesan mau diarani \emph{syarat eigenvariabel}.
+
+\begin{explain}
+Kanggo !!a{formula} $!A$ lan !!{variable}~$x$, notasi~$!A(x)$
+nuduhaké variabel kang dipilih kanggo substitusi. Ing konteks kang padha,
+$!A(t)$ banjur minangka cekakan saka~$\Subst{!A}{t}{x}$. Dadi, kita
+uga bisa nulis aturan $\Intro\lexists$ minangka:
+\begin{prooftree}
+\AxiomC{$\Subst{!A}{t}{x}$}
+\RightLabel{\Intro{\lexists}}
+\UnaryInfC{$\lexists[x][!A]$}
+\end{prooftree}
+Gatekna yen $t$ bisa wae wis muncul ing~$!A$; tuladhane, $!A$~bisa
+awujud~$\Atom{\Obj P}{t,x}$. Mula, nginferensi
+$\lexists[x][\Atom{\Obj P}{t,x}]$ saka~$\Atom{\Obj P}{t,t}$ iku
+panrapan $\Intro\lexists$ kang bener. Kita bisa “ngganti” siji utawa
+luwih munculan~$t$ ing premis, ora kudu kabèh, nganggo !!{variable}
+kaiket~$x$. Nanging, syarat eigenvariabel ing
+$\Intro\lforall$ lan~$\Elim\lexists$ mbutuhake supaya !!{constant}~$a$
+ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener nginferensi
+$\lforall[x][\Atom{\Obj P}{a,x}]$ saka $\Atom{\Obj P}{a,a}$
+nganggo~$\Intro\lforall$.
+\end{explain}
+
+\begin{explain}
+Ing \Intro{\lexists} lan \Elim{\lforall} ora ana syarat eigenvariabel,
+lan $t$ bisa awujud sembarang terma katutup, mula kita ora perlu
+kuwatir bab syarat kasebut.
+Ing \Elim{\lexists} lan \Intro{\lforall}, !!{constant}~$a$ kudu
+nyukupi syarat eigenvariabel kanggo kesimpulan, premis eksistensial,
+lan asumsi !!{undischarged} kang wis kasebut. Syarat iki perlu kanggo njamin yen sistem
+iku sah, yaiku sistem mung !!{derive}s !!{sentence}s saka asumsi kang
+!!{undischarged} nalika ukara kasebut pancen ndherek saka asumsi mau.
+Tanpa syarat iki, inferensi iki bakal diidinake:
+\begin{prooftree}
+  \AxiomC{$\lexists[x][!A(x)]$}
+  \AxiomC{$\Discharge{!A(a)}{1}$}
+  \RightLabel{*\Intro{\lforall}}
+  \UnaryInfC{$\lforall[x][!A(x)]$}
+  \DischargeRule{\Elim{\lexists}}{1}
+  \BinaryInfC{$\lforall[x][!A(x)]$}
+\end{prooftree}
+Nanging,
+$\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.
+
+Amarga aturan eliminasi kuantor mung ngidinaké substitusi terma
+katutup kanggo !!{variable}s, saben !!{formula} kang bisa diderivasi
+saka himpunan !!{sentence}s iku dhéwé !!a{sentence}.
+\end{explain}
+
+
+\end{document}

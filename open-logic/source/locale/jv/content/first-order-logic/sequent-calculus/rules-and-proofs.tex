@@ -1,0 +1,79 @@
+% Part: first-order-logic
+% Chapter: sequent-calculus
+% Section: rules-and-proofs
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[jv]{fol}{seq}{rul}}
+      {\olfileid[jv]{pl}{seq}{rul}}
+
+\olsection{Aturan lan \usetoken{P}{derivation}}
+
+Ing bab iki, $(!A \liff !B)$ iku cekakan saka
+$((!A \lif !B) \land (!B \lif !A))$. Cekakan iki kudu diudhar kanthi
+rekursif sadurunge ngetrapake aturan sekuen.
+
+Kanggo andharan sabanjure, anggepen $\Gamma, \Delta, \Pi, \Lambda$
+makili urutan winates saka !!{sentence}s.
+
+\begin{defn}[Sekuen]
+\emph{Sekuen} yaiku ekspresi kanthi wujud
+\[
+\Gamma \Sequent \Delta
+\]
+dene $\Gamma$ lan $\Delta$ iku urutan winates (bisa uga kosong)
+saka !!{sentence}s ing basa $\Lang L$. $\Gamma$ diarani
+\emph{anteseden}, dene $\Delta$ diarani \emph{sukseden}.
+\end{defn}
+
+\begin{explain}
+Gagasan ing waliké sekuen yaiku yèn kabèh !!{sentence}s ing
+anteseden bener, paling ora siji saka !!{sentence}s ing sukseden
+uga bener. Dadi, yèn $\Gamma = \tuple{!A_1, \dots, !A_m}$ lan
+$\Delta = \tuple{!B_1, \dots, !B_n}$, $\Gamma \Sequent \Delta$
+bener yèn lan mung yèn rumus ing ngisor iki bener.
+\[
+(!A_1 \land \cdots \land !A_m) \lif (!B_1 \lor \cdots \lor !B_n).
+\]
+Ana rong kasus mligi, yaiku nalika $\Gamma$ kosong lan nalika
+$\Delta$ kosong. Yèn $\Gamma$ kosong, yaiku $m=0$,
+$\quad \Sequent \Delta$ bener yèn lan mung yèn
+$!B_1 \lor \dots \lor !B_n$ bener. Yèn $\Delta$ kosong, yaiku $n=0$,
+$\Gamma \Sequent \quad$ bener yèn lan mung yèn
+$\lnot(!A_1 \land \dots \land !A_m)$ bener. Sekuen diarani sah
+yèn lan mung yèn !!{sentence} kang cocog karo sekuen iku sah.
+\end{explain}
+
+Yen $\Gamma$ iku urutan !!{sentence}s, kita nulis $\Gamma, !A$ kanggo
+asil nambahake $!A$ ing pucuk tengen~$\Gamma$ (lan $!A, \Gamma$
+kanggo asil nambahake $!A$ ing pucuk kiwa~$\Gamma$). Yen $\Delta$ uga
+urutan !!{sentence}s, mula $\Gamma, \Delta$ iku asil nyambungake rong
+urutan kasebut.
+
+\begin{defn}[Sekuen Wiwitan]
+\emph{Sekuen wiwitan} yaiku sekuen
+\iftag{prvFalse,prvTrue}{kang wujudé salah siji saka ing ngisor iki
+  \begin{enumerate}
+    \item $!A \Sequent !A$
+    \tagitem{prvTrue}{$\quad \Sequent \ltrue$}{}
+    \tagitem{prvFalse}{$\lfalse \Sequent \quad$}{}
+  \end{enumerate}}
+{kang awujud $!A \Sequent !A$} kanggo saben !!{sentence} $!A$ ing basa kasebut.
+\end{defn}
+
+!!^{derivation}s ing kalkulus sekuen iku wit-wit sekuen tartamtu.
+Sekuen-sekuen paling dhuwur yaiku sekuen wiwitan, lan yen sawijining
+sekuen mapan ing sangisore siji utawa rong sekuen liyane, sekuen iku
+kudu diasilake kanthi bener saka sekuen-sekuen mau miturut aturan
+inferensi. Aturan kanggo
+$\Log{LK}$ dipérang dadi rong jinis utama: aturan \emph{logis} lan
+aturan \emph{struktural}. Aturan logis dijenengi miturut !!{main
+  operator} saka !!{sentence} kang ngemot $!A$ utawa $!B$ utawa
+kaloroné ing sekuen ngisor. Saben aturan iki ana rong vèrsi,
+siji kanggo nyimpulaké sekuen kanthi !!{sentence} kang ngemot
+!!{operator} iku ing sisih kiwa, lan sijiné ing sisih tengen.
+
+\end{document}

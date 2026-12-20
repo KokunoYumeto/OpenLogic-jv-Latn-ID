@@ -1,0 +1,151 @@
+% Part: first-order-logic
+% Chapter: tableaux
+% Section: provability-consistency
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\iftag{FOL}
+      {\olfileid[jv]{fol}{tab}{prv}}
+      {\olfileid[jv]{pl}{tab}{prv}}
+
+\olsection{\usetoken{S}{derivability} lan Konsistensi}
+
+Saiki kita bakal netepake sawetara sipat relasi !!{derivability}.
+Sipat kasebut narik kawigaten dhewe-dhewe, nanging saben sipat bakal
+duwe peran ing bukti teorema kelengkapan.
+
+\begin{prop}\ollabel{prop:provability-contr}
+  Yen $\Gamma \Proves !A$ lan $\Gamma \cup \{!A\}$ ora konsisten,
+  mula $\Gamma$ ora konsisten.
+\end{prop}
+
+\begin{proof}
+Ana subhimpunan winates $\Gamma_0 = \{!B_1, \dots, !B_n\}$ lan $\Gamma_1
+  =\{!C_1, \dots, !C_m\} \subseteq \Gamma$ saengga
+  \begin{align*}
+    \{\sFmla{\False}{!A}, &
+    \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \\
+    \{\sFmla{\True}{!A}, &
+    \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
+  \end{align*}
+  nduwèni !!{tableau}s katutup. \iftag{FOL}{Sadurungé nyambungaké tableau siji lan sijiné,
+gantinen saben eigenkonstanta kanthi seragam nganggo konstanta anyar
+kang ora tinemu ing gabungan asumsi utawa ing formula kang dienggo
+ing aturan \Cut{}. Amarga asumsi wiwitan ora ngemot eigenkonstanta
+mau, asumsi kasebut tetep. Kabèh panganggoné aturan lan panutupan
+cabang uga tetep sah.}{}
+Kanthi ngetrapaké aturan \Cut{} ing $!A$, kita bisa nggabungaké
+tableau loro iki dadi siji !!{tableau} katutup kang nuduhaké yèn
+$\Gamma_0 \cup \Gamma_1$ ora konsisten. Amarga $\Gamma_0
+\subseteq \Gamma$ lan $\Gamma_1 \subseteq \Gamma$, mula $\Gamma_0
+\cup \Gamma_1 \subseteq \Gamma$. Dadi $\Gamma$ ora konsisten.
+\end{proof}
+
+\begin{prop}
+\ollabel{prop:prov-incons}
+$\Gamma \Proves !A$ yen lan mung yen $\Gamma \cup \{\lnot !A\}$ ora
+konsisten.
+\end{prop}
+
+\begin{proof}
+Sepisan, upamana $\Gamma \Proves !A$, yaiku ana
+!!{tableau} katutup kanggo
+\[
+\{\sFmla{\False}{!A},
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+\]
+Kanthi aturan $\TRule{\True}{\lnot}$, iki bisa diowahi dadi
+!!{tableau} katutup kanggo
+\[
+\{\sFmla{\True}{\lnot !A},
+\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
+\]
+
+Kosok baliné, upamakna ana !!{tableau} katutup kanggo himpunan
+kapindho. Wiwitana nganggo asumsi kapisan mau.
+Banjur trapna \Cut{} ing $\lnot !A$. Ing cabang $\sFmla{\True}{\lnot !A}$,
+kabèh asumsi !!{tableau} katutup mau wis cumawis. Sambungna pérangan
+ing sangisoré asumsi-asumsiné kanthi tetep nganggo kabèh
+!!{signed formula}s lan panganggoné aturan. Saben cabang kang
+dihasilaké katutup. Ing cabang $\sFmla{\False}{\lnot !A}$, aturan
+$\TRule{\False}{\lnot}$ mènèhi $\sFmla{\True}{!A}$. Cabang iki
+katutup amarga ana asumsi wiwitan $\sFmla{\False}{!A}$. Dadi
+himpunan kapisan uga nduwèni !!{tableau} katutup.
+\end{proof}
+
+\begin{prob}
+Buktekna yen $\Gamma \Proves \lnot !A$ yen lan mung yen $\Gamma \cup
+\{!A\}$ ora konsisten.
+\end{prob}
+
+\begin{prop}\ollabel{prop:explicit-inc}
+  Yen $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$, mula $\Gamma$
+  ora konsisten.
+\end{prop}
+
+\begin{proof}
+  Upamana $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$. Mula ana
+  $!B_1$, \dots, $!B_n \in \Gamma$ saengga
+  \[
+  \{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
+  \]
+  nduwèni tableau katutup. Wiwitana nganggo $\sFmla{\True}{\lnot !A}$
+  banjur $\sFmla{\True}{!B_1},\dots,\sFmla{\True}{!B_n}$.
+  Trapna $\TRule{\True}{\lnot}$ marang $\sFmla{\True}{\lnot !A}$ ing larik~$1$
+  kanggo ngasilaké $\sFmla{\False}{!A}$ ing larik~$n+2$. Balèni
+  langkah-langkah tableau lawas, kanthi ngarahaké saben rujukan
+  marang formula ing larik~$1$ lawas menyang larik~$n+2$.
+  Yèn tableau lawas katutup, tableau anyar uga katutup. Iki nuduhaké
+  yèn $\Gamma$ ora konsisten, amarga kabèh asumsi kalebu ing~$\Gamma$.
+\end{proof}
+
+\begin{prop}\ollabel{prop:provability-exhaustive}
+  Yen $\Gamma \cup \{!A\}$ lan $\Gamma \cup \{\lnot !A\}$ kalorone
+  ora konsisten, mula $\Gamma$ ora konsisten.
+\end{prop}
+
+\begin{proof}
+  Yèn ana $!B_1$, \dots, $!B_n \in \Gamma$ lan $!C_1$, \dots,
+  $!C_m \in \Gamma$ saéngga
+  \begin{align*}
+    \{\sFmla{\True}{!A}, &
+    \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \text{ lan}\\
+    \{\sFmla{\True}{\lnot !A}, &
+    \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
+  \end{align*}
+  kalorone nduwèni !!{tableau} katutup, kita bisa nggawé siji
+  !!{tableau} gabungan kang nuduhaké yèn $\Gamma$ ora konsisten.
+  Gunakna $\sFmla{\True}{!B_1}$, \dots, $\sFmla{\True}{!B_n}$
+  bebarengan karo $\sFmla{\True}{!C_1}$, \dots,
+  $\sFmla{\True}{!C_m}$ minangka asumsi, banjur trapna aturan \Cut{}.
+  Iki ngasilaké rong cabang, siji diwiwiti kanthi $\sFmla{\True}{!A}$
+  lan sijiné kanthi $\sFmla{\False}{!A}$.
+
+\iftag{FOL}{Sadurungé nyambungaké tableau siji lan sijiné,
+gantinen saben eigenkonstanta kanthi seragam nganggo konstanta anyar
+kang ora tinemu ing gabungan asumsi utawa ing formula kang dienggo
+ing aturan \Cut{}. Amarga asumsi wiwitan ora ngemot eigenkonstanta
+mau, asumsi kasebut tetep. Kabèh panganggoné aturan lan panutupan
+cabang uga tetep sah.}{}
+
+  Ing sisih kiwa, sambungna pérangan !!{tableau} kapisan kang ana
+  ing sangisoré asumsi-asumsiné. Ing kéné saben panganggoné aturan
+  isih bener, amarga saben asumsi !!{tableau} kapisan, kalebu
+  $\sFmla{\True}{!A}$, wis cumawis. Mula saben cabang ing sangisoré
+  $\sFmla{\True}{!A}$ katutup.
+
+  Ing sisih tengen, kang wis ngemot $\sFmla{\False}{!A}$, trapna
+  \Cut{} ing $\lnot !A$. Ing cabang $\sFmla{\True}{\lnot !A}$, kabèh
+  asumsi !!{tableau} kapindho wis cumawis. Sambungna pérangan
+  !!{tableau} mau ing sangisoré asumsi-asumsiné kanthi tetep nganggo
+  kabèh !!{signed formula}s lan panganggoné aturan ing pérangan mau.
+  Saben cabang kang diasilaké katutup. Ing cabang
+  $\sFmla{\False}{\lnot !A}$, trapna $\TRule{\False}{\lnot}$ kanggo
+  ngasilaké $\sFmla{\True}{!A}$, kang nutup cabang iki amarga ana
+  $\sFmla{\False}{!A}$. Dadi loro sisih \Cut{} wiwitan katutup,
+  nuduhaké yèn $\Gamma$ ora konsisten.
+\end{proof}
+
+\end{document}

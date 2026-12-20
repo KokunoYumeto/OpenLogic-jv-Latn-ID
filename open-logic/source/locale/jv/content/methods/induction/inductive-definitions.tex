@@ -1,0 +1,254 @@
+% Bagean: metodhe
+% Bab: induksi
+% Pérangan: definisi-induktif
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{mth}{ind}{idf}
+
+\olsection{Definisi Induktif}
+
+Ing logika kita kerep netepaké jinis
+obyèk \emph{kanthi induktif}: kita nemtokaké
+aturan kang njlèntrèhaké obyèk apa kang
+kalebu jinis iki lan kepriyé obyèk anyar
+saka jinis iki dibangun saka obyèk lawas
+kang padha jinisé. Upamané, rerangken
+simbol tartamtu, kaya terma lan !!{formula}s
+ing sawijining basa, kerep ditetepaké
+kanthi induksi. Minangka conto prasaja,
+delengen rerangken kang kasusun saka aksara
+$\mathrm{a}$, $\mathrm{b}$, $\mathrm{c}$,
+$\mathrm{d}$, simbol~$\circ$, lan kurung
+siku $[$ lan $]$, kaya
+``$[[\mathrm{c} \circ \mathrm{d}][$'',
+``$[\mathrm{a}[]\circ]$'',
+``$\mathrm{a}$'' utawa
+``$[[\mathrm{a} \circ \mathrm{b}]\circ
+\mathrm{d}]$''. Mbokmenawa pamaos
+rumangsa ana kang ``salah'' ing rong
+rerangken kapisan: ing kang kapisan,
+kurung sikuné ora ``imbang'' babar pisan;
+pamaos uga bisa rumangsa yèn
+``$\circ$'' kuduné ``nyambungaké''
+ekspresi kang dhéwé nduwèni teges.
+Rerangken katelu lan kapapat katon
+luwih trep: saben ``$[$'' nduwèni
+pasangan nutup ``$]$'' yèn kurung
+iku ana, lan ing saben $\circ$
+ana ekspresi kang ``trep'' ing
+loro sisihé, dikurung sapasang kurung siku.
+
+Kita kepéngin nemtokaké kanthi persis
+apa kang kalebu ``terma trep''.
+Kaping pisan, saben aksara kang madeg
+dhéwé iku trep. Saliyane aksara tunggal,
+terma trep kudu awujud ``$[t \circ s]$'',
+kanthi $s$ lan $t$ dhéwé trep.
+Kosok baliné, yèn $t$ lan $s$
+trep, kita bisa nggawe terma trep
+anyar kanthi nyeleh $\circ$
+ing antarané lan ngubengi nganggo
+sapasang kurung siku. Operasi iki
+bisa digunakaké kanggo
+\emph{netepaké} himpunan
+terma trep. Iki \emph{definisi
+  induktif}.
+
+\begin{defn}[Terma trep]
+  Himpunan \emph{terma trep}
+  ditetepaké kanthi induktif:
+  \begin{enumerate}
+  \item Saben aksara $\mathrm{a}$,
+    $\mathrm{b}$, $\mathrm{c}$,
+    $\mathrm{d}$ iku terma trep.
+  \item Yèn $s_1$ lan $s_2$
+    terma trep, mula $[s_1 \circ s_2]$
+    uga terma trep.
+  \item Ora ana liya kang kalebu
+    terma trep.
+  \end{enumerate}
+\end{defn}
+
+Definisi iki nyatakaké yèn sawijining
+obyèk kalebu terma trep yèn lan mung
+yèn bisa dibangun miturut syarat
+(1) lan~(2) liwat cacah langkah winates.
+Ing langkah kapisan, kita mbangun
+kabèh terma trep kang mung aksara
+tunggal:
+\[
+\mathrm{a}, \mathrm{b}, \mathrm{c}, \mathrm{d}
+\]
+Ing langkah kapindho, kita nrapaké
+(2) marang terma kang wis dibangun.
+Kita olèh
+\[
+[\mathrm{a} \circ \mathrm{a}], [\mathrm{a} \circ \mathrm{b}],
+[\mathrm{b} \circ \mathrm{a}], \dots, [\mathrm{d} \circ \mathrm{d}]
+\]
+kanggo kabèh pasangan aksara.
+Ing langkah katelu, kita nrapaké
+(2) maneh marang pasangan terma
+trep kang wis dibangun. Kita
+olèh terma trep anyar kaya
+$[\mathrm{a} \circ [\mathrm{a} \circ
+    \mathrm{a}]]$, ing kéné
+$t$ yaiku $\mathrm{a}$ saka
+langkah~1 lan $s$ yaiku
+$[\mathrm{a} \circ \mathrm{a}]$
+saka langkah~2; lan
+$[[\mathrm{b} \circ
+    \mathrm{c}] \circ [\mathrm{d} \circ \mathrm{b}]]$
+kang dibangun saka rong terma
+$[\mathrm{b} \circ \mathrm{c}]$
+lan $[\mathrm{d}
+  \circ \mathrm{b}]$ saka langkah~2.
+Saterusé uga mangkono.
+Klausa (3) nyegah obyèk kang
+ora dibangun kanthi cara iki
+melu mlebu himpunan terma trep.
+
+Élinga yèn kita durung mbuktekaké
+kabèh rerangken simbol kang ``katon''
+trep pancèn trep miturut definisi iki.
+Nanging kuduné cetha yèn kabèh
+kang bisa kita bangun pancèn
+``katon trep'': kurung sikuné
+imbang, lan $\circ$ nyambungaké
+pérangan kang dhéwé trep.
+
+Ciri pokok definisi induktif yaiku
+yèn pamaos arep mbuktekaké
+pratelan tumrap kabèh terma trep,
+definisi iku nuduhaké kasus endi
+kang kudu ditliti. Upamané, yèn
+$t$ diwènèhaké minangka terma trep,
+definisi induktif nuduhaké
+wujud kang mungkin kanggo $t$:
+$t$ bisa awujud aksara, utawa
+$[s_1 \circ s_2]$ kanggo pasangan
+terma trep $s_1$ lan~$s_2$.
+Amarga klausa (3), mung iku
+kamungkinané.
+
+Nalika mbuktekaké pratelan
+tumrap kabèh anggota himpunan
+kang ditetepaké kanthi induktif,
+induksi kuwat mligi wigati.
+Upamané, kita arep mbuktekaké
+yèn ing saben terma trep kanthi
+dawa~$n$, cacah $[$ iku~$< n/2$.
+Iki bisa diwaca minangka pratelan
+kanggo kabèh~$n$: kanggo saben $n$,
+cacah $[$ ing sembarang terma trep
+kanthi dawa~$n$ iku $< n/2$.
+
+\begin{prop}
+  Kanggo sembarang $n$, cacah $[$
+  ing terma trep kanthi dawa~$n$
+  iku $< n/2$.
+\end{prop}
+
+\begin{proof}
+Kanggo mbuktekaké kanthi induksi
+(kuwat), kita kudu nuduhaké yèn
+pratelan kondisional iki bener:
+\begin{quote}
+  Yèn kanggo saben $l < k$,
+  saben terma trep kanthi dawa~$l$
+  nduwèni $< l/2$ simbol $[$,
+  mula saben terma trep kanthi
+  dawa~$k$ nduwèni $< k/2$
+  simbol $[$.
+\end{quote}
+Kanggo mbuktekaké kondisional
+iki, anggepen antesedèné bener:
+kanggo sembarang $l<k$,
+terma trep kanthi dawa~$l$
+ngemot $< l/2$ simbol $[$.
+Anggepan iki diarani
+hipotesis induksi. Kita kudu
+nuduhaké bab kang padha kanggo
+terma trep kanthi dawa~$k$.
+
+Anggepen $t$ terma trep kanthi
+dawa~$k$. Amarga terma trep
+ditetepaké kanthi induktif,
+ana rong kasus: (1)~$t$ mung
+aksara, utawa (2)~$t$ awujud
+$[s_1 \circ s_2]$ kanggo
+terma trep $s_1$ lan~$s_2$.
+\begin{enumerate}
+\item Yèn $t$ aksara, mula
+  $k = 1$, lan cacah $[$
+  ing $t$ yaiku~$0$.
+  Amarga $0 < 1/2$, pratelan
+  iki bener.
+\item Yèn $t$ awujud
+  $[s_1 \circ s_2]$ kanggo
+  terma trep $s_1$ lan~$s_2$,
+  tetepna $l_1$ minangka
+  dawa~$s_1$ lan $l_2$
+  minangka dawa~$s_2$.
+  Mula dawa~$k$ saka $t$
+  yaiku $l_1+l_2+3$:
+  dawa $s_1$ lan $s_2$
+  ditambah telung simbol
+  $[$, $\circ$, $]$.
+  Amarga $l_1+l_2+3$
+  tansah luwih gedhé tinimbang
+  $l_1$, kita olèh $l_1 < k$.
+  Semono uga $l_2
+  < k$. Dadi hipotesis induksi
+  bisa ditrapaké marang
+  $s_1$ lan~$s_2$:
+  cacah~$m_1$ simbol $[$
+  ing $s_1$ iku $< l_1/2$,
+  lan cacah~$m_2$ simbol $[$
+  ing~$s_2$ iku $< l_2/2$.
+
+  Cacah $[$ ing $t$
+  yaiku cacah $[$ ing~$s_1$,
+  ditambah cacah $[$ ing~$s_2$,
+  ditambah~$1$, yaiku
+  $m_1 + m_2 + 1$.
+  Amarga $m_1
+  < l_1/2$ lan $m_2 < l_2/2$,
+  kita olèh:
+  \[
+  m_1 + m_2 + 1 < \frac{l_1}{2} + \frac{l_2}{2} + 1 = \frac{l_1+l_2+2}{2} < \frac{l_1+l_2+3}{2} = k/2.
+  \]
+\end{enumerate}
+Ing saben kasus, cacah $[$
+ing $t$ kabuktèn $< k/2$
+kanthi hipotesis induksi.
+Miturut induksi kuwat, proposisi
+iku katut.
+\end{proof}
+
+\begin{prob}
+  Tetepna himpunan terma
+  supertrep mangkéné:
+  \begin{enumerate}
+  \item Saben aksara
+    $\mathrm{a}$, $\mathrm{b}$,
+    $\mathrm{c}$, $\mathrm{d}$
+    iku terma supertrep.
+  \item Yèn $s$ terma supertrep,
+    mula $[s]$ uga mangkono.
+  \item Yèn $s_1$ lan $s_2$
+    terma supertrep, mula
+    $[s_1 \circ s_2]$ uga mangkono.
+  \item Ora ana liya kang
+    kalebu terma supertrep.
+  \end{enumerate}
+  Tuduhna yèn cacah $[$
+  ing terma supertrep~$t$
+  kanthi dawa~$n$ iku
+  $\le n/2 +1$.
+\end{prob}
+
+\end{document}

@@ -1,0 +1,113 @@
+% open-logic-debug.tex
+% master file to produce debug version
+% includes all references, markup, etc.
+
+\documentclass{memoir}
+
+% We're compiling from main directory
+% \newcommand{\olpath}{.}
+
+% For a localization, put this file in `locale/<langid>/`
+% Comment out the line above, and uncomment the following line
+\newcommand*{\olpath}{../..}
+
+% For a localization, uncomment the following lines and replace
+% <langid> by the two-character language code and <language> by the
+% babel language name of your translation
+\newcommand*{\ollangid}{jv}
+\newcommand*{\ollanguage}{english}
+
+\usepackage{gitinfo2}
+
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
+\providecommand*{\oljobname}{open-logic-debug}
+\input{\olpath/sty/open-logic.sty}
+\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
+\input{\olpath/sty/open-logic-debug.sty}
+\input{\olpath/locale/\ollangid/open-logic-debug-boundaries.sty}
+
+% all sections have filename & link to GitHub printed
+
+\setsechook{\noindent
+    \hrulefill\par{\hfill
+      \href{\OLTlinkname/blob/master/\olfilebase\olfilename.tex}{\texttt{\olfilebase\olfilename.tex}}}\par}
+
+\renewcommand*{\beforepartskip}{}
+\renewcommand*{\afterpartskip}{}
+\renewcommand*{\clearforchapter}{}
+\nopartblankpage
+\let\cleardoublepage\clearpage
+
+\pagestyle{openlogic}
+
+\hypersetup{pdftitle={The Open Logic Text. Basa Jawa (debug)},
+  pdfauthor={Open Logic Project},pdflang={jv-Latn-ID},
+  pdfsubject={Terjemahan AI. Tèks Open Logic Project a699128f.}}
+\AtBeginEnvironment{table}{%
+  \ifboolexpr{test {\ifdefstring{\theolpart}{aml}} and test {\ifdefstring{\theolsection}{acc}}}
+    {\setlength{\tabcolsep}{3.7pt}}{}}
+% Keep diagnostic margin material outside the final longtable cell.
+\newcommand*{\JvPlainLabel}[1]{\label{\theolpart:\theolchapter:\theolsection:#1}}
+\AtBeginEnvironment{longtable}{%
+ \edef\JvUnit{\theolpart/\theolchapter/\theolsection}%
+ \ifdefstring{\JvUnit}{pt/nor/per}{%
+   \let\ollabel\JvPlainLabel
+   \AddToHookNext{env/longtable/after}{\oldebugnote*[blue]{pt:nor:per:\\ {tab:permutation-conversions}}}%
+ }{}}
+
+\begin{document}
+
+\begin{titlingpage}
+\begin{raggedleft}
+\HUGE
+\selectfont\bfseries\sffamily
+\MakeUppercase{\OLTname}
+\vskip 3ex
+\normalfont\huge
+Basa Jawa — Vérsi debug
+\ifdefined\ollangid
+  \quad (\texttt{\ollangid})
+\fi
+\vskip 4ex
+\textbf{\href{http://openlogicproject.org/}{\OLPname}}
+\vskip 4ex
+\Large
+Sumber basa Inggris:
+\href{https://github.com/OpenLogicProject/OpenLogic/tree/a699128f273f258ed289b7219c29db3a037c4877}{\gitDescribe{} (\gitBranch)}\\
+\gitAuthorDate
+
+\end{raggedleft}
+
+\vfill
+\begingroup\small\raggedright
+\textbf{Terjemahan AI ing basa Jawa nganggo aksara Latin}\par\medskip
+Tèks anggitané Open Logic Project.
+\href{https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/4066b3df15e90c76a9a05eaf41d76ac8f3d2e824}{Terjemahan basa Jawa}
+diprodhuksi nganggo OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol lan GPT-6.1 Sol,
+upaya nalar Ultra). GPT-6.0 Astra lan GPT-6 Astra (ChatGPT Pro) nyelarasaké
+tèks lan nata buku. Claude Opus 5.5 (Anthropic, max) nggabungaké bahan
+lan nyiapaké edhisi sadurungé. OpenAI Codex (GPT-6.3 Astra, upaya nalar max)
+nerjemahaké pérangan tambahan, nyunting lan nata edhisi iki. Vérsi iki nuduhaké tandha lan jeneng berkas sumber.\par
+\medskip
+Lisènsi tèks CC BY 4.0. Foto manut katemtuan saben sumber.\par
+\endgroup
+
+\vfill
+
+\ollicense
+
+\end{titlingpage}
+
+% make links red green
+\hypersetup{urlcolor=[rgb]{0.5,0,0}}
+
+\pagestyle{headings}
+
+\tableofcontents*
+
+% include complete text
+\olimport[content]{content}
+
+\end{document}
+

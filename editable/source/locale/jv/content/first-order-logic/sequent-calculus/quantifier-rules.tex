@@ -1,0 +1,106 @@
+% Part: first-order-logic
+% Chapter: sequent-calculus
+% Section: quantifier-rules
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{fol}{seq}{qrl}
+
+\olsection{Aturan Kuantor}
+
+\subsection{Aturan kanggo $\lforall$}
+
+\begin{defish}
+\Axiom$ !A(t), \Gamma \fCenter \Delta$
+\RightLabel{\LeftR{\lforall}}
+\UnaryInf$ \lforall[x][!A(x)],\Gamma \fCenter \Delta$
+\DisplayProof
+\hfill
+\Axiom$ \Gamma \fCenter \Delta, !A(a) $
+\RightLabel{\RightR{\lforall}}
+\UnaryInf$ \Gamma \fCenter \Delta, \lforall[x][!A(x)]$
+\DisplayProof
+\end{defish}
+
+Ing \LeftR{\lforall}, $t$ iku terma katutup (yaiku terma tanpa
+variabel). Ing \RightR{\lforall}, $a$~iku !!a{constant} kang ora kena
+muncul ing perangan endi wae saka sekuen ngisor ing aturan
+\RightR{\lforall}. $a$ diarani \emph{eigenvariabel} ing inferensi
+\RightR{\forall}.\footnote{Kita nggunakake istilah “eigenvariabel”
+sanajan $a$ ing aturan ndhuwur iku !!a{constant}. Iki amarga alesan
+historis.}
+
+\subsection{Aturan kanggo $\lexists$}
+
+\begin{defish}
+\Axiom$ !A(a), \Gamma \fCenter \Delta $
+\RightLabel{\LeftR{\lexists}}
+\UnaryInf$ \lexists[x][!A(x)], \Gamma \fCenter \Delta$
+\DisplayProof
+\hfill
+\Axiom$ \Gamma \fCenter \Delta, !A(t) $
+\RightLabel{\RightR{\lexists}}
+\UnaryInf$ \Gamma \fCenter \Delta, \lexists[x][!A(x)]$
+\DisplayProof
+\end{defish}
+
+Maneh, $t$~iku terma katutup, lan $a$~iku !!a{constant} kang ora
+muncul ing sekuen ngisor ing aturan \LeftR{\lexists}. $a$ diarani
+\emph{eigenvariabel} ing inferensi \LeftR{\lexists}.
+
+Syarat manawa eigenvariabel ora muncul ing sekuen ngisor ing
+inferensi \RightR{\lforall} utawa \LeftR{\lexists} diarani
+\emph{syarat eigenvariabel}.
+
+\begin{explain}
+Elinga konvensiné. Kanggo !!a{formula} $!A$ lan !!{variable}~$x$,
+kita nulis~$!A(x)$ kanggo nuduhaké variabel kang kena disubstitusi. Ing
+konteks kang padha, $!A(t)$ iku cekakan saka~$\Subst{!A}{t}{x}$. Mula
+kita uga bisa nulis aturan \RightR{\lexists} kaya mangkene:
+\begin{prooftree}
+  \Axiom$\Gamma \fCenter \Delta, \Subst{!A}{t}{x}$
+  \RightLabel{\RightR{\lexists}}
+  \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!A]$
+\end{prooftree}
+Gatekna yen $t$ bisa wae wis muncul ing~$!A$, upamane $!A$~bisa
+awujud~$\Atom{\Obj P}{t,x}$. Dadi, ngasilake $\Gamma \Sequent \Delta,
+\lexists[x][\Atom{\Obj P}{t,x}]$ saka~$\Gamma \Sequent \Delta,
+\Atom{\Obj P}{t,t}$ iku panrapan \RightR{\lexists} kang bener.
+Kita bisa “ngganti” siji utawa luwih munculan~$t$ ing premis, ora
+kudu kabèh, nganggo !!{variable} kaiket~$x$. Nanging, syarat
+eigenvariabel ing \RightR{\lforall} lan~\LeftR{\lexists} nuntut supaya
+!!{constant}~$a$ ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener
+ngasilake $\Gamma \Sequent \Delta,
+\lforall[x][\Atom{\Obj P}{a,x}]$ saka $\Gamma \Sequent \Delta,
+\Atom{\Obj P}{a,a}$ nganggo~$\RightR{\lforall}$.
+\end{explain}
+
+\begin{explain}
+Ing \RightR{\lexists} lan \LeftR{\lforall}, $t$ kudu dadi terma katutup.
+Ing \LeftR{\lexists} lan \RightR{\lforall}, !!{constant}~$a$ kudu
+absèn saka kesimpulan kabèh, kalebu matriks $!A(x)$ lan konteks.
+Syarat iki perlu supaya sistem mung !!{derive}s sekuen sah. Tanpa syarat iki, inferensi ing ngisor
+iki bakal diidini:
+\begin{prooftree}
+  \Axiom$!A(a) \fCenter !A(a)$
+  \RightLabel{*\LeftR{\lexists}}
+  \UnaryInf$\lexists[x][!A(x)] \fCenter !A(a)$
+  \RightLabel{\RightR{\lforall}}
+  \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
+  \DisplayProof\bottomAlignProof
+  \qquad
+  \Axiom$!A(a) \fCenter !A(a)$
+  \RightLabel{*\RightR{\lforall}}
+  \UnaryInf$!A(a) \fCenter \lforall[x][!A(x)]$
+  \RightLabel{\LeftR{\lexists}}
+  \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
+\end{prooftree}
+Sekuen $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ ora sah.
+Predikat unèr kang bener kanggo mung siji anggota saka ranah rong unsur
+mènèhi conto tandhingan, amarga ukara eksistensial bener lan ukara
+universal salah.
+\end{explain}
+
+\end{document}

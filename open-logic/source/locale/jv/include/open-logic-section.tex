@@ -1,0 +1,60 @@
+\documentclass[article]{memoir}
+
+\usepackage{subfiles}
+
+% Open Logic main path is 3 directories up for sections; they live in
+% content/part/chapter/*
+% \newcommand*{\olpath}{../../..}
+
+% For a localization, put this file in `locale/<langid>/include/`
+% Comment out the line above, and uncomment the following line
+\newcommand*{\olpath}{../../../../..}
+
+% For a localization, uncomment the following lines and replace
+% <langid> by the two-character language code and <language> by the
+% babel language name of your translation
+\newcommand*{\ollangid}{jv}
+\newcommand*{\ollanguage}{english}
+
+\newcommand*{\olreferencelanguage}{english}
+\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
+\input{\olpath/locale/\ollangid/open-logic-jobname.sty}
+\input{\olpath/sty/open-logic.sty}
+\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
+\input{\olpath/sty/open-logic-debug.sty}
+
+
+\def\thechapter{\theolchapter}
+
+
+% Standalone excerpts of the Javanese Open Logic text.
+\newcommand*{\JvSetSource}{https://github.com/OpenLogicProject/OpenLogic/blob/a699128f273f258ed289b7219c29db3a037c4877/content/sets-functions-relations/sets/}
+\newcommand*{\JvSetNote}{%
+  \par\smallskip\noindent\footnotesize
+  Tèks Open Logic Project (CC BY 4.0).
+  Terjemahan AI basa Jawa déning OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol
+  lan GPT-6.1 Sol, Ultra). Panyelarasan lan tata letak déning GPT-6.0 Astra lan
+  GPT-6 Astra (ChatGPT Pro), Claude Opus 5.5 (Anthropic, max)
+  lan OpenAI Codex (GPT-6.3 Astra, upaya nalar max).\par}
+\newcommand*{\JvSetHeader}{%
+ \setsechook{\par\noindent\hrulefill\par
+    {\small\raggedleft
+      \href{\JvSetSource\olfilename.tex}{\texttt{\olfilename.tex}}\par}}}
+\newcommand*{\JvSetDetails}[1]{%
+ \hypersetup{pdftitle={#1. The Open Logic Text. Basa Jawa},pdfauthor={Open Logic Project},pdflang={jv-Latn-ID}}%
+ \AddToHook{begindocument/end}{%
+  \renewcommand*{\photocredits}{\JvSetNote}%
+  \JvSetHeader}}
+\ifdefstring{\oljobname}{basics}{%
+ \def\olfilename{basics}%
+ \JvSetDetails{Ekstensionalitas}}{}
+
+\pagestyle{openlogic}
+
+\begin{document}
+
+This file should not be compiled on its own. It is merely a template to
+compile sections by themselves.
+
+\end{document}
+

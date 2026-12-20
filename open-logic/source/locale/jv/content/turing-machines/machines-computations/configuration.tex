@@ -1,0 +1,126 @@
+% Part: turing-machines
+% Chapter: machines-computations
+% Section: configuration
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{cmp}{tur}{con}
+\olsection{Konfigurasi lan Komputasi}
+
+\begin{explain}
+Elinga nalika kita nelusuri konfigurasi mesin genep
+ing bagean sadurunge. Mekanisme khayalan kang dumadi
+saka pita, sirah maca-nulis, lan program mesin Turing
+sejatine mung cara intuisi kanggo nggambarake
+komputasi mesin Turing. Sacara formal, kita bisa
+netepake komputasi mesin Turing kanthi masukan tartamtu
+minangka rerangken \emph{konfigurasi}---lan konfigurasi
+iku dhewe dumadi saka rerangken simbol (kang cocog
+karo isi pita ing sawijining wektu komputasi),
+wilangan kang nuduhake panggonan sirah maca-nulis,
+lan sawijining kahanan. Kanthi iki, kita bisa
+netepake apa kang diitung mesin Turing~$M$
+nalika diwenehi masukan tartamtu.
+\end{explain}
+
+\begin{defn}[Konfigurasi]
+\emph{Konfigurasi} mesin Turing $M = \tuple{Q, \Sigma, q_0,
+\delta}$ yaiku tripel $\tuple{C, m, q}$ kanthi
+\begin{enumerate}
+\item $C \in \Sigma^*$ rerangken winates simbol saka $\Sigma$,
+\item $m \in \Nat$ wilangan $< \len{C}$, lan
+\item $q \in Q$
+\end{enumerate}
+Miturut intuisi, rerangken~$C$ yaiku isi pita
+(simbol kabeh kothak saka kothak paling kiwa
+nganti kothak pungkasan kang ora kosong utawa
+wis tau ditekani), $m$~yaiku nomer kothak
+kang lagi diwaca sirah maca-nulis (diwiwiti
+saka $0$ minangka nomer kothak paling kiwa),
+lan $q$ kahanan mesin saiki.
+\end{defn}
+
+\begin{explain}
+Masukan kang bisa diwenehake marang mesin Turing
+yaiku rerangken simbol, lumrahe rerangken kang
+ngode sawijining wilangan kanthi cara tartamtu.
+Konfigurasi wiwitan mesin Turing yaiku konfigurasi
+nalika kita miwiti mesin Turing kanggo ngolah
+masukan iku: pita ngemot panandha pucuk pita
+kang langsung disusul masukan ing kothak-kothak
+sisih tengene, sirah maca-nulis lagi maca
+kothak paling kiwa saka masukan (yaiku kothak
+ing sisih tengen panandha pucuk kiwa), lan
+mekanisme ana ing kahanan wiwitan~$q_0$
+kang wis ditemtokake.
+\end{explain}
+
+\begin{defn}[Konfigurasi wiwitan]
+\emph{Konfigurasi wiwitan} $M$ kanggo masukan
+$I \in \Sigma^*$ yaiku
+\[
+\begin{cases}
+\tuple{\TMendtape \frown I, 1, q_0} & \text{yen masukan ora kosong},\\
+\tuple{\TMendtape \frown \TMblank, 1, q_0} & \text{yen masukan kosong}.
+\end{cases}
+\]
+Kanggo masukan kosong, lebokna kothak kosong kapisan ing sisih tengen panandha supaya posisi sirah nomer siji sah. \end{defn}
+
+\begin{explain}
+%
+ Simbol~$\frown$ nuduhake \emph{pangandhengan
+rerangken}---rerangken masukan diwiwiti langsung
+ing sisih tengen panandha pucuk kiwa.
+\end{explain}
+
+\begin{defn}
+Kita nyebut yen konfigurasi $\tuple{C, m, q}$
+\emph{ngasilake konfigurasi $\tuple{C', m', q'}$
+ing siji langkah} (miturut~$M$), yen lan mung yen
+\begin{enumerate}
+\item simbol kapangka-$m$ ing $C$ yaiku $\sigma$,
+\item himpunan instruksi $M$ nemtokake $\delta(q, \sigma) =
+  \tuple{q', \sigma', D}$,
+\item simbol kapangka-$m$ ing $C'$ yaiku $\sigma'$, lan
+\item
+\begin{enumerate}
+\item $D = L$ lan $m' = m - 1$ yen $m>0$, yen ora $m'=0$, utawa
+\item $D = R$ lan $m' = m + 1$, utawa
+\item $D = N$ lan $m' = m$,
+\end{enumerate}
+\item yen $m' = \len{C}$, mula $\len{C'} = \len{C} + 1$ lan simbol
+  kapangka-$m'$ ing $C'$ yaiku~$\TMblank$. Yen ora, $\len{C'}=\len{C}$.
+\item kanggo saben $i$ saengga $i < \len{C}$ lan $i \neq m$, $C'(i) = C(i)$,
+\end{enumerate}
+\end{defn}
+
+\begin{defn}\ollabel{defn:run-output}
+\emph{Lumakune $M$ kanthi masukan~$I$}
+yaiku rerangken maksimal konfigurasi $C_i$ saka $M$,
+kanthi $C_0$ konfigurasi wiwitan $M$
+kanggo masukan~$I$, lan saben $C_i$ kang duwe konfigurasi sabanjure
+ngasilake $C_{i+1}$ ing siji langkah. Rerangken konfigurasi bisa winates utawa tanpa wates. Yèn winates, ing konfigurasi pungkasan ora ana instruksi kang ditegesi.
+
+Kita nyebut $M$ \emph{mandheg nalika nampa masukan $I$
+sawise $k$ langkah} yen $C_k =
+\tuple{C, m, q}$, simbol kapangka-$m$
+ing~$C$ yaiku~$\sigma$, lan $\delta(q,
+\sigma)$ ora ditegesi. Ing kahanan iku, yen panandha pucuk kiwa isih ana,
+\emph{asil}~$M$ kanggo masukan~$I$ yaiku~$O$,
+ing ngendi $O$ rerangken simbol kang ora dipungkasi
+dening~$\TMblank$ lan $C = \TMendtape \concat O \concat \TMblank^j$
+kanggo sawijining~$j \in \Nat$. ($\TMblank^j$
+yaiku rerangken $j$ simbol $\TMblank$.)
+Asil mung ditegesi nalika panandha pucuk kiwa isih ana ing kothak nol. Asil bisa kosong. Yèn isi, simbol pungkasan kudu béda karo simbol kosong. \end{defn}
+
+\begin{explain}
+Miturut definisi iki, asil~$O$ saka~$M$
+mesthi dipungkasi simbol saliyane~$\TMblank$,
+utawa, yen ing wektu~$k$ kabeh pita diisi
+simbol~$\TMblank$ (kajaba simbol~$\TMendtape$
+paling kiwa), $O$~minangka rerangken kosong.
+\end{explain}
+
+\end{document}

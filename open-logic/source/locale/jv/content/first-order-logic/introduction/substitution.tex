@@ -1,0 +1,51 @@
+% Part: first-order-logic
+% Chapter: introduction
+% Section: substitution
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{fol}{int}{sub}
+
+\olsection{Substitusi}
+
+Kita bakal ngrembug sawijining tuladha kanggo nggambarake kepriye kabeh
+prekara iki gegandhengan, lan kepriye pangrembakan sintaksis lan
+semantik nyawisake landhesan kanggo panliten kita kang luwih maju
+mengko. Sistem !!{derivation} kita kudune marengake kita !!{derive}
+$\Atom{\Obj P}{\Obj a}$ saka $\lforall[\Obj
+v_0][\Atom{\Obj P}{\Obj v_0}]$. Mbokmenawa kita malah
+pengin nyatakake iki minangka aturan inferensi. Nanging, kanggo
+nindakake mangkono, kita kudu bisa nyatakake iki kanthi wujud paling
+umum: ora mung kanggo $\Obj P$, $\Obj a$, lan $\Obj v_0$, nanging
+kanggo sembarang !!{formula}~$!A$, terma~$t$, lan !!{variable}~$x$.
+(Elinga yen !!{constant}s iku terma, nanging kita uga bakal nimbang terma
+kang luwih rumit kang dibangun saka !!{constant}s lan !!{function}s.)
+Dadi kita pengin bisa kandha kurang luwih, ``saben sampeyan wis
+!!{derive} $\lforall[x][!A(x)]$, sampeyan kabenerake nyimpulake~$!A(t)$
+---asil mbusak $\lforall[x]$ lan ngganti~$x$ nganggo~$t$.'' Nanging apa
+teges persise ``ngganti $x$ nganggo~$t$''? Apa relasi antarane $!A(x)$
+lan~$!A(t)$? Apa iki mesthi bisa?
+
+Supaya iki trep, kita nemtokake operasi \emph{substitusi}.
+Substitusi iku satemené ruwet, amarga kita ora bisa mung ngganti
+kabèh munculan~$x$ ing~$!A$ nganggo~$t$, lan ora saben~$t$ bisa
+disubstitusèkaké kanggo sembarang~$x$. Sing diganti mung munculan
+kang bebas, kanthi syarat substitusi ora njalari variabel bebas ing terma dadi kaiket.
+Kita bakal ngrampungi iki, maneh, nganggo definisi
+induktif. Nanging yen wis rampung, nemtokake aturan inferensi minangka
+``simpulake $!A(t)$ saka $\lforall[x][!A(x)]$'' dadi definisi kang
+trep. Kajaba iku, kita bakal bisa mbuktekake yen iki aturan inferensi
+kang apik, ing pangertene yen $\lforall[x][!A(x)]$ ngakibatake~$!A(t)$.
+Nanging kanggo mbuktekake iki, kita maneh kudu mbuktekake sawijining
+prekara kang sakpisanan bisa njalari sampeyan takon, ``yagene kita
+nindakake iki?'' Kasunyatan yen $\lforall[x][!A(x)]$ ngakibatake~$!A(t)$
+gumantung marang kasunyatan yèn bener orané $\Sat{M}{!A(t)}[s]$
+mung gumantung marang nilai terma~$t$ miturut pangaji~$s$. Yèn $m$
+iku !!{element} saka~$\Domain{M}$ kang dadi nilai~$t$ miturut pangaji
+mau, banjur $\Sat{M}{!A(t)}[s]$ yen lan mung yen
+$\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$. Iki uga lumaku yèn $t$ ngemot
+!!{variable}s, kanthi syarat substitusi bebas kaya ing ndhuwur. Nanging kita kudu ngati-ati anggoné ngrumusaké asil iki.
+
+\end{document}
