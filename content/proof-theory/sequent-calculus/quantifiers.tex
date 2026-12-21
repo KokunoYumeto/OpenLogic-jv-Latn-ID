@@ -32,16 +32,13 @@ Kita ngenalake dhefinisi iki.
 \begin{lem}\ollabel{lem:subst-regular}
 Yen $\pi$ reguler, dipungkasi ing $\Gamma \Sequent \Delta$,
 $c$ minangka !!a{constant} sing ora digunakake minangka
-eigenvariabel ing~$\pi$, lan $t$~minangka terma katutup sing ora
+eigenvariabel ing~$\pi$, lan $t$~minangka terma sing ora
 ngemot eigenvariabel saka~$\pi$, mula $\Subst{\pi}{t}{c}$
 sing dijupuk saka~$\pi$ kanthi ngganti saben kedadeyan~$c$
-nganggo~$t$ tanpa panangkepan variabel minangka !!{proof} reguler.
-Terma katutup ora ngenalaké variabel bébas anyar. Sekuen pungkasan
+nganggo~$t$ minangka !!{proof} reguler. Sekuen pungkasan
 $\Subst{\pi}{t}{c}$ yaiku $\Subst{\Gamma}{t}{c} \Sequent
 \Subst{\Delta}{t}{c}$, kanthi $\Subst{\Gamma}{t}{c} =
-\Setabs{!A(t)}{!A(c) \in \Gamma}$. Notasi pangumpul iki
-diwaca minangka multiset: saben kedadeyan asal menehi
-siji kedadeyan sawise substitusi.
+\Setabs{!A(t)}{!A(c) \in \Gamma}$.
 \end{lem}
 
 \begin{proof}
@@ -87,7 +84,7 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
     \AxiomC{}
     \RightLabel{$\pi'$}
     \Deduce$!A(s(c),c), \lforall[x][!A(x,c)], \Gamma(c) \fCenter \Delta'(c)$
-    \RightLabel{\LeftR{\lforall}}
+    \RightLabel{\RightR{\lforall}}
     \UnaryInf$\lforall[x][!A(x,c)], \Gamma(c) \fCenter \Delta'(c)$
     \DisplayProof
     \]
@@ -99,7 +96,7 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
     \AxiomC{}
     \RightLabel{$\Subst{\pi'}{t}{c}$}
     \Deduce$!A(s(t),t), \lforall[x][!A(x,t)], \Gamma(t) \fCenter \Delta'(t)$
-    \RightLabel{\LeftR{\lforall}}
+    \RightLabel{\RightR{\lforall}}
     \UnaryInf$\lforall[x][!A(x,t)], \Gamma(t) \fCenter \Delta'(t)$
     \DisplayProof
     \]
@@ -112,12 +109,10 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
   !!{proof} reguler (utawa rong !!{proof}s reguler
   kanggo aturan rong premis). Sekuen anyar beda saka
   sekuen pungkasan $\pi$ mung amarga $c$ wis diganti
-  nganggo terma~$t$. Wangun wit lan dhuwuré padha. Substitusi njaga
-saben eigenparameter lan ora ngenalaké kedadéan anyar saka
-eigenparameter kasebut. Papan kedadéan saben eigenparameter tetep ing subwit cakupané.
-  Jeneng eigenparameter ing $\pi$ lestari amarga $t$ ora ngemot
-  eigenparameter saka~$\pi$. Mula eigenvariabel $\Subst{\pi}{t}{c}$
-  padha, lan sekèn pungkasan anyar ora ngemot eigenvariabel $\Subst{\pi}{t}{c}$.
+nganggo terma~$t$. Kajaba iku, eigenvariabel saka $\pi$
+lan $\Subst{\pi}{t}{c}$ padha. Amarga wis dianggep yèn $t$
+ora ngemot eigenvariabel saka~$\pi$, sekuen pungkasan anyar
+ora ngemot eigenvariabel saka $\Subst{\pi}{t}{c}$.
   Mula $\Subst{\pi}{t}{c}$ reguler.
 \end{proof}
 
@@ -138,12 +133,12 @@ sub-!!{proof} langsung saka inferensi kasebut;
 yen ora, inferensi diarani \emph{reged}.
 Upamane $n$ minangka cacah inferensi eigenvariabel
 reged ing~$\pi$. Kita nuduhake kanthi induksi
-kuwat tumrap~$n$ yen $\pi$~bisa diowahi dadi
+tumrap~$n$ yen $\pi$~bisa diowahi dadi
 !!{proof} reguler~$\pi'$ sing dibutuhake.
 Yen $n=0$, kabeh inferensi eigenvariabel ing~$\pi$
 resik, mula $\pi$ reguler lan ora ana sing perlu
 dibuktekake. Yen ora, pilih inferensi eigenvariabel
-reged sing paling ndhuwur, upamane \RightR{\lforall}.
+sing paling ndhuwur, upamane \RightR{\lforall}.
 Sub-!!{proof}~$\pi_1$ saka~$\pi$ sing dipungkasi
 nganggo inferensi iki duwe wujud
 \[
@@ -157,9 +152,8 @@ nganggo inferensi iki duwe wujud
 Gatekna yen amarga $c$ minangka eigenvariabel,
 konstanta iki ora ana ing~$\Gamma$, $\Delta$,
 utawa $\lforall[x][!A(x)]$. Bukti $\pi_2$ reguler,
-amarga kabeh inferensi eigenvariabele resik lan
-ora ana sing nggunakake konstanta sing dipilih
-minangka eigenvariabel. Pilih $a$ minangka
+amarga ora ngemot inferensi eigenvariabel babar pisan.
+Pilih $a$ minangka
 !!a{constant} sing ora ana ing~$\pi$.
 Miturut \olref{lem:subst-regular},
 $\Subst{\pi_2}{a}{c}$ minangka bukti reguler
@@ -179,7 +173,7 @@ kita wis ngganti inferensi eigenvariabel reged
 dadi inferensi resik, lan prabedane mung
 panggantian eigenvariabel $c$ nganggo~$a$.
 Bukti asile duwe inferensi eigenvariabel reged
-sing cacahe kurang saka $n$, lan asil sing
+sing cacahe $n-1$, lan asil sing
 dibutuhake ditampa saka hipotesis induksi.
 \end{proof}
 

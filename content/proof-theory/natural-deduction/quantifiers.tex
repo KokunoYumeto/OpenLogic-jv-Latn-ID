@@ -35,7 +35,7 @@ manèh. Kita tetepaké definisi iki.
 \begin{lem}\ollabel{lem:subst-regular}
 Yèn $\delta$ reguler lan pungkasané ana ing~$!C$,
 $c$ iku !!a{constant} kang ora dadi variabel eigen
-ing~$\delta$, sarta $t$~suku katutup kang ora ngemot variabel
+ing~$\delta$, sarta $t$~suku kang ora ngemot variabel
 eigen saka~$\delta$, banjur
 $\Subst{\delta}{t}{c}$, kang diolèhaké saka~$\delta$
 kanthi ngganti saben kedadéan~$c$ nganggo~$t$,
@@ -124,58 +124,46 @@ $\Subst{!A}{t}{c}^x$ asumsi kabuka ing
     \]
     Miturut hipotesis induksi, $\Subst{\delta_1'}{t}{c}$
     lan $\Subst{\delta_2'}{t}{c}$ iku !!{proof}s reguler
-    kanggo $\lexists[x][!A(x,t)]$ lan
-    $\Subst{!C}{t}{c}$ saka asumsi kabuka~$!A(a,t)$.
+kanggo $\lexists[x][!A(x,c)]$ lan kanggo $!C$ saka
+asumsi kabuka~$!A(a,t)$.
     Amarga $a$ variabel eigen ing~$\delta$,
     $a$~ora ana ing~$t$. Mula inferènsi pungkasan ing
     $\Subst{\delta}{t}{c}$,
     \[
     \AxiomC{}
-    \RightLabel{$\Subst{\delta_1'}{t}{c}$}
-    \DeduceC{$\lexists[x][!A(x,t)]$}
-    \AxiomC{$\Discharge{!A(a,t)}{x}$}
-    \RightLabel{$\Subst{\delta_2'}{t}{c}$}
-    \DeduceC{$\Subst{!C}{t}{c}$}
-    \DischargeRule{\Elim{\lexists}}{x}
-    \BinaryInfC{$\Subst{!C}{t}{c}$}
+    \RightLabel{$\Subst{\delta'}{t}{c}$}
+    \DeduceC{$!A(a,t)$}
+    \RightLabel{\Intro{\lforall}}
+    \UnaryInfC{$\lforall[x][!A(x,t)]$}
     \DisplayProof
     \]
     iku bener: $\Subst{!A(x,t)}{a}{x} \ident
-    \Subst{!A(a,c)}{t}{c}$, lan konklusi
-    ~$\Subst{!C}{t}{c}$ sarta kabèh asumsi kang isih kabuka
-    ora ngemot~$a$.
+\Subst{!A(a,c)}{t}{c}$, lan konklusi~$!C$ sarta
+kabèh asumsi kabuka ora ngemot~$a$.
   \end{enumerate}
 \end{proof}
-(Eliminasi eksistensial nggunakake kaloro subbukti, asumsi kang dibebasaké lan dudutané, sawisé substitusi ditrapaké marang kabèh pérangan mau.)
 
 \begin{prop}\ollabel{prop:regular}
 Yèn $\delta$ iku !!a{proof} ing \Log{N1c} utawa
 \Log{N1i}, banjur ana !!{proof} reguler~$\delta'$
 kanthi struktur kang padha (mliginé !!{height} kang
 padha), kang béda saka $\delta$ mung amarga ngganti
-variabel eigen lan ngganti jeneng label asumsi kang dibusak kanthi
-konsisten.
+variabel eigen.
 \end{prop}
 
 \begin{proof}
-Dhisik gantenana jeneng label asumsi kang dibusak kanthi konsisten,
-supaya label pambusakan ora dienggo manèh ing sanjabané asumsi kang
-dibusak déning inferènsiné. Iki njaga kabèh asumsi kabuka lan
-struktur bukti, sarta nyegah substitusi lokal sabanjuré ngasilaké
-formula kang ora cocog nanging labelé padha.
 Kanggo bukti iki waé, sebut inferènsi variabel eigen
 ing~$\delta$ \emph{resik} yèn variabel eigené ora dadi
 variabel eigen inferènsi liya lan ora ana ing pérangan
 liya saka~$\delta$ saliyané sub-!!{proof} langsung
-kang nuju premis cilik kanggo eliminasi eksistensial, utawa
-premis tunggal kanggo introduksi universal; yèn ora, sebut \emph{reged}.
+saka inferènsi iku. Yèn ora, sebut \emph{reged}.
 Upama $n$ cacah inferènsi variabel eigen reged
 ing~$\delta$. Kita tuduhaké kanthi induksi tumrap~$n$
 yèn $\delta$~bisa diowahi dadi !!{proof} reguler~$\delta'$
 kang dikarepaké. Yèn $n=0$, kabèh inferènsi variabel
 eigen ing~$\delta$ resik, mula $\delta$ wis reguler
 lan ora ana kang perlu dibuktekaké. Yèn ora, pilihen
-inferènsi variabel eigen reged kang paling dhuwur,
+inferènsi variabel eigen kang paling dhuwur,
 upamané \Intro{\lforall}. Sub-!!{proof}~$\delta_1$
 ing~$\delta$ kang pungkasané ana ing inferènsi iku
 wujudé
@@ -189,9 +177,8 @@ wujudé
     \]
 Amarga $c$ variabel eigen, ora ana ing
 ~$\lforall[x][!A(x)]$ utawa asumsi kabuka.
-Bukti $\delta_2$ reguler, amarga saben inferènsi
-variabel eigen ing kono resik. Kajaba iku, $c$ dudu variabel eigen
-ing $\delta_2$, amarga inferènsi ndhuwur kaya mangkono uga bakal reged.
+Bukti $\delta_2$ reguler amarga ing kono babar pisan ora ana
+inferènsi variabel eigen.
 Upama $a$ iku
 !!a{constant} kang ora ana ing~$\delta$.
 Miturut \olref{lem:subst-regular},
@@ -212,15 +199,14 @@ Yèn $\delta_1$ ing~$\delta$ diganti bukti $\delta_1'$,
     \]
 kita wis ngganti inferènsi variabel eigen reged dadi
 resik, lan bédané mung variabel eigen $c$ diganti
-nganggo~$a$. Bukti asilé nduwèni paling akèh $n-1$
+nganggo~$a$. Bukti asilé nduwèni kurang saka $n$
 inferènsi variabel eigen reged, mula asilé ndhèrèk saka
 hipotesis induksi.
 \end{proof}
-(Inferènsi reged paling dhuwur dipilih; inferènsi eigen ing subbukti ndhuwuré bisa ana, nanging kabèh resik. Panggantos bisa ngresiki luwih saka siji inferènsi, mula cacah reged anyar paling akèh kurang siji. Cabang kang diidini ing definisi resik padha karo definisi reguler, mliginé cabang premis cilik kanggo eliminasi eksistensial.)
 
 \begin{prob}
 Jlentrehna kahanan ing bukti \olref{prop:regular}
-nalika inferènsi variabel eigen reged kang paling
+nalika inferènsi variabel eigen kang paling
 dhuwur yaiku~\Elim{\lexists}.
 \end{prob}
 

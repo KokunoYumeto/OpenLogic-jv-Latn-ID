@@ -11,7 +11,7 @@
 
 \begin{defn}
   Yen diwenehi rong !!{structure}s $\Struct{M}$
-  lan $\Struct{N}$ kanggo basa kang padha, \emph{isomorfisme parsial}
+  lan $\Struct{N}$, \emph{isomorfisme parsial}
   saka $\Struct{M}$ menyang $\Struct{N}$
   iku fungsi parsial winates $p$
   kang nampa argumen saka $\Domain M$
@@ -32,12 +32,11 @@
     $\langle p(a_1), \dots, p(a_n) \rangle
     \in \Assign P N$;
   \item kanggo saben $n$-panggonan
-    !!{function} $f$: yen $a_1$, \dots, $a_n$ lan
-    $\Assign f M (a_1, \dots,a_n)$ ana ing ranah $p$, mula
+    !!{function} $f$: yen $a_1$, \dots, $a_n$ ana ing ranah $p$, mula
     $p(\Assign f M (a_1, \dots,a_n))
     = \Assign f N (p(a_1), \dots, p(a_n))$.
   \end{enumerate}
-  $p$ winates tegesé $\dom{p}$ winates. Klausa fungsi mung ditrapaké nalika argumen lan asil fungsi wis ana ing ranah $p$; klausa iki ora nuntut ranahé katutup tumrap fungsi.
+  $p$ winates tegesé $\dom{p}$ winates.
 \end{defn}
 
 Gatekna yen fungsi kosong~$\emptyset$
@@ -97,7 +96,7 @@ antarane sembarang rong !!{structure}s.
     $n+1 =2r$, kanthi sipat Mundur
     goleka $p_{n+1} \in I$ saéngga
     $p_n \subseteq p_{n+1}$
-    lan $b_{r-1}$ ana ing jajaran
+    lan $b_r$ ana ing jajaran
     asil $p_{n+1}$.
   \end{enumerate}
 Yen saiki ditetepake:
@@ -132,14 +131,13 @@ lan $\Struct{N}$.
   Kanthi induksi tumrap !!{formula}s,
   kita nuduhake yen $a_1$, \dots, $a_n$
   lan $b_1$, \dots, $b_n$
-  nduweni isomorfisme parsial $p \in I$
+  nduweni isomorfisme parsial $p$
   kang ngirim saben $a_i$ menyang $b_i$,
   lan $s_1(x_i) =a_i$ sarta
   $s_2(x_i) =b_i$ (kanggo $i =1$,
-  \dots,~$n$), lan kabeh variabel bebas saka formula kang dibandhingake ana ing dhaptar kasebut, mula
+  \dots,~$n$), mula
   $\Sat{M}{!A}[s_1]$ yen lan
   mung yen $\Sat{N}{!A}[s_2]$.
-  Panggantos nalika langkah kuantor mbutuhaké isomorfisme parsial kang dadi anggota kulawarga maju-mundur. Isomorfisme parsial sembarang mung njaga data atomik ing domainé. Rong unsur kang padha-padha ora nyukupi sawijining predikat bisa dicocogaké, sanajan mung salah siji struktur ngemot unsur liya kang nyukupi predikat kasebut. Formula eksistensial banjur bisa nduwèni nilai kabeneran kang béda.
   Kasus $n=0$ menehi
   $\Struct{M} \elemequiv \Struct{N}$.
 \end{proof}
@@ -148,7 +146,7 @@ lan $\Struct{N}$.
 Yen ana !!{function}s, asil sadurunge
 isih bener, nanging kita kudu
 nggatekake isomorfisme kang diasilake
-dening ekstensi $p$ saka kulawarga maju-mundur antarane
+  dening $p$ antarane
 sub!!{structure} saka $\Struct{M}$
 kang dibangkitake dening $a_1$, \dots, $a_n$
 lan sub!!{structure} saka
@@ -181,8 +179,7 @@ isomorfisme parsial kang dibutuhake.
 
 \begin{prop}\ollabel{prop:qr-finite}
   Upamakna $\Lang{L}$ iku
-  !!{language} winates tanpa
-  simbol fungsi, yaiku
+  !!{language} relasional murni kang winates, yaiku
   !!{language} kang ngemot
   !!{predicate}s lan !!{constant}s
   winates cacahé, lan tanpa
@@ -193,12 +190,10 @@ isomorfisme parsial kang dibutuhake.
   $\Lang{L}$ kang tingkat
   kuantoré ora luwih saka $n$,
   nganti ekuivalensi logis.
-  Basa ing proposisi iki ngidinaké simbol konstanta.
 \end{prop}
 
 \begin{proof}
-  Kanthi induksi tumrap~$n$, kanggo !!{formula}s kang !!{variable}s bebasé
-  kalebu ing sawijining himpunan !!{variable}s winates kang tetep.
+  Kanthi induksi tumrap~$n$.
 \end{proof}
 
 \begin{defn}
@@ -238,8 +233,7 @@ isomorfisme parsial kang dibutuhake.
      sarta $!A$ iku atomik
      kanthi kabeh !!{variable}s
      ana ing antarane
-     $x_1$, \dots,~$x_k$,
-     kanthi $k$ dawane $\mathbf{a}$ lan~$\mathbf{b}$, mula $\Sat{M}{!A}[s_1]$
+    $x_1$, \dots,~$x_n$, mula $\Sat{M}{!A}[s_1]$
      yen lan mung yen~
      $\Sat{N}{!A}[s_2]$.
    \item $I_{n+1} (\mathbf{a},\mathbf{b})$
@@ -268,7 +262,7 @@ isomorfisme parsial kang dibutuhake.
   Mula $I_n
   (\mathbf{a},\mathbf{b})$
   njalari yen kanggo saben $!A$
-  kanthi $\QuantRank{!A} \le n$ lan saben variabel bebasé ana ing urutan kang dicocogake,
+  kanthi $\QuantRank{!A} \le n$,
   $\Sat{M}{!A}[\mathbf{a}]$
   yen lan mung yen
   $\Sat{N}{!A}[\mathbf{b}]$
@@ -299,7 +293,7 @@ isomorfisme parsial kang dibutuhake.
   saben $n$ mung ana
   winates cacahé !!{formula}s
   kang ora ekuivalen
-  kanthi tingkat kuantor kasebut, kanggo dhaptar variabel bebas kang tetep lan winates. Dhaptar tetep iki perlu kanggo njamin cacahe kelas ekuivalensi winates, malah kanggo tingkat nol. Kanggo nerapaké asil tumrap ukara, gantinen variabel bebas ing dhaptar iki nganggo konstanta anyar. Basané tetep winates lan tanpa fungsi.
+  kanthi tingkat kuantor kasebut.
 
   Kanggo $n=0$, hipotesis yen
   $\mathbf{a}$ lan $\mathbf{b}$
@@ -322,7 +316,7 @@ isomorfisme parsial kang dibutuhake.
   ana $b \in \Domain N$
   saéngga $I_n(\mathbf{a}a,\mathbf{b}b)$.
   Miturut hipotesis induksi,
-  iki padha karo nuduhake
+  cukup maneh nuduhake
   yen kanggo saben
   $a \in \Domain M$
   ana $b \in \Domain N$
@@ -340,14 +334,8 @@ isomorfisme parsial kang dibutuhake.
   kanthi tingkat ora luwih saka $n$
   kang disukupi dening
   $\mathbf{a}a$ ing $\Struct{M}$.
-  $!T^a_n$ mung nduweni
-  winates kelas ekuivalensi logis (\olref{prop:qr-finite});
-  kita bisa milih wakil
-  winates cacahé saka
-  himpunan iki lan nganggep
-  konjungsine minangka siji
+  $!T^a_n$ winates, mula bisa dianggep minangka siji
   !!{formula} tataran kapisan.
-  Konjungsi iki ngemot siji wakil saben kelas ekuivalensi kang cocog. Mula konjungsiné winates.
   Mula $\mathbf{a}$ nyukupi
   $\lexists[x][!T^a_n(x,\mathbf{y})]$,
   kang tingkat kuantoré

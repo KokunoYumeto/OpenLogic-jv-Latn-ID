@@ -67,7 +67,7 @@ Kanthi cara kang padha, iki bukti \emph{Invers Aditif}:
 \begin{proof}
 Tetepna $i \in \Int$, mula $i = \equivrep{a,b}{}$ kanggo sawatara $a,b \in
 \Nat$. Netepna $j = \equivrep{b,a}{} \in \Int$. Kanthi nggunakake tumindake
-wilangan natural, $(a+b) + 0 = 0 + (b+a)$, mula $\tuple{a+b, b+a}
+wilangan natural, $(a+b) + 0 = 0 + (a+b)$, mula $\tuple{a+b, b+a}
 \sim_\Int \tuple{0,0}$ miturut definisi, lan mulane
 $\equivrep{a+b, b+a}{} = \equivrep{0, 0}{} = 0_\Int$. Dadi saiki $i + j =
 \equivrep{a,b}{}+\equivrep{b,a}{}=\equivrep{a+b, b+a}{}= \equivrep{0,
@@ -105,8 +105,9 @@ ping-pingan ing $\Int$, kita uga netepake relasi tatanan $\leq$, lan kudu
 mriksa yen relasi iki tumindak kaya kang kudune. Kanthi luwih rinci, kita
 kudu nuduhake yen $\Int$ mbentuk ring \emph{katata}.\footnote{Elinga saka
 	\olref[sfr][rel][ord]{def:linearorder} yen tatanan total iku relasi kang
-	refleksif, transitif, antisimetris, lan koneks. Miturut \emph{trikotomi}, kanggo saben $a$ lan $b$, persis siji saka
-	$a<b$, $a=b$, utawa $a>b$ lumaku.}
+refleksif, transitif, antisimetris, lan koneks. Ing babagan relasi
+tatanan, sipat koneks kadhang diarani \emph{trikotomi}, awit kanggo
+saben $a$ lan $b$ kita duwe $a \leq b \lor a = b \lor a \geq b$.}
 
 \begin{defn}
 \emph{Ring katata} yaiku ring komutatif kang uga dilengkapi relasi
@@ -129,7 +130,7 @@ prakara kang meh padha tumrap wilangan rasional. Mligine, kita kudu nuduhake
 yen wilangan rasional mbentuk \emph{lapangan katata} miturut definisi
 $+$, $\times$, lan $\leq$ kang wis diwenehake:
 \begin{defn}\ollabel{orderedfield}
-\emph{Lapangan katata} yaiku ring katata kanthi $0\ne 1$ kang saben anggota ora nolé nduwèni invers multiplikatif.
+\emph{Lapangan katata} yaiku ring katata kang uga nyukupi:
 \begin{align*}
 	\emph{Invers Multiplikatif}& & (\forall a \in S \setminus \{0\})(\exists b \in S) a\times b& = 1
 \end{align*}
@@ -155,11 +156,8 @@ jaminan yen $\alpha + \beta$ kang ditetepake iki pancen dadi
 
 \begin{proof}
 Amarga $\alpha$ lan $\beta$ kalorone potongan, $\alpha + \beta = \Setabs{p
-+ q}{p \in \alpha \land q \in \beta}$ iku subhimpunan kang isi saka $\Rat$.
-Pilihen $r \in \Rat\setminus\alpha$ lan $s \in \Rat\setminus\beta$.
-Katutupan mudhun mènèhi $p<r$ lan $q<s$ kanggo saben $p\in\alpha$
-lan $q\in\beta$. Mula $r+s$ ora ana ing himpunan jumlah, dadi subhimpunan
-iku sejati. Saiki upamakna $x < p + q$ kanggo sawatara $p \in
++ q}{p \in \alpha \land q \in \beta}$ iku subhimpunan sejati kang ora
+kosong saka $\Rat$. Saiki upamakna $x < p + q$ kanggo sawatara $p \in
 \alpha$ lan $q \in \beta$. Banjur $x - p < q$, mula $x - p \in \beta$,
 lan $x = p + (x - p) \in \alpha + \beta$. Dadi $\alpha + \beta$ iku
 perangan wiwitan saka $\Rat$. Pungkasan, kanggo sembarang $p + q \in \alpha
@@ -168,11 +166,10 @@ perangan wiwitan saka $\Rat$. Pungkasan, kanggo sembarang $p + q \in \alpha
 < p_1 + q_1 \in \alpha + \beta$; dadi $\alpha + \beta$ ora duwe anggota paling gedhe.
 \end{proof}
 
-Kanggo pangurangan, tambahna potongan kapisan karo invers aditif
-saka potongan kapindho, yaiku $\alpha - \beta = \alpha + (-\beta)$.
-Katutupan tumrap invers aditif lan ping-pingan kalebu gladhen ing ngisor.
-Kanggo pambagian, bangunen dhisik invers multiplikatif saka potongan kang ora nol.
-Banjur pambagian dadi ping-pingan karo invers kasebut.
+Kanthi cara kang padha, kowé bisa mriksa yèn $\alpha - \beta$,
+$\alpha \times \beta$ lan $\alpha \div \beta$ iku potongan (kanggo
+pambagian, kajaba yèn $\beta$ iku potongan nol). Nanging, sepisan
+manèh, perkara iki kita pasrahaké marang kowé.
 
 \begin{prob}
 Buktekna yen $\Real$ iku lapangan katata.
@@ -184,12 +181,10 @@ Nanging isih ana prakara cilik kang kudu dirapekake. Ing
 kudu nuduhake yen himpunan iki \emph{potongan}. Iki buktine:
 
 \begin{proof}
-Anggota $1$ njamin himpunan iki ora kosong, lan $2$ ora kalebu.
-Yèn sawijining anggota himpunan iki luwih dhuwur tinimbang rasional
-liya, rasional kang luwih ngisor uga kalebu. Kanggo rasional ora negatif,
-iki amarga kuadrat njaga urutan, lan saben rasional negatif wis kalebu.
-Kanggo mbuktèkaké ora anané maksimum, saben $p\leq 0$ bisa
-diungguli déning $1$. Mula kari kasus nalika $p$ iku wilangan rasional positif kanthi $p^2 < 2$ lan $q =
+Cetha yèn iki pérangan wiwitan sejati kang ora kosong saka wilangan
+rasional. Mula cukup nuduhaké yèn ora ana anggota paling gedhé.
+Mliginé, cukup nuduhaké yèn $p$ iku wilangan rasional positif
+kanthi $p^2 < 2$ lan $q =
 \frac{2p+2}{p+2}$, kita duwe $p < q$ lan $q^2 < 2$. Kanggo ndeleng yen
 $p < q$, gatekna:
 \begin{align*}

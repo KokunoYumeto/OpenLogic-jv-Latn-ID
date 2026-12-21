@@ -11,13 +11,13 @@
 \olsection{Tuladha Filtrasi}
 
 Kita durung nuduhake yen filtrasi pancen ana. Nanging kanggo saben
-model $\mModel{M}$, ana filtrasi saka $\mModel{M}$ liwat
+model $\mModel{M}$, ana akeh filtrasi saka $\mModel{M}$ liwat
 $\Gamma$. Kita mbedakake mligine rong jinis: filtrasi paling alus lan
-paling kasar. Filtrasi saka model kang padha bisa beda ing relasi
+paling kasar. Filtrasi saka model kang padha bakal beda ing relasi
 aksesibilitase (amarga \olref[fil]{defn:filtration} wis nemtokake
 $W^*$ lan~$V^*$ kanthi langsung). Filtrasi paling alus nduweni
 sesambungan antardonya sithik-dhikite, dene filtrasi paling kasar
-nduweni sesambungan akeh-akehe. Filtrasi paling alus lan paling kasar bisa padha; ora saben model nduweni luwih saka siji filtrasi.
+nduweni sesambungan akeh-akehe.
 
 \begin{defn}
   Yen $\Gamma$ katutup tumrap subformula, filtrasi \emph{paling alus}
@@ -100,11 +100,11 @@ nduweni sesambungan akeh-akehe. Filtrasi paling alus lan paling kasar bisa padha
 
 \begin{ex}
   Jupuken $W = \PosInt$, $Rnm$ yen lan mung yen $m = n + 1$, lan
-  $V(p) = \Setabs{2n}{n \in \PosInt}$. Model
+  $V(p) = \Setabs{2n}{n \in \Nat}$. Model
   $\mModel{M} = \tuple{W, R, V}$ digambarake ing
   \olref{fig:ex-filtration}. Donya-donyane yaiku $1$, $2$, lan
   sateruse; saben donya bisa ngakses persis siji donya liyane---
-  paneruse---lan $p$ bener ing kabeh lan mung wilangan genep. Indeks valuasi diwatesi marang wilangan positif supaya kabeh anggota valuasi kalebu donya model.
+  paneruse---lan $p$ bener ing kabeh lan mung wilangan genep.
 
   \begin{figure}
     \centering
@@ -137,11 +137,7 @@ nduweni sesambungan akeh-akehe. Filtrasi paling alus lan paling kasar bisa padha
   \end{figure}
   
   Saiki jupuken $\Gamma$ minangka himpunan sub-!!{formula}s saka
-  $\Box p \lif p$, kanthi ngembangake konektif kang didefinisikake
-  sadurunge njupuk subformula. Yen $\Box$ lan $\lif$ primitif, himpunane
-  $\{p, \Box p, \Box p \lif p\}$. Subformula tambahan ing penyajian liyane
-  gumantung marang nilai kabeneran $p$ lan $\Box p$ kang padha, mula
-  kelas-kelas ing ngisor iki ora owah. $p$ bener
+$\Box p \lif p$, yaiku $\{p, \Box p, \Box p \lif p\}$. $p$ bener
   ing kabeh lan mung wilangan genep, $\Box p$ bener ing kabeh lan mung
   wilangan ganjil, mula $\Box p \lif p$ bener ing kabeh lan mung
   wilangan genep. Kanthi tembung liya, saben wilangan ganjil ndadekake
@@ -160,7 +156,7 @@ nduweni sesambungan akeh-akehe. Filtrasi paling alus lan paling kasar bisa padha
   bisa ngemot $\tuple{[1],[1]}$: yen ngemot, kita bakal duwe
   $R^*[1][1]$, $\mSat{M}{\Box p}[1]$ nanging
   $\mSat/{M}{p}[1]$, kang nalisir karo
-  \iftag{prvBox}{\olref[fil]{defn:filtration-R2}}{\olref[fil]{defn:filtration-R3} kang ditrapake marang $\Diamond\lnot p$: $\lnot p$ bener ing $1$, nanging $\Diamond\lnot p$ salah ing kono}. Ora ana sarat kang meksa utawa
+\olref[fil]{defn:filtration-R2}. Ora ana sarat kang meksa utawa
   nglarang $R^*[2][2]$. Mula, ana rong filtrasi kang bisa ana saka
   $\mModel{M}$, miturut rong relasi aksesibilitas iki:
   \[
@@ -178,9 +174,9 @@ nduweni sesambungan akeh-akehe. Filtrasi paling alus lan paling kasar bisa padha
   = \Setabs{0\sigma}{\sigma \in \Bin^*}$ iku himpunan rerangkening
   $0$s lan~$1$s kang diwiwiti~$0$, kanthi $R\sigma\sigma'$ yen lan
   mung yen $\sigma' = \sigma 0$ utawa $\sigma' = \sigma 1$, lan
-  $V(p) = \Setabs{\sigma 0}{\sigma \in \Bin^*} \cap W$ lan
-  $V(q) = \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}} \cap W$.
-  Valuasi dipotong marang himpunan donya model. Iki gambare:
+  $V(p) = \Setabs{\sigma 0}{\sigma \in \Bin^*}$ lan
+  $V(q) = \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$.
+Iki gambare:
   \begin{center}
     \begin{tikzpicture}[modal,
         node distance=2cm

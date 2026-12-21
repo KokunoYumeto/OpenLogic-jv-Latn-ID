@@ -20,20 +20,19 @@ netepake ing matriks, umpamane, $V^+ = \{\True, \Undef\}$.
 \begin{defn}
 \emph{Logika paradoks}~$\LogLP$ ditetepake nganggo matriks iki:
 \begin{enumerate}
-  \item Perangan tanpa tetapan saka basa proposisional baku
-  $\Lang L_0$ kang ngemot $\lnot$, $\land$, $\lor$, $\lif$.
+  \item Basa proposisional baku $\Lang L_0$ kang ngemot
+    $\lnot$, $\land$, $\lor$, $\lif$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
   \item Fungsi kabenerane padha karo logika Kleene kang kuwat.
 \end{enumerate}
-Basa matriks LP diwatesi marang konektif kang wis diwenehi fungsi, tanpa tetapan.
 \end{defn}
 
 \begin{defn}
 Halld\'en ngenalake \emph{logika tanpa makna}~$\LogHal$ kanthi matriks iki:
 \begin{enumerate}
-  \item Perangan tanpa tetapan saka basa proposisional baku
-  $\Lang L_0$ kang mung ngemot $\lnot$, $\land$, $\lor$, $\lif$,
+  \item Basa proposisional baku $\Lang L_0$ kang ngemot
+    $\lnot$, $\land$, $\lor$, $\lif$,
   banjur ditambahi konektif $1$-argumen~$+$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
@@ -49,7 +48,6 @@ Halld\'en ngenalake \emph{logika tanpa makna}~$\LogHal$ kanthi matriks iki:
     \end{tabular}
   \end{center}
 \end{enumerate}
-Basa matriks Hallden diwatesi marang patang konektif lan plus kang wis diinterpretasi, tanpa tetapan.
 \end{defn}
 
 Beda karo logika-logika Kleene kang nduweni tabel kabeneran
@@ -71,9 +69,9 @@ padha, logika loro iki \emph{nduweni} tautologi.
   $\False$ kang ora dadi nilai pinilih ing $\LogLP$ (iki mung
   bedane $\LogLP$ karo~$\LogKs$). Dadi, yen $\Entails/[\LogLP]
   !A$, ana !!{valuation}~$\pAssign v$ kang nyukupi $\pValue
-  v(!A)[\LogLP] = \pValue v(!A)[\LogKs] = \False$. Miturut klaim
-  kang bakal dibuktekake, $\pValue{v'}(!A)[\LogCL] = \False$,
-  yaiku $\Entails/[\LogCL] !A$. Panggonan indeks fungsi nilai dinormalake; loro tulisan kasebut nyithak pratelan matematis kang padha.
+  v(!A)[\LogLP] = \pValue v[\LogKs](!A) = \False$. Miturut klaim
+  kang bakal dibuktekake, $\pValue{v'}[\LogCL](!A) = \False$,
+  yaiku $\Entails/[\LogCL] !A$.
 
 Kanggo mbuktekake klaim kasebut, luwih dhisik kita tetepake
   $\pAssign {v'}$ mangkene:
@@ -89,11 +87,9 @@ Kanggo mbuktekake klaim kasebut, luwih dhisik kita tetepake
   = \False$; lan (b)~yen $\pValue v(!A)[\LogKs] = \True$, mula
   $\pValue {v'}(!A)[\LogCL] = \True$.
   \begin{enumerate}
-    \item Dhasar induksi: $!A \ident p$. Yen nilai variabel p salah utawa
-    bener, miturut \olref[syn][val]{defn:pValue},
+  \item Dhasar induksi: $!A \ident p$. Miturut \olref[syn][val]{defn:pValue},
     $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$;
-    iki negesake (a) lan~(b). Yen nilai variabel p ora katetepake,
-    prasyarat (a) lan (b) loro-lorone ora kawujud. Kesamaan ing basis diwatesi marang nilai False lan True; ing nilai Undef, anteseden induksi ora lumaku.
+    iki negesake (a) lan~(b).
 
 Kanggo langkah induksi, gatekna kasus-kasus iki:
     \item $!A \ident \lnot !B$.
@@ -115,7 +111,7 @@ Kanggo langkah induksi, gatekna kasus-kasus iki:
       \item Upamakna $\pValue v(!B \land !C)[\LogKs] = \False$.
       Miturut definisi $\tf{\land}[\LogKs]$, salah siji saka
       $\pValue v(!B)[\LogKs] = \False$ utawa
-      $\pValue v(!C)[\LogKs] = \False$ kudu lumaku. Miturut
+      $\pValue v(!B)[\LogKs] = \False$ kudu lumaku. Miturut
       hipotesis induksi, kasus~(a), salah siji saka
       $\pValue {v'}(!B)[\LogCL] = \False$ utawa
       $\pValue {v'}(!C)[\LogCL] = \False$ lumaku; mula
@@ -123,12 +119,12 @@ Kanggo langkah induksi, gatekna kasus-kasus iki:
       \item Upamakna $\pValue v(!B \land !C)[\LogKs] = \True$.
       Miturut definisi $\tf{\land}[\LogKs]$,
       $\pValue v(!B)[\LogKs] = \True$ lan
-      $\pValue v(!C)[\LogKs] = \True$. Miturut hipotesis induksi,
+      $\pValue v(!B)[\LogKs] = \True$. Miturut hipotesis induksi,
       kasus~(b), $\pValue {v'}(!B)[\LogCL] = \True$ lan
       $\pValue {v'}(!C)[\LogCL] = \True$; mula
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
     \end{enumerate}
-  \end{enumerate} Operand kapindho ing loro premis konjungsi yaiku C, dudu B kang rangkep.
+  \end{enumerate}
 
 Rong kasus liyane padha carane lan dadi latihan. Utawa,
   bukti ing ndhuwur wis mbuktekake asil kanggo kabeh !!{formula}s
@@ -149,12 +145,12 @@ Rong kasus liyane padha carane lan dadi latihan. Utawa,
 Buktèkna yen saben tautologi klasik uga tautologi ing~$\LogHal$.
 \end{prob}
 
-Sanajan tautologie padha karo logika klasik ing perangan basa
-tanpa operator tambahan, sesambungan konsekuensine beda. Umpamane,
+Sanajan tautologie padha karo logika klasik,
+sesambungan konsekuensine beda. Umpamane,
 $\LogLP$ iku \emph{parakonsisten}, amarga $\lnot p, p \Entails/ q$;
 mula prinsip eksplosi $\lnot !A, !A \Entails !B$ ora lumaku kanthi
 umum. (Prinsip iki lumaku kanggo sawetara $!A$ lan $!B$, umpamane
-yen $!B$~iku tautologi.) Kesamaan tautologi diwaca ing basa bebarengan tanpa operator tambahan; pratelan LP tetep.
+yen $!B$~iku tautologi.)
 
 \begin{prob}
   Sesambungan endi ing ngisor iki kang lumaku ing (a)~$\LogLP$
@@ -170,8 +166,7 @@ yen $!B$~iku tautologi.) Kesamaan tautologi diwaca ing basa bebarengan tanpa ope
   \end{enumerate}
 \end{prob}
 
-Kepriye yen $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$ lan
-fungsi kabeneran kanggo $\lif$ uga diowahi?
+Kepriye yen $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
 
 \begin{defn}
   \emph{R-Mingle telung nilai}~$\LogRM[3]$ ditetepake nganggo matriks iki:
@@ -180,18 +175,7 @@ fungsi kabeneran kanggo $\lif$ uga diowahi?
     $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
     \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
     \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
-    \item Fungsi kabeneran kanggo~$\lif$ diwenehake dening
-    \[
-      \begin{array}{c|ccc}
-        \tf{\lif} & \True & \Undef & \False\\
-        \hline
-        \True & \True & \False & \False\\
-        \Undef & \True & \Undef & \False\\
-        \False & \True & \True & \True
-      \end{array}
-    \]
-    lan fungsi kabeneran liyane padha karo logika \L ukasiewicz~$\LogLuk[3]$
-    (kanthi $\tf{\lfalse} = \False$).
+    \item Fungsi kabenerane padha karo logika \L ukasiewicz~$\LogLuk[3]$.
   \end{enumerate}
 \end{defn}
 

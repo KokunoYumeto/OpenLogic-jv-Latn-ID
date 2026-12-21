@@ -10,7 +10,7 @@
 
 \olsection{Deduksi Alami nganggo Sekèn: \Log{N2c} lan~\Log{N2i}}
 
-!!^a{proof}~$\delta$ ing \Log{N1c} utawa \Log{N1i} nuduhaké yèn
+!!^a{proof}~$\delta$ ing \Log{G1c} utawa \Log{G1i} nuduhaké yèn
 !!{formula} pungkasané~$!A$ ndhèrèk saka asumsi kabukané. Yèn
 $\Gamma$ iku himpunan !!{formula}s~$!B$ kang $!B^x$ katon minangka
 asumsi kabuka ing~$\delta$, kita bisa nulis iki minangka
@@ -21,7 +21,6 @@ kang dadi dhasaré !!{formula} ing sisih tengen, yaiku asumsi kang
 kabuka ing sub-!!{proof} kang pungkasané sekèn mau. Iki deduksi
 alami nganggo sekèn, utawa deduksi alami ``gaya sekèn,'' lan
 sistem asilé diarani \Log{N2c} lan~\Log{N2i}.
-(Jeneng kalkulus bukti formula ing kéné N1, padha karo pérangan sadurungé.)
 
 Supaya korespondènsi antarané \Log{N1} lan \Log{N2} luwih cedhak,
 kita gawe himpunan~$\Gamma$ ing sisih kiwa isi !!{formula}s
@@ -44,9 +43,7 @@ yèn aturan \Intro{\lif}, \Intro{\lnot}, \Elim{\lor}, lan \Elim{\lexists}
 bisa mbusak asumsi nanging ora kudu nglakoni, panrapan aturan kang
 cocog ing \Log{N2c} lan~\Log{N2i} uga dianggep bener sanajan
 !!{formula}s kontèks kang cocog, $!A$, $!B$, lan $!A(a)$,
-ora ana ing kontèks premis kang gegayutan. Konvènsi kang padha ditrapaké
-marang \FalseCl ing~\Log{N2c}: asumsi négasi kang dituduh bisa ora
-ana ing kontèks premis.
+ora ana ing kontèks premis kang gegayutan.
 
 \begin{prop}
 Yèn $\delta$ iku !!a{proof} ing~\Log{N1c} utawa \Log{N1i}
@@ -142,14 +139,14 @@ lan asumsi kabuka $!B^x$ kanggo saben $x:!B \in \Gamma$.
   \UnaryInf$\Gamma \fCenter !B \lif !C$
   \DisplayProof
   \]
-  Miturut hipotesis induksi, ana !!a{proof}~$\delta_1'$ ing~\Log{N1c}
+  Miturut hipotesis induksi, ana !!a{proof} ing~\Log{N1c}
   (\Log{N1i}) kanggo~$!C$. Ing kasus kapisan, $!B^x$ iku
-  asumsi kabuka ing~$\delta_1'$;
+  asumsi kabuka ing~$\delta'$;
   ing kasus kapindho ora. !!{proof}~$\delta'$ bisa dipilih dadi
   \[
   \bottomAlignProof
   \AxiomC{$\Discharge{!B}{x}$}
-  \RightLabel{$\delta_1\prime$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \DischargeRule{\Intro{\lif}}{x}
   \UnaryInfC{$!B \lif !C$}
@@ -157,7 +154,7 @@ lan asumsi kabuka $!B^x$ kanggo saben $x:!B \in \Gamma$.
   \quad\text{ utawa }\quad
   \bottomAlignProof
   \AxiomC{}
-  \RightLabel{$\delta_1\prime$}
+  \RightLabel{$\delta_1$}
   \DeduceC{$!C$}
   \RightLabel{\Intro{\lif}}
   \UnaryInfC{$!B \lif !C$}
@@ -165,6 +162,5 @@ lan asumsi kabuka $!B^x$ kanggo saben $x:!B \in \Gamma$.
   \]
   miturut urutané.
 \end{proof}
-(Asumsi mawa label x kabuka ing subbukti ndhuwur sadurungé introduksi implikasi. Sawisé discharge, asumsi iku ora kabuka ing bukti pungkasan.)
 
 \end{document}

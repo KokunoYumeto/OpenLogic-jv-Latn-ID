@@ -32,14 +32,14 @@ fungsi penerus yaiku
     Gatekna:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
    \lambd[fx][f ({\num{n}} f x)].
-   \intertext{Suku sisipan $\num{n}fx$ ngemot redex,
+   \intertext{Suku sisipan $\num{n}fx$ iku redex,
      amarga $\num{n}$ yaiku $\lambd[fx][f^nx]$.
-     Mula $\num{n}fx \red f^nx$,
+     Mula $\num{n}fx \redone f^nx$,
      saéngga kanggo suku sakabèhé kita oleh}
    \fn{Succ}\, \num n & \red \lambd[fx][f(f^n(x))],
 \end{align*}
 yaiku $\num{n+1}$.
-Aplikasi numeral marang f lan x nggunakake rong kontraksi beta. Aplikasi marang argumen a ing tampilan sadurungé nggunakake siji kontraksi.\end{proof}
+\end{proof}
 
 \begin{ex}
   Gatekna apa kang kelakon yen
@@ -88,16 +88,16 @@ dening suku-suku iki:
   $\num{m}$, asil iki direduksi dadi
   $f^{n+m}(x)$, kang padha karo
   $f^{n}(f^{m}(x))$. Rinciane:}
-  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \red
+  (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
-  & \red \lambd[fx][\num{n}\, f (f^m x)] \\
-  & \red \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
+  & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
+  & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
 \intertext{Perwakilan panjumlahan kapindho,
   $\fn{Add'}$, lumaku kanthi cara liya:
   yen ditrapake marang rong numeral Church,
   $\num{n}$ lan $\num{m}$,}
 \fn{Add}' \num n \,\num m
-& \red \num{n}\, \fn{Succ}\, \num{m}.
+& \redone \num{n}\, \fn{Succ}\, \num{m}.
 \intertext{Nanging $\num{n} f x$ mesthi
   direduksi dadi $f^n(x)$. Mula,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
@@ -109,7 +109,7 @@ kang ditrapake ping $n$
 marang~$m$ ngasilake
 $n+m$, asil iki banjur
 direduksi dadi~$\num{n+m}$.
-Aplikasi rong binder lan aplikasi numeral marang rong argumen mbutuhake luwih saka siji kontraksi; panah sawetara langkah njaga trace panjumlahan kang bener.\end{proof}
+\end{proof}
 
 \begin{prop}
   \ollabel{prop:mult-ld}
@@ -153,9 +153,9 @@ kanthi reduksi-$\eta$:
   \fn{Mult} \ident \lambd[ab][\lambd[f][a (b f)]].
 \]
 
-Reduksi-$\eta$ kang
-dibutuhake ing kene wis
-diandharake ing bab sintaksis.
+Nanging kanggo kuwi, kita
+kudu nerangaké reduksi-$\eta$
+luwih dhisik.
 \end{editorial}
 
 \begin{prop}\ollabel{prop:mult-exp-ld}
@@ -173,7 +173,6 @@ Gladhen.
 \begin{prob}
 Terangna kepriye definisi perkalian lan pemangkatan ing
 \olref{prop:mult-exp-ld} makarya.
-Kanggo perkalian: Ing saben iterasi, tambahna b.
 \end{prob}
 
 \begin{editorial}
@@ -182,7 +181,7 @@ minangka suku-$\lambd$
 prasaja kanthi cara
 kang nggumunake:
 \[
-  \fn{Exp} \ident \lambd[be][\lambd[fx][e b f x]].
+  \fn{Exp} \ident \lambd[be][e b].
 \]
 Argumen kapisan $b$
 yaiku basis, dene
@@ -192,10 +191,7 @@ Miturut intuisi,
 $e b$ iku $b^e$
 miturut pangodean
 wilangan kita.
-Tanpa reduksi-$\eta$, wangun cekak kang mung ngetrapake $e$ marang $b$
-ora makarya kanggo eksponen~$0$; wangun kang ditambahi abstraksi ing ndhuwur
-wis ngrampungi kasus iki.
-Kanggo eksponen nol, iterasi menehi f. Sawisé ditrapaké marang x lan diabstraksi marang f lan x, asilé numeral Church siji. Kanggo eksponen positif, induksi nuduhaké yèn saben iterasi ngalikaké cacah aplikasi f karo basis. Miwiti saka siji mula ngasilaké pangkat kang dikarepaké. Iki uga nyakup basis nol. Suku Exp-prima ngiterasi perkalian saka numeral siji lan menehi asil kang padha.
+Nanging tanpa reduksi-$\eta$, iki ora makarya kanggo eksponen~$0$.
 \end{editorial}
 
 Fungsi sadurunge lan

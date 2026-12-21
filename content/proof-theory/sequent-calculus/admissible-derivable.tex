@@ -114,7 +114,7 @@ Tuduhake yen aturan
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
 \Axiom$\Gamma \fCenter \Delta, !A, !B$
 \RightLabel{\LeftR{\liff}}
-\BinaryInf$!A \liff !B, \Gamma \fCenter \Delta$
+\BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \item
 \Axiom$!A, \Gamma \fCenter \Delta, !B$
@@ -123,8 +123,7 @@ Tuduhake yen aturan
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-bisa diturunaké ing~\Log{G1c}. Ing~\Log{G3c}, tuduhna yèn
-aturan tengen bisa diturunaké lan kaloro aturan admisibel.
+bisa diturunaké ing (a)~\Log{G1c} lan (b)~\Log{G3c}.
 \end{prob}
 
 \begin{ex}\ollabel{ex:weak-adm}
@@ -137,11 +136,9 @@ Aturan $\RightR{\Weakening}$ saka \Log{G1c},
 \]
 admisibel ing~\Log{G3c}. Gagasan buktine prasaja: upamane ana
 !!a{proof}~$\pi$ kanggo premis $\Gamma \Sequent \Delta$ ing~\Log{G3c}.
-Dhisik, ganti jeneng eigenparameter ing saben subwit bukti sing
-gegayutan supaya seger tumrap formula sing bakal ditambahaké.
-Panggantos iki njaga sekèn pungkasan lan dhuwuré bukti. Tambahake !!{formula}~$!A$
+Tambahaké !!{formula}~$!A$
 ing sukseden saben sekuen ing~$\pi$. Aksioma tetep dadi aksioma;
-inferensi sing bener tetep bener. Sekuen pungkasan saka !!{proof}
+inferensi sing bener tetep bener. !!{formula} pungkasan saka !!{proof}
 anyar yaiku $\Gamma \Sequent \Delta, !A$.
 
 Nanging aturan $\RightR{\Weakening}$ ora bisa diturunake ing~\Log{G3c}.
@@ -186,9 +183,8 @@ Aturan~$R$,
 \]
 diarani \emph{admisibel kanthi njaga !!{height}} (utawa
 \emph{admisibel-!!{hp}}) ing sistem yen, saben $\Proves[h_i] S_i$
-kanggo $i = 1$, \dots,~$n$, uga $\Proves[m] S$ kanthi
-$m = \max(h_1, \dots, h_n)$. Notasi $\Proves[m] S$ mratélakaké
-yèn $S$ nduwèni bukti kanthi dhuwur paling akèh $m$.
+kanggo $i = 1$, \dots,~$n$, uga $\Proves_m S$ kanthi
+$m = \max(h_1, \dots, h_n)$.
 \end{defn}
 
 Gathekna yen supaya aturan admisibel kanthi njaga !!{height}, cukup
@@ -209,21 +205,14 @@ admisibel kanthi njaga !!{height} ing~\Log{G3c}.
   Kita kudu nuduhake yen $\Log{G3c} \Proves \Gamma \Sequent \Delta$
   kanthi !!{proof}~$\pi$ sing duwe !!{height}~$\pheight{\pi} = n$,
   mula ana \Log{G3c}-!!{proof} $\pi'$ kanggo $\Gamma \Sequent \Delta,
-  !A$ kanthi $\pheight{\pi'} = n$. Dhisik, pilih eigenparameter sing
-  seger tumrap formula tambahan kanthi ngganti jeneng ing subwit
-  kaya sing wis dijlentrehake. Kita mbuktekake kanthi induksi
-  tumrap~$n$. Yen $n=0$, $\pi$ mung aksioma $\Gamma \Sequent \Delta$
-  (yaiku ana formula atomik $!C$ ing $\Gamma$ lan~$\Delta$, utawa ana
-  falsitas ing antesedèn), lan $\Gamma \Sequent \Delta, !A$ uga
+!A$ kanthi $\pheight{\pi'} = n$. Kita mbuktèkaké iki kanthi induksi
+tumrap~$n$. Yèn $n=0$, $\pi$ mung aksioma $\Gamma \Sequent \Delta$
+(yaiku ana $!C$ atomik sing ana ing $\Gamma$ lan~$\Delta$),
+lan $\Gamma \Sequent \Delta, !A$ uga
   aksioma. Yen $n = \pheight{\pi} >0$, !!{proof}~$\pi$ duwe inferensi
   pungkasan.
-  Kanggo saben aturan ing tabel \Log{G3c}, formula tambahan tetep
-  ana ing konteks sisih ing saben premis lan konklusi. Sawisé
-  eigenparameter diganti jenengé kanthi seger, aturan pungkasan
-  bisa ditrapaké manèh marang premis saka hipotesis induksi.
-  Dhuwur ora owah amarga inferènsi lan cacah premisé padha.
-  Cara iki lumaku kanggo pelemahan ing sisih kiwa uga.
-  Contoné, upamane inferensi pungkasan nggunakake
+Kita mbédakaké kasus miturut aturan sing digunakaké.
+Kita mung mènèhi siji conto: upamané inferensi pungkasan nggunakake
   $\RightR{\land}$. Mula $\Delta = \Delta', !B \land !C$, lan
   sub-!!{proof}s langsung $\pi_1$ lan~$\pi_2$ saka inferensi pungkasan
   duwe sekuen pungkasan $\Gamma \Sequent \Delta', !B$ lan

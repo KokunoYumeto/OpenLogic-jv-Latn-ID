@@ -13,19 +13,19 @@
 \olsection{Kasahihan}
 
 \begin{explain}
-Sistem !!^a{derivation}, kayata kalkulus sekuen, iku \emph{sah}
+Sawijining sistem !!{derivation}, kayata kalkulus sekuen, iku \emph{sah}
 yen ora bisa !!{derive} prakara kang ora bener-bener lumaku. Mula
 kasahihan iku jinis sipat kaslametan kang dijamin kanggo sistem
 !!{derivation}. Gumantung marang sipat teoretis-bukti kang dirembug,
 kita arep ngerti, contone, yen
 \begin{enumerate}
-\item saben $!A$ kang !!{derivable} tanpa premis iku \iftag{FOL}{sah}{tautologi};
+\item saben $!A$ kang !!{derivable} iku \iftag{FOL}{sah}{tautologi};
 \item yen !!a{sentence} !!{derivable} saka sawetara liyane, ukara
   kasebut uga dadi akibat saka ukara-ukara mau;
 \item yen sawijining himpunan !!{sentence}s ora konsisten, himpunan iku
   ora bisa dicukupi.
 \end{enumerate}
-Iki sipat-sipat wigati saka sistem !!a{derivation}. Yen ana salah siji
+Iki sipat-sipat wigati saka sawijining sistem !!{derivation}. Yen ana salah siji
 kang ora lumaku, sistem !!{derivation} iku cacat---sistem kasebut bakal
 !!{derive} kakakehan. Mula, netepake kasahihan sawijining sistem
 !!{derivation} iku wigati banget.
@@ -36,8 +36,7 @@ mbuktekake (1)--(3) ing ndhuwur mbutuhake bukti ngenani sipat semantis
 saka sekuen kang !!{derivable}. Kaping pisan kita bakal netepake apa
 tegese sekuen kang \emph{sah}, banjur nuduhake yen saben sekuen kang
 !!{derivable} iku sah. Sawise iku, (1)--(3) dadi korolari saka asil
-iki. \iftag{FOL}{Aturan tambahan kanggo identitas dirembug ing
-\olref[fol][seq][sid]{sec}.}{}
+iki.
 \end{explain}
 
 \begin{defn}
@@ -67,9 +66,6 @@ wiwitan. Saben sekuen wiwitan $!A \Sequent !A$ mesthi sah, amarga
 kanggo saben \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, salah siji
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ utawa
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
-\iftag{prvTrue}{Sekuen $\quad\Sequent \ltrue$ uga sah amarga $\ltrue$ tansah bener.}{}
-\iftag{prvFalse}{Sekuen $\lfalse\Sequent \quad$ uga sah amarga
-$\lfalse$ tansah salah.}{}
 
 Yen cacah inferensine luwih saka~0, kita mbedakake kasus miturut jinis
 inferensi kang paling ngisor. Miturut hipotesis induksi, kita bisa
@@ -102,13 +98,13 @@ premis.
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ utawa ana $!C \in \Delta$
   saengga $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.
   
-  Kanggo rong wujud pelemahan, saben anggota $\Gamma$ tetep ana ing
-  $\Theta$, lan saben anggota $\Delta$ tetep ana ing $\Xi$.
-  Mula ukara salah ing anteseden utawa ukara bener ing sukseden
-  kang nyukupi premis uga nyukupi kesimpulan.
-\item Inferensi pungkasan iku kontraksi utawa pertukaran.
-  Kontraksi lan pertukaran njaga ukara kang muncul ing saben sisih.
-  Mula saben interpretasi kang nyukupi premis uga nyukupi kesimpulan.
+  Yèn $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijiné $!C \in \Gamma$,
+  mula $!C \in \Theta$ uga, amarga $\Theta = !A, \Gamma$. Dadi
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijiné $!C \in \Theta$.
+  Semono uga, yèn $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijiné
+  $!C \in \Delta$, amarga $!C \in \Xi$, mula
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijiné $!C \in \Xi$.
+  Mulané $\Theta \Sequent \Xi$ iku sah.
 \item Inferensi pungkasan iku \LeftR{\lnot}: Banjur premis inferensi
   pungkasan iku $\Gamma \Sequent \Delta, !A$ lan kesimpulane
   $\lnot !A, \Gamma \Sequent \Delta$, yaiku !!{derivation} kasebut
@@ -212,7 +208,7 @@ premis.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, (c)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawetara~$~!C \in
   \Gamma$, utawa (d) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo
-  sawetara $!C \in \Delta$. Ing kasus (a) utawa (b),
+  sawetara $!C \in \Delta$. Ing kasus (a) lan~(b),
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$, mula ana $!C \in
   \Delta, !A \lif !B$ saengga
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Ing kasus (c), kanggo sawetara
@@ -279,8 +275,9 @@ premis.
   kanggo saben $!C \in \Delta$, $\Sat/{M'}{!C}$. Nanging premis
   kasebut sah, mula $\Sat{M'}{!A(a)}$. Miturut
   \olref[syn][ass]{prop:sentence-sat-true},
-  $\Sat{M'}{!A(a)}[s]$, amarga $!A(a)$ iku ukara. Amarga $s(x)=\Value{a}{M'}[s]$,
-  ngganti nilai $x$ nganggo $\Value{a}{M'}[s]$ ora ngowahi penetapan $s$.
+  $\Sat{M'}{!A(a)}[s]$, amarga $!A(a)$ iku ukara. Saiki $\varAssign{s}{s}{x}$
+  kanthi $s(x) = \Value{a}{M'}[s]$, amarga pancèn mangkono anggoné
+  kita nemtokaké $\Struct{M'}$.
   Mula \olref[syn][ext]{prop:ext-formulas} mènèhi $\Sat{M'}{!A(x)}[s]$. Amarga $a$ ora muncul ing~$!A(x)$, miturut
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Amarga
   $s$ dipilih sawenang-wenang, kita wis ngrampungake bukti yen
@@ -309,7 +306,8 @@ Saiki kita nimbang inferensi-inferensi kang bisa duwe rong premis.
   nyukupi $\Gamma \Sequent \Delta$. Nanging banjur uga nyukupi
   kesimpulane. Ing kasus (b), supaya
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi premis tengen, kudu
-  nyukupi $\Pi \Sequent \Lambda$. Mula kesimpulan uga dicukupi.
+  nyukupi $\Pi \Sequent \Lambda$. Maneh,
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi kesimpulane.
 \item Inferensi pungkasan iku \RightR{\land}. Banjur $\pi$ mungkasi
   nganggo
   \begin{prooftree}
@@ -374,11 +372,6 @@ Jangkepana bukti \olref[pl][seq][sou]{thm:sequent-soundness}.
 \ollabel{cor:weak-soundness}
 Yen $\Proves !A$, mula $!A$ iku \iftag{FOL}{sah}{tautologi}.
 \end{cor}
-\begin{proof}
-Sekuen $\quad\Sequent !A$ !!{derivable}, mula sah miturut
-\olref{thm:sequent-soundness}. Amarga anteseden kosong, saben
-\iftag{FOL}{struktur}{valuasi} nyukupi $!A$.
-\end{proof}
 
 \begin{cor}
 \ollabel{cor:entailment-soundness}

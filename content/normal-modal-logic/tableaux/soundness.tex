@@ -11,7 +11,7 @@
 \olsection{Kesahihan kanggo \Log{K}}
 
 \begin{editorial}
-Bukti kasahihan iki mriksa aturan proposisional lan aturan modal. Interpretasi prefiks ing modèl Kripke ngreksa kapenuhan ing langkah-langkah tableau.
+Bukti kasahihan iki migunakaké manèh bukti kasahihan kanggo logika proposisional klasik, yaiku mbuktèkaké kabèh wiwit saka dhasar. Iki cocog yèn kita mbutuhaké bukti kasahihan kang bisa diwaca kanthi mandhiri. Yèn wis nyinaoni kasahihan tableau lumrah, akèh bab bakal dibalèni. Ana rancangan supaya bisa milih antarané vèrsi mandhiri lan vèrsi kang adhedhasar kasus nonmodal.
 \end{editorial}
 
 \begin{explain}
@@ -31,7 +31,7 @@ Bukti kasahihan iki mriksa aturan proposisional lan aturan modal. Interpretasi p
   cabang kang wis dikembangake lan isih bisa dicukupi. Amarga cabang
   katutup ora bisa dicukupi, saben !!{tableau} kanggo himpunan
   !!{formula}s mawa prefiks kang bisa dicukupi mesthi nduweni paling
-  ora siji cabang bukak. Kontramodel njamin kesimpulan salah ing donya kang nyukupi kabeh premis.
+  ora siji cabang bukak.
 
   Kanggo ngetrapake strategi iki ing kasus modal, definisi ``bisa
   dicukupi'' kudu diambakake menyang model modal lan prefiks. Sawise
@@ -106,7 +106,7 @@ cabang kang bisa dicukupi lan ora diambakake dening aturan kasebut,
 cabang iku tetep bisa dicukupi ing !!{tableau} kang wis dikembangake,
 mula tableau kang wis dikembangake uga bisa dicukupi. Dadi kita mung
 kudu nggatekake kasus nalika aturan ditrapake marang cabang kang bisa
-dicukupi. Ing cabang sah kang diwiwiti kanthi kabeh asumsi ing prefiks1, saben prefiks uga nduweni prefiks wiwitan kang ora kosong ing cabang kasebut. Mula prefiks anyar ora nduweni anak kang wis ana.
+dicukupi.
 
 Upamane $\Gamma$ himpunan !!{signed formula}s ing cabang kasebut,
 lan $\sFmla{S}{!A}[\sigma] \in \Gamma$ iku !!{signed formula} kang
@@ -115,7 +115,8 @@ yen cabang kang wis dikembangake, yaiku $\Gamma$ bebarengan karo
 kesimpulan aturan iku, isih bisa dicukupi. Yen aturan iku mecah cabang,
 kita kudu nuduhake yen paling ora siji saka rong cabang asile bisa
 dicukupi.
-Kaping pisan, kita nggatekake inferensi kang ora mecah cabang. Pambedane yaiku cabang kang diasilake, dudu cacah premis.
+\tagfalse{prvDiamond}
+Kaping pisan, kita nggatekake inferensi kang bisa ditindakake mung nganggo siji premis.
 \begin{enumerate}
 \item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lnot}$ marang
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Banjur cabang kang
@@ -136,7 +137,7 @@ Kaping pisan, kita nggatekake inferensi kang ora mecah cabang. Pambedane yaiku c
   $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$
   loro-lorone relatif marang~$f$.
 \item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lor}$ marang
-  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Gladhen. Prefiks ing premis iki ditulis cetha.
+  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhen.
 \item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lif}$ marang
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Iki ngasilake rong
   !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}[\sigma]$ lan
@@ -163,14 +164,14 @@ Kaping pisan, kita nggatekake inferensi kang ora mecah cabang. Pambedane yaiku c
 \item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\Box}$ marang
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Gladhen.}{Iki ngasilake !!{signed
-      formula}~$\sFmla{\False}{!B}[\sigma.n]$ anyar, kanthi $\sigma.n$
+      formula}~$\sFmla{\False}{!A}[\sigma.n]$ anyar, kanthi $\sigma.n$
     minangka prefiks anyar ing cabang, yaiku $\sigma.n \notin P(\Gamma)$.
     Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan
     interpretasi~$f$ saka $P(\Gamma)$ kang nyukupi $\mSat{M}{\Gamma}[f]$,
     mligine $\mSat/{M}{\Box !B}[f(\sigma)]$. Kita kudu nuduhake
     yen $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$ bisa
     dicukupi. Kanggo iku, kita netepake interpretasi saka $P(\Gamma)
-    \cup \{\sigma.n\}$ kaya mangkene. Kanggo modèl mawa prefiks, relasi nyukupi ditulis mangkéné.
+    \cup \{\sigma.n\}$ kaya mangkene.
 
   Amarga $\mSat/{M}{\Box !B}[f(\sigma)]$, ana $w \in W$ kang nyukupi
   $Rf(\sigma)w$ lan $\mSat/{M}{!B}[w]$. Upamane $f'$ padha karo $f$,
@@ -187,14 +188,14 @@ Kaping pisan, kita nggatekake inferensi kang ora mecah cabang. Pambedane yaiku c
 \item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\Diamond}$ marang
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Gladhen.}{Iki ngasilake !!{signed
-      formula}~$\sFmla{\True}{!B}[\sigma.n]$ anyar, kanthi $\sigma.n$
+      formula}~$\sFmla{\True}{!A}[\sigma.n]$ anyar, kanthi $\sigma.n$
     minangka prefiks anyar ing cabang, yaiku $\sigma.n \notin P(\Gamma)$.
     Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan
     interpretasi~$f$ saka $P(\Gamma)$ kang nyukupi $\mSat{M}{\Gamma}[f]$,
     mligine $\mSat{M}{\Diamond !B}[f(\sigma)]$. Kita kudu nuduhake
     yen $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$ bisa
     dicukupi. Kanggo iku, kita netepake interpretasi saka $P(\Gamma)
-    \cup \{\sigma.n\}$ kaya mangkene. Kanggo modèl mawa prefiks, relasi nyukupi ditulis mangkéné.
+    \cup \{\sigma.n\}$ kaya mangkene.
 
   Amarga $\mSat{M}{\Diamond !B}[f(\sigma)]$, ana $w \in W$ kang nyukupi
   $Rf(\sigma)w$ lan $\mSat{M}{!B}[w]$. Upamane $f'$ padha karo $f$,
@@ -218,7 +219,7 @@ Kaping pisan, kita nggatekake inferensi kang ora mecah cabang. Pambedane yaiku c
     yaiku $\mModel{M}, f$ nyukupi $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Saiki kita nggatekake inferensi kang mecah cabang.
+Saiki kita nggatekake inferensi kang bisa ditindakake nganggo rong premis.
 \begin{enumerate}
 \item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\land}$ marang
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilake
@@ -259,7 +260,7 @@ Yen $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
   relatif marang~$f$. Nanging miturut
   \olref{thm:tableau-soundness}, $\Delta$ ora bisa dicukupi amarga
   nduweni !!{tableau} katutup; iki kontradiksi. Dadi mesthi
-  $\Gamma \Entails !A$.
+  $\Gamma \Proves !A$.
 \end{proof}
 
 \begin{cor}

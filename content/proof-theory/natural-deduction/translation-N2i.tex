@@ -11,12 +11,11 @@
 \olsection{Nerjemahaké saka \Log{N2} menyang \Log{G2}}
 
 \begin{prop}\ollabel{prop:N2-to-G2} Yèn $\Log{N2c}\ (\Log{N2i}) \Proves
-\Gamma \Sequent !A$, banjur $\Log{G2c}\ (\Log{G2i}) + \Cut \Proves \Gamma'
+\Gamma \Sequent !A$, banjur $\Log{G2c}\ (\Log{N2i}) + \Cut \Proves \Gamma'
 \Sequent \Delta$, kanthi $\Gamma'$ minangka multihimpunan !!{formula}s
 asil saka $\Gamma$ sawisé labelé dibusak, lan $\Delta = \{!A\}$
 yèn $!A$ dudu~$\lfalse$, déné $\Delta = \emptyset$ yèn iya.
 \end{prop}
-(Kalkulus tujuan intuisionistik yaiku G2i, pasangan G2c.)
 
 \begin{proof}
 Buktiné nganggo induksi manèh marang dhuwuré
@@ -55,9 +54,7 @@ Yèn $\delta$ pungkasané aturan inferènsi, kasusé dibédakaké:
   \DisplayProof
   \]
   Hipotesis induksi ngasilaké !!a{proof}~$\pi_1$ kanggo
-  $\Gamma' \Sequent !C$ yèn konklusiné dudu falsitas;
-  yèn falsitas, suksèdené kosong lan kita ngetrapaké
-  \RightR{\Weakening} dhisik. Banjur kita ngolèhaké $\pi$
+    $\Gamma' \Sequent !C$. Saka kéné kita ngolèhaké $\pi$
   kanthi ngetrapaké \LeftR{\Weakening} kanggo~$!B$,
   terus~\RightR{\lif}.
   \item Yèn $R$ iku \Elim{\lif}, $\delta$ pungkasané
@@ -75,11 +72,7 @@ Yèn $\delta$ pungkasané aturan inferènsi, kasusé dibédakaké:
   kanthi $\Gamma = \Gamma_1 \cup \Gamma_2$. Hipotesis induksi
   ngasilaké !!{proof}s $\pi_1$ kanggo
   $\Gamma_1' \Sequent !B \lif !A$ lan
-  $\pi_2$ kanggo $\Gamma_2' \Sequent !B$ yèn $!B$ dudu~$\lfalse$.
-  Yèn $!B \ident \lfalse$, hipotesis induksi ngasilaké
-  $\Gamma_2' \Sequent \ $; kita netepaké $\pi_2$
-  minangka bukti kanggo $\Gamma_2' \Sequent !B$
-  sawisé \RightR{\Weakening}.
+    $\pi_2$ kanggo $\Gamma_2' \Sequent !B$.
   Kita olèh !!{proof}~$\pi$ kaya mangkéné:
   \[
   \AxiomC{}
@@ -102,23 +95,12 @@ Yèn $\delta$ pungkasané aturan inferènsi, kasusé dibédakaké:
   nanging $(\Gamma_1 \cup \Gamma_2)'$ mung ngemot siji salinan.
   Iki bisa dibeneraké kanthi nambah inferènsi
   \LeftR{\Contraction} kang trep.
-(Hipotesis induksi kanggo dudutan falsitas ngasilaké suksèden kosong. Weakening tengen ditrapaké sadurungé introduksi utawa eliminasi implikasi kang diagramé mbutuhaké formula premis ing tengen.)
 
-  Yèn $!A \ident \lfalse$, $\pi_2$ kang wis ditemtokaké
-  ing ndhuwur mbuktekaké $\Gamma_2' \Sequent !B$.
-  Konstruksi ing ndhuwur menehi !!{proof}~$\pi$ kanthi
-  falsitas~$!A$ ing sisih tengen. Kanthi \Cut marang aksioma
-  falsitas ing sisih kiwa kang suksèdené kosong, kita ngolèhaké
-  suksèden kosong kang dibutuhaké.
-\item Kanggo aturan liyane, terjemahna introduksi nganggo aturan tengen
-kang cocog lan eliminasi nganggo aturan kiwa kang cocog diterusaké
-\Cut. Kaya ing kasus implikasi, gunakna suksèden kosong kanggo konklusi
-falsitas, balèkna formula falsitas ing tengah nganggo pelemahan tengen
-yèn perlu, lan gunakna pelemahan kiwa kanggo pambusakan kosong.
-Terjemahna \FalseInt{} nganggo pelemahan tengen. Kontraksèkna kontèks
-kang bola-bali lan, ing \Log{G2c}, suksèden sesarengan kang bola-bali
-saka \LeftR{\lor}, miturut kabutuhan. Syarat variabel eigen asal tetep
-lumaku sawisé label dibusak.
+    Yèn $!A \ident \lfalse$, hipotesis induksi kang ditrapaké
+    marang $\delta_2$ ngasilaké !!a{proof} kanggo $\Gamma_2' \Sequent \ $.
+    Saka kéné kita bisa ngolèhaké !!{proof}~$\pi$ kanthi nambah
+    inferènsi \LeftR{\Weakening} kang trep lan siji
+    \RightR{\Weakening} nganggo~$!A$.
 \item Yèn $R$ iku \FalseCl, $\delta$ pungkasané
   \[
   \AxiomC{}
@@ -128,11 +110,6 @@ lumaku sawisé label dibusak.
   \UnaryInf$\Gamma \fCenter !A$
   \DisplayProof
   \]
-  Diagram iki kanggo kasus nalika asumsi kang dibusak ana ing
-  premis. Yèn ora ana, kontèks ing premis padha karo kontèks
-  dudutan; hipotesis induksi ngasilaké suksèden kosong, lan
-  weakening kiwa bisa nambah negasi formula dudutan supaya
-  konstruksi G2 ing ngisor iki ditrapaké.
   Miturut hipotesis induksi, ana !!a{proof} $\pi_1$ kanggo
   $\lnot !A, \Gamma' \Sequent \ $. Kita pilih !!{proof}~$\pi$
   kaya mangkéné:
@@ -142,21 +119,15 @@ lumaku sawisé label dibusak.
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma' \fCenter $
+  \Deduce$x: \lnot !A, \Gamma' \fCenter $
   \RightLabel{\Cut}
   \BinaryInf$\Gamma' \fCenter !A$
   \DisplayProof
   \]
-  Yèn $!A \ident \lfalse$, konstruksi iki ngasilaké
-  $\Gamma' \Sequent \lfalse$; \Cut manèh nganggo aksioma
-  $\lfalse \Sequent \ $ ngasilaké $\Gamma' \Sequent \ $.
 \end{enumerate}
-Kabèh kasus nonklasik bisa ditindakake langsung ing $\Log{G2i}+\Cut$,
-kanthi aturan \LeftR{\lor} kang suksèdené padha. Konstruksi \FalseCl
-nganggo sekèn klasik kang ngemot rong formula ing sisih tengen.
-Mula !!{proof} ing~\Log{N2i} diterjemahaké dadi !!{proof}
-ing $\Log{G2i}+\Cut$.
+  Gatèkna yèn mung terjemahan \FalseCl{} kang ngasilaké
+  !!a{proof}~$\pi$ kanthi luwih saka siji !!{formula} ing sisih tengen.
+  Tegesé, terjemahan !!{proof} ing~\Log{N2i} iku \Log{G2i}-!!{proof}.
 \end{proof}
-(Dudutan falsitas dadi suksèden kosong nganggo Cut marang aksioma falsitas-kosong; weakening ora bisa mbusak formula ing tengen. Label N2 ora digawa menyang premis G2. Cara Cut kang padha uga dibutuhaké yèn dudutan aturan klasik iku falsitas. Diagram aturan klasik nuduhaké kasus discharge kang ora kosong. Kanggo kasus kosong, weakening kiwa ing bukti G2 nyedhiyakaké premis kanggo konstruksi kang padha.)
 
 \end{document}

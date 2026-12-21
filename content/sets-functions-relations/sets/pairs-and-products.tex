@@ -94,13 +94,11 @@ mula $A\times B$ duwe $n\cdot m$ anggota.
 \end{prop}
 
 \begin{proof}
-Yèn salah siji faktor kosong, prodhuk uga kosong lan cacah
-anggotané nol. Kanggo faktor loro sing ora kosong,
-kanggo saben !!{element}~$x$ ing~$A$, ana $m$ !!{element}s
+Kanggo saben !!{element}~$x$ ing~$A$, ana $m$ !!{element}s
 awujud $\tuple{x, y} \in A \times B$.
 Tetepna $B_x = \Setabs{\tuple{x, y}}{y\in B}$.
 Amarga yen $x_1 \neq x_2$,
-$\tuple{x_1, y_1} \neq\tuple{x_2, y_2}$, mula
+$\tuple{x_1, y} \neq \tuple{x_2, y}$, mula
 $B_{x_1} \cap B_{x_2} = \emptyset$.
 Nanging yen $A = \{x_1,\dots, x_n\}$, mula
 $A \times B = B_{x_1} \cup \dots \cup B_{x_n}$,
@@ -129,18 +127,16 @@ $n^k$ !!{element}s.
 
 \begin{ex}
 Yen $A$ iku himpunan, \emph{tembung} ing~$A$ yaiku saben
-urutan winates !!{element}s saka~$A$. Urutan bisa dianggep
+urutan !!{element}s saka~$A$. Urutan bisa dianggep
 tupel-$n$ kang ngemot !!{element}s saka~$A$.
 Tuladhane, yen $A = \{a, b, c\}$, urutan "$bac$" bisa
 dianggep minangka tupel telu~$\tuple{b, a, c}$.
 Tembung, yaiku urutan lambang, wigati banget ing ilmu komputer.
-Tembung dawané~$n$ dikodhe minangka fungsi saka
-$\{1,\ldots,n\}$ menyang~$A$. Nalika $n=0$, ranahé kosong
-lan fungsi kosong $\emptyset$ dadi tembung kosong. Kode
-iki mbedakaké tembung kang dawané béda lumantar ranahé.
-Himpunan kabèh tembung ing~$A$ yaiku
+Miturut konvènsi, !!{element}s saka~$A$ dianggep minangka urutan
+kang dawané~$1$, lan $\emptyset$ minangka urutan kang dawané~$0$.
+Dadi himpunan \emph{kabèh} tembung ing~$A$ yaiku
 \[
-A^* = \bigcup_{n\in\Nat} \Setabs{w}{w:\{1,\ldots,n\}\to A}.
+A^* = \{\emptyset\} \cup A \cup A^2 \cup A^3 \cup \dots
 \]
 \end{ex}
 

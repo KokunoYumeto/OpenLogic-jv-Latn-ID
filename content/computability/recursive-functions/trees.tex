@@ -9,8 +9,7 @@
 \olfileid[jv]{cmp}{rec}{tre}
 \olsection{Wit}
 
-Kadhang migunani yen wit diwakili minangka wilangan asli. Wit ing perangan iki wit kanthi oyod kang winates.
-Kaya mangkene,
+Kadhang migunani yen wit diwakili minangka wilangan asli,
 kaya rerangken kang bisa diwakili nganggo wilangan, dene
 sipat lan operasi ing rerangken mau diwakili dening relasi
 lan fungsi rekursif primitif ing kode-kodene. Kita bakal
@@ -46,16 +45,13 @@ dikode nganggo $\tuple{2,
   lan ngasilake kode subwit langsung saka wit~$t$.
   Saiki kita bisa netepake fungsi pambantu
   $\fn{hSubtreeSeq}(t,n)$ kang ngitung rerangken
-  kabeh subwit kang jarake saka oyod paling akeh
-  $n$ rusuk, kanthi kemungkinan ana ulangan.
-  Rerangken subwit saka~$t$ kang jarake $0$
-  rusuk saka oyod---yaiku diwiwiti ing oyod
-  wit~$t$---mung ngemot~$t$.
-  Kanggo nggayuh tataran nganti~$n+1$ saka $t$, kita
-  nyambungake rerangken kang wis ngemot subwit
-  nganti tataran $n$ karo rerangken kabeh subwit
-  langsung saka subwit nganti tataran $n$.
-  Rekursi iki nglumpukaké subwit saka tataran nol nganti tataran n.
+kabeh subwit kang jarake $n$ simpul saka oyod.
+Rerangken subwit saka~$t$ kang jarake $0$
+simpul saka oyod---yaiku diwiwiti ing oyod
+wit~$t$---mung ngemot~$t$.
+Kanggo entuk rerangken kabeh subwit tataran~$n+1$ saka $t$, kita
+nyambungake subwit tataran $n$ karo rerangken kang ngemot kabeh
+subwit langsung saka subwit tataran $n$.
   %
   %
   Kanggo ndhaptar kabeh subwit langsung iki, gatekna
@@ -69,12 +65,7 @@ dikode nganggo $\tuple{2,
     Umpamane, yen $s$ rerangken wit, mula
     $h(s) = g_{\fn{ISubtrees}}(s, \len{s})$
     ngasilake rerangken subwit langsung saka
-    unsur-unsur~$s$. Suku tambahan kang indeksé
-    padha karo dawane rerangken mung ngasilake
-    rerangken kosong: unsur ing njaban dawa
-    diwenehi nilai nol, lan subwit langsung saka
-    kode kosong uga kosong.
-    Suku tambahan ora nambah subwit, amarga ISubtrees ing kode nol menehi rerangken kosong.
+unsur-unsur~$s$.
     %
     %
     Kita bisa nggunakake fungsi iki kanggo netepake
@@ -87,7 +78,7 @@ dikode nganggo $\tuple{2,
     Tataran paling gedhe saka subwit ing wit kang
     dikode nganggo~$t$, yaiku jarak paling gedhe
     antarane oyod lan simpul godhong, diwatesi
-    dening kode~$t$. Saben kode subwit langsung katon minangka unsur rerangken ing kode induke, mula faktor prima kanthi pangkat kode subwit ditambah siji luwih gedhe tinimbang kode subwit kasebut. Kode mudhun kanthi ketat saben liwat siji rusuk, mula dawa lintasan oyod menyang godhong diwatesi dening kode oyod.
+dening kode~$t$.
     Mula rerangken kode kabeh
     subwit saka wit kang dikode nganggo~$t$
     diwenehake dening $\fn{hSubtreeSeq}(t, t)$.

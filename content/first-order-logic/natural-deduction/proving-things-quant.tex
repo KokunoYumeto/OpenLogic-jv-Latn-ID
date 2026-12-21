@@ -32,11 +32,12 @@ nduweni dhasar miturut aturan \Intro{\lif}.
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
-Kita nggunakake \Elim{\lexists} luwih dhisik kanggo netepaké
-panggonané pambubaran asumsi. Konstanta $a$ kudu anyar tumrap premis utama,
-yaiku $\lexists[x][\lnot !A(x)]$, kesimpulan $\lnot \lforall[x][!A(x)]$,
-lan kabeh asumsi kang tetep mbukak. Sanadyan matriks $!A(x)$ ngemot
-!!{constant}s, kita bisa milih konstanta kang ora muncul ing kono.
+Amarga ora ana aturan kang cetha bisa ditrapaké kanggo
+$\lnot \lforall[x][!A(x)]$, kita nata !!{derivation} supaya bisa
+nggunakaké aturan \Elim{\lexists}. Ing kéné kita kudu nggatèkaké
+syarat eigenvariabel lan milih konstanta kang ora katon ing
+$\lexists[x][!A(x)]$ utawa ing asumsi apa waé kang dadi dhasaré.
+(Nanging amarga ora ana !!{constant}s kang katon, pilihan apa waé bisa.)
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -65,9 +66,9 @@ $\lnot !A(a)$ kang bakal dibubarake dening inferensi
 \end{prooftree}
 Katone kita wis meh ngasilake kontradiksi. Aturan kang paling gampang
 ditrapake yaiku \Elim{\lforall}, kang ora nduweni syarat
-eigenvariabel. Amarga $a$ iku terma katutup, kita bisa
-nggunakaké $a$ kanggo ngganti $x$ kang dikuantifikasi universal
-lan nggayuh kontradiksi.
+eigenvariabel. Amarga kita bisa ngganti $x$ kang dikuantifikasi
+universal nganggo sembarang terma, luwih trep yen kita
+tetep nggunakake~$a$ supaya bisa nggayuh kontradiksi.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -87,9 +88,9 @@ lan nggayuh kontradiksi.
 Ing tahap iki, mligine nalika nangani kuantor, kita kudu mriksa maneh
 manawa syarat eigenvariabel ora dilanggar. Amarga siji-sijine aturan
 kang kita trapake lan kena syarat eigenvariabel yaiku
-\Elim{\lexists}, priksa yèn $a$ mung ana ing instansi sauntara.
-Premis eksistensial, kesimpulan lan kabèh asumsi kang isih mbukak
-ora ngemot $a$. Mula iki !!{derivation} kang bener.
+\Elim{\exists}, lan eigenvariabel~$a$ ora ana ing
+asumsi apa waé kang dadi gandhèngané inferensi iku,
+mula iki !!{derivation} kang bener.
 \end{ex}
 
 \begin{ex}
@@ -110,8 +111,8 @@ Kita duwe rong premis kang bisa digunakake. Kanggo nggunakake premis
 kapisan, yaiku nyoba nemokake !!a{derivation} saka
 $\lexists[x][!C(x, b)]$ adhedhasar $\lexists[x][(!A(x)
   \land !B(x))]$, kita bakal nggunakake aturan \Elim{\lexists}.
-Pilih $a$ béda saka $b$ lan absèn saka asumsi loro lan kesimpulan.
-Kanthi mangkono, kita bisa ngetrapaké aturan iku nganggo pola iki.
+Amarga ana syarat eigenvariabel, aturan iki kita trapaké luwih dhisik.
+Kita éntuk wit ing ngisor iki.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) \land !B(a)}{1}$}
@@ -122,7 +123,7 @@ Kanthi mangkono, kita bisa ngetrapaké aturan iku nganggo pola iki.
 Rong asumsi kang kita gunakake padha-padha ngemot~$!B$. Ing tahap iki
 bisa migunani yen \Elim{\land} ditrapake kanggo misahake~$!B(a)$.
 \begin{prooftree}
-\AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
+\AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}
 \AxiomC{$\Discharge{!A(a)
 \land !B(a)}{1}$}
 \RightLabel{\Elim{\land}}
@@ -248,7 +249,7 @@ Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
 \item $(\lforall[x][!A(x)] \lif !B) \Proves \lexists[y][(!A(y) \lif !B)]$.
 \item $\Proves \lexists[x][(!A(x) \lif \lforall[y][!A(y)])]$.
 \end{enumerate}
-Minangka skema, telung pratelan iki mbutuhaké aturan klasik~$\FalseCl$.
+(Kabèh iki mbutuhaké aturan~$\FalseCl$.)
 \end{prob}
 
 \end{document}

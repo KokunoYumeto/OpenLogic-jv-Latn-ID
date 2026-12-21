@@ -23,9 +23,9 @@ p_k^{a_k+1}.
 Kita nambah siji ing saben pangkat supaya, upamane,
 rerangken $\langle 2, 7, 3\rangle$ lan
 $\langle 2, 7, 3, 0, 0 \rangle$ nduwé kode numerik
-kang béda. Kita bisa nggunakake $0$ utawa~$1$ kanggo
+kang béda. Kita bisa nggunakake $0$ lan~$1$ kanggo
 ngode rerangken kosong; supaya cetha, $\emptyseq$
-nglambangake~$0$. Kode kanonik kanggo rerangken kosong dipilih nol; siji mung wakil alternatif saka rerangken kosong. Rerangken ora kosong nganggo faktor prima kang runtut wiwit prima loro, kabeh pangkate positif. Ora kabeh wilangan asli dadi kode sah; rumus operasi ing ngisor iki menehi fungsi total, nanging makna minangka operasi rerangken ditrapake marang kode sah.
+nglambangake~$0$.
 
 Pangodean rerangken iki bisa lumaku amarga Teorema
 Dhasar Aritmetika: saben wilangan asli $n \ge 2$ bisa
@@ -130,15 +130,6 @@ $\tuple{s_0, \dots, s_k}$ kanggo ngringkes
 Gatekna yen dawa $s$ yaiku~$k$, unsur-unsur $s$ yaiku
 $(s)_0$, \dots,~$(s)_{k-1}$.
 
-Ora saben wilangan asli iku kode rerangken. Predikat rekursif primitif
-$\fn{Seq}(s)$ mriksa iki:
-\[
-\fn{Seq}(s) \defiff s=0 \lor s=\prod_{i<\len{s}} p_i^{(s)_i+1}.
-\]
-Asil kali kosong yaiku $1$, mula rong kode rerangken kosong kalebu.
-Kesamaan iki nyingkiraké faktor prima tambahan lan sela ing rerangken
-wiwitan wilangan prima.
-
 \begin{prop}
 Fungsi $\fn{concat}(s,t)$, kang nyambungake rong
 rerangken, iku rekursif primitif.
@@ -156,12 +147,11 @@ rerangken, iku rekursif primitif.
   Fungsi iki bisa ditegesi kanthi rekursi
   primitif kaya mangkene:
   \begin{align*}
-    \fn{hconcat}(s,t,0) & = \begin{cases}0 & \text{yen } s=1\\s & \text{yen ora}\end{cases}\\
+    \fn{hconcat}(s,t,0) & = s\\
     \fn{hconcat}(s,t,n+1) & = \fn{append}(\fn{hconcat}(s,t,n),(t)_n)
     \intertext{Banjur kita bisa netepake $\fn{concat}$ kanthi}
     \fn{concat}(s,t) & = \fn{hconcat}(s,t,\len{t}).
   \end{align*}
-Nilai wiwitan nggunakake kode kosong kanonik. Kanthi mangkono rekursi lan minimisasi ing ngisor iki menehi kode numerik kang padha, sanajan rerangken kosong nduwèni rong kode.
 \end{proof}
 
 Kita bakal nulis $s \concat t$ kanggo
@@ -175,18 +165,12 @@ padha karo sawenehing wilangan~$x$. Dadi $s$
 nduwé paling akeh $k$ faktor prima, saben faktor
 ora ngluwihi~$p_{k-1}$, lan pangkate ora
 ngluwihi $x+1$ ing faktorisasi prima~$s$.
-Kanthi tembung liya, kanggo dawa positif, yen
-kita netepake
+Kanthi tembung liya, yen kita netepake
 \[
 \fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
 \]
 kode numerik rerangken~$s$ kang kasebut mau
 ora ngluwihi~$\fn{sequenceBound}(x,k)$.
-Yen dawane nol, kita netepake nilai wates iki
-dadi siji supaya uga nyakup kode nol kanggo
-rerangken kosong. Rumus nganggo indeks k minus siji mbutuhaké dawa positif.
-%
-%
 
 Wates rerangken iki menehi cara kanggo netepake
 fungsi-fungsi anyar kanthi panggolekan mawa wates.
@@ -194,21 +178,18 @@ Umpamane, kita bisa netepake $\fn{concat}$
 kanthi panggolekan mawa wates. Kita mung perlu
 nulis \emph{spesifikasi} rekursif primitif kanggo
 obyek kang digoleki (kode numerik rerangken
-gandhengan), lan wates panggolekane. Yen $\len{t}=0$, tetepna
-$\fn{concat}(s,t)=s$. Kanggo $\len{t}>0$, iki kang nyukupi:
+gandhengan), lan wates panggolekane. Iki kang nyukupi:
 \begin{align*}
-  \fn{concat}(s,t) = {} & \bmin{v \leq \fn{sequenceBound}(s+t,\len{s} +
+  \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
 \end{align*}
 %
 %
 %
 %
-Rong kuantor kapacak sejajar supaya unsur t tetep dipriksa nalika s kosong. Wates inklusif ing rumus cukup. Kanggo kode sah kanthi asil dawa positif, saben unsur uga luwih cilik tinimbang parameter s tambah t.
 
 \begin{prob}
 Tuduhna yen ana fungsi rekursif primitif~$\fn{sconcat}(s)$
@@ -231,7 +212,7 @@ kang nyukupi
   \ollabel{prop:subseq}
   Fungsi $\fn{subseq}(s, i, n)$ kang ngasilake
   rerangken bagean saka $s$ kang dawane~$n$ wiwit
-  unsur kaping~$i$ nalika $i+n\leq\len{s}$, lan ngasilake $0$ yen ora, iku rekursif primitif.
+unsur kaping~$i$, iku rekursif primitif.
 \end{prop}
 
 \begin{proof}

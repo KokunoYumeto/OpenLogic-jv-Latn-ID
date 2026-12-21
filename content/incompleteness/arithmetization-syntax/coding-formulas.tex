@@ -26,8 +26,7 @@ Wilangan $x$ iku wilangan G\"odel saka
 !!{formula} atomik yen lan mung yen
 salah siji saka kahanan iki bener:
 \begin{enumerate}
-\item Ana $n < x$, $j < x$, lan $z \le p_x^{x(x+1)}$
-  kang dadi kode urutan kanthi $\len{z}=n$, saengga kanggo saben $i < n$,
+\item Ana $n$, $j < x$, lan $z < x$ saéngga kanggo saben $i < n$,
   $\fn{Term}((z)_i)$ lan $x = $
 \[
 \Gn{\Obj P^n_j(} \concat \fn{flatten}(z) \concat \Gn{)}.
@@ -40,7 +39,7 @@ salah siji saka kahanan iki bener:
 \]
   \tagitem{prvFalse}{$x = \Gn{\lfalse}$.}{}
   \tagitem{prvTrue}{$x = \Gn{\ltrue}$.}{}
-\end{enumerate} Kode argumentasi kudu dadi kode rerangken sah kanthi pas n suku. Kode rerangken suku bisa ngluwihi kode formula, senajan kode saben suku luwih cilik tinimbang kode formula.
+\end{enumerate}
 \end{proof}
 
 \begin{prop}
@@ -53,15 +52,12 @@ mung yen $x$ iku wilangan G\"odel saka
 \begin{proof}
 Urutan simbol~$s$ iku !!a{formula} yen lan
 mung yen ana urutan pambentukan~$s_0$,
-\dots, $s_{k-1} = s$ saka !!{formula}
+\dots, $s_{k-1} = s$ saka !!{formula}s
 kang nyathet carane~$s$ diwangun saka
 !!{formula}s atomik miturut aturan
-pambentukan. Pilihen urutan kang mung dumadi saka subformula saka~$s$.
-Kode saben $s_i$ ora ngluwihi kode~$x$ saka~$s$. Kanthi milih
-urutan pambentukan kang dawané $k\leq\len{x}$, kode urutan
-$\tuple{\Gn{s_0}, \dots, \Gn{s_{k-1}}}$ ora ngluwihi
-$p_{k-1}^{k(x+1)}$. Tes rerangken simbol sah kang ora kosong
-ditindakake dhewe.
+pambentukan. Kode saben $s_i$ (lan malah kode saka
+urutan $\tuple{s_0, \dots, s_{k-1}}$) luwih cilik tinimbang
+kode~$x$ saka~$s$.
 \end{proof}
 
 \begin{prob}
@@ -103,10 +99,9 @@ mung yen $x$~iku wilangan G\"odel saka
 panggonan bebas !!{variable}s.
 Mula $\fn{Sent}(x)$ bener yen lan mung yen
 \begin{multline*}
-\fn{Frm}(x) \land {}\\
 \bforall{i<\len{x}}{\bforall{z<x}{}}\\
 (\bexists{j<z}{z=\Gn{\Obj v_j}} \lif \lnot\fn{FreeOcc}(x,z,i)).
-\end{multline*} Konjungsi Frm(x) njamin input iku kode formula. Ora anané panggonan bebas waé durung cukup.
+\end{multline*}
 \end{proof}
 
 

@@ -39,9 +39,8 @@
       proposisional kang mecah cabang;
     \item paling ora siji kesimpulan kang bisa ana kanggo aturan modal
       kang mbutuhake prefiks anyar;
-    \item kesimpulan kang cocog kanggo saben prefiks penerus relevan
-      kang wis dienggo ing cabang, kanggo aturan modal kang mbutuhake
-      prefiks kang wis dienggo.
+    \item kesimpulan kang cocog kanggo saben prefiks kang katon ing
+      cabang, kanggo aturan modal kang mbutuhake prefiks kang wis dienggo.
   \end{enumerate}
 Prefiks kang cocog ditemtokake dening aturan modal kang ditrapake.
 \end{defn}
@@ -49,22 +48,21 @@ Prefiks kang cocog ditemtokake dening aturan modal kang ditrapake.
 \begin{explain}
 Upamane, cabang jangkep ngemot $\sFmla{\True}{!B}[\sigma]$ lan
 $\sFmla{\True}{!C}[\sigma]$ saben cabang iku ngemot $\sFmla{\True}{!B
-  \land !C}[\sigma]$. Yen ngemot $\sFmla{\True}{!B \lor !C}[\sigma]$,
-cabang iku ngemot paling ora salah siji saka $\sFmla{\True}{!B}[\sigma]$
+  \land !C}$. Yen ngemot $\sFmla{\True}{!B \lor !C}[\sigma]$,
+cabang iku ngemot paling ora salah siji saka $\sFmla{\False}{!B}[\sigma]$
 lan $\sFmla{\True}{!C}[\sigma]$. Yen ngemot \iftag{prvBox}
-{$\sFmla{\False}{\Box !B}[\sigma]$} {$\sFmla{\True}{\Diamond !B}[\sigma]$},
-cabang iku uga ngemot \iftag{prvBox} {$\sFmla{\False}{!B}[\sigma.n]$}
-{$\sFmla{\True}{!B}[\sigma.n]$} kanggo paling ora siji~$n$. Lan
-saben ngemot \iftag{prvBox} {$\sFmla{\True}{\Box !B}[\sigma]$}
-{$\sFmla{\False}{\Diamond !B}[\sigma]$}, cabang iku uga ngemot \iftag{prvBox}
-{$\sFmla{\True}{!B}[\sigma.n]$}
-{$\sFmla{\False}{!B}[\sigma.n]$} kanggo saben~$n$ kang ndadekake
+  {$\sFmla{\False}{\Box}[\sigma]$} {$\sFmla{\True}{\Diamond}[\sigma]$},
+  cabang iku uga ngemot \iftag{prvBox} {$\sFmla{\False}{\Box}[\sigma.n]$}
+  {$\sFmla{\True}{\Diamond}[\sigma.n]$} kanggo paling ora siji~$n$. Lan
+  saben ngemot \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
+  {$\sFmla{\False}{\Diamond}[\sigma]$}, cabang iku uga ngemot \iftag{prvBox}
+  {$\sFmla{\True}{\Box}[\sigma.n]$}
+  {$\sFmla{\False}{\Diamond}[\sigma.n]$} kanggo saben~$n$ kang ndadekake
 $\sigma.n$ wis dienggo ing cabang.
-Prefiks, tandha lan operand ing conto iki dicocogake karo aturan tableau.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  Saben $\Gamma$ winates nduweni !!a{tableau} kang saben cabang bukake jangkep.
+  Saben $\Gamma$ winates nduweni !!a{tableau} kang saben cabange jangkep.
 \end{prop}
 
 \begin{proof}
@@ -79,18 +77,8 @@ Prefiks, tandha lan operand ing conto iki dicocogake karo aturan tableau.
   !!{formula}s mawa prefiks lan prefiks kang wis dienggo ing cabang
   winates, prosedur iki pungkasane ngasilake cabang-cabang (bisa uga
   akeh) kang ngambakake cabang wiwitan. Trapna prosedur marang saben
-  cabang mau, banjur baleni. Ing saben prefiks penerus anyar, jerone modal maksimum luwih cendhek tinimbang ing prefiks sadurunge;
-  subformula mung winates cacahe lan saben kewajiban prefiks anyar
-  dituntaskan sapisan ing saben prefiks. Mula proses iki rampung, lan
-  miturut pambangunane saben cabang bukak dadi jangkep.
-Pambangunan iki njangkepake cabang bukak, ora mesthi nutup kabeh cabang.
+  cabang mau, banjur baleni. Nanging miturut pambangunane, saben cabang katutup.
 \end{proof}
-
-Kaya ing \olref[rul]{sec}, kabeh asumsi wiwitan mawa prefiks $1$.
-Kanggo himpunan $\Gamma$ sembarang saka asumsi mangkono, tableau katutup
-ateges tableau winates kang katutup saka sawijining subhimpunan winates
-saka $\Gamma$; sarat prefiks anyar dipriksa ing cabang winates kang
-nyata dienggo.
 
 \begin{thm}[Kelengkapan]
   \ollabel{thm:tableau-completeness}
@@ -98,10 +86,8 @@ nyata dienggo.
 \end{thm}
 
 \begin{proof}
-Kaping pisan, upamane $\Gamma$ winates. Yen kosong, model sembarang
-kanthi siji donya lan interpretasi prefiks kosong nyukupi. Yen ora,
-miturut proposisi kasebut,
-$\Gamma$ nduweni !!a{tableau} kang saben cabang bukake jangkep.
+  Miturut proposisi kasebut, $\Gamma$ nduweni !!a{tableau} kang saben
+  cabange jangkep.
 Amarga ora ana !!{tableau} katutup, ana !!a{tableau}
 kang paling ora siji cabange bukak lan jangkep. Upamane $\Delta$
 himpunan !!{formula}s mawa prefiks ing cabang iku, lan $P(\Delta)$
@@ -159,7 +145,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ amarga cabange
       jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma]$ utawa
-      $\mSat/{M(\Delta)}{!C}[\sigma]$. Mula
+      $\mSat/{M(\Delta)}{!B}[\sigma]$. Mula
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Gladhen.}{Yen
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
@@ -175,7 +161,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-lorone amarga
       cabange jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma]$ lan
-      $\mSat/{M(\Delta)}{!C}[\sigma]$ loro-lorone. Mula
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-lorone. Mula
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Gladhen.}{Yen
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
@@ -191,7 +177,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-lorone amarga
       cabange jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma]$ lan
-      $\mSat/{M(\Delta)}{!C}[\sigma]$ loro-lorone. Mula
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-lorone. Mula
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Box !B}{\iftag{probBox}{Gladhen.}{Yen
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula, amarga
@@ -227,11 +213,6 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
 \end{enumerate}
 Amarga $\Gamma \subseteq \Delta$, $\mSat{M(\Delta)}{\Gamma}$.
-Kanggo $\Gamma$ sembarang, saben subhimpunan winatese ora nduweni
-!!{tableau} katutup lan bisa dicukupi miturut kasus winates. Miturut
-kekompakan modal, kang diturunake saka kekompakan orde-siji liwat
-terjemahan standar, $\Gamma$ uga bisa dicukupi.
-Kasus winates disambungake marang kasus umum kanthi kekompakan. Hipotesis induksi ditrapake marang konjung utawa konsekuen kang cocog.
 \end{proof}
 
 \begin{prob}

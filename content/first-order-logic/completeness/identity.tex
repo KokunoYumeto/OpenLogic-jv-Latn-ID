@@ -88,11 +88,11 @@ Rampungna bukti~\olref[fol][com][ide]{prop:approx-equiv}.
 \begin{defn}
 Upamana $\Gamma^*$ minangka himpunan konsisten lan !!{complete} ing
 basa~$\Lang L$, $t$ minangka terma katutup, lan $\approx$ kaya ing
-definisi sadurunge. Tulisen ${\Trm[L]}_0$ kanggo himpunan terma katutup.
+definisi sadurungé. Banjur:
 \[
-\equivrep{t}{\approx} = \Setabs{t'}{t'\in {\Trm[L]}_0, t \approx t'}
+\equivrep{t}{\approx} = \Setabs{t'}{t'\in \Trm[L], t \approx t'}
 \]
-lan $\equivclass{{\Trm[L]}_0}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in {\Trm[L]}_0}$.
+lan $\equivclass{\Trm[L]}{\approx} = \Setabs{\equivrep{t}{\approx}}{t \in \Trm[L]}$.
 \end{defn}
 
 \begin{defn}
@@ -101,7 +101,7 @@ Upamana $\Struct M = \Struct M(\Gamma^*)$ minangka model terma
 kanggo~$\Gamma^*$ saka \olref[mod]{defn:termmodel}. Banjur
 $\Struct{\equivclass{M}{\approx}}$ yaiku !!{structure} ing ngisor iki:
 \begin{enumerate}
-\item $\Domain{\equivclass{M}{\approx}} = \equivclass{{\Trm[L]}_0}{\approx}$.
+\item $\Domain{\equivclass{M}{\approx}} = \equivclass{\Trm[L]}{\approx}$.
 \item $\Assign{c}{\equivclass{M}{\approx}} = \equivrep{c}{\approx}$
 \item $\Assign{f}{\equivclass{M}{\approx}}(\equivrep{t_1}{\approx}, \dots,
   \equivrep{t_n}{\approx}) = \equivrep{\Atom{f}{t_1,\dots, t_n}}{\approx}$
@@ -115,7 +115,7 @@ $\Struct{\equivclass{M}{\approx}}$ yaiku !!{structure} ing ngisor iki:
 \begin{explain}
 Elinga yen kita wis nemtokake $\Assign{f}{\equivclass{M}{\approx}}$
 lan $\Assign{R}{\equivclass{M}{\approx}}$ kanggo unsur-unsur saka
-$\equivclass{{\Trm[L]}_0}{\approx}$ kanthi ngrujuk unsur kasebut minangka
+$\equivclass{\Trm[L]}{\approx}$ kanthi ngrujuk unsur kasebut minangka
 $\equivrep{t}{\approx}$, yaiku lumantar
 \emph{wakil}~$t \in \equivrep{t}{\approx}$. Kita kudu mesthekake yen
 definisi iki ora gumantung marang pilihan wakil kasebut, yaiku yen
@@ -156,10 +156,7 @@ $t_i \approx t_i'$, mula
 \end{prop}
 
 \begin{proof}
-Gantinen wakil siji-siji saka koordinat kapisan tekan pungkasan.
-Ing saben langkah, \olref{prop:approx-equiv} njamin asil fungsi
-tetep ing kelas kang padha lan kaanggotaan ing ekstensi predikat
-tetep padha. Mula loro definisi iku bebas saka pilihan wakil.
+Iki katut saka \olref{prop:approx-equiv} kanthi induksi marang~$n$.
 \end{proof}
 
 Kaya ing perkara model terma, sadurunge mbuktekake lema bebener kita
@@ -167,7 +164,7 @@ mbutuhake lema ing ngisor iki.
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel-factored} Upamana $\Struct M = \Struct M
- (\Gamma^*)$, banjur kanggo saben terma katutup
+ (\Gamma^*)$, banjur
 $\Value{t}{\equivclass{M}{\approx}} = \equivrep{t}
  {\approx}$.
 \end{lem}
@@ -186,23 +183,19 @@ $\Sat{\equivclass{M}{\approx}}{!A}$ yen lan mung yen $!A \in
 \end{lem}
 
 \begin{proof}
-Induksi lumaku miturut cacah simbol logis ing~$!A$, kaya ing
-\olref[mod]{lem:truth}. Nilai saben terma katutup wis diwènèhaké déning
-\olref{lem:val-in-termmodel-factored}; iki lan definisi ekstensi
-njaga kasus predikat atomik. Saben kelas ing ranah minangka nilai salah siji terma katutup,
-mula kasus kuantor uga bisa nganggo instansi terma katutup.
-Kasus identitas yaiku $!A \ident \eq[t][t']$.
+Kanthi induksi marang~$!A$, kaya ing bukti \olref[mod]{lem:truth}.
+Siji-sijiné kasus kang perlu digatèkaké luwih tliti yaiku nalika
+$!A \ident \eq[t][t']$.
 \begin{align*}
 \Sat{\equivclass{M}{\approx}}{\eq[t][t']} & \text{ yen lan mung yen } \equivrep{t}{\approx} = \equivrep{t'}{\approx}
-\text{ (miturut \olref{lem:val-in-termmodel-factored})}\\
+    \text{ (miturut definisi $\Struct{\equivclass{M}{\approx}}$)}\\
 & \text{ yen lan mung yen } t \approx t' \text{ (miturut definisi $\equivrep{t}{\approx}$)}\\
 & \text{ yen lan mung yen } \eq[t][t'] \in \Gamma^* \text{ (miturut definisi $\approx$).}
 \end{align*}
 \end{proof}
 
 \begin{digress}
-Elinga yèn ing basa Henkin kang bisa dietung lan ngemot konstanta anyar tanpa wates,
-$\Struct{M(\Gamma^*)}$ iku !!{enumerable} lan
+Elinga yèn sanajan $\Struct{M(\Gamma^*)}$ tansah !!{enumerable} lan
 tanpa wates, $\Struct{\equivclass{M}{\approx}}$ bisa winates, amarga
 bisa wae mung ana winates akeh kelas $\equivrep{t}{\approx}$. Iki
 pancen samesthine, amarga $\Gamma$ bisa ngemot !!{sentence}s kang

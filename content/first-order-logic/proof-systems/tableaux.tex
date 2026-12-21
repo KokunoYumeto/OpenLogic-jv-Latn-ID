@@ -21,25 +21,22 @@ $\False$) lan !!a{sentence}
 \]
 !!^a{tableau} dumadi saka !!{signed formula}s kang disusun dadi wit
 kang nyabang mudhun. Tableau diwiwiti nganggo sawetara
-\emph{asumsi}, banjur diterusake kanthi panrapan jangkep aturan inferensi
-marang sawijining cabang, nganggo !!{signed formula}s kang dibutuhake lan
-wis ana ing cabang iku (ora ana kanggo \Cut{}\iftag{FOL}{ utawa
-refleksivitas identitas, lan loro kanggo substitusi identitas}{}). Saben aturan ngidini kita
+\emph{asumsi}, banjur diterusaké nganggo !!{signed formula}s kang
+dihasilaké saka salah siji !!{signed formula}s ing sadhuwuré kanthi
+ngetrapaké salah siji aturan inferensi. Saben aturan ngidini kita
 nambahake siji utawa luwih !!{signed formula}s ing pucuk sawijining
 cabang, utawa rong !!{signed formula}s jejer---ing kasus iki, cabang
 pecah dadi loro, lan rong !!{signed
   formula}s kang ditambahake dadi pucuk rong cabang kasebut.
 
-Aturan kanggo konektif proposisional nambahaké formula mawa tandha kang asalé saka
-subformula langsung ing !!{signed formula} kompleks.
-\iftag{FOL}{Aturan kuantor nambahake instansi substitusi kang cocog saka
-matriks kang dikuantifikasi. }{}
-Saben konektif nduwèni pasangan aturan, siji kanggo saben tandha.
+Aturan kang ditrapaké marang !!{signed formula} kompleks ngasilaké
+tambahan !!{signed formula}s kang dadi sub-!!{formula}s langsung.
+Aturan-aturan iki awujud pasangan, siji kanggo saben tandha.
 Tuladhane, aturan $\TRule{\True}{\land}$ ditrapake marang
 $\sFmla{\True}{!A \land !B}$ lan ngidini loro !!{signed formula}s,
 $\sFmla{\True}{!A}$ lan~$\sFmla{\True}{!B}$, ditambahake ing pucuk
 saben cabang kang ngemot $\sFmla{\True}{!A \land !B}$, dene aturan
-$\TRule{\False}{\land}$ ngidini sawijining cabang dipecah kanthi
+$\TRule{\False}{!A \land !B}$ ngidini sawijining cabang dipecah kanthi
 nambahake $\sFmla{\False}{!A}$ lan $\sFmla{\False}{!B}$ kanthi jejer.
 !!^a{tableau} katutup yen saben cabange ngemot pasangan
 !!{signed formula}s kang cocog, yaiku $\sFmla{\True}{!A}$ lan
@@ -58,8 +55,8 @@ Tuladhane, iki !!{tableau} katutup kang nuduhake yen $\Proves
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
         ]
       ]
     ]
@@ -71,7 +68,7 @@ Himpunan $\Gamma$ ora konsisten ing kalkulus !!{tableau} yen ana
 \[
 \{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} 
 \]
-kanthi $!B_i \in \Gamma$ kanggo saben $i=1,\dots,n$.
+kanggo sawetara $!B_i \in \Gamma$.
 
 !!^{tableau}s diciptakake ing taun 1950-an kanthi mandhiri dening Evert
 Beth lan Jaakko Hintikka, banjur disederhanakake lan dipopulerake dening
@@ -80,13 +77,12 @@ Raymond Smullyan. Tableau gampang banget digunakake, amarga mbangun
 sistematis, !!{tableau}s uga gampang ditindakake nganggo komputer.
 Nanging, !!a{tableau} kerep angel diwaca lan gegayutane karo bukti
 kadhangkala ora gampang katon. Pendekatan iki uga cukup umum, lan akeh
-logika duwe sistem !!{tableau}. !!^{tableau}s uga mbiyantu kita nemokaké \iftag{FOL}{!!{structure}s}{!!{valuation}s}
-kang nyukupi (himpunan) !!{sentence}s. Yèn himpunan iku bisa dicukupi,
-saben !!{tableau} kang diwiwiti saka formula-formula himpunan iku
-kanthi tandha bener nduwèni paling ora siji cabang bukak.
-Yèn kabèh aturan kang bisa ditrapaké ing cabang bukak wis ditindakake,
-cabang iku bisa dadi dhasar kanggo mbangun
-\iftag{FOL}{!!{structure}}{!!{valuation}} kang nyukupi.
+logika duwe sistem !!{tableau}. !!^{tableau}s uga mbiyantu kita nemokaké
+!!{structure}s kang nyukupi (himpunan) !!{sentence}s kang diwènèhaké.
+Yèn himpunan iku bisa dicukupi, ora ana !!{tableau} katutup kanggo
+himpunan iku, tegesé saben !!{tableau} nduwèni cabang bukak.
+!!^{structure} kang nyukupi bisa ``diwaca'' saka cabang bukak, angger saben
+aturan kang bisa ditrapaké wis ditrapaké ing cabang iku.
 Uga ana gegayutan kang raket banget karo kalkulus sekuen: ing dhasare,
 !!{tableau} katutup iku !!{derivation} kalkulus sekuen kang dipadhetake
 lan ditulis kuwalik saka ndhuwur menyang ngisor.

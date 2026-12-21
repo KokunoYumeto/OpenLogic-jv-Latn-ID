@@ -55,11 +55,10 @@ Upamane kita nduweni konstruksi $N_1$, $N_2$ kanggo $!A_1$ lan $!A_2$
 miturut urutane. Mula kita uga nduweni konstruksi kanggo
 $!A_1 \land !A_2$, yaiku pasangan $\tuple{N_1, N_2}$.
 
-Konstruksi kanggo $!A_1 \land !A_2$ miturut interpretasi BHK yaiku
+Konstruksi kanggo $!A_1 \land !A_1$ miturut interpretasi BHK yaiku
 pasangan $\tuple{N_1, N_2}$. Dadi upamane kita nduweni pasangan kaya
 mangkono. Kita uga nduweni konstruksi kanggo saben konjung:
 $N_1$ iku konstruksi kanggo~$!A_1$ lan $N_2$ iku konstruksi kanggo $!A_2$.
-Konjung kapindho dicocogake karo konstruksi kapindho kang dijupuk saka pasangan.
 
 \subsection{Kondisional}
 
@@ -176,9 +175,8 @@ aturane kaya mangkene:
     \DischargeRule{\Intro\lif}{1}
     \UnaryInfC{$(!A \lif \lfalse)\lif \lfalse$}
     \DischargeRule{\Intro\lif}{2}
-    \UnaryInfC{$!A \lif ((!A \lif \lfalse) \lif \lfalse)$}
+    \UnaryInfC{$!A \lif (!A \lif \lfalse) \lif \lfalse$}
   \end{prooftree}
-Panglompokan implikasi ing asil dicethakake supaya cocog karo tujuan bukti.
 
 \item $\Proves ((!A \land !B) \lif !C) \lif (!A \lif (!B \lif !C))$
   \begin{prooftree}

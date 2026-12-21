@@ -40,11 +40,9 @@
   kang nyukupi himpunan !!{formula}s mawa prefiks wiwitan. Dadi,
   kajaba kasunyatan yen $\Gamma \Entails !A$ njalari anane
   !!{tableau} katutup lan $\Gamma \Proves !A$, nalika kita nggoleki
-  !!{tableau} katutup kanthi cara kang trep kanggo $\Gamma$ winates
-  nanging nemokake cabang
-  bukak lan jangkep ing !!{tableau}, kita ora mung ngerti yen $\Gamma \Entails/ !A$,
-  nanging uga bisa mbangun kontramodel.
-Formula kang dimaksud ditulis kanthi pepak lan kontramodel dipikolehi saka cabang bukak kang jangkep.
+!!{tableau} katutup kanthi cara kang trep lan pungkasane oleh
+!!{tableau} ``jangkep'', kita ora mung ngerti yen $\Gamma \Entails/ !A$,
+nanging uga bisa mbangun kontramodel.
 \end{explain}
 
 \iftag{prvBox}{
@@ -77,7 +75,7 @@ Formula kang dimaksud ditulis kanthi pepak lan kontramodel dipikolehi saka caban
   !!{tableau} iki mesthi durung rampung. Ing langkah sabanjure,
   kita gatekake siji-sijine larik kang durung diwenehi tandha centhang:
   !!{formula} mawa prefiks $\sFmla{\True}{\Box(p \lor q)}[1]$
-  ing larik~$2$. Kanggo mbangun tableau jangkep, aturan
+  ing larik~$2$. Kanggo mbangun tableau katutup, aturan
   $\TRule{\True}{\Box}$ ditrapake kanggo saben prefiks kang wis
   dienggo ing cabang iki, yaiku $1.1$ lan $1.2$:
   \begin{oltableau}
@@ -207,12 +205,12 @@ Formula kang dimaksud ditulis kanthi pepak lan kontramodel dipikolehi saka caban
   \end{oltableau}
   !!{tableau} iki mesthi durung rampung. Ing langkah sabanjure,
   kita gatekake siji-sijine larik kang durung diwenehi tandha centhang:
-  !!{formula} mawa prefiks $\sFmla{\False}{\Diamond(p \land q)}[1]$
-  ing larik~$3$. Kanggo mbangun tableau jangkep, aturan
-  $\TRule{\False}{\Diamond}$ ditrapake kanggo saben prefiks kang wis
+  !!{formula} mawa prefiks $\sFmla{\True}{\Diamond(p \land q)}[1]$
+  ing larik~$3$. Kanggo mbangun tableau katutup, aturan
+  $\TRule{\True}{\Diamond}$ ditrapake kanggo saben prefiks kang wis
   dienggo ing cabang iki, yaiku $1.1$ lan $1.2$:
   \begin{oltableau}
-    [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
+    [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
       just = \TAss, checked
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
@@ -249,7 +247,7 @@ Formula kang dimaksud ditulis kanthi pepak lan kontramodel dipikolehi saka caban
       [\pFmla{\True}{\Diamond p \land \Diamond q}{1},
         just = {\TRule{\False}{\lif}[1]}, checked
         [\pFmla{\False}{\Diamond(p \land q)}{1},
-          just = {\TRule{\False}{\lif}[1]}, checked
+          just = {\TRule{\False}{\lif}[1]}
           [\pFmla{\True}{\Diamond p}{1},
             just = {\TRule{\True}{\land}[2]}, checked
             [\pFmla{\True}{\Diamond q}{1},
@@ -288,7 +286,7 @@ Formula kang dimaksud ditulis kanthi pepak lan kontramodel dipikolehi saka caban
   aksesibilitas $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$, lan
   panetepan $V(p) = \{1.1\}$ (amarga larik~6 ngemot
   $\sFmla{\True}{p}[1.1]$) sarta $V(q) = \{1.2\}$ (amarga larik~7
-  ngemot $\sFmla{\True}{q}[1.2]$). Model iki kagambar ing
+  ngemot $\sFmla{\True}{q}[1.1]$). Model iki kagambar ing
   \olref{fig:counter-Diamond}; bisa dipriksa yen iki kontramodel tumrap
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$.
   \begin{figure}
@@ -309,6 +307,5 @@ Formula kang dimaksud ditulis kanthi pepak lan kontramodel dipikolehi saka caban
 \end{figure}
 \end{ex}          
 }
- Larik ing cabang kang padha jeroné bisa nganggo nomer kang padha.
 
 \end{document}

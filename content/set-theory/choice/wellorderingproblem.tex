@@ -49,46 +49,42 @@ miturut Pengurutan Becik ana $<$ kang ngurutaké $\bigcup A$ kanthi becik.
 Saiki tetepna $f(x) = \text{unsur paling cilik miturut $<$ saka }x$.
 Iki fungsi pilihan kanggo $A$.
 
-\emph{Saka tengen menyang kiwa.} Tetepna $A$. Yèn himpunan iki kosong,
-dhèwèké wis terurut becik; mula anggepen ora kosong. Miturut Pilihan,
+\emph{Saka tengen menyang kiwa.} Tetepna $A$. Miturut Pilihan,
 ana fungsi pilihan $f$ kanggo $\Pow{A} \setminus \{\emptyset\}$.
 Kanthi Rekursi Transfinit, tetepna fungsi:
 \begin{align*}
 	g(0) &= f(A)\\
 	g(\alpha) &=
 		\begin{cases}
-			\text{mandheg!{}} &\text{yèn }A \subseteq \funimage{g}{\alpha}\\
+			\text{mandheg!{}} &\text{yèn }A = \funimage{g}{\alpha}\\
 			f(A \setminus \funimage{g}{\alpha}) & \text{yèn ora}\\	
 		\end{cases}
 \end{align*}
 Pratandha ``mandheg!'' iku cekakan saka definisi kang luwih dawa:
 nalika $A = \funimage{g}{\alpha}$ pisanan kelakon, tetepna
-$g(\delta) = A$ kanggo saben $\delta \geq \alpha$ minangka nilai
-panandha, banjur gunakna mung watesan sadurungé tataran iku. Ing wiwitan
-kita mung ngerti yèn rekursi iki netepaké sawijining \emph{term}
+$g(\delta) = A$ kanggo saben $\delta \leq \alpha$. Ing wiwitan
+kita mung bisa mesthèkaké yèn iki netepaké sawijining \emph{term}
 (delengen cathetan sawisé
-\olref[sth][spine][recursion]{transrecursionschema}); ing ngisor iki
-kita mbuktekaké yèn watesan kang dibutuhaké iku sawijining fungsi.
-Rampungna kasus himpunan kosong dhisik. Wiwit ordinal mandheg, gunakna panandha kang padha ing saben tahap. Bukti injektivitas lumaku tumrap watesan sadurungé mandheg.
+\olref[sth][spine][recursion]{transrecursionschema}); nanging kita
+bakal nuduhaké yèn kita pancèn nduwèni sawijining fungsi.
 
-Amarga $f$ fungsi pilihan, kanggo saben $\alpha$ sadurungé mandheg
+Amarga $f$ fungsi pilihan, kanggo saben $\alpha$ (yèn katetepaké)
 kita nduwèni $g(\alpha) =
 f(A \setminus \funimage{g}{\alpha}) \in A \setminus
 \funimage{g}{\alpha}$; yaiku $g(\alpha) \notin \funimage{g}{\alpha}$.
 Mula yèn $g(\alpha) = g(\beta)$, banjur $g(\beta) \notin
 \funimage{g}{\alpha}$, yaiku $\beta \notin \alpha$; semono uga
 $\alpha \notin \beta$. Miturut Trikotomi, $\alpha = \beta$.
-Dadi watesan $g$ sadurungé mandheg iku !!{injective}.
+Dadi $g$ iku !!{injective}.
 
-Sabanjuré, proses iki mesthi mandheg, yaiku ana ordinal $\alpha$ paling
-cilik kang nyukupi $A = g[\alpha]$. Yèn ora, watesan $g$ bakal
-!!{injective} lan kita bakal nduwèni $\cardle{\alpha}{A}$ kanggo
+Sabanjuré, gatekna yèn kita pancèn mandheg!{} Tegesé, ana ordinal
+$\alpha$ (kang paling cilik) kang nyukupi $A = g[\alpha]$. Yèn ora,
+amarga $g$ iku !!{injective}, kita bakal nduwèni
+$\cardless{\alpha}{\Pow{A} \setminus \{\emptyset\}}$ kanggo
 saben ordinal $\alpha$, nalisir \olref[hartogs]{HartogsLemma}.
-Sawisé fungsi iki diwatesi ing segmen sadurungé mandheg, kita uga nduwèni
-$\ran{g} = A$.
-Yèn ora tau mandheg, saben ordinal duwé injeksi menyang A. Iki mbantah teorema Hartogs kanggo A.
+Mula uga $\ran{g} = A$.
 
-Saka kabèh iki, watesan $g$ iku !!a{bijection} saka sawijining ordinal
+Saka kabèh iki, $g$ iku !!a{bijection} saka sawijining ordinal
 menyang $A$. Saiki $g$ bisa digunakaké kanggo ngurutaké $A$ kanthi becik.
 \end{proof}
 

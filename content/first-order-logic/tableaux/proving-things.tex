@@ -22,8 +22,11 @@ Kita miwiti kanthi nulis asumsi kang cocog ing pucuk
     just = \TAss]
 \end{oltableau}
 
-Mung ana siji asumsi. Aturan logis kang cocog karo tandha $\False$ lan !!{main operator}~$\lif$
-yaiku $\TRule{\False}{\lif}$. Kita trapaké marang asumsi iku.
+Mung ana siji asumsi, mula mung ana siji !!{signed formula} kang
+bisa dikenani aturan. (Kanggo saben !!{signed formula}, paling akèh
+ana siji aturan kang bisa ditrapaké, yaiku aturan kang cocog karo
+tandha lan !!{main operator} saka !!{sentence} mau.) Ing kéné, iki
+ateges kita kudu ngetrapaké $\TRule{\False}{\lif}$.
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
     checked, just = \TAss
@@ -38,7 +41,8 @@ centhang ing jejere !!a{signed formula} yèn aturan kang cocog wis
 ditrapaké ing saben cabang bukak kang ngemot formula iku. Panrapan
 aturan proposisional marang formula iku ora perlu dibalèni ing
 cabang kang padha. Ing conto iki mung ana siji cabang, mula cukup
-sapisan. Tandha iki mung kanggo nggampangaké pambangunan tableau.
+sapisan. (Tandha iki mung kanggo nggampangaké pambangunan tableau
+lan sacara resmi dudu péranganing sintaksis tableau.)
 
 Ana siji !!{signed formula} anyar kang bisa dikenani aturan, yaiku
 $\sFmla{\True}{!A \land !B}$ ing larik~$2$. Panrapan aturan
@@ -207,7 +211,7 @@ menehi tandha centhang marang larik~$2$:
   ]
 \end{oltableau}
 Saiki kita bisa ngetrapake $\TRule{\False}{\lor}$ marang kabeh cabang
-kang ngemot $\sFmla{\False}{!A \lor !B}$:
+kang ngemot $!A \lor !B$:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
@@ -240,7 +244,7 @@ kang ngemot $\sFmla{\False}{!A \lor !B}$:
   ]
 \end{oltableau}
 Cabang paling kiwa saiki katutup. Saiki ayo ngetrapake
-$\TRule{\False}{\lor}$ marang $\sFmla{\False}{!A \lor !C}$:
+$\TRule{\False}{\lor}$ marang $!A \lor !C$:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked

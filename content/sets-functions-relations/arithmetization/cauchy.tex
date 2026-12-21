@@ -26,7 +26,7 @@ $\sqrt{2}$ duwe ekspansi desimal kang becik, kang diwiwiti:
 	1.41421356237\ldots
 \]
 Gampang banget nggambarake ekspansi desimal ing teori himpunan: cukup
-anggepen minangka fungsi $d \colon \Nat \to \{0,\ldots,9\}$, kanthi $d(n)$ dadi
+anggepen minangka fungsi $d \colon \Nat \to \Nat$, kanthi $d(n)$ dadi
 panggonan desimal kaping $n$ kang digatekake. Banjur perlu owah-owahan
 sethithik kanggo nangani bagean wilangan real sadurunge tandha desimal
 (ing kene mung $1$). Uga perlu owah-owahan liyane, yaiku relasi
@@ -40,7 +40,7 @@ Tinimbang langsung nganggep ekspansi desimal $\sqrt{2}$, kita bisa
 nggatekake \emph{rerangken} panyedhakan rasional marang $\sqrt{2}$ kang
 saya tliti, nganggo ekspansi kang saya tliti:
 \[
-1, 1.4, 1.41, 1.414, 1.4142, 1.41421,\ldots
+1, 1.4, 1.414, 1.4142, 1.41421,\ldots
 \]
 Gagasan yen wilangan real bisa dipikirake liwat ``panyedhakan kang saya
 becik'' dadi dhasar kanggo rerangken wawasan liyane (padha karo pangamatan
@@ -64,9 +64,9 @@ wilangan real. Umpamane, gatekna fungsi iki:
 		\end{cases}
 \]
 Rerangken $0,1,0,1,0,1,0,\ldots$ terus owah antarané nol lan siji,
-sanajan indeksé wis gedhé. Kanggo ngode wilangan real, kita mbutuhaké
-rerangken kang suku-suku ing buntuté bisa nyedhak sakarepé miturut
-sarat rasional ing ngisor iki.
+sanajan indeksé wis gedhé. Kanggo mesthekaké yèn kita nggatekaké rerangken kang nyedhaki sawijining
+wilangan real, kawigatèn kudu diwatesi marang rerangken kang nduwèni
+sawijining \emph{limit}.
 
 Kita wis nemoni gagasan limit ing \olref[his][set][limits]{sec}. Nanging
 kita ora bisa nggunakake definisi kang \emph{persis padha} karo definisi
@@ -81,19 +81,24 @@ wilangan real cumawis, kamangka wilangan iku persis kang arep
   \ell \in \Nat)(\forall m, n > \ell)|f(m) - f(n)| < \epsilon$.
 \end{defn}
 
+Gagasan umum ngenani limit isih padha karo sadurungé.
 Ukuran katlitené yaiku $\epsilon$, lan buntut sing ditliti nduwèni
-indeks luwih gedhé tinimbang $\ell$. Kanggo rerangken panyedhakan
-desimal ing ndhuwur, rong suku kang nduwèni paling ora $n$ digit
-sawisé tandha desimal ana ing interval kang dawané $\nicefrac{1}{10^{n}}$.
-Kanggo saben katliten positif, dawa iki bisa dipilih luwih cilik tinimbang
-katliten mau. Rerangken iki nyukupi sarat Cauchy.
+indeks luwih gedhé tinimbang $\ell$. Gampang dideleng yèn rerangken kita
+$1$, $1.4$, $1.414$, $1.4142$, $1.41421$\ldots nduwèni limit:
+kanggo nyedhaki $\sqrt{2}$ kanthi galat $\nicefrac{1}{10^{n}}$,
+cukup delengen sembarang suku sawisé suku kaping $n$.
 
+Gagasan kang katon lumrah yaiku yèn wilangan real \emph{yaiku}
+sembarang rerangken Cauchy. Nanging, kaya ing pambangunan $\Int$ lan
+$\Rat$, panemu iki banget prasaja.
 Akeh rerangken Cauchy bisa makili wilangan real sing padha.
 Upamané, kanggo rerangken Cauchy~$f$, wènèhana $g$ kanthi nilai
 kang padha karo~$f$ sawisé indeks kapisan, nanging $g(0)\neq f(0)$.
-Definisi \olref{def:CauchySequence} nuduhaké yèn $g$ uga Cauchy,
-amarga buntuté padha. Prabédané pungkasane nol. Mula kita njupuk
-kelas rerangken miturut ekuivalensi kang ditemtokaké saka prabédan iki.
+Amarga kalorone padha ing saben panggonan sawisé wilangan kapisan,
+ing pungkasan kita kepéngin kandha yèn kalorone nduwèni limit kang padha,
+miturut teges kang digunakaké ing \olref{def:CauchySequence}, mula kudu
+dianggep ``netepaké'' wilangan real kang padha. Dadi rerangken Cauchy
+iki pancèn kudu dianggep minangka wilangan real kang padha.
 
 Mula kita maneh kudu netepake relasi ekuivalensi ing rerangken Cauchy lan
 ngenali wilangan real karo kelas-kelas ekuivalensi. Kaping pisan, kita
@@ -107,13 +112,11 @@ $\Nat \to \Rat$, netepna $(f-g)(n) = f(n) - g(n)$. Saiki netepna:
 \[
 	f \Realequiv g \text{ yen lan mung yen $(f-g)$ nyedhaki $0$}.
 \]
-Relasi $\Realequiv$ iku refleksif amarga prabédan saka awaké
-dhéwé nol, lan simetris amarga ijol urutan ora ngowahi nilai mutlak.
-Transitivitas manut ketimpangan segitiga. Kanggo katliten $\epsilon$, saben
-prabédan ing rong hipotesis bisa diwatesi déning $\epsilon/2$ ing
-buntuté, saéngga jumlahé luwih cilik tinimbang $\epsilon$.
-Wilangan real yaiku kelas-kelas ekuivalensi miturut $\Realequiv$
-saka rerangken Cauchy $\Nat \to \Rat$.
+Kita kudu mriksa yèn $\Realequiv$ iku relasi ekuivalensi; lan pancèn
+mangkono.
+Banjur, yèn kita karep, wilangan real bisa kita tetepaké minangka
+kelas-kelas ekuivalensi miturut $\Realequiv$ saka kabèh rerangken
+Cauchy $\Nat \to \Rat$.
 
 \begin{prob}
 Netepna $f(n) = 0$ kanggo saben $n$. Netepna $g(n) = \frac{1}{(n+1)^2}$.
@@ -134,26 +137,14 @@ relasi lan operasi dhasar ing wilangan real, umpamane:
 \end{align*}
 kanthi $(f + g)(n) = f(n) + g(n)$ lan $(f \times g)(n) = f(n) \times
 g(n)$. Mesthi wae, kita uga kudu mriksa yen $(f + g)$, $(f-g)$, lan
-$(f\times g)$ iku rerangken Cauchy nalika $f$ lan $g$ rerangken Cauchy. Pambuktèné kalebu gladhen ing ngisor. Kanggo ping-pingan, gunakna
-kasunyatan yèn saben rerangken Cauchy kabatesi. Buntuté béda kurang
-saka siji tumrap salah siji suku ing buntut iku, lan mung ana cacah
-winates suku kang ndhisiki. Priksa uga yèn kelas asil tetep padha
-nalika wakilé diganti déning rerangken ekuivalen.
+$(f\times g)$ iku rerangken Cauchy nalika $f$ lan $g$ rerangken Cauchy. Pancèn mangkono, lan pamriksané kita pasrahaké marang kowé.
 
 Pungkasan, kita netepake gagasan tatanan. Kandhanana yen
 $\equivrep{f}{}$ iku \emph{positif} yen lan mung yen
 $\equivrep{f}{}\neq 0_\Real$ lan $(\exists \ell \in \Nat)(\forall n >
 \ell)0 < f(n)$. Banjur kandhanana yen $\equivrep{f}{} < \equivrep{g}{}$
-yen lan mung yen $\equivrep{(g - f)}{}$ positif. Supaya pilihan wakil ora mengaruhi tatanan, gunakna wates
-positif kang ajeg ing buntut. Amarga kelasé ora nol, ana rasional
-$\eta>0$ saéngga ana indeks gedhé sembarang kanthi $|f(k)|\geq\eta$.
-Ing buntut positif, iki ateges $f(k)\geq\eta$. Pilihen buntut kang
-prabédan antarsukuné kurang saka $\eta/2$. Njupuk indeks $k$ ing
-buntut iku nuduhaké yèn $f(n)>\eta/2$ kanggo saben indeks cukup gedhé.
-Kosok baliné, wates positif kaya mangkono njamin kelas ora nol lan
-buntuté positif. Yèn wakilé diganti kanthi rerangken ekuivalen,
-prabédan saka wakil mau pungkasané kurang saka $\eta/4$, mula
-buntut anyar isih nduwèni wates ngisor positif.
+yen lan mung yen $\equivrep{(g - f)}{}$ positif. Kita kudu mriksa yèn definisi iki trep, yaiku ora gumantung marang
+pilihan fungsi ``wakil'' saka kelas ekuivalensi.
 %\begin{align*}
 %	\equivrep{f}{} \leq \equivrep{g}{} \text{ yen lan mung yen }&\equivrep{f}{} = \equivrep{g}{} \text{ utawa }\\
 %	&(\exists \ell \in \Nat)(\forall n \in \Nat)(\ell < n \lif f(n) \leq g(n))
@@ -161,7 +152,7 @@ buntut anyar isih nduwèni wates ngisor positif.
 Sawise pamriksa iki, cukup gampang nuduhake yen definisi kasebut menehi
 sipat aljabar kang bener, yaiku:
 \begin{thm}\ollabel{thm:cauchyorderedfield}
-Kelas-kelas ekuivalensi rerangken Cauchy mbentuk lapangan katata.
+Kelas-kelas ekuivalensi rerangken Cauchy miturut $\Realequiv$ mbentuk lapangan katata.
 \end{thm}
 
 \begin{proof}
@@ -169,70 +160,75 @@ Gladhen.
 \end{proof}
 
 \begin{prob}
-Buktekna yèn kelas-kelas ekuivalensi rerangken Cauchy mbentuk lapangan katata.
+Buktekna yèn kelas-kelas ekuivalensi rerangken Cauchy miturut $\Realequiv$ mbentuk lapangan katata.
 \end{prob}
 
 Luwih angel mbuktekake yen wilangan real kang dibangun kanthi cara iki
 nduweni Sipat Kajangkepan, mula kita bakal menehi buktine.
 
 \begin{thm}
-Saben himpunan kelas ekuivalensi rerangken Cauchy kang ora kosong lan
+Saben himpunan rerangken Cauchy kang ora kosong lan
 duwé wates ndhuwur mesthi nduwèni wates ndhuwur paling cilik.
 \end{thm}
 
-\begin{proof}
-Kanthi \olref{thm:cauchyorderedfield}, anggepen $S$ iku himpunan kelas Cauchy kang ora kosong.
-Upamakna $U$ iku wates ndhuwur, lan pilihen $R\in S$. Amarga wakil
-rerangken Cauchy kabatesi déning rasional, pilih rasional $p$ lan $q$
-saéngga $U<p_\Real$ lan $q_\Real<R$. Bisa dipilih wates kang ketat
-amarga saben wates rasional bisa digedhèkaké utawa dicilikaké nganggo
-siji satuan. Prabédan kang tetep paling ora siji iki nyukupi sarat
-positif. Mula $p$ lan $q$ mbatesi interval wiwitan.
+\begin{proof}[Sketsa bukti]
+Anggepen $S$ iku sembarang himpunan rerangken Cauchy
+kang ora kosong lan nduwèni wates ndhuwur. Mula ana $p\in\Rat$
+saéngga $p_{\Real}$ dadi wates ndhuwur kanggo $S$. Pilihen $r\in S$,
+banjur ana $q\in\Rat$ saéngga $q_{\Real}<r$. Dadi, yèn wates ndhuwur
+paling cilik kanggo $S$ ana, iku ana ing antarané $q_\Real$ lan
+$p_\Real$ (kalorone kalebu).
 
-Bangunen kanthi rekursi rong fungsi $f,g\colon\Nat\to\Rat$.
+Kita bakal nyedhaki wates ndhuwur paling cilik saka ngisor lan ndhuwur
+bebarengan. Mligi, kita netepaké rong fungsi $f,g\colon\Nat\to\Rat$,
+kanthi tujuan $f$ nyedhaki wates kasebut saka ndhuwur lan $g$ saka
+ngisor. Kita miwiti kanthi netepaké:
 \begin{align*}
- f(0)&=p, & g(0)&=q.
+	f(0) &= p \\
+	g(0) &= q
 \end{align*}
-Saben langkah nganggo titik tengah $a_n=\frac{f(n)+g(n)}{2}$.
+Banjur, kanggo $a_n=\frac{f(n)+g(n)}{2}$, tetepna:\footnote{Iki
+definisi rekursif. Nanging, kita \emph{durung} menehi alesan kanggo
+nganggep yèn definisi rekursif bisa ditampa.}
 \begin{align*}
- f(n+1)&=
- \begin{cases}
-  a_n &\text{yèn }(\forall H\in S)H\leq(a_n)_\Real\\
-  f(n)&\text{yèn ora}
- \end{cases}\\
- g(n+1)&=
- \begin{cases}
-  a_n &\text{yèn }(\exists H\in S)H>(a_n)_\Real\\
-  g(n)&\text{yèn ora}.
- \end{cases}
+	f(n+1) &=
+	\begin{cases}
+		a_n &\text{yèn }(\forall h \in S)\equivrep{h}{} \leq (a_n)_\Real\\
+		f(n)&\text{yèn ora}
+	\end{cases}\\
+	g(n+1) &=
+	\begin{cases}
+		a_n &\text{yèn }(\exists h \in S)\equivrep{h}{} \geq (a_n)_\Real\\
+	 	g(n) &\text{yèn ora}
+	\end{cases}
 \end{align*}
-Ing saben langkah persis siji sarat lumaku. Kanthi indhuksi,
-$(f(n))_\Real$ tansah dadi wates ndhuwur, lan ana anggota $S$ kang
-luwih gedhé tinimbang $(g(n))_\Real$. Kanggo $m\geq n$, kita nduwèni
+Kaloro $f$ lan $g$ iku rerangken Cauchy. (Iki bisa dipriksa kanthi
+cukup gampang, nanging kita tinggalaké minangka gladhen.) Gatekna yèn
+fungsi $(f-g)$ nyedhaki $0$, amarga prabédan antarané $f$ lan $g$
+dadi separo ing saben langkah. Mula $\equivrep{f}{}=\equivrep{g}{}$.
+
+Kaping pisan, kita nuduhaké yèn $\equivrep{f}{}$ dadi wates ndhuwur
+kanggo $S$, yaiku $(\forall h \in S)\equivrep{h}{} \leq \equivrep{f}{}$.
+(Kita bakal nggunakake \olref{thm:cauchyorderedfield} sajroné bukti.)
+Pilihen $h\in S$ lan anggepen, kanggo ngasilaké
+kontradiksi, yèn $\equivrep{f}{}<\equivrep{h}{}$, saéngga
+$0_\Real<\equivrep{(h-f)}{}$. Amarga $f$ iku rerangken Cauchy kang
+mudhun kanthi monoton, ana $n\in\Nat$ saéngga
+$\equivrep{(c_{f(n)}-f)}{}<\equivrep{(h-f)}{}$. Mula:
 \[
- g(n)\leq g(m)\leq f(m)\leq f(n),\qquad f(n)-g(n)=\frac{p-q}{2^n}.
+ (f(n))_\Real=\equivrep{c_{f(n)}}{}<\equivrep{f}{}+\equivrep{(h-f)}{}=\equivrep{h}{},
 \]
-Dawa interval cenderung nol. Amarga saben suku sabanjuré tetep
-ing interval iki, $f$ lan $g$ iku Cauchy, lan prabédané cenderung
-nol. Mula $\equivrep{f}{}=\equivrep{g}{}$.
+kang nalisir kasunyatan yèn, miturut pambangunan, $\equivrep{h}{}\leq(f(n))_\Real$.
 
-Kanggo mbuktèkaké $\equivrep{f}{}$ dadi wates ndhuwur, anggepen
-ana $H\in S$ kanthi $H>\equivrep{f}{}$, lan jupuken wakilé $h$.
-Kanthi sarat positif kang ajeg, ana rasional $\epsilon>0$ saéngga
-$h(m)-f(m)>\epsilon$ kanggo saben $m$ cukup gedhé. Pilihen $n$
-kanthi $f(n)-g(n)<\epsilon/2$. Kanggo saben $m$ cukup gedhé,
-$0\leq f(n)-f(m)<\epsilon/2$, mula $h(m)-f(n)>\epsilon/2$.
-Iki ndadèkaké $H>(f(n))_\Real$, nalisir kasunyatan yèn
-$(f(n))_\Real$ dadi wates ndhuwur kanggo $S$.
-
-Pungkasan, anggepen $J<\equivrep{g}{}$ lan jupuken wakilé $j$.
-Ana rasional $\epsilon>0$ saéngga $g(m)-j(m)>\epsilon$ kanggo saben
-$m$ cukup gedhé. Pilihen $n$ kanthi $f(n)-g(n)<\epsilon/2$.
-Kanggo saben $m$ cukup gedhé, $0\leq g(m)-g(n)<\epsilon/2$,
-mula $g(n)-j(m)>\epsilon/2$. Mula $J<(g(n))_\Real$.
-Miturut pambangunan, ana anggota $S$ kang ngluwihi $(g(n))_\Real$,
-dadi $J$ dudu wates ndhuwur. Amarga $\equivrep{f}{}=\equivrep{g}{}$,
-kelas iki wates ndhuwur paling cilik.
+Pungkasan, kita nuduhaké yèn $\equivrep{f}{}=\equivrep{g}{}$ dadi
+wates ndhuwur \emph{paling cilik} kanggo $S$. Pilihen sembarang
+rerangken Cauchy $j$ lan anggepen $\equivrep{j}{} < \equivrep{g}{}$.
+Kanthi alesan kang padha karo ing ndhuwur (nganggo kasunyatan yèn
+$g$ \emph{mundhak}), ana $n\in\Nat$ saéngga
+$\equivrep{j}{} < (g(n))_\Real$. Nanging miturut pambangunan, ana
+$h\in S$ kang nyukupi $(g(n))_\Real \leq \equivrep{h}{}$, mula
+$\equivrep{j}{} < \equivrep{h}{}$ lan kanthi mangkono
+$\equivrep{j}{}$ dudu wates ndhuwur kanggo $S$.
 \end{proof}
 
 \end{document}

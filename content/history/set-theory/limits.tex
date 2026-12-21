@@ -17,19 +17,18 @@ infinitesimal. Mangkéné carané.
 Kita wis weruh yèn nalika $\beta$ saya cilik,
 taksiran gradiené saya becik. Malah, nalika
 $\beta$ bisa saya cedhak marang $0$ tanpa
-wates, nilai asil bagi selisih
-$(f(c+\beta)-f(c))/\beta$ saya nyedhaki gradien kang dikarepaké.
+wates, nilai $f'(c)$ ``nyedhaki tanpa wates'' gradien kang
+dikarepaké.
 Mula, tinimbang nimbang apa kang kelakon
 \emph{ing} $\beta = 0$, kita mung perlu
-nimbang \emph{arah owahé} asil bagi iki nalika $\beta$
+nimbang \emph{arah owahé} $f'(c)$ nalika $\beta$
 nyedhaki $0$.
-(Nalika dawa dhasar owah, kang owah yaiku taksiran turunan, déné nilai turunan ing titik kang tetep ora gumantung marang dawa dhasar iku.)
 
 Kanthi cara ngandharaké iki, tantangan
 umumé yaiku menehi teges marang
 pratelan kang awujud mangkéné:
 \begin{center}
-Nalika $x$ nyedhaki $c$, $g(x)$ saya nyedhaki $\ell$.
+Nalika $x$ nyedhaki $c$, $g(x)$ nyedhaki tanpa wates $\ell$.
 \end{center}
 kang bisa ditulis luwih cekak mangkéné:
 \[
@@ -45,9 +44,8 @@ Luwih persis, kita netepaké yèn
 $\lim_{x \rightarrow c} g(x) = \ell$
 ateges:
 \[
-(\forall\epsilon > 0)(\exists \delta > 0)\forall x \left(0 < |x - c| < \delta \lif |g(x) - \ell| < \epsilon \right).
+(\forall\epsilon > 0)(\exists \delta > 0)\forall x \left(|x - c| < \delta \lif |g(x) - \ell| < \epsilon \right).
 \]
-(Syarat jarak positif nyingkiraké titik tengah. Nilai fungsi ing titik kasebut ora kudu padha karo limit.)
 Garis-garis tegak ing kéné nandhani
 nilai mutlak. Tegesé, $|x| = x$
 yèn $x \geq 0$, lan $|x| =-x$
@@ -58,7 +56,7 @@ bisa digambar mangkéné:
 	\draw[->, gray] (-2.5,0) -- (2.5,0) node[right] {$x$};
 	\draw[->, gray] (0,-.2) -- (0,2.5) node[above] {$|x|$};
 	
-	\foreach \x/\xtext in {-2/-2, -1/-1, 1/1, 2/2}
+	\foreach \x/\xtext in {-2/-2, -1,1, 1/1, 2/2}
 	\draw[shift={(\x,0)}] (0pt,2pt) -- (0pt,-2pt) node[below] {{$\xtext$}};
 	
 	\foreach \y/\ytext in {1/1, 2/2}
@@ -71,10 +69,8 @@ Dadi, kanthi kasar, definisi iki
 nyatakaké: ``kaluputan'' bisa digawé
 kurang saka $\epsilon$ (yaiku,
 $|g(x) - \ell| < \epsilon$) kanthi
-milih argumèn kang ora padha
-karo titik tengah lan jaraké kurang saka
-$\delta$ saka~$c$ (yaiku,
-$0 < |x - c| < \delta$).
+milih argumèn kang jaraké saka~$c$ ora ngluwihi $\delta$
+(yaiku, $|x - c| < \delta$).
 
 Sawisé netepaké limit,
 kita bisa ngindhari infinitesimal

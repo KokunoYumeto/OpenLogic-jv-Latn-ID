@@ -17,7 +17,7 @@ iku relasi antarane !!{structure}s kanggo !!{language}~$\Lang{L}$
 lan !!{element}s saka $L(\Lang{L})$. Mligine, $\tuple{F, \models}$
 iku logika tataran kapisan lumrah, yaiku $F$ fungsi kang masangake marang
 !!{language}~$\Lang{L}$ himpunan !!{sentence}s tataran kapisan kang
-kawangun saka simbol predikat lan konstanta ing $\Lang{L}$, lan $\models$ iku relasi
+kawangun saka konstanta ing $\Lang{L}$, lan $\models$ iku relasi
 nyukupi ing logika tataran kapisan.
 \end{defn}
 
@@ -57,15 +57,12 @@ sipat-sipat ing ngisor iki:
   $L(\Lang{L}) \subseteq L(\Lang{L'})$.
 \item (\emph{Sipat Ekspansi}) Kanggo saben $!E \in L(\Lang{L})$
   ana subhimpunan \emph{winates} $\Lang{L'}$ saka $\Lang{L}$
-  saengga $!E \in L(\Lang{L'})$ lan relasi $\Struct{M} \models_L !E$
+  saengga relasi $\Struct{M} \models_L !E$
   mung gumantung marang
   redukt $\Struct{M}$ menyang $\Lang{L'}$; yaiku, yen
   $\Struct{M}$ lan $\Struct{N}$ nduweni redukt kang padha menyang
   $\Lang{L'}$, mula $\Struct{M} \models_L !E$ yen lan mung yen
   $\Struct{N} \models_L !E$.
-  Luwih umum, yen $!E \in L(\Lang{L'})$ lan $\Lang{L'} \subseteq \Lang{L}$,
-  sawijining $\Lang{L}$-!!{structure} nyukupi~$!E$ yen lan mung yen
-  redukté menyang $\Lang{L'}$ nyukupi~$!E$.
 \item (\emph{Sipat Isomorfisme}) Yen $\Struct{M} \models_L !E$
   lan $\Struct{M} \simeq \Struct{N}$, mula $\Struct{N} \models_L
   !E$ uga.
@@ -78,7 +75,7 @@ sipat-sipat ing ngisor iki:
   $\Struct{M} \models_L !E$ yen lan mung yen
   $\Struct{M}' \models_L !E'$, kanthi $\Struct{M}'$ iku
   !!{structure} kanggo $\Lang{L}'$ kang cocog karo
-  $\Struct{M}$ lan $!E' \in L(\Lang{L}')$.
+  $\Lang{L}$ lan $!E' \in L(\Lang{L}')$.
 \item (\emph{Sipat Boolean}) Logika abstrak $\tuple{L,
   \models_L}$ katutup tumrap konektif Boolean ing teges iki:
   kanggo saben $!E \in L(\Lang{L})$ ana $!F \in
@@ -89,7 +86,7 @@ sipat-sipat ing ngisor iki:
   lan konektif liyane.
 \item (\emph{Sipat Kuantor}) Kanggo saben konstanta $c$ ing
   $\Lang{L}$ lan $!E \in L(\Lang{L})$, ana $!F \in
-  L(\Lang{L'})$ saengga
+  L(\Lang{L})$ saengga
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
   \Mod[L](L){!E} \text{ kanggo sawatara } a \in \Domain{M}},
@@ -109,12 +106,11 @@ sipat-sipat ing ngisor iki:
     mung yen } \Struct{N} \models_L !E,
   \]
   kanthi $\Struct{N}$ iku substruktur saka $\Struct{M}$ kanthi
-  !!{domain} $\Domain{N} = \Setabs{a\in \Domain{M}}{(a,
-  b_1, \dots, b_n) \in X}$ (waca
+  !!{domain} $\Domain{N} = \Setabs{a\in \Domain{M}}{\Assign{R}{M}(a, b_1, \dots, b_n)}$ (waca
   \olref[bas][sub]{rem:substructure}), lan
   $\Expan{M}{X, b_1, \ldots, b_n}$ iku ekspansi $\Struct{M}$
   kang napsirake $R$, $c_1$, \dots, $c_n$ kanthi $X$, $b_1,$
-  \dots, $b_n$, miturut urutane (kanthi $X \subseteq M^{n+1}$). Gunakna tafsir predikat anyar ing ekspansi. Himpunan kang dipilih kudu ora kosong lan mbentuk substruktur saka struktur asli. Yèn ana konstanta, tafsiré kudu kalebu ing himpunan iki.
+  \dots, $b_n$, miturut urutane (kanthi $X \subseteq M^{n+1}$).
 \end{enumerate}
 \end{defn}
 
@@ -140,15 +136,15 @@ $\tuple{L_1, \models_{L_1}} \leq \tuple{L_2,
   lumaku kanggo logika tataran kapisan. Kita mung ngelingake yen
   sipat ekspansi mujudake ekstensionalitas, lan relativisasi
   !!a{sentence} $!E$ marang $\Atom{R}{x, c_1, \dots, c_n}$
-  dipikolehi kanthi rekursif ngganti saben !!{subformula}
+  dipikolehi kanthi ngganti saben !!{subformula}
   $\lforall[x][!F]$ dadi
-  $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$. Yèn eksistensial ditulis nganggo negasi lan universal, cukup nerapaké klausa universal. Yèn eksistensial digunakaké minangka primitif, watesana kuantor mau marang domain pilihan. Gantenana jeneng variabel kaiket yèn perlu supaya parameter anyar ora dicekel.
+  $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$.
   Kajaba iku, yen $\tuple{L, \models_L}$ normal, mula
   $\tuple{F, \models} \leq \tuple{L, \models_{L}}$,
   kaya kang bisa dibuktekake kanthi induksi miturut
   !!{formula}s tataran kapisan. Mula, tanpa ngilangake kalumrahan,
   kita bisa nganggep yen saben !!{sentence} tataran kapisan
-  bisa diwakili dening ukara kang ekuivalen ing saben logika normal; iki dudu pratelan yen sintaksis ukara asli mesti dadi anggota harfiah. Sipat ekspansi njamin ukara kasebut kalebu ing logika kanggo sawijining basa winates lan kabenerané gumantung marang reduk menyang basa mau.
+kalebu ing saben logika normal.
 \end{rem}
 
 \end{document}

@@ -69,7 +69,7 @@ tautologis valid.
         \Leftrightarrow {} &
         \mSat{M}{\SSubst{\lnot !B}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}}[w]\\
-        &\qquad \text{miturut definisi $\mSat{M}{}[w]$}.
+        &\qquad \text{miturut definisi $\pSat{v}{}$}.
       \end{align*}}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{%
       \begin{align*}
@@ -120,7 +120,7 @@ tautologis valid.
       \end{align*}}}{}
   \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{%
       \begin{align*}
-        \pSat{v}{!B \liff !C} \Leftrightarrow {} &
+        \pSat{v}{!B \lif !C} \Leftrightarrow {} &
         \text{salah siji: } \pSat{v}{!B} \text{ lan } \pSat{v}{!C}\\
         & \text{utawa } \pSat/{v}{!B} \text{ lan } \pSat/{v}{!C}\\
         &\qquad \text{miturut definisi $\pSat{v}{}$}\\

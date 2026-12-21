@@ -49,20 +49,20 @@ Téori iki bisa dicukupi kanthi winates, mula miturut
 kompaknes nduwèni modèl $\Struct{M}$.
 Miturut téoréma L\"owenheim--Skolem mudhun, modèl iki bisa
 dipilih kang !!{enumerable}. Anggepen $\Domain{M}$ domainé
-$\Struct{M}$. Ing $\Struct{M}$, lambang nonlogis saka
-$\Lang{L_N}$ ditafsiraké dadi
+$\Struct{M}$. Ing $\Struct{M}$, konstanta nonlogis saka
+$\Lang{L}$ ditafsiraké dadi
 $\mathbf{z} = \Assign{\Obj{0}}{M} \in \Domain{M}$,
-${\prec} = \Assign{<}{M} \subseteq \Domain{M}^2$,
+${\prec} = \Assign{<}{M} \subseteq M^2$,
 $* = \Assign{\prime}{M} \colon \Domain{M} \to \Domain{M}$,
 lan $\oplus = \Assign{+}{M}, \otimes =
 \Assign{\times}{M} \colon \Domain{M}^2 \to \Domain{M}$.
 Kanggo saben $x \in \Domain{M}$, tulis $x^*$ kanggo
 unsur $\Domain{M}$ kang diasilaké saka $x$ kanthi
 ngetrapaké~$*$.
-(Jeneng basa, istilah lambang nonlogis, lan notasi domain relasi dipasaké karo definisi sadurungé.)
+
 
 Saiki, yèn $h$ isomorfisme antarané $\Struct{N}$ lan
-redukt $\Lang{L_N}$ saka $\Struct{M}$, mesthi ana $n \in \Nat$ saéngga
+$\Struct{M}$, mesthi ana $n \in \Nat$ saéngga
 $h(n) = \Assign{c}{M}$. Anggepen $s$ sawijining pangaji
 ing $\Struct{N}$ kang nyukupi $s(x) = n$. Mula
 $\Sat{N}{\eq[\num{n}][x]}[s]$; miturut bukti
@@ -71,8 +71,7 @@ $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$, saéngga
 $\Assign{c}{M} = \mathbf{z}^{*\cdots *}$
 (kanthi $*$ diulang $n$ kaping). Nanging iki ora bisa,
 amarga miturut anggepan $\Sat{M}{\num{n} < c}$
-lan $\prec$ iku irrefleksif. Mula redukt $\Lang{L_N}$ saka $\Struct{M}$ nonstandar; wiwit saiki
-redukt iki ditulis $\Struct{M}$.
+lan $\prec$ iku irrefleksif. Mula $\Struct{M}$ nonstandar.
 \end{proof}
 
 \begin{prob}
@@ -81,7 +80,7 @@ mung yèn ora ana ranté mudhun tanpa wates ing~$R$,
 yaiku ora ana $x_0$, $x_1$, $x_2$,~\dots ing $X$ saéngga
 $\dots x_2Rx_1Rx_0$. Kanthi anggepan téori himpunan
 Zermelo--Fraenkel~$ZF$ konsisten, tuduhna yèn ana
-modèl $ZF$ kang saka njabané ora berasas apik,
+modèl $ZF$ kang ora berasas apik,
 yaiku modèl $\mathfrak{M}$ kang nduwèni
 $\dots x_2 \in x_1 \in x_0$.
 \end{prob}
@@ -145,13 +144,13 @@ $\Theory{N}$ kang !!{enumerable}.
   Amarga $\Sat{N}{\lforall[x][\lforall[y][(x < y \lif (x' < y \lor x' =
       y))]]}$, mula $x^* \prec y$ utawa $x^* = y$.
   Pilihan kapindho ora bisa amarga ndadèkaké
-  $x \approx y$, mula $x^* \prec y$.
+  $x \approx y$, mula $x \prec y$.
   Kanthi alesan kang padha, yèn $x \prec y$ lan
   $x \not\approx y$, mula $x \prec {^*y}$.
   Dadi yèn $x \prec y$ lan $x \not\approx y$,
   saben $w \approx x$ luwih cilik miturut $\prec$
   tinimbang saben $v \approx y$. Mula saben blok
-  nonstandar $[x]$ awujud ranté tanpa wates ing
+  $[x]$ awujud ranté tanpa wates ing
   loro arahé:
   \[
   \cdots \prec  {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
@@ -160,8 +159,7 @@ $\Theory{N}$ kang !!{enumerable}.
   Ranté iki diarani ranté-$Z$ amarga jinis urutané
   padha karo wilangan bulat.
 \item Urutan $\prec$ bisa ditrapaké marang
-  blok-blok kang béda: yèn $x \prec y$ lan
-  kaloroné ana ing blok kang béda, mula blok $x$ luwih cilik
+blok-blok: yèn $x \prec y$, mula blok $x$ luwih cilik
   tinimbang blok $y$. Blok diarani
   \emph{nonstandar} yèn ngemot unsur nonstandar.
   Blok standar iku blok paling cilik.
@@ -170,7 +168,7 @@ $\Theory{N}$ kang !!{enumerable}.
   lan $x \not\approx y$. Buktiné: ing modèl standar
   $\Struct{N}$, saben wilangan bisa dipérang loro,
   bisa uga kanthi sisa siji, yaiku
-  $\Sat{N}{\lforall[y][\lexists[x][(y = x + x \lor y = x + x +
+  $\Sat{N}{\lforall[y][\lforall[x][(y = x + x \lor y = x + x +
         \Obj{0}')]]}$. Miturut ekuivalènsi elementer, kanggo saben $y \in
   \Domain{M}$ ana $x \in \Domain{M}$ saéngga
   $x \oplus x = y$ utawa
@@ -198,7 +196,7 @@ $\Theory{N}$ kang !!{enumerable}.
   \in \Domain{M}$ saéngga
   $x \oplus y = u \oplus u$ utawa
   $x \oplus y = u \oplus u \oplus \mathbf{z}^*$.
-  Unsur $u$ iku rata-rata saka $x$ lan $y$, dibulataké mudhun, mula
+  Unsur $u$ iku rata-rata saka $x$ lan $y$, mula
   mapan ing antarané. Anggepen $x \oplus y =
   u \oplus u$ (kahanan sijiné padha carané):
   yèn $u \approx x$, kanggo sawatara $n$ standar,
@@ -211,7 +209,7 @@ $\Theory{N}$ kang !!{enumerable}.
   ngasilaké $u \not\approx y$.
 \end{enumerate}
 Mula blok-blok nonstandar urutané kaya wilangan rasional:
-mbentuk urutan linier kang !!a{enumerable}, rapet,
+mbentuk urutan linier kang !!a{enumerable}
 lan tanpa pucuk. Akibaté, kanggo saben rong modèl
 nonstandar !!{enumerable} $\Struct{M}_1$ lan
 $\Struct{M_2}$ saka aritmetika bener,
@@ -235,10 +233,7 @@ $\Domain{M_1}$ lan $\Domain{M_2}$ bisa ditetepaké
 kanthi cara kang ora isomorfik. (Iki uga manut téoréma
 misuwur saka Vaught: cacah modèl terhitung saka
 téori jangkep ora bisa persis~2.)
-(Larik sawisé nyingkiraké kemungkinan padha nyebut penerus unsur kapisan, supaya cocog karo langkah sadurungé.)
-(Blok standar nduwèni unsur paling cilik, mula dudu ranté tanpa wates ing loro arah. Pratelan ranté wilangan bulat diwatesi marang blok nonstandar.)
-(Urutan ketat blok mbutuhaké rong blok kang béda. Rong unsur ing blok kang padha bisa nduwèni urutan ketat tanpa ndadèkaké bloké béda.)
-(Pambagian loro nyebut kanggo saben wilangan ana sawijining quotient, dudu kanggo saben quotient. Kuantor kapindho ing formula iki eksistensial.)
+
 
 \begin{prob}
 Tuduhna yèn ing modèl aritmetika nonstandar ora ana

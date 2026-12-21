@@ -22,17 +22,12 @@ Mligine, induksi asring migunani nalika cara bukti ``introduksi universal''
 kakehan kerumitane. Induksi mung lumaku kanggo objek matematika kang
 dibangun kanthi cara khusus: yen saben unsur ing himpunan minangka unsur
 dhasar utawa dibangun saka unsur dhasar, mula kita bisa nggunakake
-induksi marang himpunan kasebut.
-Induksi iki lumaku ing himpunan paling cilik kang ngemot unsur
-dhasar lan katutup tumrap fungsi pambangun. Saben unsur kasil
-saka aplikasi pambangun kanthi cacah langkah winates.
+induksi marang himpunan kasebut. Kanthi luwih tliti, kita bisa nemtokaké kaya mangkéné.
 \end{explain}
 
 \begin{defn}
 Himpunan $S$ \emph{katutup} tumrap fungsi $f$ yen lan mung yen
 saben $x \in S$ ndadekake $f(x) \in S$.
-Kanggo fungsi kanthi $n \ge 1$ masukan, katutup ateges
-$f(x_1,\ldots,x_n) \in S$ saben $x_1,\ldots,x_n \in S$.
 \end{defn}
 
 \begin{explain}
@@ -46,8 +41,6 @@ $f(x) = x-1$, amarga $0$ minangka wilangan asli, dene $-1$ dudu.
 Sipat $P$ diarani \emph{dijaga tumrap} fungsi $f(x)$ yen kanggo
 saben objek $a$ ing domain $f$, $P(a)$ ndadekake $P(f(a))$
 (yen $a$ nduweni sipat $P$, mula $f(a)$ uga nduweni sipat kasebut).
-Kanggo fungsi kanthi $n \ge 1$ masukan, dijaga ateges
-$P(a_1),\ldots,P(a_n)$ ndadekake $P(f(a_1,\ldots,a_n))$.
 \end{defn}
 
 \begin{explain}
@@ -84,7 +77,7 @@ kanthi nggunakake anggepan $P(k)$.
 0 + 1 + \ldots + k + (k+1) &= \frac{k(k+1)}{2} + (k+1)
 \tag{Tambah $k+1$ ing loro sisih} \\
 &= \frac{k(k+1) + 2(k+1)}{2} \\
-&= \frac{k^2 + k + 2k +2}{2} \\
+&= \frac{2k + k + 2k +2}{2} \\
 &=\frac{(k+1)(k+2)}{2}
 \end{align*}
 Dadi langkah induktif kasil, lan kita wis mbuktekake pratelan kasebut.
@@ -94,17 +87,15 @@ Dadi langkah induktif kasil, lan kita wis mbuktekake pratelan kasebut.
 Kanggo !!{formula}s, unsur dhasare yaiku !!{formula}s atomik.
 !!{formula}s kang luwih rumit diolehake kanthi nggabungake
 !!{formula}s kang luwih prasaja nganggo operator. Saben operator
-bisa dianggep cocog karo fungsi kanthi cacah !!{formula}s kang
-jumbuh karo aritase, kang ngasilake !!{formula} anyar kanthi
-ngetrapake operator kasebut. Contone, fungsi kang nggabungake
-loro !!{formula}s $!A$ lan $!B$ dadi konjungsi bisa ditulis
-minangka $\mathcal E _\land (!A, !B) = !A \land !B$.
+bisa dianggep cocog karo fungsi saka !!{formula}s kang ngasilake
+!!{formula} anyar kanthi nggabungake loro mau nganggo operator
+kasebut. Contone, fungsi kang nggabungake
+loro !!{formula}s $!!^a$ lan $!B$ dadi konjungsi bisa ditulis
+minangka $\mathcal E _\land (!!^a, !B) = !!^a \land !B$.
 Kita bisa ngarani fungsi kasebut \emph{fungsi pambangun formula}.
 Himpunan !!{formula}s katutup tumrap fungsi kasebut:
-saben $!A$ lan $!B$ minangka !!{formula}s, mula $\lnot !A$,
-$!A \land !B$, lan sapanunggalane uga minangka formula.
-Kanggo saben variabel tetep, kuantor universal lan eksistensial
-sabené dadi pambangun kanthi siji formula minangka masukan.
+saben $!!^a$ lan $!B$ minangka !!{formula}s, mula $\lnot !!^a$,
+$!!^a \land !B$, lan sapanunggalane uga minangka formula.
 \end{explain}
 
 \begin{defn}[Induksi marang !!{formula}s]
@@ -119,25 +110,24 @@ Definisi iki menehi ``cara'' kanggo bukti induktif marang
 nduweni sipat $P$, tindakna langkah ing ngisor iki:\\
 
 \textbf{Kasus dhasar.} Upamane $!A$ minangka !!{formula} atomik.
-Buktèkna yèn $!A$ nduwèni sipat $P$.
+[\ldots] Mula $!A$ nduwèni sipat $P$.
 
 \textbf{Langkah induktif.} Upamane $!A$ lan $!B$ minangka
-!!{formula}s kang kalorone nduwèni sipat $P$. Ing saben kasus,
-gunakna hipotesis induksi tumrap subformula sing langsung dibangun.
+!!{formula}s kang kalorone nduwèni sipat $P$.
 
-Kasus $\lnot$. Buktèkna yèn $\lnot !A$ nduweni sipat $P$.
+Kasus $\lnot$. [\ldots] Mula $\lnot !A$ nduweni sipat $P$.
 
-Kasus $\land$. Buktèkna yèn $!A \land !B$ nduweni sipat $P$.
+Kasus $\land$. [\ldots] Mula $!A \land !B$ nduweni sipat $P$.
 
-Kasus $\lor$. Buktèkna yèn $!A \lor !B$ nduweni sipat $P$.
+Kasus $\lor$. [\ldots] Mula $!A \lor !B$ nduweni sipat $P$.
 
-Kasus $\lif$. Buktèkna yèn $!A \lif !B$ nduweni sipat $P$.
+Kasus $\lif$. [\ldots] Mula $!A \lif !B$ nduweni sipat $P$.
 
-Kasus $\liff$. Buktèkna yèn $!A \liff !B$ nduweni sipat $P$.
+Kasus $\liff$. [\ldots] Mula $!A \liff !B$ nduweni sipat $P$.
 
-Kasus $\lforall$. Buktèkna yèn $\lforall[x][!A]$ nduweni sipat $P$.
+Kasus $\lforall[]$. [\ldots] Mula $\lforall[x] !A$ nduweni sipat $P$.
 
-Kasus $\lexists$. Buktèkna yèn $\lexists[x][!A]$ nduweni sipat $P$. \\
+Kasus $\lexists[]$. [\ldots] Mula $\lexists[x] !A$ nduweni sipat $P$. \\
 
 Mula saben !!{formula} nduweni sipat $P$.
 \end{explain}

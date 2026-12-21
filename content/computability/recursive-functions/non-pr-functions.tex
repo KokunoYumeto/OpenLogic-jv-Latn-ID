@@ -51,7 +51,7 @@ $x$ angka $2$. Fungsi Ackermann--P\'eter
 pancen meh padha karo fungsi $G(x) = g_x(x)$,
 lan bisa dibuktekake yen fungsi iki tuwuh
 luwih cepet tinimbang fungsi rekursif
-primitif endi wae. Iterasi kaping nol yaiku identitas; tuwuh luwih cepet ing kene diwaca minangka dominasi kanggo input kang cukup gedhe, dudu kanggo saben input. Gambaran iki ora dadi bukti dominasi kang pepak.
+primitif endi wae.
 
 Saiki kita bali menyang prakara enumerasi
 fungsi rekursif primitif. Elinga yen kita wis
@@ -61,8 +61,8 @@ ngenumerasi notasi-notasi kasebut. Kita bisa
 menehi wilangan asli $\#(F)$ marang saben
 notasi $F$ kanthi rekursif kaya mangkene:
 \begin{eqnarray*}
-\#(\Zero) & = & \langle 0 \rangle \\
-\#(\Succ) & = & \langle 1 \rangle \\
+\#(0) & = & \langle 0 \rangle \\
+\#(S) & = & \langle 1 \rangle \\
 \#(\Proj{n}{i}) & = & \langle 2, n, i \rangle \\
 \#(\fn{Comp}_{k,l}[H,G_0,\dots,G_{k-1}]) & = & \langle
 3,k,l,\#(H),\#(G_0),\dots,\#(G_{k-1}) \rangle \\
@@ -71,7 +71,7 @@ notasi $F$ kanthi rekursif kaya mangkene:
 Ing kéné kita nggunakake kasunyatan yen saben
 rerangken wilangan bisa dianggep minangka
 wilangan asli, nganggo kode saka bagean sadurunge.
-Asile, saben notasi oleh kode awujud wilangan asli.
+Asile, saben kode oleh wilangan asli.
 Mesthi wae, sawenehing rerangken (lan mula
 sawenehing wilangan) ora cocog karo notasi;
 nanging kita bisa netepake $f_i$ dadi fungsi
@@ -87,10 +87,10 @@ konstan nol, bakal katon luwih saka sepisan
 ing dhaptar. Iki ora mung akibat saka cara
 pangodean, nanging uga amarga fungsi konstan
 nol nduwé luwih saka siji notasi. Mengko kita
-bakal weruh yen ora ana kanonisasi komputabel kang menehi wakil unik kanggo sembarang notasi manut kesamaan fungsi; upamane,
+bakal weruh yen ulangan iki ora bisa disingkiri kanthi komputasi. Upamane,
 ora ana fungsi komputabel kang bisa mutusake
 apa sawiji notasi nglambangake fungsi
-konstan nol utawa ora.) Shih-Chao Liu mbuktèkaké anané enumerasi komputabel tanpa ulangan kanggo fungsi rekursif primitif unèr ing An Enumeration of the Primitive Recursive Functions Without Repetition (1960, kaca 400–402). Saka notasi fungsi sembarang, wakil unik iki ora bisa ditemokaké kanthi komputasi.
+konstan nol utawa ora.)
 
 Saiki fungsi $g(x,y)$ bisa kita anggep
 ditetepake dening $f_x(y)$, kanthi $f_x$
@@ -100,7 +100,7 @@ Sacara intuitif iki cetha: kanggo ngitung
 $g(x,y)$, luwih dhisik ``bongkar'' $x$
 lan priksa apa iku notasi kanggo fungsi
 unèr. Yen iya, itung nilai fungsi kasebut
-kanggo input~$y$. Yen kode ora nglambangake notasi unèr kang sah, asil evaluator nol, manut definisi enumerasi sadurunge.
+kanggo input~$y$.
 
 \begin{tagblock}{TMs}
 \begin{digress}

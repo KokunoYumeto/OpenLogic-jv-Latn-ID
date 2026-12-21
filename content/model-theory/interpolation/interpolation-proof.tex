@@ -12,7 +12,6 @@
 
 \begin{thm}[Teorema Interpolasi Craig]
 \ollabel{thm:interpol}
-Ing andharan iki A lan B awujud ukara.
 Yen $\Entails !A \lif !B$, ana !!a{sentence} $!C$ kang
 $\Entails !A \lif !C$ lan $\Entails !C \lif !B$, lan saben
 !!{constant}, !!{function}, lan !!{predicate} (saliyane $\eq$) ing
@@ -40,14 +39,14 @@ ing $\Lang{L}_0$.
 Tujuan kita yaiku nggedhekake pasangan $(\{ !A \}, \{\lnot!B\})$
 dadi pasangan kang ora bisa dipisahake lan maksimal
 $(\Gamma^*, \Delta^*)$. Upamane $!A_0$,
-$!A_1$, $!A_2$, \dots ndhaptar !!{sentence}s saka $\Lang{L}'_1$,
+$!A_1$, $!A_2$, \dots ndhaptar !!{sentence}s saka $\Lang{L}_1$,
 lan $!B_0$, $!B_1$, $!B_2$, \dots ndhaptar !!{sentence}s
-saka~$\Lang{L}'_2$.
+saka~$\Lang{L}_2$.
 Kita tegesi rong barisan mundhak saka himpunan
 !!{sentence}s $(\Gamma_n, \Delta_n)$ kanggo $n \ge 0$ kaya iki.
 Tetepna $\Gamma_0 = \{ !A\}$ lan $\Delta_0 = \{\lnot !B \}$.
 Yen $(\Gamma_n, \Delta_n)$ wis ditegesi, tegese
-$\Gamma_{n+1}$ lan $\Delta_{n+1}$ mangkene. Saben himpunan ing tahap anyar nggawa kabeh ukara saka tahap sadurunge; yen calon ukara ditolak, sisih iku tetep. Konstanta kanggo saksi dijupuk saka dhaptar konstanta anyar umum kang ditambahake marang rong basa, supaya durung ana ing himpunan winates ing tahap iku:
+$\Gamma_{n+1}$ lan $\Delta_{n+1}$ mangkene:
 \begin{enumerate}
 \item Yen $\Gamma_n \cup \{!A_n \}$ lan $\Delta_n$ ora bisa dipisahake
   ing $\Lang{L}'_0$, lebokake $!A_n$ menyang $\Gamma_{n+1}$.
@@ -93,15 +92,14 @@ mbedakake telung kasus:
 \end{enumerate}
 Iki ngrampungake dhasar induksi kanggo \olref{part-a} lan
 \olref{part-b} ing ndhuwur. Saiki menyang langkah induksi.
-Kanggo \olref{part-a}, yen $\Gamma_{n+1}$ lan $\Delta_n \cup
-\{!B_n\}$ ora bisa dipisahake, mula $\Gamma_{n+1}$ lan $\Delta_{n+1}$ ora bisa
+Kanggo \olref{part-a}, yen $\Delta_{n+1} = \Delta_n \cup
+\{ !B_n \}$, mula $\Gamma_{n+1}$ lan $\Delta_{n+1}$ ora bisa
 dipisahake miturut konstruksi (sanajan $!B_n$ eksistensial,
 miturut \olref[sep]{lem:sep2}); yen $\Delta_{n+1} = \Delta_n$
 (amarga $\Gamma_{n+1}$ lan $\Delta_n \cup \{!B_n\}$ bisa
 dipisahake), kita gunakake hipotesis induksi \olref{part-b}.
 Kanggo langkah induksi \olref{part-b}, yen
-$\Gamma_{n+1} \cup \{!A_{n+1} \}$ lan $\Delta_{n+1}$
-ora bisa dipisahake, mula
+$\Gamma_{n+2} = \Gamma_{n+1} \cup \{!A_{n+1} \}$, mula
 $\Gamma_{n+2}$ lan $\Delta_{n+1}$ ora bisa dipisahake
 miturut konstruksi (sanajan $!A_{n+1}$ eksistensial,
 miturut \olref[sep]{lem:sep2}); yen
@@ -110,7 +108,7 @@ kanggo \olref{part-a} kang lagi dibuktekake. Iki ngrampungake
 induksi kanggo \olref{part-a} lan \olref{part-b}.
 
 Mula $\Gamma^*$ lan $\Delta^*$ ora bisa dipisahake; yen bisa,
-miturut kompaktitas ana indeks $n \ge 0$ lan ukara pamisah kang misahake
+miturut kompaktitas ana $n \ge 0$ kang misahake
 $\Gamma_n$ lan $\Delta_n$, nalisir \olref{part-a}.
 Mligine, $\Gamma^*$ lan $\Delta^*$ konsisten:
 yen sing kapisan utawa kapindho ora konsisten,
@@ -158,8 +156,7 @@ Mula $!S \in \Gamma^* \cap \Delta^*$ utawa
 $\lnot !S \in \Gamma^* \cap \Delta^*$,
 lan $\Gamma^* \cap \Delta^*$ maksimal.
 
-Saben ukara eksistensial kang ana ing himpunan lintang nduwèni saksi. Yèn ukara iku ditolak ing tahap enumerasiné, pamisah ing tahap mau bakal tetep misahaké rong himpunan pungkasan. Mula ukara kasebut ditampa lan diwènèhi saksi. Kanggo saben term katutup t, eksistensial kanthi matriks x padha karo t éntuk saksi saka konstanta anyar umum. Mula saben unsur model term dijenengi déning konstanta saka himpunan kang padha ing rong basa.
-Amarga $\Gamma^*$ konsisten maksimal lan nduweni sipat saksi iki, himpunan iki nduweni
+Amarga $\Gamma^*$ konsisten maksimal, himpunan iki nduweni
 model $\Struct{M}'_1$ kang !!{domain} $\Domain{M'_1}$
 dumadi saka, lan mung saka, unsur-unsur $\Assign{c}{M'_1}$
 kang dadi interpretasi !!{constant}s---kaya ing bukti
@@ -185,18 +182,17 @@ $\Assign{c}{M'_1} \in \Assign{P}{M'_1}$ yen lan
 mung yen $\Atom{P}{c} \in \Gamma^*$, yen lan mung yen
 $\Atom{P}{c} \in \Delta^*$, yen lan mung yen
 $\Assign{c}{M'_2} \in \Assign{P}{M'_2}$.
-Syarat isomorfisme liyane bisa dibuktekake kanthi cara padha. Ing kene c tansah dijupuk saka konstanta anyar umum. Ukara kesamaan antarane rong konstanta umum padha ing rong himpunan lintang; mula pemetaan iki ora gumantung marang pilihan jeneng lan injektif. Saben unsur model kapindho uga duwe jeneng umum, mula pemetaan iki surjektif.
+Syarat isomorfisme liyane bisa dibuktekake kanthi cara padha.
 
 Saiki tegesi model $\Struct{M}$ kanggo !!{language}
-$\Lang{L}'_1 \cup \Lang{L}'_2$ kaya mangkene:
+$\Lang{L_1} \cup \Lang{L_2}$ kaya mangkene:
 \begin{enumerate}
 \item !!{domain} $\Domain{M}$ yaiku $\Domain{M_2}$,
   tegese himpunan kabeh unsur $\Assign{c}{M'_2}$;
 \item Yen !!a{predicate}~$P$ ana ing $\Lang{L_2} \setminus
   \Lang{L_1}$, mula $\Assign{P}{M} = \Assign{P}{M'_2}$;
 \item Yen predikat $P$ ana ing $\Lang{L}_1\setminus \Lang{L}_2$,
-  mula $\Assign{P}{M} = h(\Assign{P}{M'_1})$.
-  Predikat iki mung ana ing basa kapisan. Relasi saka modèl kapisan diangkut nganggo h.
+  mula $\Assign{P}{M} = h(\Assign{P}{M'_2})$.
   Tegese, $\tuple{\Assign{c_1}{M'_2}, \dots,
   \Assign{c_n}{M'_2}} \in \Assign{P}{M}$ yen lan mung yen
   $\tuple{\Assign{c_1}{M'_1}, \dots,
@@ -205,15 +201,14 @@ $\Lang{L}'_1 \cup \Lang{L}'_2$ kaya mangkene:
   mula $\Assign{P}{M} = \Assign{P}{M'_2} =
   h(\Assign{P}{M'_1})$.
 \item !!^{function}s saka $\Lang{L}_1 \cup \Lang{L}_2$,
-  kalebu !!{constant}s, ditangani kanthi cara padha. Konstanta anyar umum diwenehi interpretasi saka model kapindho, kang padha karo transport interpretasi model kapisan liwat h.
+  kalebu !!{constant}s, ditangani kanthi cara padha.
 \end{enumerate}
 
 Pungkasan, induksi marang !!{formula}s nuduhake yen
 $\Struct{M}$ cocog karo $\Struct{M'_1}$ kanggo kabeh
-!!{formula}s saka $\Lang{L'_1}$ liwat isomorfisme h,
+!!{formula}s saka $\Lang{L'_1}$,
 lan cocog karo $\Struct{M'_2}$ kanggo kabeh
 !!{formula}s saka $\Lang{L'_2}$.
-Pangaji variabel diangkut saka domain modèl kapisan menyang domain gabungan nganggo h.
 Mligine, $\Struct{M} \Entails \Gamma^* \cup \Delta^*$,
 mula $\Struct{M} \Entails !A$ lan
 $\Struct{M} \Entails \lnot!B$, saengga

@@ -10,19 +10,6 @@
 
 \olsection{Nerjemahaké saka \Log{G2i} menyang \Log{N2i}}
 
-Ing kéné \Log{G2i} iku varian intuisionistik saka \Log{G2c}:
-saben sekèn nduwèni paling akèh siji formula ing sisih tengen.
-Kajaba iku, gantenana aturan \LeftR{\lor} nganggo aturan kang suksèdené padha
-\[
-\Axiom$!A,\Gamma_1 \fCenter \Delta$
-\Axiom$!B,\Gamma_2 \fCenter \Delta$
-\RightLabel{\LeftR{\lor}}
-\BinaryInf$!A\lor !B,\Gamma_1,\Gamma_2 \fCenter \Delta$
-\DisplayProof
-\]
-ing ngendi $\Delta$ kosong utawa himpunan siji anggota. Aksioma lan
-aturan liyane padha karo \Log{G2c}, kanthi watesan suksèden kang padha.
-
 Antesèden sekèn ing \Log{G2i} iku multihimpunan~$\Gamma$
 saka !!{formula}s, déné antesèden sekèn ing \Log{N2i} iku
 himpunan~$\Gamma'$ saka formula mawa label, kanthi saben label
@@ -35,15 +22,14 @@ ing~$\Gamma$.
 \begin{prop}\ollabel{prop:G2i-to-N2i}
 Yèn $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$,
 banjur $\Log{N2i} \Proves \Gamma' \Sequent !C$,
-kanthi $!C \ident \lfalse$ yèn $\Delta$ kosong, déné $!C \ident !A$ yèn
-$\Delta = \{!A\}$, lan
+kanthi $!C \ident \lfalse$ yèn $\Delta$ kosong, déné
+$\Delta = \{!A\}$ yèn ora, lan
 $\Gamma'$ cocog karo~$\Gamma$.
 \end{prop}
-(C padha karo formula A yèn suksèden isi. Yèn suksèden kosong, C iku falsitas.)
 
 \begin{proof}
   Kita tuduhaké yèn $\pi$ iku !!a{proof} kanggo
-  $\Gamma \Sequent \Delta$ ing \Log{G2i} ditambah aturan~\Cut,
+  $\Gamma \Sequent \Delta$ ing \Log{G2ci},
   banjur ana~$\Gamma'$ kang cocog karo~$\Gamma$ lan
   !!a{proof}~$\delta$ kanggo~$\Gamma' \Sequent !C$ ing~\Log{N2i}.
   Iki dibuktekaké kanthi induksi marang $n = \pheight{\pi}$.
@@ -57,7 +43,7 @@ $\Gamma'$ cocog karo~$\Gamma$.
   
   Yèn $n>0$, $\pi$ pungkasané aturan~$R$. Hipotesis induksi
   njamin anané !!{proof}s sekèn kang cocog karo premis-premis
-  aturan mau ing~\Log{N2i}. Kita bisa nganggep kabèh label
+  aturan mau ing~\Log{N2c}. Kita bisa nganggep kabèh label
   pambusakan ing bukti-bukti mau béda-béda, lan label $x$
   mung katon ing sadhuwuré inferènsi kang mbusak label iku,
   yèn pancèn dibusak (kanthi ngowahi label yèn perlu).
@@ -84,7 +70,7 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \AxiomC{}
     \RightLabel{$\pi_1$}
     \Deduce$\Gamma \fCenter \Delta$
-    \RightLabel{\LeftR{\Weakening}}
+    \RightLabel{\RightR{\Weakening}}
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
@@ -103,14 +89,14 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \UnaryInf$!A, \Gamma \fCenter \Delta$
     \DisplayProof
     \]
-    Hipotesis induksi kanggo $\pi_1$ ngasilaké !!a{proof}~$\delta_1$
+    Hipotesis induksi kanggo $\pi_1$ ngasilaké !!a{proof}
     kanggo~$\Pi, \Gamma' \Sequent !C$, kanthi $\Pi \subseteq \{x : !A,
     y:!A\}$. Yèn $\Pi = \{x : !A, y:!A\}$, ganti kabèh
-    !!{formula}s mawa label $y:!A$ ing~$\delta_1$ dadi $x:!A$.
-    Amarga $x$~katon ing kontèks sekèn pungkasan saka~$\delta_1$,
-    kita bisa nganggep ora ana inferènsi ing~$\delta_1$ kang
+    !!{formula}s mawa label $y:!A$ ing~$\pi_1$ dadi $x:!A$.
+    Amarga $x$~katon ing kontèks sekèn pungkasan saka~$\pi_1$,
+    kita bisa nganggep ora ana inferènsi ing~$\pi_1$ kang
     mbusak !!a{formula} kang wujudé~$x:!B$; tegesé, ora ana
-    $x:!B$ ing sisih kiwa sekèn ing~$\delta_1$ kang aktif.
+    $x:!B$ ing sisih kiwa sekèn ing~$\pi_1$ kang aktif.
     Mula asilé isih !!a{proof} ing~\Log{N2i}.
     \item Yèn $R$ iku $\RightR{\lif}$, $\pi$ pungkasané
     \[
@@ -123,9 +109,9 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \]
     Miturut hipotesis induksi, ana !!a{proof}~$\delta_1$ kanggo $x:
     !A, \Gamma' \Sequent !B$ utawa $\Gamma' \Sequent !B$,
-    kanthi $\Gamma'$ cocog karo~$\Gamma$. Bukti~$\delta_1$
-    bisa ditambahi kanggo ngasilaké~$\delta$ kanthi panrapan
-    \Intro{\lif}.
+kanthi $\Gamma'$ cocog karo~$\Gamma$. Kita bisa milih
+$\delta_1$ dadi $\delta$ kang ditambahi sapisan
+panrapan \Intro{\lif}.
     \item Yèn $R$ iku \LeftR{\lif}, $\pi$ pungkasané
     \[
     \AxiomC{}
@@ -143,7 +129,7 @@ $\Gamma'$ cocog karo~$\Gamma$.
     $x: !B, \Gamma_2' \Sequent !C$ utawa kanggo
     $\Gamma_2' \Sequent !C$. Yèn $\delta_2$ wujudé kang kapindho,
     $\delta_2$ bisa dadi~$\delta$. Yèn ora, kita bisa ngowahi
-    label formula lan label pambusakan ing~$\delta_1$ supaya
+    label formula lan label pambusakan ing~$\pi_1$ supaya
     ora ana label kang katon ing $\delta_1$ lan~$\delta_2$
     bebarengan. Banjur $\Gamma_1' \cup \Gamma_2'$ cocog karo
     $\Gamma_1 \cup \Gamma_2$. Amarga $x:!B$ katon ing sekèn
@@ -156,16 +142,11 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \RightLabel{$\delta_1$}
     \Deduce$\Gamma_1' \fCenter !A$
     \RightLabel{\Elim{\lif}}
-    \BinaryInf$x: !A \lif !B, \Gamma_1' \fCenter !B$
+    \BinaryInf$x: !A \lif !B \fCenter !B$
     \DisplayProof
     \]
-    sarta gantenana $x:!B$ ing saben kontèks kang kena panggantos
-    ing~$\delta_2$ nganggo $x:!A \lif !B,\Gamma_1'$, kaya ing definisi
-    panyambungan. Sadurungé nyambung, gantenana jeneng variabel eigen
-    saka~$\delta_2$ supaya ora ana ing asumsi kabuka kang disisipaké;
-    label internal kang dibusak lan variabel eigen ing salinan kang
-    disisipaké diganti nganggo jeneng seger, kanthi njaga label asumsi
-    kabukané. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
+lan ganti saben kedadéan $x:!B$ ing~$\delta_2$
+nganggo $x:!A \lif !B$. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     iku !!a{proof} kanggo
     $x:!A \lif !B, \Gamma_1', \Gamma_2' \Sequent !C$.
     \item Yèn $R$ iku \RightR{\land}, $\pi$ pungkasané
@@ -182,8 +163,8 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \]
     Hipotesis induksi ngasilaké bukti $\delta_1$ kanggo
     $\Gamma_1' \Sequent !A$ lan $\delta_2$ kanggo
-    $\Gamma_2' \Sequent !B$. Kanthi ngowahi label formula
-    lan label pambusakan ing~$\delta_2$, kita bisa njamin ora ana
+    $\Gamma_2' \Sequent !A$. Kanthi ngowahi label formula
+    lan label pambusakan ing~$\pi_2$, kita bisa njamin ora ana
     label kang katon ing $\delta_1$ lan $\delta_2$ bebarengan.
     Banjur $\Gamma_1' \cup \Gamma_2'$ cocog karo
     $\Gamma_1 \cup \Gamma_2$. Kita olèh !!a{proof}~$\delta$
@@ -237,15 +218,6 @@ $\Gamma'$ cocog karo~$\Gamma$.
     supaya ngolèhaké~$\delta$ minangka !!{proof}~$\Subst{\delta_2}{\delta_1}{x:!A}$
     kanggo $\Gamma_1', \Gamma_2' \Sequent !C$.
   \end{enumerate}
-Aturan logis tengen liyane diterjemahaké nganggo introduksi kang
-cocog. Kanggo saben aturan kiwa liyane, gabungna asil induksi karo
-eliminasi kang cocog saka asumsi seger kanggo formula utamané, kanthi
-nyambung ing asumsi aktif kang dienggo lan njaga bukti tanpa owah-owahan
-yèn asumsi iku ora dienggo. Pambusakan bisa kosong. Syarat variabel eigen
-asal tetep lumaku kanggo kontèks terjemahan kang luwih cilik. Sadurungé
-saben panyambungan, gantenana jeneng variabel eigen internal supaya ora
-ana ing asumsi kang disisipaké, lan enggonen konvènsi label kang kasebut.
 \end{proof}
-(Label aturan kang nambah formula ing kiwa yaiku weakening kiwa. Gantenana label ing bukti N2 kang wis diterjemahaké. Bukti premis banjur ditambahi kanggo mbentuk bukti anyar. Premis kapindho introduksi konjungsi pungkasané B. Pangowahan label ditrapaké ing bukti N2. Eliminasi implikasi njaga kontèks bukti delta1. Tambahna kontèks mau marang sekèn turunan saka aksioma kang diganti.)
 
 \end{document}

@@ -10,9 +10,6 @@
 
 \olsection{Kelengkapan}
 
-Ing saindhenging pérangan iki, $\Gamma\Sequent\Delta$ iku sekèn winates
-kang dumadi saka ukara tataran kapisan tanpa identitas.
-
 Saiki kita nuduhaké yèn algoritma panelusuran bukti bisa
 dipercaya: yèn algoritma mandheg tanpa asil utawa ora tau
 mandheg, ora ana !!{proof} tumrap sekèn wiwitan
@@ -24,27 +21,23 @@ bener lan kabèh !!{formula}s ing~$\Delta$ salah
 ing~$\Struct M$; mula $\Gamma \Sequent \Delta$ ora valid.
 Amarga \Log{G3c} sahih, $\Gamma \Sequent \Delta$ ora nduwèni
 !!{proof}.
-Cathetan notasi: formula ing kuantifikasi marang suksèden iku formula A kang padha karo formula ing kahanan kepuasan.
 
-Kita netepaké $\Struct{M}$ saka pasangan himpunan $\Theta, \Xi$
+Kita netepaké $\Struct{M}$ saka pasangan $\Theta, \Xi$
 kang isiné !!{formula}s lan himpunan~$C$ kang isiné
 !!{constant}s. $\Theta, \Xi$, lan~$C$ dijupuk saka
 \emph{cabang gagal} ing panelusuran bukti kang gagal
 (mandheg tanpa asil utawa ora tau mandheg). Cabang gagal
-iku rerangkéyan winates utawa tanpa wates saka sekèn $\Pi_n \Sequent \Lambda_n$ lan
+iku rerangkéyan saka sekèn $\Pi_n \Sequent \Lambda_n$ lan
 himpunan !!{constant}s~$C_n$, kanthi
 $\Pi_0 \Sequent \Lambda_0$ minangka sekèn pungkasan
-$\Gamma \Sequent \Delta$, lan, ing saben panggonan kang isih nduwèni panerus,
+$\Gamma \Sequent \Delta$, lan
 $\Pi_{n+1} \Sequent \Lambda_{n+1}$ minangka premis saka
 $\Pi_n \Sequent \Lambda_n$ kang diasilaké ing tataran~$n+1$
 nanging ora ditemokaké !!a{proof} déning algoritma.
-Kanggo saben~$n$ kang nduwèni tataran salajengé, premis
-kaya mangkono mesthi ana; yèn ora, subwit panelusuran iku wis
-katutup. Kita anggep $C_n$ minangka himpunan
-!!{constant}s kang gegandhèngan karo~$\Pi_n
-\Sequent \Lambda_n$.
-Cathetan: premis gagal salajengé dibutuhaké mung ing simpul kang durung terminal. Cabang gagal winates bisa mandheg ing sekuèn atomik kang dudu aksioma.
-Cathetan notasi: sisih tengen sekuèn cabang gagal diarani Lambda-n kanthi ajeg.
+Cetha yèn kanggo saben~$n$ mesthi ana premis kaya mangkono,
+amarga yèn ora, algoritma mesthi wis nemokaké !!a{proof}.
+Kita anggep $C_n$ minangka himpunan !!{constant}s kang
+gegayutan karo~$\Pi_n \Sequent \Delta_n$.
 
 Yèn algoritma mandheg tanpa asil ing sekèn paling dhuwur
 kang mung ngemot !!{formula}s atomik, cabang kang pungkasané
@@ -59,7 +52,6 @@ sadhuwuré. Miturut Léma K\H{o}nig, saben wit tanpa wates
 kang cabang saben simpulé winates mesthi nduwèni cabang
 tanpa wates. Cabang iki dadi cabang gagal yèn algoritma
 panelusuran lumaku salawasé.
-Cathetan basa: ukara kahanan panelusuran tanpa wates mung nganggo siji tembung panggandhèng kahanan.
 
 Yèn rerangkéyan $\Pi_n \Sequent \Lambda_n$ lan $C_n$
 iku cabang gagal, tetepaké $\Theta = \bigcup_n \Pi_n$
@@ -75,11 +67,11 @@ dibangun saka~$C$ lan !!{function}s ing~$\Gamma \Sequent \Delta$
 \item Yèn $f$ iku !!{function} aritas~$m$ ing
 $\Gamma \Sequent \Delta$, lan $t_1$, \dots,
 $t_m \in \Domain{M}$, mula
-$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_m)$.
+$\Assign{f}{M}(t_1, \dots, t_m) = f(t_1, \dots, t_n)$.
 \item Yèn $R$ iku !!{predicate} aritas~$m$ ing
 $\Gamma \Sequent \Delta$, mula
 $\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
-\Domain{M}^m}{R(t_1, \dots, t_m) \in \Theta}$.
+\Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$.
 \end{enumerate}
 $\Struct{M}$ iku \emph{modhèl tèrma} amarga domainé
 himpunan tèrma, lan !!{constant}s sarta !!{function}s
@@ -87,8 +79,6 @@ ditafsiraké saéngga $\Value{t}{M} = t$. !!{formula}s
 atomik ing~$\Theta$ digunakaké kanggo netepaké
 $\Assign{R}{M}$ saéngga $\Sat{M}{R(t_1, \dots, t_n)}$
 yèn lan mung yèn $R(t_1, \dots, t_n) \in \Theta$.
-Cathetan notasi: aritas fungsi lan predikat dijaga kanthi ajeg; fungsi aritas m nganggo m argumen, lan relasi aritas m iku himpunan tuple dawa m.
-Cathetan cakupan: pambangunan modhèl suku iki kanggo ukara tanpa variabel bebas lan aturan G3c kang ditulis, tanpa aturan tambahan kanggo identitas logis. Sekuèn kabuka bisa diproses kanthi ngganti saben variabel bebas nganggo konstanta parameter seger kang béda. Penafsiran parameter kuwi makili penugasan variabel; bukti asil dibalèkaké kanthi substitusi kang ora nangkep variabel.
 
 \begin{lem}\ollabel{lem:truth}
 Kanggo saben $!A \in \Theta \cup \Xi$:
@@ -126,25 +116,23 @@ miturut konstruksi. Akibaté,
 yèn $!A \in \Xi$, mula $!A \notin \Theta$.
 Mula, yèn $!A \in \Xi$, iki ateges $\Sat/{M}{!A}$
 miturut définisi~$\Struct{M}$.
-Cathetan: falsitas ing sisih tengen mesthi salah miturut semantike, déné atom predikat manut definisi relasi ing modhèl suku. Pratelan persistensi ing cabang winates ditrapaké mung ing tataran kang nduwèni panerus.
 
 Kanggo langkah induksi, anggep (1) lan (2) lumaku tumrap
 kabèh !!{formula}s kang !!{depth} luwih cilik tinimbang~$!A$.
 Kita mbuktekaké (1) lan (2) tumrap $!A$ kanthi mbedakaké
 kasus-kasusé.
 
-Timbangna kedadéan nonatomik $!A^i$ ing cabang gagal. Nganti kedadéan
-iku dipilih, kedadéan mau tetep ana ing saben sekèn panerus. Algoritma
-milih indeks paling cilik ing antarané kedadéan nonatomik; kedadéan
-atomik kanthi indeks luwih cilik ora diétung. Saben reduksi mbusak
-kedadéan kang dipilih utawa mènèhi indeks anyar marang salinané kang
-ditahan, lan kabèh indeks anyar ngluwihi maksimum nalika iku. Mula,
-mung ana winates kedadéan kang layak dipilih sadurungé~$i$, lan ora ana
-kedadéan anyar kang bisa ndhisiki. Dadi $!A^i$ pungkasané direduksi.
-Cabang gagal winates ora bisa mandheg nalika isih ana kedadéan
-nonatomik. Mliginé, saben formula nonatomik ing~$\Theta$ utawa~$\Xi$
-dipilih ing sisih kang cocog ing sawijining tataran. Ing kasus-kasus
-ngisor, $k$ ateges indeks maksimal pas sadurungé reduksi mau.
+Gatèkna dhisik yèn $!A^i$ katon ing $\Pi_n \Sequent \Lambda_n$,
+mula $!A^i$ uga katon ing $\Pi_{n+1} \Sequent \Lambda_{n+1}$,
+kajaba yèn $i$ iku indeks paling cilik ing $\Pi_n \Sequent \Lambda_n$.
+Amarga indeks paling cilik mundhak ing sekèn-sekèn paling dhuwur
+kang ditambahaké ing saben tataran, pungkasané kita tekan
+$\Pi_n \Sequent \Lambda_n$ kang ngemot $!A^i$ lan $i$ iku
+indeks paling cilik. Ing tataran $n+1$ algoritma ngreduksi~$!A^i$.
+Tegesé, yèn $!A \in \Theta$, mula kanggo sawijiné $n$,
+$\Pi_n = \Pi_n', !A^i$ lan $i$ iku indeks paling cilik.
+Lan yèn $!A \in \Xi$, mula kanggo sawijiné $n$,
+$\Lambda_n = \Lambda_n', !A^i$ lan $i$ iku indeks paling cilik.
 
 \begin{enumerate}
   \item $!A \in \Theta$ lan $!A \ident !B \land !C$.
@@ -152,12 +140,11 @@ ngisor, $k$ ateges indeks maksimal pas sadurungé reduksi mau.
   $\Pi_n = \Pi_n', (!B \land !C)^i$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku premis
   kang cocog saka~\LeftR{\land}, yaiku
-  $\Pi_{n+1} = \Pi_n', !B^{k+1}, !C^{k+2}$.
+  $\Pi_{n+1} = \Pi_n', !B^k, !C^{k+1}$.
   Akibaté, $!B, !C \in \Theta$. Miturut hipotesis
   induksi, $\Sat{M}{!B}$ lan $\Sat{M}{!C}$.
   Saka définisi $\Sat{M}{}$, kita olèh
   $\Sat{M}{!B \land !C}$.
-Cathetan: k minangka indeks maksimal sekuèn sadurungé. Formula anyar diwènèhi indeks kang luwih gedhé tinimbang k, supaya ora bentrok karo formula lawas kang isih kari.
 
   \item $!A \in \Xi$ lan $!A \ident !B \land !C$.
   Mula kanggo sawijiné $n$,
@@ -165,8 +152,8 @@ Cathetan: k minangka indeks maksimal sekuèn sadurungé. Formula anyar diwènèh
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku salah siji
   saka rong premis~\RightR{\land} kang konklusiné
   $\Pi_n \Sequent \Lambda'_n, !B \land !C$, yaiku
-  $\Lambda_{n+1} = \Lambda_n', !B^{k+1}$ utawa
-  $\Lambda_{n+1} = \Lambda_n', !C^{k+1}$.
+  $\Lambda_{n+1} = \Lambda_n', !B^k$ utawa
+  $\Lambda_{n+1} = \Lambda_n', !C^k$.
   Akibaté, $!B \in \Xi$ utawa $!C \in \Xi$.
   Miturut hipotesis induksi, $\Sat/{M}{!B}$ utawa
   $\Sat/{M}{!C}$. Saka définisi $\Sat{M}{}$,
@@ -182,7 +169,7 @@ Cathetan: k minangka indeks maksimal sekuèn sadurungé. Formula anyar diwènèh
   $n$, $\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku premis
   kang cocog saka~\LeftR{\lexists}, yaiku
-  $\Pi_{n+1} = \Pi_n', !B(c)^{k+1}$ kanggo sawijiné~$c$.
+  $\Pi_{n+1} = \Pi_n', !B(c)^k$ kanggo sawijiné~$c$.
   Akibaté, $!B(c) \in \Theta$ lan~$c \in C$.
   Miturut hipotesis induksi, $\Sat{M}{!B(c)}$.
   Saka définisi $\Sat{M}{}$, kita olèh

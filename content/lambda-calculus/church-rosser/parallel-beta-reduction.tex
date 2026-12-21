@@ -21,7 +21,7 @@ nduweni sipat Church--Rosser.
   induktif kaya mangkene:
   \begin{enumerate}
     \item \ollabel{defn:bredpar1} $x \bredpar x$.
-    \item \ollabel{defn:bredpar2} Yen $N \bredpar N'$, mula $\lambd[x][N] \bredpar
+    \item \ollabel{defn:bredpar2} Yen $N \xrightarrow{\beta} N'$, mula $\lambd[x][N] \bredpar
       \lambd[x][N']$.
     \item \ollabel{defn:bredpar3} Yen $P \bredpar P'$ lan $Q \bredpar Q'$, mula $PQ \bredpar
       P'Q'$.
@@ -96,7 +96,9 @@ yaiku $(\lambd[y][y])x$,
 dudu suku asal iku dhewe.
 
 \begin{editorial}
-  Kanggo netepaké pangembangan jangkep ing kelas alfa, asil rekursi bisa ditetepake dhisik ing suku mentah kanthi asil kelas alfa. Klausa mung nggunakake subsuku kang ukurane luwih cilik. Invariansi marang alfa dibuktekake bebarengan karo fakta yen pangembangan lengkap komutatif karo panggantian variabel dening variabel kang ora ngrebut. Ing ukuran saiki, invariansi rename binder nggunakake fakta panggantian kanggo awak kang luwih cilik; kasus konteks nggunakake invariansi subsuku. Sawise invariansi ukuran saiki kabukten, pilih binder seger lan buktekake fakta panggantian ukuran saiki kanthi induksi ing awak utawa rong komponen. Panggantian variabel dening variabel ora ngowahi apa kepala aplikasi iku abstraksi. Ing kasus redex, hukum komposisi substitusi kang diwenehake ing bukti sabanjure njaga urutan rong panggantian. Ing kasus abstraksi, syarat seger ndadekake panggantian mlebu awak kanthi aman. Variabel lan aplikasi langsung ngetutake klausa. Mula ora ana panggunaan invariansi ukuran saiki kanggo mbuktekake invariansi ukuran saiki: invariansi nganggo fakta awak luwih cilik, banjur fakta panggantian ukuran saiki nggunakake invariansi kang wis kabukten. Jeneng bebas lan pilihan binder ora ngowahi kelas asil, saengga fungsi mudhun menyang kelas alfa kanthi rekursi ukuran.
+  Definisi iki nduwé masalah amarga kita durung nerangake carane
+  netepake fungsi ing suku-($\lambd$) kanthi rekursif. Iki bakal
+  didandani ing mangsa ngarep.
 \end{editorial}
 
 \begin{lem}\ollabel{lem:comp}
@@ -107,7 +109,7 @@ dudu suku asal iku dhewe.
 
 \begin{proof}
   Gunakake induksi ing !!{derivation}
-  saka $M \bredpar M'$. Pilih wakil binder ing kasus abstraksi lan kontraksi saengga $x\neq y$ lan $x\notin\FV{R}\cup\FV{R'}$; ing kasus kontraksi, pilih uga $x\notin\FV{Q}\cup\FV{Q'}$. Kabeh himpunan iki winates lan pilihan wakil aman diwenehake dening teorema substitusi nganti alfa; ora ana kemunculan bebas kang diowahi.
+  saka $M \bredpar M'$.
   \begin{enumerate}
     \item Yen langkah pungkasan
       \olref{defn:bredpar1}: latihan.
@@ -121,11 +123,10 @@ dudu suku asal iku dhewe.
       \Subst{(\lambd[x][N'])}{R'}{y}$,
       yaiku
       $\lambd[x][\Subst{N}{R}{y}] \bredpar
-      \lambd[x][\Subst{N'}{R'}{y}]$.
+      \lambd[x][\Subst{N'}{R}{y}]$.
       Iki ndherek saka
       \olref{defn:bredpar2} lan
-      hipotesis induksi, sawisé
-      wakil binder dipilih seger.
+      hipotesis induksi.
     \item Yen langkah pungkasan
       \olref{defn:bredpar3}: latihan.
     \item Yen langkah pungkasan
@@ -139,17 +140,9 @@ dudu suku asal iku dhewe.
       yaiku
       $(\lambd[x][\Subst{N}{R}{y}])\Subst{Q}{R}{y} \bredpar
       \Subst{\Subst{N'}{R'}{y}}{\Subst{Q'}{R'}{y}}{x}$.
-      Langkah iki nggunakake
-      \olref{defn:bredpar4},
-      hipotesis induksi, lan
-      hukum komposisi substitusi kanthi binder kang dipilih seger. Kanggo kelas alfa lan variabel béda, gunakna hukum komposisi iki
-      \[
-       \Subst{\Subst{A}{B}{x}}{C}{y}
-       =\Subst{\Subst{A}{C}{y}}{\Subst{B}{C}{y}}{x}
-       \quad\text{yen }x\neq y,\ x\notin\FV{C}.
-      \]
-      Bukti kanthi induksi ing ukuran wit suku, kanggo kabeh wakil lan pengganti. Yen A variabel x, kalorone menehi B kang wis disubstitusi C kanggo y; yen A variabel y, kalorone menehi C amarga x ora bebas ing C; variabel liyane tetep. Aplikasi ngetutake rong hipotesis induksi. Ing abstraksi, pilih binder z beda saka x lan y lan ora bebas ing B utawa C nganggo teorema substitusi nganti alfa kang wis kabukten. Substitusi ing awak banjur nggunakake hipotesis induksi kanggo ukuran luwih cilik, lan loro asil diabstraksi z maneh. Syarat z ora bebas ing B kang wis disubstitusi C kanggo y ngetutake rumus FV sadurunge. Ukuran ora owah nalika rename, mula induksi iki sah kanggo kabeh wakil seger, lan ora gumantung teorema paralel iki. Delengen rujukan primer \href{https://isabelle.in.tum.de/nominal/example.html}{Nominal Methods Group, Barendregt's Substitution Lemma}, pratelan 2.1.16 lan kasus variabel, abstraksi, sarta aplikasi.
-      Kanggo langkah kontraksi ing ndhuwur, aplikasi hukum iki nganggo A minangka N-prima, B minangka Q-prima, lan C minangka R-prima. Binder kang dipilih seger nyukupi syarate. Hipotesis induksi ing N lan Q banjur menehi rong premis paralel, lan aturan kontraksi paralel menehi asil kang dikarepake.
+      Iki ndherek saka
+      \olref{defn:bredpar4} lan
+      hipotesis induksi.
   \end{enumerate}
 \end{proof}
 
@@ -246,7 +239,7 @@ dudu suku asal iku dhewe.
 \end{thm}
 
 \begin{proof}
-  Langsung saka \olref{lem:cont}. Ing klausa abstraksi, premisé awujud reduksi paralel. Kasus kontraksi nggunakake hukum komposisi substitusi.
+  Langsung saka \olref{lem:cont}.
 \end{proof}
 
 \end{document}

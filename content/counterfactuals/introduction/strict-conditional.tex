@@ -23,14 +23,14 @@ $(!A \strictif !B) \lor (!B \strictif !A)$ ora sah. Kondisional
 ketat $!A \strictif !B$ uga ora ekuivalen karo $\lnot !A \lor !B$,
 mula ora fungsional tumrap bebener.
 
-Ing sistem S5, kita nduweni:
+Kita nduweni:
 \begin{align}
   !A \strictif !B & \Entails \lnot !A \lor !B
   \text{ nanging:}\\
   \lnot !A \lor !B & \Entails/ !A \strictif !B\\
   !B & \Entails/ !A \strictif !B\\
   \lnot !A & \Entails/ !A \strictif !B\\
-  \lnot(!A \strictif !B) & \Entails/ !A \land \lnot !B
+  \lnot(!A \lif !B) & \Entails/ !A \land \lnot !B
   \text{ nanging:}\\
   !A \land \lnot !B & \Entails \lnot(!A \strictif !B)
   \intertext{Nanging kondisional ketat isih ndhukung modus ponens:}
@@ -47,7 +47,6 @@ Ing sistem S5, kita nduweni:
   !A \strictif !B & \Entails \lnot !B \strictif \lnot !A\\
   \lnot !B \strictif \lnot !A & \Entails !A \strictif !B
 \end{align}
-Negasi ing kéné tumrap kondisional ketat. Pangrembugan iki nganggo S5.
 
 \begin{prob}
   Wenehana tuladha panyanggah ing \Log{S5} tumrap relasi konsekuensi
@@ -81,7 +80,7 @@ Nanging kondisional ketat isih nduweni ``paradoks'' dhewe. Kaya
 kondisional material kanthi anteseden kang luput utawa konsekuen
 kang bener iku bener, kondisional ketat kanthi anteseden kang
 \emph{niscaya} luput utawa konsekuen kang niscaya bener iku bener.
-Kajaba iku, ing S5 saben kondisional ketat kang bener iku niscaya
+Kajaba iku, saben kondisional ketat kang bener iku niscaya
 bener, lan saben kondisional ketat kang luput iku niscaya luput.
 Kanthi tembung liya, kita nduweni
 \begin{align}
@@ -91,11 +90,11 @@ Kanthi tembung liya, kita nduweni
   \lnot(!A \strictif !B) & \Entails \Box\lnot(!A \strictif !B)
 \end{align}
 Iki ora nuwuhake masalah yen kita nganggep $\strictif$ minangka
-``implies'' (``ngimplikasikake''). Relasi konsekuensi logis iku
+``ngimplikasikake''. Relasi konsekuensi logis iku
 kasunyatan matematika, mula ora bisa kontingen. Nanging iki nuwuhake
 masalah yen kita arep nggunakake $\strictif$ minangka konektif
-logis kang makili ``if \dots then \dots'', mligine rong relasi
-pungkasan. Mesthi ana pratelan ``if \dots then \dots'' kang bener
+logis kang makili ``yen \dots mula \dots'', mligine rong relasi
+pungkasan. Mesthi ana pratelan ``yen \dots mula \dots'' kang bener
 kanthi kontingen utawa luput kanthi kontingen---nyatane, lumrahe
 pratelan iku ora niscaya lan uga ora mokal.
 

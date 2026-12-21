@@ -68,10 +68,8 @@ Gatekna yen $t$ bisa wae wis muncul ing~$!A$, upamane $!A$~bisa
 awujud~$\Atom{\Obj P}{t,x}$. Dadi, ngasilake $\Gamma \Sequent \Delta,
 \lexists[x][\Atom{\Obj P}{t,x}]$ saka~$\Gamma \Sequent \Delta,
 \Atom{\Obj P}{t,t}$ iku panrapan \RightR{\lexists} kang bener.
-Kanggo nggolèki matriks saka premis, pilih panggonan-panggonan kang
-ngemot~$t$ kanggo diganti nganggo !!{variable}~$x$. Saben $x$ anyar
-kudu bebas ing matriks, lan substitusi $t$ kanggo $x$ kudu mbalikaké
-formula premis. Nanging, syarat
+Kita bisa “ngganti” siji utawa luwih munculan~$t$ ing premis, ora
+kudu kabèh, nganggo !!{variable} kaiket~$x$. Nanging, syarat
 eigenvariabel ing \RightR{\lforall} lan~\LeftR{\lexists} nuntut supaya
 !!{constant}~$a$ ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener
 ngasilake $\Gamma \Sequent \Delta,
@@ -80,11 +78,13 @@ ngasilake $\Gamma \Sequent \Delta,
 \end{explain}
 
 \begin{explain}
-Ing \RightR{\lexists} lan \LeftR{\lforall}, $t$ kudu dadi terma katutup.
-Ing \LeftR{\lexists} lan \RightR{\lforall}, !!{constant}~$a$ kudu
-absèn saka kesimpulan kabèh, kalebu matriks $!A(x)$ lan konteks.
-Syarat iki perlu supaya sistem mung !!{derive}s sekuen sah. Tanpa syarat iki, inferensi ing ngisor
-iki bakal diidini:
+Ing \RightR{\lexists} lan \LeftR{\lforall} ora ana watesan tumrap
+terma~$t$. Kosok baliné, ing aturan \LeftR{\lexists} lan
+\RightR{\lforall}, syarat eigenvariabel nuntut supaya !!{constant}~$a$
+ora muncul ing ngendi waé ing sanjabané~$!A(a)$ ing sekuen ndhuwur.
+Iki perlu kanggo njamin kesahihan sistem, yaiku supaya sistem mung
+!!{derive}s sekuen kang sah. Tanpa syarat iki, inferensi ing ngisor
+iki bakal diidini.
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$
   \RightLabel{*\LeftR{\lexists}}
@@ -99,10 +99,7 @@ iki bakal diidini:
   \RightLabel{\LeftR{\lexists}}
   \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
 \end{prooftree}
-Sekuen $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ ora sah.
-Predikat unèr kang bener kanggo mung siji anggota saka ranah rong unsur
-mènèhi conto tandhingan, amarga ukara eksistensial bener lan ukara
-universal salah.
+Nanging, $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ ora sah.
 \end{explain}
 
 \end{document}

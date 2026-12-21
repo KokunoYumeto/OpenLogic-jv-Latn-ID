@@ -11,20 +11,15 @@
 \olsection{Dedhuksi Alami kanthi Sekèn}
 
 Kita nulis $\Gamma \Sequent !A$ yen ana !!{derivation} dedhuksi alami
-kanthi $\Gamma$ minangka konteks sing ngemot asumsi !!{undischarged}, lan $!A$ minangka
+kanthi $\Gamma$ minangka asumsi !!{undischarged}, lan $!A$ minangka
 konklusi; utawa $\Sequent !A$ yen $\Gamma$ kosong.
 
 Kita nulis $\Gamma, !A_1, \dots, !A_n$ kanggo $\Gamma \cup \{!A_1,
 \dots, !A_n\}$, lan $\Gamma, \Delta$ kanggo $\Gamma \cup \Delta$.
-Konteks nyathet asumsi kang kena dienggo. Kanggo nambah asumsi $!B$
-marang derivasi $\Gamma \Sequent !A$, gabungaké derivasi mau karo
-aksioma $!B \Sequent !B$ nganggo introduksi konjungsi, banjur
-proyeksèkaké komponèn kapisan. Mula $\Gamma, !B \Sequent !A$.
-Asumsi kang diuculaké bisa ora dienggo.
 
-Gatekna yen kita nduweni $\Gamma \Sequent !A \land !B$, tegese ana
+Gatekna yen kita nduweni $\Gamma \Sequent !A \land !A$, tegese ana
 !!a{derivation} kanthi $\Gamma$ minangka asumsi !!{undischarged} lan
-$!A \land !B$ minangka !!{formula} pungkasan. Kanthi ngetrapake
+$!A \land !A$ minangka !!{formula} pungkasan. Kanthi ngetrapake
 $\Elim{\land}$ ing ngisor, kita bisa ngasilake !!a{derivation} kanthi
 asumsi !!{undischarged} sing padha lan $!A$ minangka konklusi.
 Kanthi tembung liya, yèn $\Gamma \Sequent !A \land !B$, mula
@@ -115,21 +110,20 @@ kita tansah nduweni $!A \Sequent !A$.
 Aturan iki bebarengan bisa dianggep kalkulus ngenani !!{derivation}s
 dedhuksi alami sing ana. Aturan iki uga bisa dianggep varian notasi
 dedhuksi alami, kanthi saben langkah nyathet ora mung !!{formula}
-sing !!{derive}, nanging uga konteks asumsi !!{undischarged} kanggo
-!!{derive} kasebut.
+sing !!{derive}, nanging uga asumsi !!{undischarged} sing dadi
+dhasar kanggo !!{derive} formula kasebut.
 
 \begin{prooftree}
-  \Axiom$!B \fCenter !B$
-  \Axiom$!B \fCenter !B$
   \Axiom$!A \fCenter !A$
   \UnaryInf $!A \fCenter !A \lor (!A \lif \lfalse)$
-  \BinaryInf$!A, !B \fCenter \lfalse$
-  \UnaryInf$!B \fCenter !A \lif \lfalse$
-  \UnaryInf$!B \fCenter !A \lor (!A \lif \lfalse)$
-  \BinaryInf$!B \fCenter \lfalse$
+  \Axiom $!B \fCenter !B$
+  \BinaryInf$!A, !B\lif \fCenter \lfalse$
+  \UnaryInf$(!B \fCenter !A \lif \lfalse$
+  \UnaryInf$( !B \fCenter !A \lor (!A \lif \lfalse)$
+  \Axiom$(!B \fCenter !B$
+  \BinaryInf$(!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
 kanthi $!B$ minangka cekakan saka $(!A \lor (!A \lif \lfalse))\lif \lfalse$.
-Ing wit bukti iki, A diuculaké dhisik lan B diuculaké ing langkah pungkasan.
 
 \end{document}

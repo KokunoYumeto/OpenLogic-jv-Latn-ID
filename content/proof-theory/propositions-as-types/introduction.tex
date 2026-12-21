@@ -14,15 +14,13 @@ Kalkulus lambda iku modhèl komputasi kang prasaja.
 Kalkulus iki ngolah tèrma kang dibangun saka variabel.
 Yèn $N$ lan $M$ iku tèrma, $(NM)$ uga tèrma
 (``$N$ ditrapaké marang~$M$''). Yèn $N$ iku tèrma,
-$\lambd[x][N]$ uga tèrma. Yèn $N$ ngemot kedadéan bébas variabel~$x$,
-kedadéan iku dadi kaiket ing $\lambd[x][N]$
-déning operator $\lambd[x]$ paling njaba, mula ora bébas manèh.
+$\lambd[x][N]$ uga tèrma. Yèn $N$ ngemot variabel~$x$,
+kedadéan~$x$ kang cocog ing $\lambd[x][N]$ kaiket
+déning operator $\lambd[x]$, mula ora bébas manèh.
 Tèrma awujud $(\lambd[x][N]M)$ diarani ngalami
 kontraksi~$\beta$ dadi $\Subst{N}{M}{x}$
 (asil ngganti saben kedadéan bébas $x$ ing~$N$
-nganggo $M$, kanthi ngganti jeneng variabel kaiket
-luwih dhisik yèn perlu supaya variabel bébas ora
-kaiket). Tèrma $N$ ngalami konversi~$\beta$
+nganggo $M$). Tèrma $N$ ngalami konversi~$\beta$
 dadi~$N'$ yèn $N'$ diasilaké saka $N$ kanthi
 kontraksi~$\beta$ ing sub-tèrma; kita nulis
 $N \redone N'$. Komputasi ing kalkulus~$\lambd$
@@ -37,7 +35,6 @@ normal, lan wujud normal iku asil komputasiné.
 Modhèl prasaja iki jebul lengkap miturut Turing:
 saben fungsi rékursif parsial bisa dikomputasi
 nganggo tèrma ing kalkulus~$\lambd$.
-Cathetan: substitusi kalkulus lambda ora nangkep variabel bébas; jeneng variabel kaiket bisa diganti luwih dhisik.
 
 Haskell Curry lan William Howard kanthi mandhiri
 nemokaké pepadhan kang raket antarané deduksi alamiah
@@ -48,8 +45,8 @@ Tèrma $(\lambd[x][N]M)$ banjur ngetrapaké fungsi
 $\lambd[x][N]$ marang argumèn~$M$; kontraksi~$\beta$
 nuduhaké cara évaluasi: ganti $x$ ing $N$ nganggo~$M$
 (banjur terus évaluasi tèrma asilé). Saiki anggep
-iki fungsi kanthi domain lan kodomain tetep.
-Yèn domain $\lambd[x][N]$ iku $A$ lan kodomainé~$B$,
+iki fungsi kanthi ranah lan jangkauan tetep.
+Yèn ranah $\lambd[x][N]$ iku $A$ lan jangkauané~$B$,
 variabel~$x$ mung nampa argumèn saka~$A$, lan $N$
 ngasilaké biji saka~$B$. Mula $(\lambd[x][N]M)$ mung
 nduwèni teges yèn $\lambd[x][N]$ fungsi $A \to B$
@@ -70,8 +67,7 @@ diidinaké; ing kéné $(M_1M_2)$ nduwèni tipe~$B$.
 Aturan tipe iki cetha cocog karo !!{derivation}s
 ing deduksi alamiah: tipe diwakili !!{formula}s,
 lan !!{derivation}s cocog karo tèrma~$\lambd$.
-Tuladhané, !!a{derivation} tumrap $!A \lif !B$ kang pungkasané
-nganggo \Intro{\lif} lan ora nyisakaké asumsi kabuka
+Tuladhané, !!a{derivation} tumrap $!A \lif !B$
 cocog karo tèrma $\lambd[\typeof{x}{!A}][N]$,
 kang nduwèni tipe fungsi $!A \lif !B$.
 Aturan inferènsi deduksi alamiah cocog karo aturan
@@ -92,7 +88,7 @@ mula $\lambd[\typeof{x}{!A}][N]$ nduwèni
 tipe~$!A \lif !B$.
 
 Aturan $\Elim\lif$ cocog karo aturan tipe kanggo
-tèrma aplikasi, yaiku:
+tèrma komposisi, yaiku:
 \[
   \AxiomC{$!A \lif !B$}
   \AxiomC{$!A$}
@@ -128,7 +124,6 @@ kang cocog karo kontraksi~$\beta$ ing tèrma lambda:
 (\lambd[\typeof{x}{!A}][N]M) \quad\redone\quad
 \Subst{N}{M}{x}.
 \]
-Cathetan istilah: aplikasi fungsi marang argumèn dibédakaké saka komposisi fungsi.
 
 Pepadhan kang padha uga lumaku antarané aturan
 $\land$ lan tipe ``prodhuk'', sarta antarané

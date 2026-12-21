@@ -1,0 +1,39 @@
+% Screen and print typesetting for the narrow book measure.
+\newcommand*{\slcIfUnit}[2]{%
+ \ifcsdef{theolpart}{%
+  \edef\slcThisUnit{\theolpart/\theolchapter/\theolsection}%
+  \ifdefstring{\slcThisUnit}{#1}{#2}{}%
+ }{}}
+\newcommand*{\slcDisplaySpace}{%
+ \medmuskip=2mu plus 1mu minus 1mu\relax
+ \thickmuskip=3mu plus 1mu minus 1mu\relax
+ \thinmuskip=2mu\relax}
+\AtBeginEnvironment{prop}{%
+ \slcIfUnit{fol/syn/fseq}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}%
+ \slcIfUnit{sfr/rel/ord}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}%
+ \slcIfUnit{sfr/fun/rel}{\ifdefined\zcsetup\else\mdfsetup{nobreak=true}\fi}}
+\AtBeginEnvironment{tabular}{%
+ \slcIfUnit{fol/syn/mai}{\setlength{\tabcolsep}{2.25pt}}}
+\AtBeginEnvironment{figure}{%
+ \slcIfUnit{tur/mac/cmb}{\tikzset{every picture/.append style={scale=.978,transform shape}}}}
+\makeatletter
+\newcommand*{\slcPairingSmall}[1]{%
+ \small\setlength{\arraycolsep}{3.25pt}\slcStartDisplay}
+\newcommand*{\slcOpenDisplay}{%
+ \begingroup
+ \def\slcNextDisplay{\slcStartDisplay}%
+ \slcIfUnit{sfr/siz/pai-alt}{%
+   \def\slcNextDisplay{\@ifnextchar\small{\slcPairingSmall}{\slcStartDisplay}}}%
+ 
+ \slcIfUnit{tur/mac/cmb}{\small}%
+ \slcNextDisplay}
+\AtBeginDocument{%
+ \NewCommandCopy{\slcStartDisplay}{\[}%
+ \NewCommandCopy{\slcCloseDisplay}{\]}%
+ \protected\def\[{\slcOpenDisplay}%
+ \protected\def\]{\slcCloseDisplay\endgroup}%
+ \everydisplay\expandafter{\the\everydisplay\slcIfUnit{tur/mac/cmb}{\slcDisplaySpace}}}
+\makeatother
+
+\AddToHook{begindocument/end}{%
+ \pdfinfo{/Author (Richard Zach, Open Logic Project)}}

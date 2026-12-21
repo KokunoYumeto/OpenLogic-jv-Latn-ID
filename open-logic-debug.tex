@@ -17,7 +17,7 @@
 \newcommand*{\ollangid}{jv}
 \newcommand*{\ollanguage}{english}
 
-\usepackage{gitinfo2}
+\InputIfFileExists{olp-locale-revision.tex}{}{}
 
 \newcommand*{\olreferencelanguage}{english}
 \input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
@@ -41,6 +41,8 @@
 
 \pagestyle{openlogic}
 
+\hypersetup{pdftitle={The Open Logic Text (Tèks basa Jawa · Vérsi debug)},pdfauthor={Open Logic Project},pdfsubject={Terjemahan lan tata letak déning AI}}
+\input{fonts/olp-unicode}
 \begin{document}
 
 \begin{titlingpage}
@@ -58,12 +60,30 @@ Basa Jawa — Vérsi debug
 \textbf{\href{http://openlogicproject.org/}{\OLPname}}
 \vskip 4ex
 \Large
-\today
+\today\par
+{\normalsize \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9}\par}
+\par\bigskip
+{\normalsize Sumber tèks basa Jawa · \href{https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/4066b3df15e90c76a9a05eaf41d76ac8f3d2e824}{\texttt{4066b3df15}}%
+\ifdefined\OLPublishedRevision
+  \quad\href{https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/\OLPublishedRevision}{\texttt{\OLPublishedRevision}}%
+\fi\par}
 
 \end{raggedleft}
 
 \vfill
 
+\begin{flushleft}
+{\sffamily\small\bfseries Terjemahan lan tata letak déning AI\par}
+\smallskip
+{\sffamily\footnotesize
+Terjemahan lan panyuntingan sadurungé · OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol, GPT-6.1 Sol, Ultra)\par
+Panyelarasan lan tata letak · GPT-6.0 Astra, GPT-6 Astra (OpenAI, ChatGPT Pro)\par
+Panggabungan bahan lan pamriksan · Claude Opus 5.5 (Anthropic, max)\par
+Terjemahan, panyuntingan lan tata letak edhisi iki · OpenAI Codex (GPT-6.3 Astra, max)\par
+Koordinasi Floris Alderliefste\par}
+\end{flushleft}
+\medskip
+\renewcommand*{\ollicensetext}[3]{Karya #1 anggitané #2 iki nganggo lisènsi #3.}
 \ollicense
 
 \end{titlingpage}

@@ -52,14 +52,13 @@ sajarah.}
 Maneh, $t$ iku terma katutup, lan $a$ iku !!a{constant} kang ora
 muncul ing premis $\lexists[x][!A(x)]$, ing kesimpulan~$!C$, utawa ing
 sembarang asumsi kang !!{undischarged} ing !!{derivation}s kang
-pungkasane premis loro mau. Pangecualiané mung asumsi $!A(a)$
-kang dipilih kanggo dibubaraké ing derivasi premis cilik. Kita ngarani $a$ \emph{eigenvariabel} saka inferensi \Elim{\lexists}.
+pungkasane premis loro mau (kajaba asumsi $!A(a)$). Kita ngarani
+$a$ \emph{eigenvariabel} saka inferensi \Elim{\lexists}.
 
-Ing \Intro{\lforall}, eigenvariabel kudu absèn saka kesimpulan lan
-asumsi kang !!{undischarged} ing derivasi premis. Ing
-\Elim{\lexists}, eigenvariabel kudu absèn saka premis eksistensial,
-kesimpulan, lan asumsi kang tetep mbukak sawisé inferensi.
-Kaloro watesan mau diarani \emph{syarat eigenvariabel}.
+Syarat yèn eigenvariabel ora muncul ing premis-premis utawa
+ing asumsi apa waé kang !!{undischarged} ing !!{derivation}s
+kang ngasilaké premis-premis kanggo inferensi \Intro{\lforall}
+utawa \Elim{\lexists} diarani \emph{syarat eigenvariabel}.
 
 \begin{explain}
 Kanggo !!a{formula} $!A$ lan !!{variable}~$x$, notasi~$!A(x)$
@@ -74,9 +73,9 @@ uga bisa nulis aturan $\Intro\lexists$ minangka:
 Gatekna yen $t$ bisa wae wis muncul ing~$!A$; tuladhane, $!A$~bisa
 awujud~$\Atom{\Obj P}{t,x}$. Mula, nginferensi
 $\lexists[x][\Atom{\Obj P}{t,x}]$ saka~$\Atom{\Obj P}{t,t}$ iku
-panrapan $\Intro\lexists$ kang bener. Yen ngganti kedadeyan
-$t$ kang dipilih nganggo !!{variable}~$x$, saben $x$ anyar kudu
-bebas ing matriks. Substitusi $t$ kanggo $x$ kudu mbalèkaké premis kanthi persis. Nanging, syarat eigenvariabel ing
+panrapan $\Intro\lexists$ kang bener. Kita bisa “ngganti” siji utawa
+luwih munculan~$t$ ing premis, ora kudu kabèh, nganggo !!{variable}
+kaiket~$x$. Nanging, syarat eigenvariabel ing
 $\Intro\lforall$ lan~$\Elim\lexists$ mbutuhake supaya !!{constant}~$a$
 ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener nginferensi
 $\lforall[x][\Atom{\Obj P}{a,x}]$ saka $\Atom{\Obj P}{a,a}$
@@ -84,7 +83,9 @@ nganggo~$\Intro\lforall$.
 \end{explain}
 
 \begin{explain}
-Ing \Intro{\lexists} lan \Elim{\lforall}, $t$ iku terma katutup.
+Ing \Intro{\lexists} lan \Elim{\lforall} ora ana watesan, lan
+terma~$t$ bisa apa waé, mula kita ora perlu kuwatir bab syarat
+apa waé. Kosok baliné,
 Ing \Elim{\lexists} lan \Intro{\lforall}, !!{constant}~$a$ kudu
 nyukupi syarat eigenvariabel kanggo kesimpulan, premis eksistensial,
 lan asumsi !!{undischarged} kang wis kasebut. Syarat iki perlu kanggo njamin yen sistem
@@ -96,18 +97,15 @@ Tanpa syarat iki, inferensi iki bakal diidinake:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \DischargeRule{\Elim{\lexists}}{1}
+  \RightLabel{\Elim{\lexists}}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
-Ing langkah kang ditandhani lintang, $a$ muncul ing asumsi
-$!A(a)$ kang isih mbukak ing kono. Pambubarané ing langkah sabanjuré
-ora ndadèkaké langkah lintang sah. Pancen,
+Nanging,
 $\lexists[x][!A(x)] \Entails/ \lforall[x][!A(x)]$.
 
-Saben simpul derivasi ing kalkulus iki iku ukara katutup.
-Aturan kuantor njaga syarat iki. Ing matriks, !!{variable}s bébas
-mung bisa $x$. Substitusi terma katutup utawa ngiket $x$ ing
-!!{formula} kasebut ngasilaké !!a{sentence}.
+Amarga aturan eliminasi kuantor mung ngidinaké substitusi terma
+katutup kanggo !!{variable}s, saben !!{formula} kang bisa diderivasi
+saka himpunan !!{sentence}s iku dhéwé !!a{sentence}.
 \end{explain}
 
 

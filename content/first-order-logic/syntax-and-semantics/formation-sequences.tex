@@ -42,8 +42,8 @@ Urutan winates rerangken~$\Lang L$, yaiku $\tuple{t_0,\dotsc,t_n}$,
 iku \emph{urutan pambentukan} kanggo terma $t$ yen $t \ident t_n$
 lan kanggo saben $i \leq n$, $t_i$ iku !!a{variable} utawa
 !!a{constant}, utawa $\Lang L$ ngemot $k$-panggonan !!{function}~$f$
-lan ana $m_1,\dotsc,m_k < i$ saengga
-$t_i \ident f(t_{m_1},\dotsc,t_{m_k})$. Yen perlu mbedakake,
+lan ana $m_0,\dotsc,m_k < i$ saengga
+$t_i \ident f(t_{m_0},\dotsc,t_{m_k})$. Yen perlu mbedakake,
 kita nyebut urutan pambentukan kanggo terma minangka
 \emph{urutan pambentukan terma}.
 \end{defn}
@@ -183,7 +183,7 @@ Upamana $!A$ nduweni urutan pambentukan
 $\tuple{!A_0,\dotsc,!A_n}$. Kita mbuktekake yen
 $!A \in \Frm[L]$ kanthi induksi kuwat marang~$n$.
 Hipotesis induksi kita yaiku saben rerangken simbol kang nduweni
-urutan pambentukan kanthi indeks pungkasan $m < n$ ana ing
+urutan pambentukan kanthi dawa $m < n$ ana ing
 $\Frm[L]$. Miturut definisi urutan pambentukan,
 $!A \ident !A_n$ lan rerangken pungkasan kasebut atomik,
 utawa ana $j,k < n$
@@ -198,17 +198,16 @@ saengga salah siji saka kasus ing ngisor iki lumaku:
     \tagitem{prvEx}{$!A \ident \lexists[x][!A_j]$.}{}%
 \end{enumerate}
 Saiki kita nalar miturut kasus. Yen $!A$ atomik, mula
-$!A_n \in \Frm[L]$. Yen ora, upamana
-$!A \ident (!A_j \land !A_k)$. Miturut
+$!A_n \in \Frm[L_0]$. Yen ora, upamana
+$!A \equiv (!A_j \land !A_k)$. Miturut
 \olref[fol][syn][fseq]{lem:fseq-init},
 $\tuple{!A_0,\dotsc,!A_j}$ lan $\tuple{!A_0,\dotsc,!A_k}$
 iku urutan pambentukan kanggo $!A_j$ lan~$!A_k$ miturut urutane.
 Amarga loro-lorone minangka bagean wiwitan sejati saka urutan
-pambentukan kanggo~$!A$, indeks pungkasané luwih cilik tinimbang~$n$.
-Mula miturut hipotesis induksi, $!A_j$ lan~$!A_k$ ana ing~$\Frm[L]$,
+pambentukan kanggo~$!A$, dawané padha-padha luwih cilik tinimbang~$n$.
+Mula miturut hipotesis induksi, $!A_j$ lan~$!A_k$ ana ing~$\Frm[L_0]$,
 lan miturut definisi !!a{formula}, mangkono uga
 $(!A_j \land !A_k)$. Kasus liyane lumaku kanthi nalar kang padha.
-Induksi iki nganggo indeks pungkasan saka urutan pambentukan.
 \end{proof}
 
 Urutan pambentukan kanggo terma nduweni sipat kang padha karo urutan

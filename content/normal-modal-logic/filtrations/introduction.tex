@@ -29,13 +29,13 @@ model, kita bisa nguji apa~$!A$ bener ing kabeh donya kanthi ngetung
 nilai bebener~$!A$ ing saben donya. Mesthi wae, kita uga kudu mriksa
 kabeh relasi aksesibilitas kang bisa ana, nanging cacah relasi ing~$n$
 donya uga winates (persise, cacah himpunan bagean saka $W \times W$,
-yaiku $2^{n^2}$). Kurung katrangan cacah relasi ditutup.
+yaiku $2^{n^2}$).
 
 Yen kang kita teliti dudu logika~\Log{K}, nanging logika kang
 ditetepake dening sawijining kelas model (upamane model refleksif lan
 transitif), kita uga kudu bisa nguji apa relasi aksesibilitas iku saka
 jinis kang bener. Iki bisa ditindakake yen bingkai kang kita teliti
-diwenehake dening dhaptar !!{formula}s modal kang tetep lan winates (upamane kanthi nguji apa
+bisa didefinisikake dening !!{formula}s modal (upamane kanthi nguji apa
 \Ax{T} lan \Ax{4} valid ing bingkai kasebut). Dadi, kita bisa nlusuri
 kabeh bingkai winates, nguji apa saben bingkai kalebu kelas kang
 diteliti, banjur ndhaptar kabeh model kang bisa ana ing bingkai iku
@@ -61,12 +61,12 @@ kabeh model winates, lan pungkasane kita bisa nemtokake kanggo saben
 formula kang ora valid yen pancen ora valid. Prosedur iki ora bakal
 mandheg yen formulane valid. Yen saliyane iku kita bisa nuduhake yen
 ana ukuran maksimum kanggo model winates kang diwenehake prosedur,
-lan yen ukuran maksimum iku bisa diitung kanthi efektif lan mung gumantung marang
+lan yen ukuran maksimum iku mung gumantung marang
 !!{formula}~$!A$, kita bakal duwe wates ukuran kanggo nguji model
 winates nalika nggoleki kontramodel. Yen nganti wates kasebut kita
 durung nemokake kontramodel, tegesé pancen ora ana. Mula prosedur kita
 bakal bisa mutusake pitakon ``apa $!A$ valid?'' kanggo sembarang
-!!{formula}~$!A$. Kondisi bingkai lan wates ukuran kudu bisa diuji utawa diitung kanthi efektif.
+!!{formula}~$!A$.
 
 Strategi kang kerep bisa ngowahi struktur tanpa wates dadi struktur
 winates yaiku ``ngidhentifikasi'' !!{element}s saka struktur kang
@@ -75,8 +75,8 @@ donya ing~$\mModel{M}$ kang prilakune padha tumrap perkara kang
 relevan, bisa uga kita nglumpukake \emph{kabeh} donya iku dadi
 sawetara ``kelas'' kang cacahé winates (senajan saben kelas bisa tanpa
 wates). Kanthi tembung liya, kita bisa nyoba mbagi himpunan donya kanthi
-cara kang trep, yaiku kelas iku bisa winates utawa tanpa wates,
-nanging cacah kelase winates. Kang winates iku cacah kelas, dudu sarat yen saben kelas tanpa wates. Banjur kita netepake
+cara kang trep, yaiku saben kelas ngemot donya kang cacahé tanpa wates,
+nanging cacah kelase winates. Banjur kita netepake
 model anyar~$\mModel{M^*}$ kang donyane yaiku kelas-kelas kasebut.
 Kelas kang cacahé winates ing model lawas menehi donya kang cacahé
 winates ing model anyar, yaiku model winates. Sebuta kelas kang ngemot
@@ -86,24 +86,23 @@ kontramodel tumrap~$!A$ yen model lawas uga mangkono. Kanggo iki,
 kita kudu netepake pambagian kelas lan relasi aksesibilitas
 saka~$\mModel{M^*}$ kanthi trep.
 
-Kanggo ndeleng cara kerjane, upamane dhisik relasi aksesibilitas ing kaloro model iku
-universal. $\mSat{M}{\Box !B}[w]$ yen lan mung yen kanggo saben
-$v \in W$, $\mSat{M}{!B}[v]$; padha uga kanggo $\mModel{M^*}$,
+Kanggo ndeleng cara kerjane, upamane dhisik ora ana relasi
+aksesibilitas. $\mSat{M}{\Box !B}[w]$ yen lan mung yen ana
+$v \in W$ saengga $\mSat{M}{\Box !B}[v]$; padha uga kanggo $\mModel{M^*}$,
 nanging nganggo $[w]$ lan $[v]$. Minangka gagasan wiwitan, anggepa
 loro donya $u$ lan $v$ ekuivalen (kalebu kelas kang padha) yen loro-lorone
-sarujuk tumrap saben !!{propositional variable} kang katon ing formula
-tetep~$!A$, yaiku $\mSat{M}{p}[u]$ yen lan mung yen $\mSat{M}{p}[v]$
-kanggo saben $p$ kasebut.
+sarujuk tumrap kabeh !!{propositional variable}s ing~$\mModel{M}$,
+yaiku $\mSat{M}{p}[u]$ yen lan mung yen $\mSat{M}{p}[v]$.
 Tetepa $V^*(p) = \Setabs{[w]}{\mSat{M}{p}[w]}$. Tujuwan kita yaiku
 nuduhake $\mSat{M}{!A}[w]$ yen lan mung yen
 $\mSat{M^*}{!A}[{[w]}]$. Mesthi iki dibuktekake kanthi induksi:
 kasus dhasar yaiku $!A \equiv p$. Sepisan, upamane
-$\mSat{M}{p}[w]$. Banjur $[w] \in V^*(p)$ miturut definisi, mula
+$\mSat{M}{p}[w]$. Banjur $[w] \in V^*$ miturut definisi, mula
 $\mSat{M^*}{p}[{[w]}]$. Saiki upamane
 $\mSat{M^*}{p}[{[w]}]$. Iki ateges $[w] \in V^*(p)$, yaiku kanggo
 sawetara $v$ kang ekuivalen karo~$w$, $\mSat{M}{p}[v]$. Nanging
 ``$w$ ekuivalen karo $v$'' ateges ``$w$ lan $v$ ndadekake
-!!{propositional variable}s kang padha kang katon ing~$!A$ bener,'' mula
+kabeh !!{propositional variable}s kang padha bener,'' mula
 $\mSat{M}{p}[w]$. Saiki kanggo langkah induksi, upamane $!A
 \ident \lnot !B$. Banjur $\mSat{M}{\lnot !B}[w]$ yen lan mung yen
 $\mSat/{M}{!B}[w]$; yen lan mung yen
@@ -113,7 +112,7 @@ liyane. Iki uga lumaku kanggo $\Box$: upamane
 $\mSat{M^*}{\Box
   !B}[{[w]}]$. Iki ateges kanggo saben $[u]$,
 $\mSat{M^*}{!B}[{[u]}]$. Miturut hipotesis induksi, kanggo saben $u$,
-$\mSat{M}{!B}[u]$. Mula, $\mSat{M}{\Box !B}[w]$. Tuladha iki nganggo relasi universal. Argument variabel ing valuasi atom ditulis cetha.
+$\mSat{M}{!B}[u]$. Mula, $\mSat{M}{\Box !B}[w]$.
 
 Ing kasus umum, nalika kita uga kudu netepake relasi aksesibilitas
 kanggo $\mModel{M^*}$, perkarane luwih rumit. Model~$\mModel{M^*}$
@@ -123,14 +122,14 @@ Banjur saben filtrasi~$\mModel{M^*}$ ndadekake $!A$ bener ing $[w]$
 yen lan mung yen $\mModel{M}$ ndadekake $!A$ bener ing~$w$. Nanging
 saiki kita uga kudu nuduhake yen filtrasi \emph{ana}, yaiku kita bisa
 netepake~$R^*$ saengga nyukupi sarat kang dibutuhake. Supaya cara iki
-bisa lumaku, donya $u$ lan $v$ kudu dianggep ekuivalen pas yen
-padha sarujuk tumrap kabeh sub-!!{formula}s saka~$!A$ (kalebu
-!!{propositional variable}s kang katon ing~$!A$). Amarga $!A$ mung nduweni
+bisa lumaku, kita kudu mbutuhake supaya donya $u$ lan $v$ dianggep
+ekuivalen yen sarujuk ora mung tumrap kabeh !!{propositional variable}s,
+nanging uga tumrap kabeh sub-!!{formula}s saka~$!A$. Amarga $!A$ mung nduweni
 sub-!!{formula}s kang cacahé winates, filtrasi uga dijamin winates.
 Filtrasi bisa ditetepake kanthi luwih saka siji cara. Supaya relasi
 aksesibilitas filtrasi nyukupi sipat kang dibutuhake (upamane
-refleksif, transitif, lan sapanunggalane), kita kudu milih definisi
-kanggo~$R^*$ kanthi ngati-ati. Atom kang relevan winates dening formula kang ditliti.
+refleksif, transitif, lan sapanunggalane), kita kudu kreatif
+nalika netepake~$R^*$.
 
 
 \end{document}

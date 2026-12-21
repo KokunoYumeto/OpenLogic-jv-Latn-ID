@@ -90,7 +90,7 @@ arah maju saka !!{biconditional}, amarga bukti arah walike simetris.
     \]
     Kanggo $i = 1$, \dots,~$k$, $\Value{t_i}{M}[s_1] =
     \Value{t_i}{M}[s_2]$ miturut \olref{prop:valindep}. Mula uga
-    $\langle \Value{t_1}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
+    $\langle \Value{t_i}{M}[s_2], \ldots, \Value{t_k}{M}[s_2] \rangle
     \in \Assign{R}{M}$, saengga $\Sat{M}{\indfrm}[s_2]$.
 }
 \item
@@ -107,10 +107,8 @@ arah maju saka !!{biconditional}, amarga bukti arah walike simetris.
     mula $\Sat{M}{\eq[t_1][t_2]}[s_2]$.}
 \end{enumerate}
 
-Saiki upamakna, kanggo kabeh !!{formula}s~$!B$ kang kurang rumit
-tinimbang~$!A$ lan kabeh pangaji variabel $s_1$, $s_2$ kang padha
-ing variabel bebas ing~$!B$, yen $\Sat{M}{!B}[s_1]$ yen lan mung
-yen $\Sat{M}{!B}[s_2]$. Langkah induksi dipérang
+Saiki upamakna $\Sat{M}{!B}[s_1]$ yen lan mung yen $\Sat{M}{!B}[s_2]$
+kanggo kabèh !!{formula}s~$!B$ kang kurang rumit tinimbang~$!A$. Langkah induksi dipérang
 miturut operator utama~$!A$. Ing saben kasus, kita mung
 nuduhake arah maju saka !!{biconditional}; bukti arah
 walike simetris. Ing kabeh kasus kajaba kuantor, kita
@@ -192,8 +190,8 @@ ing~$!B$, saengga hipotesis induksi bisa ditrapake marang~$!B$.
       uga kanggo saben $m \in \Domain{M}$,
       $\Sat{M}{!B}[\Subst{s_2}{m}{x}]$. Dadi pilih
       $m \in \Domain{M}$ sembarang, lan gatekna
-      $s_1' = \Subst{s_1}{m}{x}$ lan $s_2' =
-      \Subst{s_2}{m}{x}$. Kita nduweni $\Sat{M}{!B}[s_1']$.
+      $s_1' = \Subst{s}{m}{x}$ lan $s_2' =
+      \Subst{s}{m}{x}$. Kita nduweni $\Sat{M}{!B}[s_1']$.
       Variabel bebas ing~$!B$ kalebu $x_1$, \dots, $x_n$, lan $x$.
       $s_1'(x_i) = s_2'(x_i)$, amarga $s_1'$ lan $s_2'$ iku
       varian-$x$ saka $s_1$ lan~$s_2$ miturut urutane, lan miturut
@@ -300,7 +298,7 @@ Buktèkna \olref[fol][syn][ass]{prop:sat-quant}.
 
 \begin{prob}
 \DeclareRobustCommand{\VDash}{\mathrel{||}\joinrel\Relbar}
-Upamakna $\Lang L$ iku basa tanpa !!{function}s. Yen basa iki durung nduweni cukup simbol konstanta kang ora katon ing formula, gunakna perluasan basa kanthi konstanta anyar cacah tanpa wates. Kanggo
+Upamakna $\Lang L$ iku basa tanpa !!{function}s. Kanggo
 !!{structure}~$\Struct M$, $c$ !!a{constant}, lan
 $a \in \Domain M$, tetapna $\Struct M[a/c]$ minangka
 !!{structure} kang padha karo~$\Struct M$ kajaba
@@ -359,7 +357,7 @@ kanggo !!{sentence}s~$!A$ kaya mangkene:
   yen $c$ ora katon ing~$!B$.}}{}
 \end{enumerate}
 Upamakna $x_1$, \dots, $x_n$ iku kabeh !!{variable}s bebas
-ing~$!A$, $c_1$, \dots, $c_n$ simbol konstanta kang béda-béda lan ora ana
+ing~$!A$, $c_1$, \dots, $c_n$ simbol konstanta kang ora ana
 ing~$!A$, $a_1$, \dots, $a_n \in \Domain M$, lan
 $s(x_i) = a_i$.
 
@@ -380,7 +378,7 @@ yen lan mung yen ana~$\Struct M'$ kang ndadekake
 $\Sat{M'}{\lforall[x][!A(x,f(x))]}$.
 
 (Masalah iki kasus mligi saka kang diarani Teorema Skolem;
-$\lforall[x][!A(x,f(x))]$ diarani \emph{skolemisasi}
+$\lforall[x][!A(x,f(x))]$ diarani \emph{wujud normal Skolem}
 saka $\lforall[x][\lexists[y][!A(x,y)]]$.)
 \end{prob}
 

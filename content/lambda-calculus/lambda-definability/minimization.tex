@@ -18,7 +18,7 @@ fungsi kang !!a{lambda
   definable} uga !!{lambda definable}.
 
 \begin{lem}
-  \ollabel{lem:min} Yen $f(x_1, \dots, x_k, y)$ total, reguler lan
+  \ollabel{lem:min} Yen $f(x_1, \dots, x_k, y)$ reguler lan
   !!{lambda definable}, mula $h$~kang ditetepake dening
   \[
   h(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
@@ -35,14 +35,13 @@ fungsi kang !!a{lambda
         \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f\, \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
-  kanthi $Y$ minangka kombinator Turing ing \olref[fp]{defn:Turing-Y}, kang nduweni unfolding maju. Binder parameter lan panelusuran dipilih beda lan seger marang F. Kanthi
-  informal, $\fn{Search}$ nggambarake siji langkah panelusuran:
-  wiwit saka~$y$, priksa apa $f\,\vec x\,y$ iku nol. Yen iya,
-  balekake~$y$; yen ora, celuk parametere $g$ kanthi $f$, $\vec x$,
-  lan $\fn{Succ}\,y$. Titik tetep $Y\,\fn{Search}$ nyedhiyakake
-  panelusuran rekursif. Mula $(Y \, \fn{Search}) F
+kanthi $Y$ minangka sembarang kombinator titik tetep. Kanthi
+cara ora resmi, $\fn{Search}$ iku fungsi kang ngrujuk marang awaké dhéwé:
+wiwit saka~$y$, priksa apa $f\,\vec x\,y$ iku nol. Yen iya,
+balekake~$y$; yen ora, celuk awaké dhéwé nganggo $\fn{Succ}\,y$.
+Mula $(Y \, \fn{Search}) F
   \num{n_1}\dots\num{n_k}\,\num{0}$ ngasilake $m$~paling cilik
-  kang nyukupi $f(n_1, \dots, n_k, m) = 0$. Kombinator titik tetep Turing menehi langkah reduksi maju ing pangetungan iki. Kombinator titik tetep liyane bisa menehi numeral asil kanthi ekuivalensi beta lan konfluensi, nanging reduksi maju langsung gumantung marang kombinator kang dipilih.
+  kang nyukupi $f(n_1, \dots, n_k, m) = 0$.
   
   Kanthi luwih cetha, gatekna yen
   \begin{align*}
@@ -56,7 +55,7 @@ fungsi kang !!a{lambda
     (Y \, \fn{Search}) F \num{n_1} \dots\num{n_k}\,\num{0}
     & \red \num{h(n_1, \dots, n_k)}.
     \end{align*}
-Totalitas f menehi numeral kanggo saben tes. Yen m minangka nol paling cilik, kabeh tes saka nol nganti sadurunge m menehi numeral positif, saengga ana runtutan winates saka cabang rekursif nganti m, banjur cabang bener menehi numeral m. Reguler menehi anane m kanggo saben input; ora perlu jaminan kabeh strategi evaluasi mandheg.\end{proof}
+\end{proof}
 
 
 \begin{prop}
@@ -66,9 +65,9 @@ Totalitas f menehi numeral kanggo saben tes. Yen m minangka nol paling cilik, ka
 \begin{proof}
  Miturut \olref[prf]{lem:basic}, kabeh fungsi dhasar iku
  !!{lambda definable}, lan miturut \olref[prf]{lem:comp},
- \olref[prf]{lem:prim}, sarta \olref{lem:min}, kelas fungsi total kang
+ \olref[prf]{lem:prim}, sarta \olref{lem:min}, kelas fungsi kang
  !!{lambda definable} katutup marang komposisi, rekursi primitif,
  lan minimisasi reguler.
-Cakupan total cukup kanggo induksi definisi kelas rekursif umum iki.\end{proof}
+\end{proof}
 
 \end{document}

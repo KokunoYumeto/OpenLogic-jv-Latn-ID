@@ -43,10 +43,9 @@ interpretasi iki:
 \begin{align*}
   \Assign{\Obj{0}}{M} & = \emptyset\\
   \Assign{\prime}{M}(s) & = s \concat a\\
-  \Assign{+}{M}(a^n, a^m) & = a^{n + m}\\
-  \Assign{\times}{M}(a^n, a^m) & = a^{nm}
+  \Assign{+}{M}(n, m) & = a^{n + m}\\
+  \Assign{\times}{M}(n, m) & = a^{nm}
 \end{align*}
-Ing modèl standar, relasi luwih cilik manut urutan wilangan asli. Ing modèl urutan simbol, relasi iki mbandhingaké dawa urutan. Pemetaan dawa urutan njaga relasi iki.
 Rong struktur iki sajatiné
 padha: bedane mung
 !!{element}s saka
@@ -77,13 +76,12 @@ standar~$\num{n}$, yaiku
 \[
 \Domain{N} = \Setabs{\Value{\num{n}}{N}}{n \in \Nat}
 \]
-Nanging kanggo model kang nyukupi aritmetika Robinson Q, ora kaya mangkono
-ing model nonstandar:
+Nanging ing model nonstandar ora mangkono:
 yen $\Struct{M}$ nonstandar,
 mula ana paling ora siji
 $x \in \Domain{M}$ saéngga
 $x \neq \Value{\num{n}}{M}$
-kanggo saben~$n$. Syarat nyukupi Q perlu. Modèl kanthi unsur tunggal kang dadi nilai saben numeral nyukupi teori kosong, nanging ora isomorfis karo modèl standar. Kosok baliné, proposisi sabanjuré nggunakake modèl Q kang domainé mung nilai numeral.
+kanggo saben~$n$.
 
 Unsur-unsur nonstandar iki
 narik kawigaten: bisa dianggep
@@ -122,7 +120,7 @@ $\Th{PA} \cup
 kudu ngemot sawenehing
 !!{element} kang dadi
 saksi supaya
-$\lexists[x][\OPrf[\Th{PA}](x, \gn{\lfalse})]$
+$\lexists[x][\OPrf[\Th{PA}](\gn{\lfalse})]$
 bener, yaiku nomer
 G\"odel saka !!a{derivation}
 kontradiksi saka~$\Th{PA}$.

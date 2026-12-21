@@ -20,7 +20,7 @@ Iki diarani \emph{konversi-$\alpha$}.
 
 \begin{defn}[Owah-owahan variabel kaiket, $\aconvone$]
   Yen suku $M$ ngemot muncule
-  $\lambd[x][N]$, $x \neq y$,
+  $\lambd[x][N]$,
   $y \notin \FV{N}$, lan
   $\Subst{N}{y}{x}$ katetepake,
   mula ngganti muncule iku nganggo
@@ -98,8 +98,8 @@ definisi induktif.
 
 Kaya ing ndhuwur, ``paling cilik''
 ateges relasi iku mung ngemot pasangan
-kang diwajibake dening refleksivitas,
-transitivitas, lan $\aconvone$.
+kang diwajibake dening transitivitas
+lan $\aconvone$.
 Mula kita oleh definisi ekuivalen iki:
 
 \begin{defn}[Konversi-$\alpha$, $\aconv$] \ollabel{defn:aconv}
@@ -116,7 +116,7 @@ Mula kita oleh definisi ekuivalen iki:
 \end{defn}
 
 \begin{ex}
-  Ing conto iki, jeneng f, x, lan y beda-beda. $\lambd[x][f x]$ bisa dikonversi-$\alpha$
+  $\lambd[x][f x]$ bisa dikonversi-$\alpha$
   dadi $\lambd[y][f y]$, lan uga
   kosok baline. Miturut intuisi,
   loro-lorone fungsi kang nampa
@@ -131,7 +131,7 @@ Mula kita oleh definisi ekuivalen iki:
   variabel lingkungan $f$ lan~$g$
   kanthi urut. Mula fungsine beda:
   tumindake beda ing lingkungan
-  kang biji $f$ lan $g$ beda. Ing conto kapindho iki, f lan g iku jeneng beda kang kalorone beda saka binder x; syarat kesegaran ing conto kapisan uga njaga f bebas.
+kang biji $f$ lan $g$ beda.
 \end{ex}
 
 \begin{prob}
@@ -164,7 +164,7 @@ Mula kita oleh definisi ekuivalen iki:
     Kita mbedakake kasus manut
     apa $x \in \FV{N}$:
     \begin{enumerate}
-    \item Yen $x \in \FV{N}$, mula:
+    \item Yen $x \in FV(N)$, mula:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]} &=
         \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -173,13 +173,12 @@ Mula kita oleh definisi ekuivalen iki:
         & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}
       \end{align*}
-    \item Yen $x \notin \FV{N}$, mula:
+    \item Yen $x \notin FV(N)$, mula:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]}
         & = \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
-        & = \FV{N} \setminus \{y\}
+        & = \FV{N} \setminus \{x\}
          && \text{miturut \olref[sub]{thm:notinfv}} \\
-        & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}.
       \end{align*}
     \end{enumerate}
@@ -208,10 +207,9 @@ Mula kita oleh definisi ekuivalen iki:
     kanthi $x \neq y$,
     $y \notin \FV{N}$ lan
     $\Subst{N}{y}{x}$ katetepake.
-    Kapisan, $x \notin
+    Kapisan, $y \notin
     \FV{\Subst{N}{y}{x}}$ miturut
-    \olref[sub]{thm:clr}, amarga
-    $x \neq y$. Miturut
+    \olref[sub]{thm:clr}. Miturut
     \olref[sub]{thm:inv},
     $\Subst{\Subst{N}{y}{x}}{x}{y}$
     katetepake lan padha karo~$N$.
@@ -221,8 +219,6 @@ Mula kita oleh definisi ekuivalen iki:
     \aconvone
     \lambd[x][\Subst{\Subst{N}{y}{x}}{x}{y}]
     = \lambd[x][N]$.
-  \item Telung kasus kompatibilitas
-    ngetutake hipotesis induksi.
   \end{enumerate}
 \end{proof}
 
@@ -272,8 +268,7 @@ dikonversi-$\alpha$ dadi~$M$.
 \end{thm}
 
 \begin{proof}
-  Langsung saka \olref{lem:fv-one}
-  lan definisi tutupan refleksif-transitif.
+Langsung saka \olref{lem:fv-one}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:sub:R}
@@ -297,7 +292,7 @@ substitusi ora katetepake ing sawetara
 kasus. Nanging kanthi konversi-$\alpha$
 ing suku, kita bisa ngganti jeneng
 variabel kaiket supaya substitusi
-katetepake. Asile njaga
+tansah katetepake. Asile njaga
 ekuivalensi-$\alpha$, kaya kang
 dituduhake teorema iki:
 
@@ -314,19 +309,40 @@ dituduhake teorema iki:
 \end{thm}
 
 \begin{proof}
-  Kita nggunakake wit pangiket kanggo ngrampungake bukti tanpa nganggep teorema substitusi iki minangka premis. Saka wit pambentukan sawijining suku $A$, gawe $B(A)$: jeneng ing simpul abstraksi dibusak; godhong variabel bebas tetep diwenehi jeneng; godhong variabel kaiket diwenehi tandha kaiket lan cacah abstraksi ing antarane godhong lan binder paling cedhak kang ngiket. Tandha bebas lan kaiket dibedakake, mula jeneng bebas ora bisa diwaca minangka indeks kaiket.
-  \begin{enumerate}
-  \item Saben generator rename kaiket njaga wit iki: kemunculan kang diowahi tetep ngrujuk menyang binder padha, lan syarat kesegaran njaga kemunculan bebas. Telung aturan konteks uga njaga wit. Mula ekuivalensi alfa menehi wit padha. Kosok baline, yen rong suku nduweni wit padha, pilih jeneng beda-beda kanggo kabeh simpul abstraksi, ing njaba kabeh jeneng kang ana ing loro suku. Ganti jeneng binder saka paling njero menyang paling njaba. Nalika binder njaba diganti, kabeh binder ing awake wis nduweni jeneng seger kang beda saka jeneng lawas lan anyar, mula substitusi kanggo rename katetepake. Kaloro suku banjur dadi wakil literal padha, amarga godhong kaiket ngrujuk simpul padha lan godhong bebas nduweni jeneng padha. Dadi wit padha yen lan mung yen suku ekuivalen alfa.
-  \item Kanggo anane wakil, pilih kabeh jeneng binder $M$ beda-beda lan ing njaba kabeh jeneng kang ana ing $M$, $R$, lan variabel $y$, banjur nindakake rename saka njero metu kaya ing ndhuwur. Wakil anyar $M'$ ekuivalen alfa karo $M$. Ing saben abstraksi, binder beda saka $y$ lan ora ana ing variabel bebas $R$. Kanthi induksi tumrap pambentukan wakil iki, substitusi ing variabel katetepake, ing aplikasi katetepake ing rong subsuku, lan ing abstraksi katetepake ing awak lan nyukupi syarat binder. Mula $\Subst{M'}{R}{y}$ katetepake.
+Kanthi induksi tumrap pambentukan $M$:
+\begin{enumerate}
+  \item $M$ iku variabel~$z$: latihan.
+  \item Upamakna $M$ awujud $\lambd[x][N]$. Pilihen variabel
+    $z$ kang beda saka $x$ lan $y$ lan nyukupi $z \notin \FV{N}$ lan
+    $z \notin \FV{R}$. Miturut hipotesis induksi, ana $N'$ kang
+    nyukupi $N' \aeq N$ lan $\Subst{N'}{z}{x}$ katetepake. Mula
+    $\lambd[x][N] \aeq \lambd[x][N']$ uga, miturut
+    \olref{defn:aconvone}\olref{defn:aconvone1}. Saiki $\lambd[x][N']
+    \aeq \lambd[z][\Subst{N'}{z}{x}]$ miturut
+    \olref{defn:aconvone}\olref{defn:aconvone4}. Iki bisa ditindakake
+    amarga $z \ne x$, $z \notin FV(N')$ lan $\Subst{N'}{z}{x}$
+    katetepake. Pungkasan, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$
+    katetepake amarga $z \neq y$ lan $z \notin FV(R)$.
 
-      \item Kanggo keunikan, ing wit $B(A)$ ganti saben godhong bebas kanthi jeneng $y$ nganggo wit $B(C)$; godhong kaiket lan pranala menyang binder tetep. Ing wit kang dilebokake, kemunculan kaiket tetep ngrujuk binder ing wit kasebut, lan kemunculan bebas tetep bebas. Dadi asil panggantian wit iki mung gumantung marang $B(A)$, $B(C)$, lan $y$.
-    Yen $\Subst{A}{C}{y}$ katetepake, wit asile persis asil panggantian iki. Iki kabukten kanthi induksi tumrap klausa substitusi, kanthi dhaptar binder njaba dijaga nalika mlebu awak: variabel $y$ diganti, variabel liyane tetep, lan aplikasi nggabungake asil rong induksi. Ing klausa abstraksi rekursif, binder beda saka $y$ lan ora bebas ing $C$, mula ora ana godhong bebas saka suku kang dilebokake kang direbut; hipotesis induksi ing awak banjur ditrapake. Ing klausa binder cocog, kabeh kemunculan jeneng kasebut ing cakupan wis kaiket, mula ora ana godhong bebas kang kudu diganti. Ing klausa kosong, ora ana kemunculan bebas kang diganti uga. Mula rong klausa identitas njaga wit asil. Argumèn iki uga lumaku kanggo substitusi parsial nalika substitusi ditegesi.
-    Saiki $M'$ lan $M''$ nduweni wit padha amarga kalorone ekuivalen alfa karo $M$, lan $R$ lan $R''$ nduweni wit padha. Loro substitusi katetepake ing premis teorema, mula panggantian wit mau menehi wit asil padha. Miturut karakterisasi ing langkah kapisan, loro asil ekuivalen alfa. Iki menehi keunikan kang dibutuhake, tanpa nyimpulake kesamaan literal saka ekuivalensi alfa.
-  \end{enumerate}
+    Saliyane iku, yen ana $N''$ lan $R''$ liyane kang nyukupi
+    syarat kang padha,
+    \begin{multline*}
+      \Subst{(\lambd[z][\Subst{N''}{z}{x}])}{R''}{y} =\\
+    \begin{aligned}
+      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R''}{y}] \\
+      &= \lambd[z][\Subst{\Subst{N''}{z}{x}}{R}{y}] && \text{miturut
+        \olref{lem:sub:R}}\\
+      &=\lambd[z][\Subst{\Subst{N'}{z}{x}}{R}{y}]
+      && \text{miturut hipotesis induksi}\\
+      &=\Subst{(\lambd[z][\Subst{N'}{z}{x}])}{R}{y}
+    \end{aligned}
+    \end{multline*}
+  \item $M$ awujud $(PQ)$: latihan.
+\end{enumerate}
 \end{proof}
 
 \begin{prob}
-  Jlentrehna kabeh kasus induksi ing bukti \olref[lam][syn][alp]{thm:sub}.
+  Rampungna bukti \olref[lam][syn][alp]{thm:sub}.
 \end{prob}
 
 \begin{cor}\ollabel{cor:sub}
@@ -335,15 +351,15 @@ dituduhake teorema iki:
   saengga $M' \aeq M$, $R \aeq R'$,
   lan $\Subst{M'}{R'}{y}$
   katetepake. Yen ana pasangan liya
-  $M'' \aeq M$ lan $R'' \aeq R'$
-  kanthi $\Subst{M''}{R''}{y}$
+  $M'' \aeq M$ lan $R''$
+  kanthi $\Subst{M'}{R'}{y}$
   katetepake, mula
   $\Subst{M'}{R'}{y} \aeq
   \Subst{M''}{R''}{y}$.
 \end{cor}
 
 \begin{proof}
-  Langsung saka \olref{thm:sub}. Bukti substitusi milih pangiket seger kanggo njamin substitusi ditegesi ing awak. Keunikan nganti alfa ndhèrèk saka wit pangiket. Kanggo rujukan primer babagan substitusi nganti ekuivalensi alfa, delengen \href{https://www.cs.cmu.edu/~rwh/pfpl/supplements/ulc.pdf}{Robert Harper, Church's Lambda Calculus}, perangan 5, gladhèn 5.1, kaca 6.
+Langsung saka \olref{thm:sub}.
 \end{proof}
 
 \end{document}

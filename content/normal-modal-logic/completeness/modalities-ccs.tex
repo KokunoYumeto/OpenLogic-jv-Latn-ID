@@ -17,7 +17,7 @@ sawijining logika modal normal~$\Sigma$, kita uga kudu netepake
 relasi aksesibilitas~$R^\Sigma$ ing antarane ``donya'' kasebut. Kita
 ngarepake relasi aksesibilitas (lan pemetaan $V^\Sigma$) ditetepake
 saengga $\mSat{M^\Sigma}{!A}[\Delta]$ yen lan mung yen $!A \in
-\Delta$. Kepiye carane? Kurung pemetaan ditutup ing njaba notasi matematika.
+\Delta$. Kepiye carane?
 
 Sawise relasi aksesibilitas ditetepake, definisi bebener ing
 sawijining donya njamin yen \iftag{prvBox}{$\mSat{M^\Sigma}{\Box!A}[\Delta]$
@@ -48,7 +48,7 @@ kita entuk:
   $\Setabs{!A}{\Box!A \in \Delta} \subseteq \Delta'$.}{Delengen arah
   tengen menyang kiwa: yen $!A \in \Delta'$, mula $\Diamond!A \in \Delta$,
   kanggo sembarang $!A$ lan $\Delta'$ kang $R^\Sigma\Delta\Delta'$.
-  Yen kita netepake $R^\Sigma\Delta\Delta'$ yen lan mung yen
+  Yen kita netepake $R^\Sigma\Delta\Delta'$ lumaku saben-saben
   $\Diamond!A \in \Delta$ kanggo kabeh $!A \in \Delta'$, sarat iku
   kawujud. Sarat ing sisih tengen saka ``yen lan mung yen'' bisa ditulis
   luwih ringkes minangka
@@ -59,7 +59,7 @@ yen \iftag{prvBox}{$\Box !A \in \Delta$ yen lan mung yen
   $\mSat{M^\Sigma}{\Box !A}[\Delta]$? \iftag{prvDiamond}{Apa uga
     njamin yen }{}}{}\iftag{prvDiamond}{$\Diamond !A \in \Delta$
   yen lan mung yen $\mSat{M^\Sigma}{\Diamond !A}[\Delta]$?}{}
-Asil-asil sabanjure bakal netepake iki. Kondisi aksesibilitas adhedhasar Diamond ditetepake minangka ekuivalensi, ora mung syarat cukup.
+Asil-asil sabanjure bakal netepake iki.
 \end{explain}
 
 \begin{defn}
@@ -93,12 +93,11 @@ yaiku himpunan kabeh !!{formula}s ing~$\Gamma$ kang diawali~$\Box$.
 \begin{proof}
   Yen $\Gamma \Proves[\Sigma] !A$, mula ana $!B_1$, \dots, $!B_k
   \in \Gamma$ saengga $\Sigma \Proves !B_1 \lif (!B_2 \lif \cdots
-  (!B_k \lif !A)\cdots)$. Amarga $\Sigma$ normal, miturut aturan \RK{},
-  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_k \lif
+  (!B_n \lif !A)\cdots)$. Amarga $\Sigma$ normal, miturut aturan \RK{},
+  $\Sigma \Proves \Box!B_1 \lif (\Box!B_2 \lif \cdots (\Box!B_n \lif
   \Box!A)\cdots)$; lan cetha yen $\Box!B_1$, \dots, $\Box!B_k \in
   \Box\Gamma$. Mula, miturut definisi, $\Box\Gamma \Proves[\Sigma] \Box
   !A$.
-Indeks premis pungkasan dicocogake karo dhaptar premis.
 \end{proof}
 
 \begin{lem}\ollabel{lem:box2}
@@ -108,10 +107,9 @@ Indeks premis pungkasan dicocogake karo dhaptar premis.
 
 \begin{proof}
   Upamane $\Box^{-1}\Gamma \Proves[\Sigma] !A$; banjur miturut
-  \olref{lem:box1}, $\Box\Box^{-1}\Gamma \Proves[\Sigma] \Box!A$.
+  \olref{lem:box1}, $\Box\Box^{-1}\Gamma \Proves \Box!A$.
   Nanging amarga $\Box\Box^{-1}\Gamma \subseteq \Gamma$, miturut
   monotonisitas uga $\Gamma \Proves[\Sigma] \Box!A$.
-Indeks sistem ing langkah antarane ditulis cetha.
 \end{proof}
 
 \iftag{prvBox}{%

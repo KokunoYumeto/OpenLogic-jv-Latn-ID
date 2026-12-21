@@ -11,7 +11,7 @@
 \olsection{Ngowahi bukti antarane \Log{G1c} lan \Log{G3c}}
 
 Kita wis nyebutake yen \Log{G1c} lan \Log{G3c} kalorone sahih lan
-jangkep kanggo logika klasik tanpa simbol kesamaan logis, yaiku saben kalkulus bisa mbuktekake kabeh
+jangkep kanggo logika klasik, yaiku saben kalkulus bisa mbuktekake kabeh
 lan mung sekuen kang bener ing saben !!{structure}. Mligine, kalorone
 mbuktekake sekuen kang padha. Saiki kita bisa mbuktekake kasunyatan iki
 kanthi cara teori bukti, tanpa liwat teorema kasahihan lan kajangkepan.
@@ -30,8 +30,8 @@ Yen $\Log{G1c} \Proves S$, mula $\Log{G3c} \Proves S$.
 Yen $n = 0$, mula $\pi$ minangka aksioma. Aksioma
 $\lfalse \Sequent \quad$ uga minangka aksioma ing~\Log{G3c}
 (pilih konteks $\Gamma, \Delta$ kosong). Ing \Log{G3c}, aksioma
-$!A \Sequent !A$ ora diidini kanggo sembarang~$!A$;
-formula kasebut kudu atomik. Nanging ing \olref[ex]{prop:G3c-axioms}
+$!A \Sequent !A$ diidinaké kanggo sembarang~$!A$, ora mung kang
+atomik. Nanging ing \olref[ex]{prop:G3c-axioms}
 kita wis mbuktekake yen kabeh sekuen kaya mangkono !!{provable}
 ing~\Log{G3c}.
 
@@ -41,18 +41,12 @@ ing~\Log{G3c}, yaiku !!{proof}s bagean langsung nduweni pangowahan
 ing~\Log{G3c}. Yen aturan~$R$ uga minangka aturan ing \Log{G3c},
 kita ngetrapake aturan kasebut marang !!{proof}s premis kang wis diowahi.
 Kanggo aturan kang dudu aturan ing~\Log{G3c}, kita wis nuduhake
-yen aturan kasebut paling ora admisibel. Ing $\LeftR{\land}$, tambahna konjung kang durung ana ing
-antesedèn nganggo pelemahan kiwa, banjur trapna aturan konjungsi
-kiwa G3c. Ing $\RightR{\lor}$, tambahna disjung kang durung ana ing
-suksedèn nganggo pelemahan tengen, banjur trapna aturan disjungsi
-tengen G3c.
+yen aturan kasebut paling ora admisibel. Dadi, yèn aturan~$R$
+iku $\LeftR{\land}$ utawa $\RightR{\lor}$, gunakna
+\olref[adm]{prop:lor-G3-adm}.
 Yèn aturané pelemahan,
 gunakna \olref[adm]{prop:weak-G3c-adm}. Yèn aturané kontraksi,
 gunakna \olref[inv]{prop:G3c-cont-adm}.
-Kanggo \LeftR{\lforall} lan \RightR{\lexists} ing \Log{G1c},
-gunakna \LeftR{\Weakening} utawa \RightR{\Weakening} kang admisibel
-dhisik kanggo nambah formula utama kanthi kuantor kang kudu tetep ana,
-banjur trapna aturan \Log{G3c} kang cocog.
 \end{proof}
 
 \begin{prop}
@@ -82,8 +76,8 @@ lan \RightR{\Weakening} kaping pirang-pirang:
 Yen $\pi$ dipungkasi nganggo aturan~$R$, hipotesis induktif menehi
 !!{proof}s ing \Log{G1c} kanggo premis kasebut, lan kita bisa ngetrapake
 aturan~$R$ kang padha marang !!{proof}s kasebut.
-Pangecualiane yaiku aturan \LeftR{\land}, \RightR{\lor},
-\LeftR{\lforall}, lan \RightR{\lexists}, kang beda antarane
+Pangecualiané yaiku aturan \LeftR{\land} lan \RightR{\lor},
+kang béda antarané
 \Log{G1c} lan~\Log{G3c}. Varian \Log{G3c} bisa diturunake
 ing \Log{G1c} kaya mangkene:
 \[
@@ -104,23 +98,6 @@ ing \Log{G1c} kaya mangkene:
   \RightLabel{\RightR{\Contraction}}
   \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
     \DisplayProof
-  \]
-Formula utama kang tetep ana ing \LeftR{\lforall} lan \RightR{\lexists}
-ditangani ing \Log{G1c} kanthi aturan kang cocog banjur kontraksi:
-\[
-  \Axiom$!A(t), \lforall[x][!A(x)], \Gamma \fCenter \Delta$
-  \RightLabel{\LeftR{\lforall}}
-  \UnaryInf$\lforall[x][!A(x)], \lforall[x][!A(x)], \Gamma \fCenter \Delta$
-  \RightLabel{\LeftR{\Contraction}}
-  \UnaryInf$\lforall[x][!A(x)], \Gamma \fCenter \Delta$
-  \DisplayProof
-  \qquad
-  \Axiom$\Gamma \fCenter \Delta, \lexists[x][!A(x)], !A(t)$
-  \RightLabel{\RightR{\lexists}}
-  \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!A(x)], \lexists[x][!A(x)]$
-  \RightLabel{\RightR{\Contraction}}
-  \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!A(x)]$
-  \DisplayProof
   \]
 \end{proof}
 

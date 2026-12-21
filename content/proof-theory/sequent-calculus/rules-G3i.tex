@@ -39,15 +39,15 @@ $!C, \Gamma \Sequent !C$ & $\lfalse, \Gamma \Sequent \Delta$
 \DisplayProof
 &
 \begin{tabular}[t]{@{}r@{}}
-\Axiom$\Gamma \fCenter !A$
+\Axiom$\Gamma \fCenter \Delta, !A$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
 \DisplayProof
 \\[3ex]
-\Axiom$\Gamma \fCenter !B$
+\Axiom$ \Gamma \fCenter \Delta, !B$
 \RightLabel{\RightR{\lor}}
-\UnaryInf$ \Gamma \fCenter !A \lor !B$
-\DisplayProof
+\UnaryInf$ \Gamma \fCenter \Delta, !A \lor !B$
+\DisplayProof\\[3ex]
 \end{tabular}
 \\[4ex]
 \Axiom$!A \lif !B, \Gamma \fCenter !A$
@@ -87,11 +87,8 @@ Ing $\RightR{\forall}$ lan $\LeftR{\exists}$,
 $\Gamma$ minangka multiset !!{formula}s, lan
 $\Delta$ bisa kosong utawa ngemot siji !!{formula}.
 Ing aksioma, !!{formula}~$!C$ kudu atomik.
-\Log{G3m} nganggo fragmen \Log{G3i} kanthi suksedèn ora kosong,
-kanthi mbusak aturan negasi primitif lan aksioma
-$\lfalse, \Gamma \Sequent \Delta$.
-Ing versi minimal, $\lnot !A$ iku cekakan kanggo $!A \lif \lfalse$.
-Gunakna aturan implikasi kanggo negasi ing versi iki.}
+\Log{G1m} yaiku \Log{G1i} tanpa aksioma
+$\lfalse, \Gamma \Sequent \Delta$.}
 \ollabel{tab:G3i}
 \end{table}
 

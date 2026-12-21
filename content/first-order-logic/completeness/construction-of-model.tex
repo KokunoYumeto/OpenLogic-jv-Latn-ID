@@ -38,8 +38,7 @@
 \begin{defn}[Model terma]
 \ollabel{defn:termmodel}
 Upamana $\Gamma^*$ minangka himpunan konsisten lan jenuh kang !!a{complete}
-saka !!{sentence}s ing basa~$\Lang L$. Basa iki ngemot saora-orané siji terma katutup,
-kaya ing ekspansi Henkin. \emph{Model terma}~$\Struct
+saka !!{sentence}s ing basa~$\Lang L$. \emph{Model terma}~$\Struct
 M(\Gamma^*)$ saka $\Gamma^*$ yaiku !!{structure} kang ditemtokake
 kaya ing ngisor iki:
 \begin{enumerate}
@@ -53,7 +52,7 @@ kaya ing ngisor iki:
 \[
 \Assign{f}{M(\Gamma^*)}(t_1, \dots, t_n) = f(t_1,\dots, t_n)
 \]
-\item Yen $R$ minangka !!{predicate} saliyané identitas kanthi $n$ panggonan, mula
+\item Yen $R$ minangka !!{predicate} kanthi $n$ panggonan, mula
   \[
   \tuple{t_1, \dots,
   t_n} \in \Assign{R}{M(\Gamma^*)} \text{ yen lan mung yen } \Atom{R}{t_1, \dots,
@@ -80,7 +79,7 @@ Saiki kita bakal mriksa yen pancen $\Value{t}{M(\Gamma^*)} = t$.
 
 \begin{lem}
 \ollabel{lem:val-in-termmodel} Upamana $\Struct M(\Gamma^*)$ minangka
-model terma ing \olref{defn:termmodel}, banjur kanggo saben terma katutup
+model terma ing \olref{defn:termmodel}, banjur
 $\Value{t}{M(\Gamma^*)} = t$.
 \end{lem}
 \begin{proof}
@@ -139,7 +138,7 @@ Upamana $\Struct M(\Gamma^*)$ minangka model terma ing
     paling ora siji pamasangan variabel~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Amarga
     $\Domain{M(\Gamma^*)}$ kasusun saka terma-terma katutup
-    ing~$\Lang{L}$, iki bener yen lan mung yen ana pamasangan variabel~$s$ lan
+    ing~$\Lang{L}$, iki bener yen lan mung yen ana paling ora siji
     terma katutup~$t$ saengga $s(x) = t$ lan
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Miturut
     \olref[fol][syn][ext]{prop:ext-formulas},
@@ -153,9 +152,9 @@ Upamana $\Struct M(\Gamma^*)$ minangka model terma ing
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ yen lan mung yen kanggo
     saben pamasangan variabel $s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     Elinga yen $\Domain{M(\Gamma^*)}$ kasusun saka terma-terma katutup
-    ing~$\Lang{L}$, mula kanggo saben terma katutup~$t$ ana pangaji variabel $s$ kanthi $s(x)=t$,
-    lan saben pangaji menehi sawijiné terma katutup~$t$ minangka
-    nilai $s(x)$.
+    ing~$\Lang{L}$, mula kanggo saben terma katutup~$t$, $s(x)=t$ iku
+    pamasangan variabel kaya mangkono, lan kanggo sembarang pamasangan
+    variabel, $s(x)$ iku sawijiné terma katutup~$t$.
     Miturut \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ yen lan mung yen
     $\Sat{M(\Gamma^*)}{!A(t)}[s]$, kanthi $s(x) = t$. Miturut
@@ -173,16 +172,13 @@ Rampungna bukti \olref[fol][com][mod]{prop:quant-termmodel}.
 \tagendprob
 
 \begin{lem}[Lema Bebener]
-\ollabel{lem:truth} \iftag{FOL}{Upamana $!A$ minangka ukara kang ora ngemot~$\eq$. Banjur}{}
+\ollabel{lem:truth} \iftag{FOL}{Upamana $!A$ ora ngemot~$\eq$. Banjur}{}
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ yen lan mung
 yen $!A \in \Gamma^*$.
 \end{lem}
 
 \begin{proof}
-Kita mbuktekaké rong arah bebarengan kanthi induksi miturut cacah konektif lan kuantor ing $!A$,
-sawisé cekakan dijembaraké. Ing kasus kuantor, ngganti variabel
-nganggo terma katutup ora nambah cacah simbol logis ing matriks,
-mula saben instansi bisa nganggo hipotesis induksi.
+Kita mbuktekaké rong arah bebarengan kanthi induksi miturut $!A$.
 \begin{enumerate}
 \tagitem{prvFalse}{\indcase{!A}{\lfalse}
   {$\iftag{FOL}{\Sat/{M(\Gamma^*)}{\lfalse}}{\pSat/{v(\Gamma^*)}{\lfalse}}$
@@ -198,7 +194,7 @@ mula saben instansi bisa nganggo hipotesis induksi.
 \tagitem{FOL}{\indcase{!A}{R(t_1, \dots, t_n)}
   {$\Sat{M(\Gamma^*)}{\Atom{R}{t_1, \dots, t_n}}$ yen lan mung yen
     $\tuple{t_1, \dots, t_n} \in \Assign{R}{M(\Gamma^*)}$ (miturut
-    definisi relasi nyukupi lan \olref{lem:val-in-termmodel}),
+    definisi relasi nyukupi),
     yen lan mung yen $R(t_1, \dots, t_n)
     \in \Gamma^*$ (miturut konstruksi $\Struct
     M(\Gamma^*)$).}}{\indcase{!A}{p}{$\pSat{v(\Gamma^*)}{p}$ yen lan
@@ -228,7 +224,7 @@ mula saben instansi bisa nganggo hipotesis induksi.
     bener (miturut definisi relasi nyukupi), yen lan mung yen
     $!B \in \Gamma^*$ lan $!C \in \Gamma^*$ kalorone (miturut
     hipotesis induksi). Miturut
-    \olref[ccs]{prop:ccs-and}, iki bener yen lan
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-and}, iki bener yen lan
     mung yen $(!B \land !C) \in \Gamma^*$.}}}{}
 
 \tagitem{prvOr}{%
@@ -242,7 +238,7 @@ mula saben instansi bisa nganggo hipotesis induksi.
     definisi relasi nyukupi), yen lan mung yen $!B \in \Gamma^*$ utawa
     $!C \in \Gamma^*$ (miturut hipotesis induksi). Iki bener yen lan
     mung yen $(!B \lor !C) \in \Gamma^*$ (miturut
-    \olref[ccs]{prop:ccs-or}).}}}{}
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-or}).}}}{}
 
 \tagitem{prvIf}{%
 \iftag{probIf}{%
@@ -255,42 +251,27 @@ mula saben instansi bisa nganggo hipotesis induksi.
     definisi relasi nyukupi), yen lan mung yen $!B \notin \Gamma^*$
     utawa $!C \in \Gamma^*$ (miturut hipotesis induksi). Iki bener yen
     lan mung yen $(!B \lif !C) \in \Gamma^*$ (miturut
-    \olref[ccs]{prop:ccs-if}).}}}{}
-
-\tagitem{prvIff}{%
-\iftag{probIff}{%
-  \indcase!{!A}{!B \liff !C}{}}{%
-  \indcase{!A}{!B \liff !C}
-    {Miturut aturan proposisional lan
-    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}, bebarengan karo
-    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if} kanggo loro implikasi,
-    $(!B\liff !C)\in\Gamma^*$ yen lan mung yen $!B$ lan $!C$
-    kalorone kalebu ing~$\Gamma^*$ utawa kalorone ora kalebu.
-    Miturut hipotesis induksi, iki lumaku yen lan mung yen $!B$ lan $!C$
-    nduwèni nilai bebener kang padha ing
-    \iftag{FOL}{$\Struct{M(\Gamma^*)}$}{$\pAssign{v(\Gamma^*)}$},
-    yaiku persis syarat panyukupan kanggo $!B\liff !C$.}}}{}
+    \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-if}).}}}{}
 
 \iftag{FOL}{%
 \tagitem{prvAll}{%
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ yen
-      lan mung yen $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo kabeh terma
-      katutup~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
+      lan mung yen $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo kabeh terma~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
       induksi, iki bener yen lan mung yen $!B(t) \in \Gamma^*$ kanggo
-      kabeh terma katutup~$t$; miturut
+      kabeh terma~$t$; miturut
       \olref[hen]{prop:saturated-instances}, iki sabanjure bener yen lan
-      mung yen $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
+      mung yen $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ yen
       lan mung yen $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo paling ora siji
-      terma katutup~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
+      terma~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
       induksi, iki bener yen lan mung yen $!B(t) \in \Gamma^*$ kanggo
-      paling ora siji terma katutup~$t$. Miturut
+      paling ora siji terma~$t$. Miturut
       \olref[hen]{prop:saturated-instances}, iki sabanjure bener yen lan
       mung yen $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}

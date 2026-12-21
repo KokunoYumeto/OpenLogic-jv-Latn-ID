@@ -1,6 +1,200 @@
+% ---------------------------------------------------------------------------
+% Names for cross-references.
+% The texts use \zcref and \zcpageref. These lines work with both versions of
+% sty/open-logic.sty. If it loads zref-clever, the names are declared below
+% and the \crefname lines in the files of this translation have no effect.
+% If it loads cleveref, \zcref is passed on to cleveref.
+\ifdefined\zcsetup
+\providecommand*\crefname[3]{}
+\providecommand*\Crefname[3]{}
+\providecommand*\crefformat[2]{}
+\providecommand*\Crefformat[2]{}
+\providecommand*\crefpairconjunction{}
+\providecommand*\crefmiddleconjunction{}
+\providecommand*\creflastconjunction{}
+\providecommand*\crefpairgroupconjunction{}
+\providecommand*\crefmiddlegroupconjunction{}
+\providecommand*\creflastgroupconjunction{}
+\providecommand*\crefrangeconjunction{}
+\zcDeclareLanguage{javanese}
+\zcsetup{cap=false,lang=javanese}
+\zcLanguageSetup{javanese}{
+  namesep={\nobreakspace},
+  pairsep={ lan },
+  listsep={, },
+  lastsep={, lan },
+  tpairsep={ lan },
+  tlistsep={, },
+  tlastsep={ lan },
+  rangesep={ nganti },
+  type=axiom,
+    name-sg={Aksioma},
+    name-pl={Aksioma},
+    Name-sg={Aksioma},
+    Name-pl={Aksioma},
+  type=case,
+    name-sg={Kasus},
+    name-pl={Kasus},
+    Name-sg={Kasus},
+    Name-pl={Kasus},
+  type=appendix,
+    name-sg={Lampiran},
+    name-pl={Lampiran},
+    Name-sg={Lampiran},
+    Name-pl={Lampiran},
+  type=chapter,
+    name-sg={Bab},
+    name-pl={Bab},
+    Name-sg={Bab},
+    Name-pl={Bab},
+  type=conv,
+    name-sg={Konvensi},
+    name-pl={Konvensi},
+    Name-sg={Konvensi},
+    Name-pl={Konvensi},
+  type=corollary,
+    name-sg={Korolari},
+    name-pl={Korolari},
+    Name-sg={Korolari},
+    Name-pl={Korolari},
+  type=definition,
+    name-sg={Definisi},
+    name-pl={Definisi},
+    Name-sg={Definisi},
+    Name-pl={Definisi},
+  type=equation,
+    name-sg={persamaan},
+    name-pl={persamaan},
+    Name-sg={Persamaan},
+    Name-pl={Persamaan},
+    refbounds-first-sg={,(,),},
+    refbounds={(,,,)},
+  type=example,
+    name-sg={Tuladha},
+    name-pl={Tuladha},
+    Name-sg={Tuladha},
+    Name-pl={Tuladha},
+  type=figure,
+    name-sg={Gambar},
+    name-pl={Gambar},
+    Name-sg={Gambar},
+    Name-pl={Gambar},
+  type=lemma,
+    name-sg={Lema},
+    name-pl={Lema},
+    Name-sg={Lema},
+    Name-pl={Lema},
+  type=note,
+    name-sg={Cathetan},
+    name-pl={Cathetan},
+    Name-sg={Cathetan},
+    Name-pl={Cathetan},
+  type=page,
+    name-sg={kaca},
+    name-pl={kaca},
+    Name-sg={kaca},
+    Name-pl={kaca},
+  type=part,
+    name-sg={Perangan},
+    name-pl={Perangan},
+    Name-sg={Perangan},
+    Name-pl={Perangan},
+  type=problem,
+    name-sg={Soal},
+    name-pl={Soal},
+    Name-sg={Soal},
+    Name-pl={Soal},
+  type=proposition,
+    name-sg={\mbox{Proposisi}},
+    name-pl={\mbox{Proposisi}},
+    Name-sg={\mbox{Proposisi}},
+    Name-pl={\mbox{Proposisi}},
+  type=remark,
+    name-sg={Cathetan},
+    name-pl={Cathetan},
+    Name-sg={Cathetan},
+    Name-pl={Cathetan},
+  type=section,
+    name-sg={Perangan},
+    name-pl={Perangan},
+    Name-sg={Perangan},
+    Name-pl={Perangan},
+  type=table,
+    name-sg={Tabel},
+    name-pl={Tabel},
+    Name-sg={Tabel},
+    Name-pl={Tabel},
+  type=theorem,
+    name-sg={Teorema},
+    name-pl={Teorema},
+    Name-sg={Teorema},
+    Name-pl={Teorema},
+}
+
+% Keep the language-specific reference names for these types.
+\AddToHook{begindocument/end}[olp-locale-reference-names]{%
+ \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{case}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
+ \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
+}
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
+\else
+\makeatletter
+\DeclareRobustCommand*\zcref[2][]{%
+  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
+  \ifx\olzcreftype\olzcrefS \Cref{#2}%
+  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
+  \else \cref{#2}\fi\fi}
+\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
+\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
+\makeatother
+\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
+  \crefname{appendix}{lampiran}{lampiran}\Crefname{appendix}{Lampiran}{Lampiran}%
+  \crefname{subappendix}{lampiran}{lampiran}\Crefname{subappendix}{Lampiran}{Lampiran}%
+}
+\fi
+% ---------------------------------------------------------------------------
+
 % Locale captions and cross-reference names.
 
 % Keep the repository URL directly expandable in footer hyperlinks.
 \usetikzlibrary{babel}
 \AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
 \expandafter\addto\csname extrasenglish\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
+
+\setlocalecaption{english}{OLP}{Open Logic Project}
+\setlocalecaption{english}{OLT}{The Open Logic Text}
+\setlocalecaption{english}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
+\setlocalecaption{english}{license}{Creative Commons Attribution 4.0 International License}
+
+\renewcommand*{\ollicensetext}[3]{Karya #1 anggitané #2 iki nganggo lisènsi #3.}
+\renewcommand*{\olshortlicensetext}[1]{\textit{\href{\OLTlinkname}{\jobname}}\ifgitinfo{} anggitané #1 / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\renewcommand*{\oluselicensetext}{%
+  Buku iki adhedhasar \textit{\href{\OLTlinkname}{\OLTname}}
+  anggitané \href{https://openlogicproject.org/}{\OLPname},
+  kang dienggo miturut
+  \href{https://creativecommons.org/licenses/by/4.0/}{\licensename}.}
+\renewcommand*{\olshortuselicensetext}[2]{\textit{#1} anggitané #2 adhedhasar \href{https://openlogicproject.org/}{OLP} / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
+\renewcommand*{\olremixedby}{Disusun manèh déning \OLPauthor}
+\renewcommand*{\olacknowledgements}{%
+  Open Logic Project ngaturaké panuwun awit saka panyengkuyung kang loma saka
+  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of
+  Teaching and Learning} ing University of Calgary lan Alberta
+  Open Educational Resources (ABOER) Initiative, kang kaleksanan amarga
+  pambiyayan saka pamréntah Alberta.}
+\renewcommand*{\olillustrations}{Ilustrasi sampul anggitané \href{http://mattleadbeater.com}{Matthew Leadbeater}, dienggo miturut lisènsi \href{https://creativecommons.org/licenses/by-nc/4.0/}{Creative Commons Attribution-NonCommercial 4.0 International}.}
+\renewcommand*{\olcolophon}{%
+  \small Andharan logika tataran kapisan uga nganggo karya Jeremy Avigad.
+  Pethikan layang Hilbert marang Frege saka Open Logic.
+  Terjemahan basa Inggris déning Hans Kaal ing \emph{Philosophical and Mathematical
+  Correspondence} (1980), kaca 39--40.
+  GPT-6.0 Astra lan GPT-6 Astra (ChatGPT Pro) nyelarasaké tèks
+  Open Logic. Claude Opus 5.5 (Anthropic, max) nggabungaké bahan
+  lan nyiapaké edhisi sadurungé. OpenAI Codex (GPT-6.3 Astra,
+  upaya nalar max) nerjemahaké pérangan tambahan, nyunting
+  tèks, nggandhèngaké istilah karo glosarium lan nata edhisi iki.
+  Buku iki ditata nganggo Baskervald X lan Nimbus Sans kanthi \LaTeX.}
+\renewcommand*{\olbookrevision}{Edhisi \emph{\OLPbooktitle} iki digawé saka revisi \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} saka Open Logic Project. Bisa diundhuh tanpa mbayar ing \url{\OLPsourcelink}.}

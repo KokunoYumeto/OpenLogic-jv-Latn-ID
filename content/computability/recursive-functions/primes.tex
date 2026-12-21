@@ -13,15 +13,13 @@ Kuantifikasi mawa wates lan minimisasi mawa wates menehi
 cukup akeh piranti kanggo nuduhake yen fungsi lan relasi
 ing wilangan asli iku rekursif primitif. Umpamane, gatekna
 relasi “$x$ mbagi $y$,” kang ditulis $x \mid y$. Relasi
-$x \mid y$ bener yen $y$ iku asil ping-pingan
-sawenehing wilangan wutuh karo~$x$. Yen $x>0$, iki ateges
-$y$ dipara~$x$ tanpa turah. (Yen $x \mid y$ ora bener,
-kita nulis $x \nmid y$.)
-%
-%
+$x \mid y$ bener yen $y$ bisa dipara~$x$ tanpa turah,
+yaiku yen $y$ iku asil ping-pingan sawenehing wilangan wutuh
+karo~$x$. (Yen relasi iku ora bener, yaiku yen turahan
+nalika $x$ dipara $y$ iku $> 0$, kita nulis $x \nmid y$.)
 Kanthi tembung liya, $x \mid y$ yen lan mung yen ana~$z$
-kanthi $x \cdot z = y$. Kita bisa milih saksi~$z$
-kang $\leq y$ yen saksi ana. Dadi $x \mid y$
+kanthi $x \cdot z = y$. Cetha yen saben $z$ kang kaya mangkono,
+yen ana, mesthi $\leq y$. Dadi $x \mid y$
 yen lan mung yen ana $z \le y$ kanthi $x \cdot z = y$.
 %
 %
@@ -30,13 +28,13 @@ eksistensial mawa wates saka $=$ lan perkalian:
 \[
 x \mid y \defiff \bexists{z \leq y}{(x \cdot z) = y}.
 \]
-Mula kita wis nuduhake yen $x \mid y$ rekursif primitif. Nalika loro input padha karo nol, saksi nol nyukupi wates.
+Mula kita wis nuduhake yen $x \mid y$ rekursif primitif.
 
 Wilangan asli~$x$ diarani \emph{prima} yen dudu $0$
 utawa $1$ lan mung bisa dibagi dening $1$ lan
 awake dhewe. Kanthi tembung liya, kanggo wilangan
 prima, yen $y \mid x$, mesthi $y = 1$ utawa~$y=x$.
-Sawise mriksa yen input paling ora loro, kanggo mriksa apa $x$~prima, kita mung perlu mriksa
+Kanggo mriksa apa $x$~prima, kita mung perlu mriksa
 $y \mid x$ kanggo kabeh $y \le x$, amarga yen
 $y > x$, mesthi~$y \nmid x$. Dadi relasi
 $\fn{Prime}(x)$, kang bener yen lan mung yen $x$
@@ -76,12 +74,10 @@ Iki nuduhake yen $\fn{nextPrime}(x)$ lan mula $p(x)$
 (ora mung komputabel nanging) rekursif primitif.
 
 (Yen kepengin ngerti, iki bukti ringkes kanggo
-teorema Euclid. Kanggo wilangan asli luwih gedhe
-tinimbang siji, upamana $p_n$ prima paling gedhe
+teorema Euclid. Upamana $p_n$ prima paling gedhe
 kang $\le x$, lan gatekna asil kali $p =
 p_0\cdot p_1 \cdot \dots \cdot p_n$ saka kabeh
-prima~$\le x$. Yen wilangan asline nol utawa siji,
-prima loro langsung menehi kesimpulan kang padha.
+prima~$\le x$.
 %
 %
 $p+1$ iku prima utawa ana prima ing antarane

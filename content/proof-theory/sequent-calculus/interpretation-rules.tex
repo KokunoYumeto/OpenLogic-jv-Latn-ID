@@ -11,7 +11,7 @@
 \olsection{Tegesé Aturan}
 
 Elinga interpretasi sekuen: sekuen $\Gamma \Sequent \Delta$ bener
-ing !!a{structure}~$\Struct{M}$ kanthi pangaji variabel kang tetep yen paling ora ana siji $!A \in \Gamma$
+ing !!a{structure}~$\Struct{M}$ yen paling ora ana siji $!A \in \Gamma$
 sing salah utawa paling ora ana siji~$!A \in \Delta$ sing bener.
 Aturan logis~\Log{G3c} bisa diwaca minangka rumusan syarat kabeneran
 kanggo !!{formula}s utamane. Gatekna \RightR{\lif}. !!{formula}
@@ -24,16 +24,9 @@ Kahanane padha kanggo~\LeftR{\lif}. $!A \lif !B$ salah yen
 $!A$~bener lan $!B$~salah. Dadi $!A \lif !B \Sequent \ $ bener
 yen lan mung yen $\ \Sequent !A$ lan $!B \Sequent \ $ loro-lorone
 bener. Kesimpulan \LeftR{\lif} ekuivalen karo konjungsi
-premis-premisé. Mula aturan proposisional~\Log{G3c} sahih, amarga
-konklusiné bener yèn kabèh premisé bener.
-Ekuivalènsi premis lan konklusi iki kanggo aturan proposisional.
-Ing fragmen kasebut, panguraian aturan saka konklusi menyang premis
-nyuda cacah panyambung ing saben cabang. Sekèn sahih sing wis
-ora ngemot panyambung nduwèni atom sing padha ing loro sisih utawa
-falsitas ing kiwa. Mula saben cabang saka sekèn sahih bisa ditutup
-nganggo aksioma. Aturan kuantor njaga validitas nalika syarat eigenvariabelé
-dituruti. Sipat panguraian aturan kasebut digunakaké ing bukti
-kelengkapan, kanthi argumentasi kapisah kanggo kasus kuantor.
+premis-premisé. Pola iki njamin yèn aturan~\Log{G3c} sahih
+(yèn kabèh premisé bener, konklusiné uga bener).
+Aturan kasebut uga njamin kajangkepan.
 
 Satemene, syarat kabeneran saben panyambung fungsional-kabeneran
 bisa diterangake kanthi cara iki minangka kumpulan sekuen.
@@ -74,9 +67,8 @@ lan mung yen $!A \downarrow !B$ salah. Iki menehi aturan
 \LeftR{\downarrow}.)
 \end{prob}
 
-Ing \Log{G3c}, saben panyambung primitif kang dudu konstanta lan
-saben kuantor duwe persis rong aturan: aturan kiwa lan aturan tengen.
-Falsitas diatur nganggo aksiomané. Nanging ing \Log{G1c}, ana rong aturan
+Ing \Log{G3c}, saben panyambung lan kuantor duwé persis rong aturan:
+aturan kiwa lan aturan tengen. Nanging ing \Log{G1c}, ana rong aturan
 \LeftR{\land} lan rong aturan \RightR{\lor}. Sebabe yaiku sistem
 asli Gentzen~\Log{LK}, sing dadi tuladha kanggo \Log{G1c}, duwe
 varian~\Log{LJ} kanggo logika nonklasik sing wigati, yaiku logika
@@ -86,25 +78,23 @@ ngemot paling akeh siji !!{formula}. Mula aturan \RightR{\lor}
 saka~\Log{G3c} ora bisa digunakake, amarga premise ngemot $!A$ lan~$!B$
 ing sukseden. Dadi Gentzen nggunakake sapasang aturan \RightR{\lor}
 kanggo \Log{LJ}, lan pasangan sing padha kanggo~\Log{LK}.
-Ing versi intuisionistik~\Log{G1i}, saben suksedèn ngemot paling
-akèh siji !!{formula}. Wangun aturan uga dicocogaké karo wates iki.
-Ing premis kapisan saka \LeftR{\lif}, contoné, antesedèn implikasi
-dadi siji-sijiné formula ing suksedèn.
+Semono uga, versi intuisionistik~\Log{G1i} iku mung~\Log{G1c}
+kanthi kabèh suksedèn diwatesi supaya ngemot paling akèh siji !!{formula}.
 (\Log{G3c} uga duwe versi intuisionistik, nanging sawetara aturane
 beda saka aturan sing cocog ing~\Log{G3c}. Upamane, versi iku uga
 nggunakake sapasang aturan \RightR{\lor}.)
 
 Gampang dimangerteni yen aturan struktural~\Log{G1c} sahih.
 Upamane, yen $\Gamma \Sequent \Delta$ ngemot !!{formula} sing salah
-ing sisih kiwa utawa !!{formula} sing bener ing sisih tengen, mula
+ing sisih tengen utawa !!{formula} sing bener ing sisih kiwa, mula
 $\Gamma \Sequent \Delta, !A$ uga ngemot formula sing padha; apa
 $!A$ bener utawa salah ora mengaruhi iki. Dadi yen premis
 aturan~\RightR{\Weakening} bener, kesimpulane uga bener. Gatekna
 yen arah walikane ora bener: kesimpulan bisa bener amarga $!A$
 bener, lan ing kahanan iki premise ora mesthi bener.
 
-Ngapa aturan struktural dibutuhaké? Kanggo tuladha iki, pilih rong atom predikat biasa sing béda
-lan aja nganggo konstanta logis. Kontraksi (\RightR{\Contraction}, \LeftR{\Contraction})
+Ngapa aturan struktural dibutuhaké?
+Kontraksi (\RightR{\Contraction}, \LeftR{\Contraction})
 dibutuhake, upamane, kanggo !!{prove} $\ \Sequent !A \lor \lnot !A$.
 Yen diwiwiti saka $!A \Sequent !A$, dhisik kita oleh $\Sequent !A,
 \lnot !A$ kanthi~\RightR{\lnot}. Banjur rong versi \RightR{\lor}
@@ -112,7 +102,7 @@ bisa digunakake runtut: sapisan kanggo oleh $!A \lor \lnot !A$ saka
 $\lnot !A$, lan sapisan kanggo oleh $!A \lor \lnot !A$ saka~$!A$.
 Asile yaiku $\ \Sequent !A \lor \lnot !A, !A \lor \lnot !A$.
 Dadi supaya oleh $\Sequent !A \lor \lnot !A$ ing~\Log{G1c}, kita
-kudu bisa nggabungaké rong kedadéan !!{formula} sing padha
+kudu bisa ``ngontraksi'' rong kedadéan !!{formula} sing padha
 ing !!a{proof}:
 \[
 \Axiom$!A \fCenter !A$
@@ -126,16 +116,12 @@ ing !!a{proof}:
 \UnaryInf$\fCenter !A \lor \lnot !A$
 \DisplayProof
 \]
-Tanpa kontraksi, aturan pungkasan mung bisa njupuk salah siji
-disjung minangka premis. Ora ana disjung sing sahih dhéwé kanggo
-atom predikat biasa iki.
 Pancen ana sekuen valid sing ora bisa !!{prove} ing~\Log{G1c} tanpa
-pelemahan utawa kontraksi. Upamane, pilih $!A$ lan~$!B$ minangka formula atomik kang béda.
-Bukti $!A \Sequent !B \lif !A$ kang mung nganggo aksioma lan aturan
-logis kudu dipungkasi nganggo \RightR{\lif}, kanthi
-$!B, !A \Sequent !A$ minangka premis. Premis iki dudu aksioma
-lan dudu konklusi aturan logis. Kanthi \LeftR{\Weakening}, kita
-oleh bukti iki:
+pelemahan utawa kontraksi. Upamané, !!a{proof} kanggo sekuen
+$!A \Sequent !B \lif !A$ ing~\Log{G1c} kudu dipungkasi nganggo
+\RightR{\lif} (amarga mung $!B \lif !A$ sing bisa dadi formula utama),
+lan iki mbutuhaké $!B, !A \Sequent !A$ minangka premis. Kanggo olèh
+premis iki saka aksioma $!A \Sequent !A$ dibutuhaké \LeftR{\Weakening}:
 \[
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\Weakening}}
@@ -145,11 +131,8 @@ oleh bukti iki:
 \DisplayProof
 \]
 
-Ing \Log{G3c}, aturan kontraksi lan pelemahan ora dibutuhake
-minangka aturan primitif. Pelemahan ora perlu minangka aturan primitif amarga formula sisih
-bisa ditambahaké marang kabèh sekèn ing wit bukti kanthi njaga syarat
-kesegaran eigenparameter.
-Kontraksi umumé
+Ing \Log{G3c}, aturan kontraksi lan pelemahan babar pisan ora
+dibutuhaké. Pelemahan wis kalebu ing aksioma. Kontraksi umumé
 bisa disingkiri kanthi nggabungake rong salinan konteks $\Gamma$,
 $\Delta$ ing aturan rong premis dadi siji. \Log{G1c} lan \Log{G3c}
 loro-lorone duwe aturan sing ``nuduhake konteks sing padha'' iki.

@@ -41,11 +41,10 @@ kang nindakake iki, tindakna langkah-langkah iki:
     \item Alfabet pitane yaiku $\Sigma \cup \Sigma'$.
     \item Kahanan wiwitane yaiku~$q_0$.
     %
- Yèn alfabeté béda, tambahna transisi kang tetep ing kahanan lan posisi sirah kang padha nalika nemoni simbol asing, tanpa ngowahi simbol. Kanggo kahanan mandheg, ora ana tambahan transisi. Gunakna transisi kang wis dijembarake menyang alfabet gabungan.
     \item Fungsi transisine yaiku fungsi $\delta''$ iki:
     \[\delta''(q,\sigma) =
     \begin{cases}
-      \delta(q,\sigma) & \text{yen $q \in Q$ lan transisine ditegesi}\\
+      \delta(q,\sigma) & \text{yen $q \in Q$}\\
       \delta'(q,\sigma) & \text{yen $q \in Q'$}\\
       \tuple{q_0', \sigma, \TMstay} & \text{yen $q \in Q$ lan
       $\delta(q,\sigma)$ ora ditegesi}
@@ -85,7 +84,7 @@ kanthi nggambar diagram kahanan mesin panambah.
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -109,7 +108,7 @@ maca guratan kapisan saka asil mesin panambah.
   \node[state]         (E) [below left of=D] {$q_4$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -140,7 +139,7 @@ Diagram pungkasan kudune kaya ing \olref{fig:combined}.
   \node[state]         (6) [left of=5]  {$q_9$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+            edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge node {\TMtrans{\TMstroke}{\TMblank}{\TMleft}} (D)
@@ -183,6 +182,6 @@ Diagram pungkasan kudune kaya ing \olref{fig:combined}.
 \begin{prob}
     Wenehana mesin Turing tertib kang ngitung $f(x) = x+2$
     kanthi njupuk mesin~$M$ saka
-    \cref{tur:mac:dis:prob:disc-succ} lan mbangun $M \frown M$.
+    \zcref{tur:mac:dis:prob:disc-succ} lan mbangun $M \frown M$.
 \end{prob}
 \end{document}

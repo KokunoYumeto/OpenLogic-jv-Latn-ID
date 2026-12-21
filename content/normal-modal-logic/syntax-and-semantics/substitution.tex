@@ -11,8 +11,8 @@
 \olsection{Substitusi Simultan}
 
 Sawijining \emph{instansi} saka !!a{formula}~$!A$ iku asil
-ngganti kabeh kemunculan siji utawa luwih !!{propositional variable}s ing~$!A$
-nganggo !!{formula}s kang cocog, kanthi simultan. Kita kerep ngrujuk marang instansi
+ngganti kabeh kedadeyan !!a{propositional variable} ing~$!A$
+nganggo !!{formula} liyane. Kita kerep ngrujuk marang instansi
 saka !!{formula}s, nalika ngrembug validitas lan nalika ngrembug
 !!{derivability}. Mula, gagasan iki perlu ditegesi kanthi cetha.
 
@@ -57,10 +57,10 @@ saka !!{formula}s, nalika ngrembug validitas lan nalika ngrembug
           \subst{!D_n}{p_n}}$ iku
         \[(\SSubst{!B}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}} \liff
           \SSubst{!C}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}).\]}}{}
-    \tagitem{prvBox}{\indcase{!A}{\Box !B}{%
+    \item \indcase{!A}{\Box !B}{%
         $\SSubst{\indfrm}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ iku
         $\Box
-        \SSubst{!B}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}.$}}{}
+        \SSubst{!B}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}.$}
     \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{%
         $\SSubst{\indfrm}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ iku
         $\Diamond
@@ -69,7 +69,6 @@ saka !!{formula}s, nalika ngrembug validitas lan nalika ngrembug
   !!{formula} $\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
     \subst{!D_n}{p_n}}$ diarani \emph{instansi substitusi}
   saka~$!A$.
-Tag bikondisional lan Box dicocogake karo syarat pembentukan basa.
 \end{defn}
 
 \begin{ex}
@@ -86,17 +85,16 @@ Tag bikondisional lan Box dicocogake karo syarat pembentukan basa.
       karo substitusi kang ditindakake siji-siji; upamane bandhingna
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ ing ndhuwur karo
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$, kang asile:}
-    \Diamond(\lnot\Box p_1 \lif p_3) & \lif \Subst{\Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ yaiku,}\\
+    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ yaiku,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{lan karo $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$:}
-    \Diamond(p_2 \lif p_3) & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ yaiku,}\\
+    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ yaiku,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).
   \end{align*}
-Ing iterasi kapisan, lebokna D2 kanggo saben kedadéan p2, kalebu kedadéan ing antesèden.
 \end{ex}
 
 \end{document}

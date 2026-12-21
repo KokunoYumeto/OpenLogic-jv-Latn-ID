@@ -55,13 +55,11 @@ mbuktekake $\eq[(a' + \num{n}')][(a + \num{n}')']$. Kita nduweni:
 \begin{align}
   \Th{Q} & \Proves \eq[(a' + \num n')][(a' + \num n)'] \quad
   \text{miturut aksioma $!Q_5$} \ollabel{step5}\\
-  \Th{Q} & \Proves \eq[(a' + \num n)'][((a + \num n)')'] \quad
-  \text{hipotesis induksi lan kongruensi penerus} \ollabel{step6}\\
-  \Th{Q} & \Proves \eq[((a + \num n)')'][(a + \num n')'] \quad
-  \text{aksioma $!Q_5$ lan kongruensi penerus} \notag\\
   \Th{Q} & \Proves \eq[(a' + \num n')][(a + \num n')'] \quad
-  \text{miturut \olref{step5}, \olref{step6} lan transitivitas.} \notag
-\end{align} Langkah induksi nggunakake hipotesis kanggo n, kongruensi penerus, lan Q5 kanggo loro suku. Transitivitas banjur menehi asil kanggo n tambah siji.
+  \text{hipotesis induksi} \ollabel{step6}\\
+  \Th{Q} & \Proves \eq[(a' + \num n)'][(a + \num n')'] \quad
+  \text{miturut \olref{step5} lan \olref{step6}.} \notag
+\end{align}
 \end{proof}
 
 Perlu dielingake maneh yen iki luwih ringkih tinimbang nyatakake yen
@@ -187,9 +185,9 @@ $\eq[(c' + b)'][\num{m}']$. Miturut $!Q_5$,
 $\eq[(c' + b)'][(c' + b')]$. Mula $\eq[(c' +
 b')][\num{m}']$. Kita entuk
 $\lexists[u][\eq[(u' + b')][\num{m+1}]]$ kanthi ngenalake kuantor
-eksistensial marang~$c$ lan ngelingi yen $\num{m}' \ident
+eksistensial marang~$c'$ lan ngelingi yen $\num{m}' \ident
 \num{m+1}$. Dadi yen $b < \num{m}$, mula $b' < \num{m+1}$ lan
-$a < \num{m+1}$. Ing langkah Q5, pilih saksi c, kang penerusé ana ing jumlah kasebut.
+$a < \num{m+1}$.
 
 Saiki upamana $\num{m} < b$, yaiku $\lexists[z][\eq[(z' +
 \num{m})][b]]$. Upamana $c$ iku~$z$ kang dimaksud, yaiku
@@ -208,12 +206,12 @@ entuk disjungsi kang cocog kanggo~$m+1$ lan~$a$.
   
 \begin{prop}
 \ollabel{prop:rep-minimization}
-Yen fungsi kang diwakili iku reguler lan $!A_g(x, z, y)$ makili $g(x, z)$ ing~$\Th{Q}$, mula
+Yen $!A_g(x, z, y)$ makili $g(x, z)$ ing~$\Th{Q}$, mula
 \[
 !A_f(z,y) \ident !A_g(y, z, \Obj 0) \land \lforall[w][(w < y \lif \lnot
   !A_g(w, z, \Obj 0))]
 \]
-makili $f(z) = \umin{x}{[g(x, z) = 0]}$. Regularitas njamin anané nol kanggo saben input, mula minimisasi ngasilaké nilai kanggo saben input.
+makili $f(z) = \umin{x}{[g(x, z) = 0]}$.
 \end{prop}
 
 \begin{proof}

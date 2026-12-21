@@ -15,21 +15,7 @@
 
 \olsection{Sipat-sipat \usetoken{S}{derivability}}
 
-\begin{editorial}
-Bagean iki nggunakake panyajian aksioma klasik kang kapisah. Ax0 dumadi
-saka kabeh instansi tautologi proposisional. Ax1 dumadi saka
-$\lforall[x][!A] \lif \Subst{!A}{t}{x}$, kanthi $t$ !!{free for} $x$;
-Ax2 yaiku $\lforall[x][(!A \lif !B)] \lif (\lforall[x][!A] \lif \lforall[x][!B])$;
-lan Ax3 yaiku $!A \lif \lforall[x][!A]$ nalika $x$ ora bébas ing $!A$.
-Kabeh penutupan universal winates saka aksioma iki uga aksioma.
-Yèn kuantor eksistensial primitif, lebokna uga kabeh penutupan universal
-winates saka $\lexists[x][!A] \liff \lnot\lforall[x][\lnot !A]$.
-Aturan inferensi siji-sijiné yaiku modus ponens. Ing kéné
-$\mathsf{Thm}_\Gamma$ iku himpunan kang diasilaké saka aksioma lan
-$\Gamma$ nganggo aturan iku, mula saben !!{derivation} mung nggunakake
-premis kang cacahé winates. Jeneng Ax0--Ax3 lan bukti ing ngisor iki
-nuding marang panyajian iki, dudu aturan kuantor ing \olref[qua]{sec}.
-\end{editorial}
+
 
 \begin{prop}[Monotonisitas] Yèn $\Gamma \subseteq \Delta$ lan $\Gamma \Proves !A$,
 mula uga $\Delta \Proves !A$. \end{prop}
@@ -101,7 +87,6 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, mula $\Gamma \Proves \lfalse$.
 
 \item Anggepen $\Gamma_0 \cup \{ !A \} \Proves \lfalse$ lan
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
-(Subskrip nol dicocogaké karo premis winates ing derivasi; pratelan umum tetep.)
 
 \begin{derivation} 
 1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & asumsi \\
@@ -141,7 +126,6 @@ Anggepen $\Gamma_0 \Proves !A \land !B$
 2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
 3. & $\Gamma_0 \Proves !A$ & MP 1, 2 \\ 
 \end{derivation}
-(Larik pungkasan MP ngasilaké pérangan konjungsi kapisan, dudu disjungsi.)
 
 Mula $\Gamma \Proves !A$. !!{derivation} kang padha carané
 uga nuduhaké yèn $\Gamma \Proves !B$.}}
@@ -153,7 +137,6 @@ uga nuduhaké yèn $\Gamma \Proves !B$.}}
 \tagitem{defIf}{}{ \iftag{probIf}{Gladhen.}{
 Pilih subhimpunan winates $\Gamma_0,\Gamma_1 \subseteq \Gamma$
 saéngga $\Gamma_0 \Proves !A$ lan $\Gamma_1 \Proves !A \lif !B $.
-(Rong himpunan premis winates diwènèhi jeneng béda banjur digabung. Nggunakaké siji himpunan premis umum uga sah; iki nyelarasaké notasi karo larik pungkasan.)
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !A$ & asumsi \\ 
@@ -237,7 +220,6 @@ Miturut generalisasi (\olref{thm:Generalization}), $\Gamma'
 monotonisitas $\Gamma \Proves
 \lforall[x][\Subst{!A}{x}{c}]$, kaya kang dikarepaké.
 \end{proof}
-(Kasus aksioma ing pamriksan saben larik nganggo indeks larik iku, dudu mung rumus pungkasan.)
 
 \begin{explain}
 Tujuan kita yaiku ngganti syarat ing \olref{thm:WeakGen} yèn $x$
@@ -262,7 +244,6 @@ substitusi $\Subst{}{y}{c}$. Dadi ana kemunculan $c$
 ing cakupan $\lforall[x]$, saéngga $x$ ora
 !!{free for} $c$ ing $!A$.
 \end{proof}
-(Formula kang diuji ing ukara kapisan padha karo formula ing lemma, yaiku asil ngganti konstanta kanthi variabel.)
 
 \begin{lem}[Panggantèn Variabel Kaiket]
 \ollabel{lem:ChangeBdVar} 
@@ -293,7 +274,6 @@ Téoréma Deduksi sapisan manèh mènèhi $\Proves
 Bukti kanggo $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
 [\Subst{!A}{x}{c}]$ simètris, mula dudutané manut aturan Taut.
 \end{proof}
-(Ing aksioma instansiasi, kuantor universal mung nyakup sisih kiwa implikasi, dudu kabèh implikasi. Larik iki dicocogaké karo formula derivabilitas kang langsung sabanjuré.)
 
 \begin{thm}[Generalisasi Kuwat tumrap Konstanta]
 \ollabel{thm:StrongGen} 

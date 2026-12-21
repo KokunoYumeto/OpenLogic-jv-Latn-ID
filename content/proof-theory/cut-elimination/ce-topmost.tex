@@ -72,11 +72,8 @@ $= \cutrank{\pi}$ kanthi !!{height} cut $< \cheight{\pi}$,
 utawa pangkat cuté~$< \cutrank{\pi}$. Kahanan
 $\cheight{\pi} = 0$ (kaloro premis aksioma) katangani
 déning kahanan~A lan~B. Kahanan $\cheight{\pi} > 0$
-katangani déning kahanan C--E.
-Versi kapisan kahanan A lan B nganggep aksiomané minangka aksioma
-identitas atomik; versi alternatif ing ngisor uga nyakup aksioma falsitas.
+katangani déning kahanan C--D.
 
-(Dhuwur cut positif uga nyakup kahanan E, nalika formula cut dadi formula utama ing kaloro inferènsi pungkasan.)
 
 \paragraph{Kahanan A:}
 Ana $!B$ ing $\Gamma$ lan uga ing~$\Delta$.
@@ -119,11 +116,10 @@ Ing kahanan kapisan, $\pi_2$ iku !!a{proof} kanggo
 $!A, !A, \Gamma' \Sequent \Delta$ lan miturut admisibilitas
 \LeftR{\Contraction} (\olref[seq][inv]{prop:G3c-cont-adm})
 ana !!a{proof} kanggo $\Gamma \Sequent \Delta$.
-Ing kahanan kapindho, $\pi_1$ iku !!a{proof} kanggo
+Ing kahanan kapindho, $\pi_2$ iku !!a{proof} kanggo
 $\Gamma \Sequent \Delta', !A, !A$ lan miturut admisibilitas
 \RightR{\Contraction} kita ngolèhaké !!a{proof} kanggo
 $\Gamma \Sequent \Delta$.
-(Bukti premis kiwa kang mbutuhaké kontraksi ing suksèden diwènèhi label kapisan; label kapindho kanggo premis tengen.)
 
 \paragraph{Kahanan B:} Salah siji premis iku aksioma kanthi
 wujud~$\lfalse, \Gamma' \Sequent \Delta'$. Yèn premis kiwa
@@ -184,12 +180,11 @@ ing ngendi $R$ ana sawisé~\CutCS{}:
 \RightLabel{\CutCS}
 \BinaryInf$\Gamma, \Pi \fCenter \Delta', !D, \Lambda$
 \RightLabel{$R$}
-\UnaryInf$\Gamma \fCenter \Delta', !D, !D$
+\UnaryInf$\Gamma, \fCenter \Delta', !D, !D$
 \DisplayProof
 \]
 Kita migunakaké pelemahan kang njaga !!{height} kanggo ngolèhaké
 $\pi_1'$ lan $\pi_3'$ saka $\pi_1$ lan $\pi_3$ miturut urutané.
-(Koma kang kari ing antarane kontèks antesèden lan tandha sekèn dibusak.)
 
 Amarga urutan \CutCS{} lan~$R$ dibalik, iki diarani
 ``ngowahi urutan cut munggah ngliwati~$R$.'' Tumindak iki
@@ -286,7 +281,7 @@ Saiki anggepen $\pi$ pungkasané kaya mangkéné:
 \UnaryInf$!A, \lexists[x][!B(x)], \Gamma' \fCenter \Delta$
 \RightSubproofLabel{$\pi_2$}
 \RightLabel{\CutCS}
-\BinaryInf$\lexists[x][!B(x)], \Gamma' \fCenter \Delta$
+\BinaryInf$\Gamma' \fCenter \Delta$
 \DisplayProof
 \]
 Hipotesis induksi kita trapaké manèh marang
@@ -308,7 +303,6 @@ variabel eigen kanggo~\LeftR{\lexists} ing~$\pi_2$
 njamin $c$ ora ana ing $\lexists[x][!B(x)]$, $\Gamma'$,
 utawa~$\Delta$. Pungkasané, trapna
 \olref[seq][inv]{prop:G3c-cont-adm}.
-(Aturan cut kanthi kontèks kang padha njaga formula eksistensial ing antesèden. Formula iki ora bisa dibusak saka dudutan cut.)
 
 
 \paragraph{Kahanan D:}
@@ -352,7 +346,7 @@ lan
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
-\Deduce$\Gamma \fCenter \Delta', !B \land !C, !C, !A$
+\Deduce$\Gamma \fCenter \Delta, !B \land !C, !C, !A$
 \AxiomC{}
 \RightLabel{$\pi_4'$}
 \Deduce$!A, \Gamma \fCenter \Delta', !B \land !C, !C$
@@ -369,7 +363,6 @@ uga diolèhaké saka $\pi_3$ lan~$\pi_4$ kanthi
 pelemahan kang njaga !!{height} saka $\pi_3$ lan~$\pi_4$
 miturut urutané, yaiku nambah
 $!B \land !C$ ing tengen.
-(Kontèks suksèden nganggo prima ing larik iki, sadurungé konjungsi kang ditulis kanthi cetha.)
 
 Hipotesis induksi menehi !!{proof}s~$\pi_5$ lan~$\pi_6$
 ing \Log{G3c} kanggo
@@ -386,14 +379,13 @@ nganggo aturan~$\RightR{\land}$:
 \RightLabel{$\pi_6$}
 \Deduce$\Gamma \fCenter \Delta', !B \land !C, !C$
 \RightLabel{\RightR{\land}}
-\BinaryInf$\Gamma \fCenter \Delta', !B \land !C, !B \land !C$
+\BinaryInf$\Gamma \fCenter \Delta, !B \land !C, !B \land !C$
 \DisplayProof
 \]
 Kanggo ngolèhaké !!a{proof} kanggo
 $\Gamma \Sequent \Delta$, yaiku
 $\Gamma \fCenter \Delta', !B \land !C$, trapna
 \olref[seq][inv]{prop:G3c-cont-adm} (admisibilitas kontraksi).
-(Larik dudutan aturan konjungsi uga nganggo kontèks prima, supaya salinan konjungsi ora dicacah kaping telu.)
 
 \paragraph{Kahanan E: Nyuda cut.}
 Kahanan pungkasan iki nalika $\pi_1$ lan $\pi_2$ kaloroné
@@ -402,9 +394,8 @@ Ana enem kahanan, siji kanggo saben !!{main operator}
 kang bisa ana ing~$!A$.
 
 Ing saben kahanan, \CutCS{} kanthi !!{formula} cut~$!A$
-diowahi dadi siji utawa luwih cut tumrap sub-!!{formula}s sejati
-saka~$!A$ utawa instans substitusi saka matriks formula mawa kuantor,
-kabèh kanthi jero luwih cilik, yaiku !!{formula}s aktif saka inferènsi-inferènsi
+diowahi dadi siji utawa luwih cut tumrap sub-!!{formula}s
+saka~$!A$, yaiku !!{formula}s aktif saka inferènsi-inferènsi
 kang~$!A$ dadi !!{formula} utamané. Mula kahanan iki
 biasané diarani ``reduksi'' utawa ``konversi'' inferènsi cut.
 
@@ -524,8 +515,8 @@ mula hipotesis induksi bisa ditrapaké manèh lan ngasilaké
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''[!B \Sequent {}]$}
-\Deduce$!C, !B, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
@@ -584,7 +575,6 @@ kanthi pelemahan kang njaga !!{height}. (!!{proof} iki
 nduwèni pangkat cut kang padha nanging !!{height} cut
 luwih cilik.) Mula kita ngolèhaké !!a{proof}~$\pi_2''$
 kanggo $!B(t), \Gamma \fCenter \Delta$.
-(Pelemahan antesèden ing premis kapindho mènèhi kontèks kang padha kanggo aturan cut.)
 
 !!{proof}~$\pi_1'$ nduwèni sekèn pungkasan
 $\Gamma \Sequent \Delta, !B(c)$, ing ngendi $c$~variabel
@@ -594,10 +584,7 @@ ing~$!B(x)$, $\Gamma$, utawa~$\Delta$. Kita anggep
 ing inferènsi~$\RightR{\lforall}$ kang nyusul iki lan
 mung ana ing sadhuwuré, yaiku mung ana ing~$\pi_1'$,
 lan dudu variabel eigen sawijining inferènsi ing~$\pi_1'$.
-Yèn $x$ ora bébas ing~$!B(x)$, pilih $t$ minangka konstanta seger;
-iki ora ngowahi~$!B(t)$. Ganti jeneng saben eigenvariabel
-ing~$\pi_1'$ kang ana ing~$t$ nganggo konstanta seger, tanpa
-ngowahi sekèn pungkasan utawa dhuwuré bukti.
+Amarga $c$ ora ana ing~$\pi_2$, mula ora bisa ana ing~$t$.
 Miturut \olref[seq][qua]{lem:subst-regular},
 !!{proof}~$\Subst{\pi_1'}{t}{c}$ iku !!a{proof} kanggo
 $\Gamma \Sequent \Delta, !B(t)$. Saiki hipotesis induksi
@@ -630,12 +617,11 @@ apa kang kudu dibuktekaké, yaiku wujudé $\pi$ ing kahanan iki.)
 \end{prob}
 
 \begin{prob}
-Priksanen subkahanan saka kahanan~C ing bukti
+Priksanen subkahanan saka kahanan~D ing bukti
 \olref{lem:cut-adm-G3c} nalika $!A$ dudu formula utama
 ing inferènsi pungkasan~$\pi_1$ kang nganggo
 ~$\LeftR{\lforall}$.
 \end{prob}
-(Aturan kuantor universal kiwa nduwèni siji premis, mula gladhen iki kalebu kahanan C.)
 
 \begin{prob}
 Priksanen subkahanan saka kahanan~E ing bukti
@@ -665,25 +651,23 @@ $!A \ident (!B \lif !C)$, $\pi$ kita owahi dadi
 \RightLabel{$\pi_1'$}
 \Deduce$!B, \Gamma \fCenter \Delta, !C$
 \AxiomC{}
-\RightLabel{$\pi_2''[!B \Sequent {}]$}
-\Deduce$!C, !B, \Gamma \fCenter \Delta$
+\RightLabel{$\pi_2''$}
+\Deduce$!C, \Gamma \fCenter \Delta$
 \RightLabel{\CutCS}
 \BinaryInf$!B, \Gamma \fCenter \Delta$
 \RightSubproofLabel{$\pi_1''$}
 \RightLabel{\CutCS}
-\BinaryInf$\Gamma \fCenter \Delta$
+\BinaryInf$!B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
 \CutCS{} sisih ndhuwur ing antarané $\pi_1'$ lan $\pi_2''$
 nduwèni pangkat cut lan !!{height} cut kang luwih cilik
-tinimbang~$\pi$. Nanging bukti kang diasilaké kanthi ngilangi cut ndhuwur bisa
-nduwèni !!{height} luwih gedhé, mula cut ngisor kang nganggo bukti
-iku ora mesthi nduwèni !!{height} cut luwih cilik tinimbang~$\pi$. Amarga
+tinimbang~$\pi$. Nanging !!{proof}~$\pi_1''$---asil
+ngetrapaké hipotesis induksi---wis ora nduwèni !!{height} cut
+kang luwih cilik tinimbang~$\pi$. Amarga
 !!{formula} cut saka \CutCS{} sisih ngisor yaiku $!B$,
 \emph{pangkat} cuté tetep luwih cilik tinimbang pangkat
 cut~$\pi$.
-(Pelemahan antesèden ing premis kapindho mènèhi kontèks kang padha kanggo aturan cut.)
-(Cut pungkasan ngilangi formula aktif saka antesèden, mula dudutané mung kontèks sadurungé.)
 
 \olref{lem:cut-adm-G3c} nuduhaké yèn siji inferènsi
 \CutCS{} kang paling dhuwur bisa diilangi saka !!a{proof}.

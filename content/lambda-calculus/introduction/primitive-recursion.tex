@@ -12,28 +12,28 @@
 Nalika tekan rekursi primitif, pungkasane ana
 pakaryan kang kudu ditindakake. Kita kudu
 lumaku kanthi sawetara tahap. Kaya sadurunge,
-upamana wis ana suku $G'$ lan $H'$ kang
-saben-saben !!{lambda define} fungsi total $g$
-lan~$h$. Kita arep nemokake suku $F'$ kang
+upamana wis ana suku $G$ lan $H$ kang
+saben-saben !!{lambda define} fungsi $g$
+lan~$h$. Kita arep nemokake suku $H$ kang
 !!{lambda define}s fungsi~$f$ kang ditetepake
 dening
 \begin{align*}
 f(0, \vec z) & = g(\vec z) \\
-f(x+1, \vec z) & = h(x, f(x,\vec z), \vec z).
+f(x+1, \vec z) & = h(z, f(x,\vec z), \vec z).
 \end{align*}
 Dadi, umume, yen ana suku lambda $G'$
-lan~$H'$, cukup nemokake suku~$F'$ saengga
+lan~$H'$, cukup nemokake suku~$F$ saengga
 \begin{align*}
-F'(\num{0}, \vec z) & \equiv G'(\vec z) \\
-F'(\overline{n+1}, \vec z) & \equiv H'(\num{n}, F'(\num{n}, \vec z), \vec z).
+F(\num{0}, \vec z) & \equiv G(\vec z) \\
+F(\overline{n+1}, \vec z) & \equiv H(\num{n}, F(\num{n}, \vec z), \vec z)
 \end{align*}
 kanggo saben wilangan asli~$n$; amarga
 $G'$ lan~$H'$ !!{lambda define} $g$
 lan~$h$, yen numeral $\num{\vec m}$
 diselehake kanggo $\vec z$,
-kanthi induksi marang $n$, $F'(\num{n}, \num{\vec m})$ bakal
+$F(\num{n+1}, \num{\vec m})$ bakal
 direduksi nganti wujud normal kang
-menehi asil kang bener. G-prima lan H-prima iku suku kang diwènèhaké. F-prima iku suku kang digolèki. Fungsi h nampa indeks sadurungé x. Pratelan numerik langsung iki kanggo g lan h total; kasus parsial umum dijupuk ing pungkasan \olref[min]{sec}. Yèn g parsial lan h konstan, h bisa mbuwang nilai sadurungé kang ora ditegesi.
+menehi asil kang bener.
 
 Nanging kanggo iki, cukup nemokake
 suku~$F$ kang nyukupi
@@ -42,12 +42,12 @@ F(\num 0) & \equiv G \\
 F(\overline {n+1}) & \equiv H(\num{n},F(\num{n}))
 \intertext{kanggo saben wilangan asli $n$, kanthi}
 G & = \lambd[\vec z][G'(\vec z)] \text{ lan}\\
-H(u,v) & = \lambd[\vec z][H'(u,v(\vec z),\vec z)].
+H(u,v) & = \lambd[\vec z][H'(u,v(u,\vec z),\vec z)].
 \end{align*}
-Tetepna $F'(u,\vec z)=F(u)(\vec z)$. Tegese, kanthi akal-akalan notasi lambda,
+Tegese, kanthi akal-akalan notasi lambda,
 kita ora perlu maneh mikirake paramèter
 tambahan $\vec z$: paramèter iku dilebokake
-ing notasi abstraksi lambda. V wis fungsi saka parameter sawise indeks dipasang, mula ora nampa indeks u maneh.
+ing notasi abstraksi lambda.
 
 Sadurunge netepake suku $F$, kita perlu
 cara kanggo nangani pasangan terurut.
@@ -88,7 +88,7 @@ tengen, yaiku $(P)_0$ lan $(P)_1$.
 Kita bakal nggunakake notasi pungkasan iki.
 
 \begin{lem}
-Fungsi total kang !!{lambda definable}
+Fungsi kang !!{lambda definable}
 katutup tumrap rekursi primitif.
 \end{lem}
 
@@ -119,7 +119,7 @@ kang nindakake transisi saklangkah iki.
 Rinciane kaya mangkene. Tetepna $T(u)$
 kanthi
 \[
-T(u) = \tuple{\fn{Succ}((u)_0), H((u)_0,(u)_1)}.
+T(u) = \tuple{S((u)_0), H((u)_0,(u)_1)}.
 \]
 Saiki gampang dipriksa yen kanggo saben
 wilangan~$n$,
@@ -171,7 +171,7 @@ klausa kapindho. Dadi kita wis nuduhake
 $F(\num 0) \equiv G$ lan, kanggo saben
 $n$, $F(\num {n+1}) \equiv H(\num
 n, F(\num{n}))$, persis kaya kang
-dibutuhake. Persamaan suku lumaku kanggo sembarang G lan H. Kanggo fungsi parsial, persamaan iki waé durung njamin manawa nilai kang ora ditegesi bakal tetep ora ditegesi.
+  dibutuhake.
 \end{proof}
 
 \end{document}

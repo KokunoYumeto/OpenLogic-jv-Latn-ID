@@ -25,18 +25,18 @@ katut saka konstruksi himpunan kang ora bisa diukur déning Vitali
 ing \citeyear{Vitali1905}. Nanging pérangan teori himpunan ing
 kaloro buktiné padha banget. Béda wigatiné yaiku Banach--Tarski
 mbagi dadi pérangan \emph{winates} cacahé, déné Paradoks Vitali
-mbagi dadi pérangan \emph{tanpa wates nanging kaétung}. Nalika njlentrehake tuladha bunderan kanthi jeruji,
-\citet[kaca~2]{Weston2003} ngandharake yen tuladha iki ``ora nganti semono
-nggumunaké kaya Paradoks Banach--Tarski, nanging nuduhaké yèn
-paradoks géometris bisa muncul sanadyan ing kahanan kang prasaja.''
+mbagi dadi pérangan \emph{tanpa wates nanging kaétung}. Miturut
+\citet{Weston2003}, Paradoks Vitali ``mesthi ora pati nggumunaké
+kaya Paradoks Banach--Tarski, nanging nuduhaké yèn paradoks géometris
+bisa muncul sanadyan ing kahanan kang `prasaja'.''
 
 Paradoks Vitali ngrembug wujud rong dimensi, yaiku bunder.
 Mula kita makarya ing bidang $\Real^2$. Anggepen $\rotationsgroup$
-iku himpunan rotasi titik-titik ngubengi titik asal kanthi arah
-jarum jam, kanthi sudut kang kelipatan \emph{rasional} saka puteran wutuh
-lan diwakili ing $[0,2\pi)$. Ing ngisor iki ana sawatara kasunyatan
-aljabar babagan $\rotationsgroup$; bukti bakal njlentrehaké tegesé:
-Rasional iku pengali puteran wutuh, dudu nilai radian. Pilihan iki njaga komposisi, invers lan pemetaan sudut kaping pindho.
+iku himpunan rotasi titik-titik ngubengi titik asal (miturut arah
+jarum jam) kanthi nilai radian \emph{rasional} ing $[0,2\pi)$. Ing
+ngisor iki ana sawatara kasunyatan aljabar babagan $\rotationsgroup$
+(yèn kowé ora mangertèni pratelan asil iki, buktiné bakal
+njlentrehaké tegesé):
 
 \begin{lem}\ollabel{rotationsgroupabelian}
 $\rotationsgroup$ mbentuk {grup} abelian miturut komposisi fungsi.
@@ -48,11 +48,9 @@ Iki unsur identitas ing $\rotationsgroup$, amarga
 $\comp{0_{\rotationsgroup}}{\rho} = \comp{\rho}{0_{\rotationsgroup}} =
 \rho$ kanggo sembarang $\rho \in \rotationsgroup$.
 
-Saben unsur nduwèni invers. Rotasi identitas dadi inversé dhéwé.
-Yèn $\rho \in \rotationsgroup$ muter kanthi sudut $r$ radian kang
-ora nol, mula $\rho^{-1} \in \rotationsgroup$ muter kanthi sudut
-$2\pi - r$ radian, saéngga $\rho \circ \rho^{-1} = 0_\rotationsgroup$.
-Identitas diurus dhewe amarga sudut puteran wutuh ora kalebu interval setengah mbukak.
+Saben unsur nduwèni invers. Yèn $\rho \in \rotationsgroup$ muter
+kanthi sudut $r$ radian, mula $\rho^{-1} \in \rotationsgroup$ muter
+kanthi sudut $2\pi - r$ radian, saéngga $\rho \circ \rho^{-1} = 0_\rotationsgroup$.
 
 Komposisi asosiatif: $\comp{\rho}{(\comp{\sigma}{\tau})} =
 \comp{(\comp{\rho}{\sigma})}{\tau}$ kanggo sembarang
@@ -73,8 +71,8 @@ dadi basis kanggo $\rotationsgroup$.
 \end{lem}
 
 \begin{proof}
-Anggepen $\rotationsgroup_{1}$ ngemot rotasi kanthi sudut
-kelipatan rasional saka puteran wutuh ing $[0, \pi)$; tetepna
+Anggepen $\rotationsgroup_{1}$ dumadi saka rotasi kanthi nilai
+radian rasional ing $[0, \pi)$; tetepna
 $\rotationsgroup_{2} = \rotationsgroup \setminus \rotationsgroup_1$.
 Miturut aljabar dhasar,
 $\Setabs{\comp{\rho}{\rho}}{\rho \in \rotationsgroup_1} =
@@ -90,9 +88,9 @@ Kita bakal mbagi $\onesphere$ kanthi relasi iki ing $\onesphere$:
 \[
 	r \sim s \emph{ yèn lan mung yèn }(\exists \rho \in \rotationsgroup)\rho(r) = s.
 \]
-Tegesé, rong titik ing $\onesphere$ gegandhengan yèn siji titik
-bisa dipindhah menyang sijiné kanthi rotasi sudut rasional kali
-puteran wutuh ngubengi titik asal. Ora nggumunaké yèn:
+Tegesé, rong titik ing $\onesphere$ gegandhèngan déning relasi iki
+yèn lan mung yèn titik siji bisa dipindhah menyang sijiné kanthi rotasi
+kang nilainé rasional ngubengi titik asal. Ora nggumunaké yèn:
 
 \begin{lem}
 $\sim$ iku relasi ekuivalensi.
@@ -167,7 +165,7 @@ Kanthi $\rotationsgroup_{1}$ lan $\rotationsgroup_{2}$ saka
 Iki partisi $\onesphere$ miturut \olref{vitalicover}, lan $D_1$
 lan $D_2$ pisah miturut \olref{vitalinooverlap}. Miturut konstruksi,
 $D_1$ bisa dipérang dadi himpunan-himpunan kaétung cacahé,
-$\funimage{\rho}{C}$ kanggo saben $\rho \in \rotationsgroup_1$.
+$\funimage{\rho}{C}$ kanggo saben $\rho \in R_1$.
 Himpunan-himpunan iki bisa diputer kanggo mbentuk salinan
 $\onesphere$, amarga $\onesphere = \bigcup_{\rho \in
 \rotationsgroup}\funimage{\rho}{C} = \bigcup_{\rho \in
@@ -179,7 +177,6 @@ $\onesphere$ saka $\onesphere$ kanthi mbagi dadi pérangan kaétung
 cacahé (yaiku $\funimage{\rho}{C}$ kang warna-warna) banjur
 mindhah kanthi gerak kaku: saben pérangan $D_1$ cukup diputer,
 déné saben pérangan $D_2$ dhisik ditranslasèkaké banjur diputer.
-Indeks potongan D kanthi indeks 1 yaiku anggota grup rotasi kang wis ditetepake, dudu simbol R kanthi indeks 1 kang ora ditetepake.
 
 Ayo kita ringkes siasat buktiné. Kita miwiti saka kasunyatan aljabar
 grup rotasi ing bidang. Grup iki digunakaké kanggo mbagi
@@ -194,7 +191,7 @@ Nanging kasunyatan aljabar mau ora gumantung marang Pilihan.
 Kita bakal ngringkes kanthi cekak.
 
 Kanggo Banach--Tarski, kita miwiti kanthi mbuktekaké analog saka
-\olref{disjointgroup}: \emph{grup bebas kanthi rong generator utawa luwih} bisa dipérang
+\olref{disjointgroup}: saben \emph{grup bebas} bisa dipérang
 dadi patang pérangan kang, miturut pangertèn intuitif, bisa
 ``dipindhah'' kanggo mbalèkaké rong salinan grup wutuh.\footnote{
 Kasunyatan yèn cukup \emph{patang} pérangan asalé saka
@@ -205,31 +202,24 @@ Kasunyatan yèn cukup \emph{patang} pérangan asalé saka
 rong rotasi tartamtu ngubengi titik asal ing $\Real^3$ ngasilaké
 grup rotasi bebas $F$.\footnote{Delengen
 \citet[Téoréma 2.1]{Wagon2016}.} (Nganti kéné durung ana Pilihan.)
-Ing wiwitan, kita nyingkirake titik-titik kang ajeg tumrap rotasi
-nonidentitas ing grup iki; cacahé titik iku kaétung. Ing lumahing
-kang isih kari, ora ana rotasi nonidentitas kang ndadèkaké titik ajeg.
-Saiki rong titik ing lumahing iki diarani ``padha jinisé'' yèn
-siji bisa dipindhah menyang sijiné kanthi rotasi ing~$F$.
+Saiki rong titik ing lumahing bal diarani ``padha jinisé'' yèn
+lan mung yèn siji bisa dipindhah menyang sijiné kanthi rotasi ing~$F$.
 Banjur kita \emph{migunakaké Pilihan} kanggo milih pas siji titik
 saka saben kelas ekuivalensi titik kang ``padha jinisé''.
 Kanthi nrapaké pambagian $F$ marang lumahing bal kaya ing
-\olref{pseudobanachtarski}, kita mbagi lumahing kang isih kari dadi patang
-pérangan kang bisa ``dipindhah'' kanggo ngasilaké rong salinan lumahing
-kang titik-titik pangecualiane wis disingkirake. Iki Paradoks Hausdorff
-\citep{Hausdorff1914}. Trik aljabar panyerepan himpunan titik ajeg kang
-kaétung banjur mènèhi dekomposisi winates kanggo kabèh lumahing bal.
-Iki mènèhi asil ing ngisor iki \citep[Téoréma 5.1]{Weston2003}:
-Grup bebas ing kene nduweni rong generator; ora kabeh grup bebas bisa dipisah kanthi paradoksal. Transfer potongan grup mbutuhake aksi bebas, mula titik ajeg kaetung diurus nganggo langkah panyerepan. Iki njlentrehake lingkup sketsa, dudu ngganti teorema lumahing utawa nambah bukti lengkap.
+\olref{pseudobanachtarski}, kita mbagi lumahing iku dadi patang
+pérangan kang bisa ``dipindhah'' kanggo ngasilaké rong salinan
+lumahing bal. Lan iki mbuktèkaké \citep{Hausdorff1914}:
 
-\begin{thm}[Paradoks Banach--Tarski kanggo lumahing bal (ing $\ZFC$)]
+\begin{thm}[Paradoks Hausdorff (ing $\ZFC$)]
 Lumahing sembarang bal bisa dipérang dadi sawatara pérangan winates
 cacahé, banjur disusun maneh kanthi rotasi lan translasi dadi
-rong salinan kang pisah saka lumahing bal mau.
+rong salinan kang pisah saka bal mau.
 \end{thm}
 
 Isih dibutuhaké rong cara aljabar liya kanggo ngasilaké Téoréma
 Banach--Tarski kang jangkep, kang ngrembug ora mung lumahing bal
-nanging uga njero bal. Nanging iki mung tambahan ing bukti aljabar.
+nanging uga njero bal. Nanging, terus terang, iki mung pepaes ing kué aljabar.
 Mula Weston nulis:
 \begin{quote}
   [\ldots] asil babagan grup bebas iku \emph{langkah kunci} ing
@@ -251,31 +241,27 @@ Banach--Tarski''. Supaya guyonané bener, tulisana ing telung
 dimensi. Iki kita tinggalaké minangka gladhen kanggo pamaos.
 
 Cathetan pungkasan. Ing \olref[banach]{sec}, kita nyebut yèn
-pérangan bal kang dikasilaké ora kabèh bisa \emph{diukur}.
-Kanggo pérangan Vitali tartamtu kang digunakaké kanggo ngasilaké
-\olref{pseudobanachtarski}, saben pérangan ora bisa diukur tumrap ukuran
-dawa kang dinormalisasi lan invarian tumrap rotasi. Iki perlu dijlentrehaké.
+``pérangan'' bal kang dikasilaké ora bisa \emph{diukur}, nanging
+mesthi awujud ``sebaran tanpa wates'' kang ora bisa digambaraké.
+Semono uga panganggoné Pilihan kanggo ngasilaké
+\olref{pseudobanachtarski}. Kabèh iki perlu dijlentrehaké.
 
 Kita kudu nggambaraké sethithik dhasar teori ukuran (nanging iki
-\emph{mung} gambaran; bisa maca buku bab
-\emph{ukuran}). Ukuran ing himpunan $X$ mènèhi nilai
-$\mu(E) \in \Real$ marang saben $E$ ing sawijining
-``aljabar-$\sigma$'' ing $X$. Ing kéné kita nganggo ukuran
-nonnegatif kang domainé ditutup tumrap rotasi. Rincian liya
-ora wigati, kajaba fungsi $\mu$ kudu aditif kaétung:
+\emph{mung} gambaran; mbokmenawa kowé kepéngin maca katrangan
+ngenani \emph{ukuran} ing buku pasinaon). Netepaké ukuran kanggo
+himpunan $X$ iku mènèhi nilai $\mu(E) \in \Real$ marang saben $E$
+ing sawijining ``aljabar-$\sigma$'' ing $X$. Rinciané ora wigati,
+kajaba fungsi $\mu$ kudu manut prinsip aditivitas kaétung:
 ukuran gabungan kaétung saka himpunan-himpunan kang pisah iku
 gunggung ukurané siji-siji, yaiku
 $\mu(\bigcup_{n < \omega} X_n) = \sum_{n < \omega}\mu(X_n)$
 yèn $X_n$ pisah sepasang-sepasang. Himpunan diarani ``ora bisa
-diukur'' yèn ora kalebu domain ukuran kang lagi dirembug.
+diukur'' yèn ora ana ukuran kang bisa diwènèhaké kanthi trep.
 Saiki kita gunakaké $\rotationsgroup$ mau:
-Nonnegativitas, domain kang ditutup rotasi, lan makna ora bisa diukur relatif marang domain njlentrehake konvensi ukuran kang digunakake.
 
 \begin{cor}[Vitali]
-Anggepen $\mu$ ukuran ing aljabar-$\sigma$ saka himpunan pérangan
-$\onesphere$ kang ditutup tumrap rotasi, kanthi $\mu(\onesphere)=1$
-lan $\mu(\funimage{\rho}{X})=\mu(X)$ kanggo saben $X$ kang bisa diukur
-lan saben rotasi $\rho$. Mula
+Anggepen $\mu$ ukuran kang nyukupi $\mu(\onesphere) = 1$ lan
+$\mu(X) = \mu(Y)$ yèn $X$ lan $Y$ kongruen. Mula
 $\funimage{\rho}{C}$ ora bisa diukur kanggo saben
 $\rho \in \rotationsgroup$.
 \end{cor}
@@ -284,10 +270,10 @@ $\rho \in \rotationsgroup$.
 Kanggo bukti kanthi kontradiksi, anggepen salah sawijining bisa
 diukur. Jupuken $\mu(\funimage{\sigma}{C}) = r$ kanggo sawijining
 $\sigma \in \rotationsgroup$ lan $r \in \Real$. Kanggo sembarang
-$\rho \in \rotationsgroup$, himpunan $\funimage{\rho}{C}$ lan
+$\rho \in C$, himpunan $\funimage{\rho}{C}$ lan
 $\funimage{\sigma}{C}$ kongruen, mula
 $\mu(\funimage{\rho}{C}) = r$ kanggo saben
-$\rho \in \rotationsgroup$. Miturut \olref{vitalicover} lan
+$\rho \in C$. Miturut \olref{vitalicover} lan
 \olref{vitalinooverlap}, $\onesphere =
 \bigcup_{\rho \in \rotationsgroup}\funimage{\rho}{C}$ iku
 gabungan kaétung saka himpunan-himpunan kang pisah. Mula
@@ -298,8 +284,6 @@ gunggung ukuran kabèh $\funimage{\rho}{C}$, yaiku
 \]
 Nanging yèn $r = 0$, mula $\sum_{\rho \in \rotationsgroup}r = 0$;
 yèn $r > 0$, mula $\sum_{\rho \in \rotationsgroup}r = \infty$.
-Kaloroné nalisir angka siji ing sisih kiwa.
 \end{proof}
-Variabel rho lumaku ing grup rotasi, dudu himpunan wakil C kang anggotane titik-titik bunder.
 
 \end{document}

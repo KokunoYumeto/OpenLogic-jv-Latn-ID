@@ -20,7 +20,7 @@ ing cut mau dadi konklusi saka (\Elim{\lor} utawa
 !!{elimination} kang migunakaké minangka premis utama.
 
 Tuladhané, yèn inferènsi kang melu yaiku \Elim{\lor} lan
-\Elim{\land}, $!A \ident !B \land !C$, lan ana
+\Elim{\land}, $!A \ident !B \lor !C$, lan ana
 sub-!!{proof}~$\delta_1$ kang pungkasané mangkéné:
 \[
 \AxiomC{}
@@ -42,7 +42,6 @@ Kedadéan !!{formula}~$!A_n$ kang pungkasan ing cut iku
 konklusi saka~\Elim{\lor}, yaiku $!B \land !C$ kang ana ing ngisor.
 Kedadéan !!{formula}~$!A_{n-1}$ kang sadurungé pungkasan
 iku salah siji premis cilik saka~\Elim{\lor}.
-(Formula cut ing tuladha iki konjungsi B lan C, padha karo formula ing diagram.)
 
 Kanggo nyuda dawa cut iki, urutan inferènsi \Elim{\lor} lan
 \Elim{\land} bisa diijolaké (``dipermutasi''). Dadi,
@@ -68,25 +67,23 @@ subbukti~$\delta_1$ ing~$\delta$ diganti mangkéné:
 Cut kang mauné pungkasan ing premis \Elim{\land} ing sangisoré
 \Elim{\lor} saiki pungkasan ing premis salah siji inferènsi
 \Elim{\land} ing sandhuwuré premis cilik \Elim{\lor};
-tegesé, saben segmen kang cocog dadi luwih cekak~$1$. Segmen kang
-dadi asumsi tunggal bisa ora dadi cut manèh.
+tegesé, dawané saben cut mau suda~$1$.
 
 Kajaba iku, saben cut kang kabèh ana ing $\delta_2$, $\delta_3$,
 utawa $\delta_4$, utawa kabèh ana ing sanjabané~$\delta_1$
 ing~$\delta$, ora owah: cut mau isih nglibataké !!{formula}s kang
 padha lan ngliwati inferènsi kang padha, mula pangkat lan dawané
 padha karo cut kang cocog ing~$\delta$. Mula pangkat cut !!{proof}
-anyar ora mundhak. Yèn cut kang dipermutasi maksimal, pangkat cut
-suda, utawa tetep padha déné dawa cut suda.
-(Ukuran dawa cut mung ngitung cut kanthi pangkat maksimal. Permutasi cut kang pangkaté luwih cilik ora mesthi ngurangi ukuran iku.)
+anyar ora mundhak, lan dawa cut !!{proof} anyar luwih cendhèk
+tinimbang dawa cut !!{proof} lawas.
 
 \begin{prob}
-Sawisé konversi permutasi, paling ora siji segmen dadi luwih cekak~$1$
-lan bisa ora dadi cut manèh. Anggepen \Elim{\land} dipermutasi ngliwati
-\Elim{\lor} ing cut maksimal, lan pangkat cut tetep padha. Paling ora
-rong segmen maksimal dadi luwih cekak utawa ilang, mula dawa cut suda
-paling ora~$2$. Apa dawané bisa suda luwih saka~$2$ ing kahanan iki?
-Apa permutasi kaya mangkono malah bisa nyuda \emph{pangkat} cut?
+Sawisé konversi permutasi, dawané paling ora siji cut suda~$1$.
+Yèn kita mermutasi \Elim{\land} ngliwati \Elim{\lor}, satemené
+ana rong segmen cut kang dawané suda, mula ing kasus iki dawa cut
+!!{proof} suda paling ora~$2$. Apa dawa cut !!a{proof} bisa suda
+luwih saka~$2$ kanthi siji permutasi kaya mangkono?
+Apa \emph{pangkat} cut bisa suda?
 \end{prob}
 
 Proses mindhah aturan !!a{elimination} menyang sandhuwuré aturan
@@ -320,10 +317,9 @@ Wènèhana konversi permutasi kanggo \Elim{\lor} kang disusul
 
 \begin{prob}
 Wènèhana konversi permutasi kanggo \Elim{\lexists} kang disusul
-\Elim{\lexists}. Terangna kena apa syarat variabel eigen ora
-dilanggar ing kasus iki.
+\Elim{\exists}. Terangna kena apa ora ana syarat variabel eigen
+kang dilanggar ing kasus kang pungkasan.
 \end{prob}
-(Token aturan eksistensial ing gladhen lan andharan sabanjuré padha karo token ing diagram.)
 
 Kita kudu mastèkaké yèn ngetrapaké konversi permutasi ora
 nglanggar syarat variabel eigen. Coba delengen
@@ -346,9 +342,7 @@ nglanggar syarat variabel eigen. Coba delengen
 \BinaryInfC{$!C$}
 \DisplayProof
 \]
-Sadurungé pamindhahan, gantenana jeneng label asumsi kang dibusak supaya
-béda saka kabèh label kabuka kang bakal dipindhah menyang lingkupé.
-Gantenana iki dadi
+Yèn iki kita ganti nganggo
 \[
 \AxiomC{}
 \RightLabel{$\delta_2$}
@@ -356,28 +350,24 @@ Gantenana iki dadi
 \AxiomC{$\Discharge{!D}{x}$}
 \RightLabel{$\delta_3$}
 \DeduceC{$\lexists[x][!B(x)]$}
-\AxiomC{$\Discharge{!B(c_1)}{z_1}$}
-\RightLabel{$\delta_5^{(1)}$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
 \DeduceC{$!C$}
-\DischargeRule{\Elim{\lexists}}{z_1}
+\DischargeRule{\Elim{\lexists}}{z}
 \BinaryInfC{$!C$}
 \AxiomC{$\Discharge{!E}{y}$}
 \RightLabel{$\delta_4$}
 \DeduceC{$\lexists[x][!B(x)]$}
-\AxiomC{$\Discharge{!B(c_2)}{z_2}$}
-\RightLabel{$\delta_5^{(2)}$}
+\AxiomC{$\Discharge{!B(c)}{z}$}
+\RightLabel{$\delta_5$}
 \DeduceC{$!C$}
-\DischargeRule{\Elim{\lexists}}{z_2}
+\DischargeRule{\Elim{\lexists}}{z}
 \BinaryInfC{$!C$}
 \DischargeRule{\Elim{\lor}}{x\,y}
 \TrinaryInfC{$!C$}
 \DisplayProof
 \]
-Ing kéné $\delta_5^{(1)}$ lan $\delta_5^{(2)}$ iku salinan kang saben-saben
-diwènèhi jeneng seger kanthi mandhiri: gantenana $c$ nganggo konstanta
-seger kang béda $c_1,c_2$, lan gantenana jeneng kabèh label internal kang
-dibusak sarta variabel eigen kanthi konsisten, kanthi njaga label
-asumsi kabuka. Kita bisa kuwatir yèn variabel eigen~$c$ ana, umpamané, ing~$!D$.
+kita bisa kuwatir yèn variabel eigen~$c$ ana, umpamané, ing~$!D$.
 Pancen, asumsi $!D$ dibusak ing sandhuwuré
 $\Elim{\lexists}$ kang asli, mula ing !!{proof} asli formula mau ora ana
 ing asumsi kang isih kabuka ing sandhuwuré premis utama
@@ -389,27 +379,17 @@ dianggep reguler: saben variabel eigen dadi variabel eigen mung
 kanggo siji inferènsi lan mung ana ing sandhuwuré premis cilik
 \Elim{\lexists} ing !!{proof}. Mligi, $c$~ora bisa ana ing
 $\delta_3$ utawa~$\delta_4$.
-(Label discharge kang dipindhah dipilih seger marang label asumsi kabuka subbukti kang disalin. Konstanta eigen lan label discharge internal saben salinan uga dipilih seger supaya bukti asil reguler maneh; asumsi kabuka tetep njaga dependensi. Syarat eigen saben inferènsi waé ora njamin jeneng eigen unik sawisé duplikasi.)
 
-!!{proof} anyar nduwèni rong salinan~$\delta_5$. Yèn cut maksimal
-wiwit ing sub-!!{proof} iku, sanajan pungkasané ana ing sangisoré,
-duplikasi bisa ngalangi panyudaning dawa cut. Mula kita milih cut
-miturut kedadéan kapisané, ora mung titik pungkasané. Urutna kedadéan
-formula kanthi urutan anak sadurungé induk ing wit bukti kaya mangkéné:
-bukaken saben sub-!!{proof} langsung sadurungé konklusiné; ing inferènsi
-!!{elimination}, bukaken kabèh sub-!!{proof} premis minor sadurungé
-sub-!!{proof} premis mayor; enggonen urutan tetep kanggo premis liyane.
-Ing antarané cut maksimal, pilihen kang kedadéan kapisané paling awal
-ing urutan iki. Saben sub-!!{proof} sisih kang disalin ing permutasi
-dibukak sadurungé kedadéan kapisan kang dipilih. Mula ora ngemot
-kedadéan kapisan cut maksimal, kalebu cut kang terus ing sanjabané
-sub-!!{proof} iku. Segmen kang dipilih dadi luwih cekak utawa ilang.
-Segmen anyar ing konklusi eliminasi kang dipindhah nduwèni pangkat
-luwih cilik (komponèn utawa instansi matriks formula kang dieliminasi),
-utawa, kanggo \Elim{\lor} lan \Elim{\lexists}, wiwit ing
-sub-!!{proof} minor kang disalin, mula ora bisa nduwèni pangkat maksimal.
-Dadi pangkat cut suda, utawa tetep padha déné dawa cut suda. Urutan
-pamilihan kang padha bakal dienggo kanggo konversi reduksi.
-(Duplikasi cut maksimal bisa nambah ukuran, nanging ora mesthi ngalangi penurunan. Milih cut kang kedadéan kapisané paling awal ing urutan anak sadurungé induk njamin ora ana duplikasi maksimal kang kudu diitung.)
+Tuladha iki uga nuduhaké prakara liya. Gatèkna yèn !!{proof} anyar
+nduwèni rong salinan~$\delta_5$. Iki ateges yèn $\delta_5$ ngemot
+cut maksimal, kita \emph{ora} nyuda dawa cut! Mula kita kudu ngati-ati
+supaya ngetrapaké konversi permutasi mung yèn kita ngerti yèn ora
+ana cut maksimal ing $\delta_5$. Kita njamin iki kanthi tansah
+milih cut maksimal kang \emph{paling dhuwur}, yaiku cut maksimal
+kang sub-!!{proof}é (ing kasus iki,~$\delta_1$) ora ngemot cut
+maksimal kang pungkasan ing sandhuwuré inferènsi pungkasan ing
+sub-!!{proof} iku. Iki nyingkiraké kamungkinan anané cut maksimal
+liyané ing~$\delta_5$ (utawa ing $\delta_2$, $\delta_3$,
+utawa~$\delta_4$).
 
 \end{document}

@@ -30,14 +30,13 @@ nganggo !!a{proof}~$\pi$, saben premisé uga bisa
 nduwèni rong premis). Kajaba iku,
 (a)~$\pheight{\pi'}\le\pheight{\pi}$
 (lan $\pheight{\pi''}\le\pheight{\pi}$), sarta
-(b)~kanggo saben pangkat, cacah inferènsi \CutCS{} ing
-~$\pi'$ (lan ing~$\pi''$) ora luwih akèh tinimbang ing~$\pi$.
+(b)~cacah inferènsi \CutCS{} lan pangkaté ing~$\pi'$
+(lan ing~$\pi''$) padha karo ing~$\pi$.
 \end{lem}
-(Yèn inversi milih siji cabang saka aturan rong premis, cut ing cabang liyané bisa ilang. Mula cacah lan pangkat cut ora mundhak. Iki cukup kanggo langkah sabanjuré.)
 
 \begin{proof}
 Delengen bukti
-\cref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}.
+\zcref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}.
 Bukti mau nganggo induksi tumrap~$\pheight{\pi}$.
 Ing kahanan dhasar, sawijining aksioma diganti aksioma liya;
 mula syarat (a) lan~(b) langsung kacukupan.
@@ -47,8 +46,8 @@ kang dikarepaké. Cacah cut ing cabang kang dipilih ora luwih akèh,
 lan pangkat cut kang kari ora owah; mula (a) sarta~(b) uga kacukupan.
 Ing kahanan liya, hipotesis induksi ditrapaké marang
 sub-!!{proof}s langsung saka~$\pi$, yaiku kang nuju
-premis-premis inferènsi pungkasan~$S$; banjur aturan
-$S$ kang padha ditrapaké marang asilé.
+premis-premis inferènsi pungkasan~$R$; banjur aturan
+$R$ kang padha ditrapaké marang asilé.
 Syarat (a) lan~(b) bener kanggo sub-!!{proof}s langsung
 saka bukti anyar, mula uga bener kanggo sakabèhé bukti.
 Isih kudu dipriksa kahanan nalika inferènsi pungkasané
@@ -98,7 +97,7 @@ admisibilitas kontraksi, nanging bukti
 \olref[seq][inv]{prop:G3c-cont-adm} migunakaké lema
 inversibilitas. Iki bakal dadi argumèn mbunder.
 
-Lema \cref{pt:cut:inv:lem:inv-G3c-cut} bisa digunakaké
+Lema \zcref{pt:cut:inv:lem:inv-G3c-cut} bisa digunakaké
 kanggo bukti alternatif eliminasi cut. Ing bukti iki,
 kita ora ngilangi inferènsi \CutCS{} paling dhuwur
 siji-siji, nanging ngilangi inferènsi \CutCS{}
@@ -139,19 +138,13 @@ Anggepen $!A$ atomik. Miturut syarat yèn kabèh inferènsi
 \depth{!A} = 0$, ora ana inferènsi \CutCS{} ing~$\pi_1$
 utawa~$\pi_2$. Kita nuduhaké yèn
 $\Gamma \Sequent \Delta$ nduwèni bukti tanpa cut
-kanthi induksi tumrap $\pheight{\pi_2}$, kanthi seragam tumrap
-kabèh bukti premis kapisan lan konteks kaya mangkono.
+kanthi induksi tumrap $\pheight{\pi_2}$.
 Yèn $\pheight{\pi_2} = 0$, banjur $!A,
 \Gamma \Sequent \Delta$ iku aksioma. Yèn $!A$ dudu
-formula utama, ana $\lfalse$ ing~$\Gamma$ utawa ana $!C$ atomik kang dadi !!a{element} ing~$\Gamma$
-lan $\Delta$, mula $\Gamma \Sequent \Delta$ dhéwé
-iku aksioma. Yèn $!A \ident \lfalse$ dadi formula utama, aksioma iku
-minangka instansiasi \LeftR{\lfalse}; busaken kemunculan $\lfalse$
-ing sukseden-sukseden~$\pi_1$ kang nurunaké $\lfalse$ ing sekuen
-pungkasan. Iki ngasilaké bukti tanpa cut kanggo $\Gamma \Sequent \Delta$,
-amarga $\lfalse$ ora tau dadi formula utama ing sisih tengen.
-Yèn $!A$ dadi formula utama ing kasus liyané, banjur
-$\Delta = \Delta', !A$. Ing kahanan iki, $\pi_1$ pungkasané
+formula utama, ana $!C$ atomik kang dadi !!a{element}
+ing~$\Gamma$ lan $\Delta$, mula $\Gamma \Sequent \Delta$
+dhéwé iku aksioma. Yèn $!A$ dadi formula utama, banjur
+$\Delta = \Delta, !A$. Ing kahanan iki, $\pi_1$ pungkasané
 $\Gamma \Sequent \Delta', !A, !A$. Kita ngolèhaké
 bukti tanpa cut kanggo $\Gamma \Sequent \Delta', !A$
 kanthi ngetrapaké \olref[seq][inv]{prop:G3c-cont-adm}
@@ -161,8 +154,7 @@ premis aturan mau: wujudé $!A, \Gamma',
 \Pi \Sequent \Delta', \Lambda$, ing ngendi $\Pi$ lan $\Lambda$
 iku !!{formula}s aktif saka~$R$. Kanthi ngetrapaké
 \olref[seq][adm]{prop:weak-G3c-adm}
-marang~$\pi_1$ lan subbukti langsung saka $\pi_2$
-kang mungkasi premis mau, kita ngolèhaké !!{proof}s
+marang~$\pi_1$ lan $\pi_2$, kita ngolèhaké !!{proof}s
 kanggo $\Gamma, \Gamma',
 \Pi \Sequent \Delta, \Delta', \Lambda, !A$ lan $!A, \Gamma, \Gamma',
 \Pi \Sequent \Delta, \Delta', \Lambda$; hipotesis induksi
@@ -172,8 +164,6 @@ ditrapaké marang kaloroné. Mula kita ngolèhaké
 Ngetrapaké $R$ ngasilaké $\Gamma, \Gamma \Sequent \Delta, \Delta$,
 lan \olref[seq][inv]{prop:G3c-cont-adm} menehi bukti tanpa cut
 kanggo $\Gamma \Sequent \Delta$.
-(Kontèks suksèden kang ora ngemot kedadéan pungkasan formula atomik diwènèhi jeneng nganggo tandha prima.)
-(Induksi dhuwur kudu ditrapaké marang subbukti langsung kang mungkasi premis kang dipilih, dudu marang bukti kabèh kang dhuwuré padha. Pelemahan kang ora nambah dhuwur njaga penurunan iki.)
 
 Yèn $!A$ ora atomik, kita bedakaké kahanané manut !!{main
 operator} saka~$!A$. Ing saben kahanan, kita ngetrapaké
@@ -266,16 +256,9 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \item $!A \ident \lforall[x][!B(x)]$. !!{proof}s $\pi_1$ lan
   $\pi_2$ pungkasané ana ing
   $\Gamma \Sequent \Delta, \lforall[x][!B(x)]$ lan
-  $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Pilih $c$ kang
-  seger tumrap $\pi_1$ lan~$\pi_2$. Miturut
+  $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Miturut
   \olref{lem:inv-G3c-cut}, ana !!a{proof}~$\pi_1'$ kanggo
-  $\Gamma \Sequent \Delta, !B(c)$. Sadurungé nganggo salinan~$\pi_1'$ kanthi terma instans~$t$,
-  ganti jeneng eigenvariabelé supaya ora ana ing~$t$ utawa konteks
-  kang ditambahaké déning pelemahan. Terma~$t$ katutup.
-  Substitusi seragam lan pelemahan njaga inferènsi \CutCS{} lan
-  ora nambah jeroné formula cut. Mula argumentasi substitusi lan
-  pelemahan uga lumaku kanggo bukti-bukti mawa cut pangkat luwih
-  cilik iki.
+  $\Gamma \Sequent \Delta, !B(c)$.
 
   Saiki gatekna !!{proof}~$\pi_2$. Bukti iki pungkasané ana ing
   $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Saka sekèn
@@ -297,9 +280,11 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \LeftR{\lforall} (mung !!{formula}s aktif saka
   \LeftR{\lforall} kang kena tandha). Busaken kabèh
   kedadéan $\lforall[x][!B(x)]$ kang ditandhani saka $\pi_2$.
-  Yèn asilé tetep !!{proof} kang bener, bukti iki pungkasané
-  ana ing~$\Gamma \Sequent \Delta$ lan bisa ngganti $\pi$.
-  Mangkono siji cut pangkat maksimal wis kabusak.
+  Yèn iki !!{proof} kang bener, kedadéan $\lforall[x][!B(x)]$
+  kang ditandhani ora tau aktif. Kabèh mau asalé langsung saka
+  aksioma. !!{proof} iki pungkasané ana ing~$\Gamma \Sequent \Delta$
+  lan bisa kita enggo ngganti $\pi$. Mangkono siji cut kang
+  pangkaté maksimal wis kabusak.
 
   Yèn ora, asilé dudu bukti kang bener amarga kita wis
   mbusak !!{formula}s $\lforall[x][!B(x)]$ kang aktif ing
@@ -326,31 +311,20 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \DisplayProof
   \]
   banjur tambahna $\Gamma$ ing sisih kiwa lan $\Delta$ ing sisih
-  tengen saben sekèn ing sangisoré. Ing saben aturan rong premis,
-  lemahna uga bukti premis pasangané nganggo konteks kang padha supaya
-  konteks bebarengan tetep cocog; dhisik ganti jeneng eigenvariabel
-  supaya ora ana ing konteks tambahan. Balènana nganti kabèh
+  tengen saben sekèn ing sangisoré. Balènana nganti kabèh
   ``inferènsi'' \LeftR{\lforall} kang premisé ngandhut
   $!B(t)$ kang ditandhani diganti inferènsi \CutCS{} tumrap
   sawijining~$!B(t)$. Sekèn pungkasan saka !!{proof} asilé
   (kang saiki dadi !!{proof} kang bener) wujudé
   $\Gamma, \dots, \Gamma \Sequent \Delta, \dots, \Delta$.
-  Trapna admisibilitas kontraksi (buktiné uga lumaku kanggo !!{proof}s ing
-  $\Log{G3c} + \CutCS$, tanpa nambah cut kang pangkaté luwih dhuwur) supaya dadi !!a{proof} kanggo
+  Trapna admisibilitas kontraksi supaya dadi !!a{proof} kanggo
   $\Gamma \Sequent \Delta$, banjur gantenana $\pi$ nganggo bukti
   iku. Siji cut tumrap $\lforall[x][!B(x)]$ wis diganti
   (mbokmenawa akèh) cut tumrap $!B(t)$, nanging pangkaté
-  kabèh luwih cilik. Saben salinan kang isih ana saka cut ing $\pi_1$ utawa
-  $\pi_2$ uga pangkaté luwih cilik.
-  \item $!A \ident \lexists[x][!B(x)]$. Dual saka kasus sadurungé:
-  trapna \olref{lem:inv-G3c-cut} marang~$\pi_2$, tandhanana kemunculan
-  $\lexists[x][!B(x)]$ ing~$\pi_1$ kang nurunaké formula cut,
-  lan gantenana inferensi \RightR{\lexists} kang premisé ngemot $!B(t)$
-  kang ditandhani nganggo cut tumrap~$!B(t)$, kang pangkaté luwih cilik.
+  kabèh luwih cilik. Cut kang wis ana ing $\pi_1$ utawa
+  $\pi_2$ tetep ana, nanging pangkaté uga kabèh luwih cilik.
 \end{enumerate}
 \end{proof}
-(Kasus konjungsi dadi gladhèn.)
-(Panggantos bukti mbutuhaké konstanta seger lan panggantos jeneng variabel eigen supaya bebas saka panangkepan. Pérangan nonatomik nggunakake pelemahan, substitusi lan kontraksi kang kudu njaga pangkat cut. Argumentasi ing ndhuwur ngluwihi pelemahan lan substitusi marang bukti mawa cut kanthi pangkat luwih cilik.)
 
 \begin{prob}
 Priksanen kahanan $!A \ident (!B \land !C)$ ing bukti
@@ -372,7 +346,6 @@ $<\depth{!B \land !C}$, banjur ana !!a{proof}~$\pi'$ kanggo
 $\Gamma \Sequent \Delta$ kang mung ngemot cut kang pangkaté
 $<\depth{!B \land !C}$.
 \end{prob}
-(Gladhen iki minangka kasus konjungsi saka lema reduksi cut pangkat maksimal, dudu saka lema inversibilitas sadurungé.)
 
 % \begin{prob}
 % Verify the case where $!A \ident \lexists[x][!B(x)]$ in the proof of
@@ -388,7 +361,6 @@ pirang-pirang inferènsi \CutCS{} ing !!a{proof} bisa
 diilangi kanthi ngetrapaké lema mau kanthi urut marang
 sub-!!{proof}s paling dhuwur kang pungkasané ana ing
 \CutCS{} pangkat maksimal.
-(Transisi iki migunakaké lema pangkat maksimal ing pérangan iki; lema cut paling dhuwur sadurungé nduwèni syarat kang béda.)
 
 \begin{thm}\ollabel{thm:cut-elim-G3c-largest}
 Saben !!{proof} $\pi$ ing $\Log{G3c} + \CutCS$

@@ -57,7 +57,7 @@ $\TMblank$ lan mbusak~$\TMstroke$ pungkasan.
   \node[state]         (C) [right of=B] {$q_2$};
 
   \path (A) edge node {\TMtrans{\TMblank}{\TMstroke}{\TMstay}} (B)
-           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (A)
+           edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
         (B) edge [loop above] node {\TMtrans{\TMstroke}{\TMstroke}{\TMright}} (B)
             edge node {\TMtrans{\TMblank}{\TMblank}{\TMleft}} (C)
         (C) edge [loop above] node {\TMtrans{\TMstroke}{\TMblank}{\TMstay}} (C);
@@ -230,7 +230,7 @@ m$, ngitung fungsi $f(n,m) = n - m$.
 \emph{Pepadhan:} Rancangna mesin Turing kanggo
 ngitung fungsi ing ngisor iki:
 \[
-\fn{padha}(n,m) = 
+\fn{equality}(n,m) = 
 \begin{cases}
   \text{1} & \text{yen~$n = m$} \\
   \text{0} & \text{yen~$n \neq m$}
@@ -262,7 +262,6 @@ lan $\min(4,4)=4$, lan sateruse.
     asil kang dudu siji blok~$\TMstroke$, yen
     $f(n_1, \dots, n_k)$ ora ditegesi.
   \end{enumerate}
-Mandheg tanpa asil kang ditegesi miturut konvensi panandha kiwa uga kalebu ora menehi asil sah.
 \end{defn}
 
 \end{document}

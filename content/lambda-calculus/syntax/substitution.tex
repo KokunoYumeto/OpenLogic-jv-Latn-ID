@@ -33,14 +33,9 @@ suku lambda diarani substitusi.
     \item $\Subst{PQ}{N}{x}  = (\Subst{P}{N}{x}) (\Subst{Q}{N}{x})$.
       \ollabel{def:substitution-3}
     \item $\Subst{(\lambd[y][P])}{N}{x} = \lambd[y][\Subst{P}{N}{x}]$,
-      yen $x \neq y$ lan $y \notin \FV{N}$.
+      yen $x \neq y$ lan $y \notin \FV{N}$; saliyané iku ora katetepake.
       \ollabel{defn:substitution-4}
-    \item $\Subst{(\lambd[x][P])}{N}{x} = \lambd[x][P]$.
-    \item Yen $x \notin \FV{P}$,
-      $\Subst{(\lambd[y][P])}{N}{x} = \lambd[y][P]$.
   \end{enumerate}
-  Ing kasus abstraksi liyane kang ora nyukupi
-  syarat kasebut, substitusi ora katetepake.
 \end{defn}
 
 \begin{explain}
@@ -50,11 +45,11 @@ muncule variabel~$x$ kang \emph{kaiket}
 ing~$M$ ora diganti dening~$N$.
 Umpamane, substitusi
 $\Subst{\lambd[x][x]}{y}{x}$
-asile dudu $\lambd[x][y]$,
+asil kang dikarepaké dudu $\lambd[x][y]$,
 nanging tetep $\lambd[x][x]$.
 
 Nalika nyubstitusi $N$ kanggo~$x$ ing
-$\lambd[y][P]$ miturut klausa rekursif, kita uga mbutuhake
+$\lambd[y][P]$, kita uga mbutuhake
 $y \notin \FV{N}$. Umpamane,
 kita ora bisa nyubstitusi $y$ kanggo $x$
 ing $\lambd[y][x]$, yaiku
@@ -87,7 +82,7 @@ variabel~$y$ kang kaiket.
 \begin{thm} \ollabel{thm:notinfv}
   Yen $x \notin \FV{M}$, mula
   $\FV{\Subst{M}{N}{x}} = \FV{M}$
-  yen substitusine katetepake.
+  yen sisih kiwane katetepake.
 \end{thm}
 
 \begin{proof}
@@ -96,19 +91,13 @@ variabel~$y$ kang kaiket.
   \item $M$ iku variabel: latihan.
   \item $M$ awujud $(PQ)$: latihan.
   \item $M$ awujud $\lambd[y][P]$.
-    Yen $x=y$ utawa
-    $x \notin \FV{P}$, substitusi
-    ora ngowahi abstraksi iki,
-    mula pratelan cetha.
-    Yen $x \neq y$ lan
-    aturan rekursif lumaku,
+    Amarga
     $\Subst{\lambd[y][P]}{N}{x}$
     katetepake, asile
     $\lambd[y][\Subst{P}{N}{x}]$.
     Mula $\Subst{P}{N}{x}$
-    katetepake. Saka
-    $x \notin \FV{M}$ lan $x \neq y$
-    uga oleh $x \notin \FV{P}$.
+  kudu katetepake. Kajaba iku,
+  $x \neq y$ lan $x \notin \FV{Q}$.
     Dadi:
     \begin{multline*}
       \FV{\Subst{\lambd[y][P]}{N}{x}} \\
@@ -131,7 +120,7 @@ variabel~$y$ kang kaiket.
 \begin{thm} \ollabel{thm:infv}
   Yen $x \in \FV{M}$, mula
   $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
-  \{x\}) \cup \FV{N}$, yen substitusine
+  \{x\}) \cup \FV{N}$, yen sisih kiwane
   katetepake.
 \end{thm}
 
@@ -140,7 +129,7 @@ variabel~$y$ kang kaiket.
   \begin{enumerate}
   \item $M$ iku variabel: latihan.
   \item $M$ awujud $PQ$: Amarga
-    $\Subst{(PQ)}{N}{x}$ katetepake,
+    $\Subst{(PQ)}{N}{y}$ katetepake,
     asile mesthi
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$,
     lan substitusi ing loro-lorone
@@ -150,25 +139,23 @@ variabel~$y$ kang kaiket.
     $x \in \FV{Q}$, utawa loro-lorone.
     Sisa buktine dadi latihan.
   \item $M$ awujud $\lambd[y][P]$.
-    Amarga $x \in \FV{M}$,
-    mesthi $x \neq y$ lan
-    $x \in \FV{P}$.
-    Amarga
-    $\Subst{\lambd[y][P]}{N}{x}$
-    katetepake, asile
-    $\lambd[y][\Subst{P}{N}{x}]$;
-    $\Subst{P}{N}{x}$ katetepake
-    lan $y \notin \FV{N}$.
+    Amarga $\Subst{\lambd[y][P]}{N}{x}$
+    katetepake, asile mesthi
+    $\lambd[y][\Subst{P}{N}{x}]$,
+    kanthi $\Subst{P}{N}{x}$ katetepake,
+    $x \neq y$ lan $y \notin \FV{N}$.
+    Kajaba iku, amarga $y \in \FV{\lambd[x][P]}$,
+    uga oleh $y \in \FV{P}$.
     Mula:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
       \begin{aligned}
       & = \FV{\lambd[y][\Subst{P}{N}{x}]} \\
       & = \FV{\Subst{P}{N}{x}} \setminus \{y\} \\
-      & = ((\FV{P} \setminus \{x\}) \cup \FV{N}) \setminus \{y\}
+      & = ((\FV{P} \setminus \{y\}) \cup (\FV{N} \setminus \{x\})
        && \text{miturut hipotesis induksi} \\
       & = (\FV{P} \setminus \{x, y\}) \cup \FV{N}
-       && y \notin \FV{N} \\
+       && x \notin \FV{N} \\
       & = (\FV{\lambd[y][P]} \setminus \{x\}) \cup \FV{N}
       \end{aligned}
       \end{multline*}
@@ -181,7 +168,7 @@ variabel~$y$ kang kaiket.
 
 \begin{thm}\ollabel{thm:clr}
   $x \notin \FV{\Subst{M}{N}{x}}$
-  yen substitusine katetepake
+  yen sisih tengene katetepake
   lan $x \notin \FV{N}$.
 \end{thm}
 
@@ -197,20 +184,11 @@ variabel~$y$ kang kaiket.
 \begin{thm}\ollabel{thm:inv}
   Yen $\Subst{M}{y}{x}$ katetepake
   lan $y \notin \FV{M}$,
-  mula $\Subst{\Subst{M}{y}{x}}{x}{y}$
-  katetepake lan
-  $\Subst{\Subst{M}{y}{x}}{x}{y} = M$.
+  mula $\Subst{\Subst{M}{y}{x}}{x}{y} = M$.
 \end{thm}
 
 \begin{proof}
-  Yen $x=y$, loro substitusi iku
-  identitas, mula pratelan cetha.
-  Yen $x \notin \FV{M}$, aturan
-  substitusi nuduhake yen loro-lorone
-  uga ora ngowahi $M$.
-  Saiki anggep $x \neq y$ lan
-  $x \in \FV{M}$, banjur gunakna
-  induksi tumrap pambentukan $M$.
+  Gunakake induksi tumrap pambentukan $M$.
   \begin{enumerate}
   \item $M$ iku variabel $z$: latihan.
   \item $M$ awujud $(PQ)$. Mula:
@@ -222,13 +200,8 @@ variabel~$y$ kang kaiket.
     \end{align*}
   \item $M$ awujud $\lambd[z][N]$.
     Amarga $\Subst{\lambd[z][N]}{y}{x}$
-    katetepake lan $x \in \FV{M}$,
-    $z \neq x$ lan $z \neq y$.
-    Saka $y \notin \FV{M}$ lan
-    $z \neq y$, uga oleh
-    $y \notin \FV{N}$.
-    Miturut hipotesis induksi, substitusi
-    balike ing~$N$ katetepake. Mula:
+    katetepake,
+    kita ngerti yen $z \neq y$. Dadi:
     \begin{align*}
       \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\

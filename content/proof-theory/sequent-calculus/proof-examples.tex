@@ -12,7 +12,7 @@
 
 Kanggo menehi !!{proof}s sekuen, lumrahe luwih gampang makarya
 munggah saka sekuen pungkasan: pilih !!a{formula} ing sekuen kasebut
-minangka !!{formula} utama, tulis premis aturan sing cocog ing ndhuwure,
+minangka !!{formula} aktif, tulis premis aturan sing cocog ing ndhuwure,
 banjur baleni nganti tekan aksioma. Upamane kita arep mbuktekake sekuen
 \[(!C \land !D) \lif !E \Sequent !C \lif (!D \lif !E)\]
 Gatekna $!C \lif (!D \lif !E)$: formula iki awujud $!A \lif !B$
@@ -22,14 +22,14 @@ $\RightR{\lif}$ saka \Log{G1c},
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \Gamma \fCenter \Delta, !A \lif !B $
 \DisplayProof\]
-menehi pilihan $\Gamma = \{(!C \land !D) \lif !E\}$,
+menehi pilihan $\Gamma = \{!C \lif (!D \lif !E)\}$,
 $\Delta = \emptyset$, $!A \ident !C$, lan $!B \ident !D \lif !E$.
 Dadi inferensi pungkasan bukti bisa awujud
 \[\Axiom$ !C, (!C \land !D) \lif !E \fCenter !D \lif !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$(!C \land !D) \lif !E \fCenter !C \lif (!D \lif !E)$
 \DisplayProof\]
-Yen gagasan iki dibaleni, kanthi $!D \lif !E$ minangka formula utama,
+Yen gagasan iki dibaleni, kanthi $!D \lif !E$ minangka formula aktif,
 kita oleh
 \[\Axiom$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
@@ -62,7 +62,7 @@ minangka formula utama lan aturan $\RightR{\land}$, kita oleh
 \RightLabel{\RightR{\land}}
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!D, !C, !E \fCenter !E$
-\RightLabel{\LeftR{\lif}}
+\RightLabel{\RightR{\lif}}
 \BinaryInf$ !D, !C, (!C \land !D) \lif !E \fCenter !E$
 \RightLabel{\RightR{\lif}}
 \UnaryInf$!C, (!C \land !D) \lif !E \fCenter !D \lif !E$
@@ -74,8 +74,7 @@ Kabeh langkah nganti kéné uga bisa
 ditindakake ing \Log{G3c}, amarga aturan sing wis digunakake padha
 ing \Log{G1c} lan~\Log{G3c}. Kita wis oleh pecahan !!a{proof}
 sing saben sekuen paling ndhuwure ngemot !!{formula} sing padha
-ing kiwa lan tengen. Nanging apa sekuen iki minangka aksioma
-gumantung marang sisteme.
+ing kiwa lan tengen. Nanging sekuen-sekuen mau durung dadi aksioma.
 
 Ing \Log{G1c}, kita kudu menehi !!{proof}s kanggo sekuen paling
 ndhuwur saka aksioma awujud $!A \Sequent !A$. Iki gampang ditindakake
@@ -105,7 +104,7 @@ Sakabehe, kita duwe !!a{proof} ing \Log{G1c} kanthi wujud iki:
 \BinaryInf$!D, !C \fCenter !E, !C \land !D$
 \Axiom$!E \fCenter !E$
 \RightLabel{\LeftR{\Weakening}}
-\UnaryInf$!C, !E \fCenter !E$
+\UnaryInf$!C, !E \fCenter !C$
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$!D, !C, !E \fCenter !E$
 \RightLabel{\LeftR{\lif}}
@@ -122,19 +121,19 @@ iki ing !!{proof} ndhuwur bisa diganti nganggo !!{formula}s apa wae,
 lan asile tetep !!{proof} ing~\Log{G1c}. Bukti ing \Log{G1c}
 iki \emph{skematis}.
 
-Ing \Log{G3c}, aksioma identitas minangka sekuen awujud
+Ing \Log{G3c}, aksioma minangka sekuen awujud
 $!A, \Gamma \Sequent \Delta, !A$ kanthi $!A$ kudu atomik.
 Dadi sanajan $!D, !C \Sequent !E, !C$ katon kaya aksioma
-\Log{G3c} ($\Gamma = \{!D\}$; $\Delta = \{!E\}$), formula
-sing padha ing loro sisih iki njamin sekuen kasebut
-\emph{pancen} aksioma yen $!C$ atomik. Pecahan bukti kita
-mesthi dadi bukti jangkep ing \Log{G3c} yen $!C$, $!D$,
-lan $!E$ minangka !!{formula}s atomik.
+\Log{G3c} ($\Gamma = \{!D\}$; $\Delta = \{!E\}$), sekuen iku
+\emph{pancèn} aksioma mung yèn $!C$ pancèn atomik.
+Pecahan bukti kita dadi bukti jangkep ing \Log{G3c} mung yèn
+$!C$, $!D$, lan $!E$ minangka !!{formula}s atomik.
 
-Kanggo mbuktèkaké
-\[\Log{G3c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
+Sanajan satemené kita durung nuduhaké yèn
+\[\Log{G1c} \Proves (!C \land !D) \lif !E \fCenter !C \lif (!D \lif
 !E),\]
-kita njangkepi saben godhong amarga sekèn awujud $!A, \Gamma \Sequent \Delta, !A$
+ing praktiké mung iki sing perlu (lan bisa) kita tindakaké.
+Sebabé, saben sekuen awujud $!A, \Gamma \Sequent \Delta, !A$
 bisa dibuktekake ing \Log{G3c}, sanajan $!A$ ora atomik.
 Iki bisa dituduhake kanthi induksi tumrap jerone~$\depth{!A}$
 saka~$!A$.
@@ -143,8 +142,8 @@ saka~$!A$.
 \emph{Jero}~$\depth{!A}$ saka !!a{formula} didhefinisikake kaya iki:
 \begin{enumerate}
   \item Yen $!A$ atomik, $\depth{!A} = 0$.
-  \item Yen $!A \ident \lnot !B$, $!A \ident \lforall[x][!B]$, utawa
-  $!A \ident \lexists[x][!B]$, mula $\depth{!A} = \depth{!B} + 1$.
+  \item Yen $!A \ident \lnot !B$, $!A \ident \lforall[x][A]$, utawa
+  $!A \ident \lexists[x][A]$, mula $\depth{!A} = \depth{!B} + 1$.
   \item Yen $!A \ident (!B \land !C)$, $(!B \lor !C)$, utawa
   $(!B \lif !C)$, mula $\depth{!A} = \max(\depth{!B},\depth{!C}) + 1$.
 \end{enumerate}
@@ -152,9 +151,8 @@ saka~$!A$.
 
 Ora angel mbuktekake yen $\depth{A(x)} = \depth{A(t)}$ kanggo
 saben terma~$t$. Kasunyatan wigati tumrap kita yaiku ing saben
-aturan logis, jerone !!{formula} utama luwih gedhe tinimbang
-jerone komponen sejati, kalebu instans kuantor; formula utama
-sing tetep ana ora kalebu !!{formula}s aktif sing dipecah iki.
+aturan, jeroné !!{formula} utama tansah luwih gedhé tinimbang
+jeroné !!{formula}s aktif.
 Upamane, kita duwe:
 \begin{align*}
 \depth{P(x)} = \depth{P(a)} & = 0,\\
@@ -175,7 +173,7 @@ $!A \Sequent !A$ sing kabeh aksiomane atomik.
   ing~\Log{G1c} kanthi wujud sing dibutuhake.
   Yen $\depth{!A} > 0$, $!A$ kawangun saka !!{formula}s
   sing luwih cethek, upamane $!A \ident \lnot !B$,
-  $!A \ident (!B \land !C)$, utawa $!A \ident \lforall[x][!B(x)]$.
+  $!A \ident (!B \land !C)$, utawa $!A \ident \lforall[x][A(x)]$.
   Hipotesis induksi yaiku kanggo kabeh $!D$ kanthi
   $\depth{!D} < \depth{!A}$,
   $\Log{G1c} \Proves !D \Sequent !D$ saka aksioma atomik.
@@ -202,7 +200,7 @@ ana !!{proof}s~$\pi_1$ lan~$\pi_2$ ing \Log{G1c} saka aksioma
 atomik kanggo $!B \Sequent !B$ lan $!C \Sequent !C$.
 Iki bisa ditambahi dadi !!a{proof} kanggo
 $!B \land !C \Sequent !B \land !C$ kaya iki:
-\[
+  \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
   \Deduce$!B \fCenter !B$
@@ -222,19 +220,19 @@ $!B \land !C \Sequent !B \land !C$ kaya iki:
   \RightLabel{\LeftR{\land}}
   \UnaryInf$!B \land !C, !B \land !C \fCenter !C$
   \RightLabel{\RightR{\land}}
-  \BinaryInf$!B \land !C, !B \land !C \fCenter !B \land !C$
+  \BinaryInf$!B \land !C \fCenter !B \land !C$
   \RightLabel{\LeftR{\Contraction}}
-  \UnaryInf$!B \land !C \fCenter !B \land !C$
+  \UnaryInf$!B \land !C \fCenter !B$
   \DisplayProof
   \]
 
-Saiki upamane $!A \ident \lforall[x][!B(x)]$.
-Pilih !!a{constant}~$c$ sing ora ana ing $\lforall[x][!B(x)]$.
-Mula $\depth{!B(c)} = \depth{!B(x)} < \depth{!A}$,
+Saiki upamane $!A \ident \lforall[x][B(x)]$.
+Pilih !!a{constant}~$c$ sing ora ana ing $\lforall[x][B(x)]$.
+Mula $\depth{B(c)} = \depth{!B(x)} < \depth{!A}$,
 lan miturut hipotesis induksi ana !!a{proof}~$\pi_1$
 ing \Log{G1c} saka aksioma atomik kanggo
 $!B(c) \Sequent !B(c)$. Iki bisa ditambahi dadi
-!!a{proof} kanggo $\lforall[x][!B(x)] \Sequent \lforall[x][!B(x)]$
+!!a{proof} kanggo $\lforall[x][B(x)] \Sequent \lforall[x][B(x)]$
 kaya iki:
 \[
   \AxiomC{}
@@ -253,7 +251,7 @@ Kasus sing isih kari ditinggal minangka latihan.
 \begin{prob}
   Jangkepana bukti \olref{prop:G1c-axioms} kanthi nindakake
   kasus nalika $!A \ident (!B \lor !C)$, $!A \ident (!B \lif !C)$,
-  lan $!A \ident \lexists[x][!B(x)]$.
+  lan $!A \ident \lexists[x][B(x)]$.
 \end{prob}
 
 Kanggo ancas kita, kita uga bisa nggunakake !!{proof}
@@ -269,17 +267,15 @@ Kanggo ancas kita, kita uga bisa nggunakake !!{proof}
 \]
 ing kasus nalika $!A \ident \lnot !B$. Nanging ana sistem
 sekuen sing ora ngidini cara iki. Kalkulus sekuen intuisionistik
-Ing \Log{G1i}, suksedèn ngemot paling akèh siji !!{formula}.
-Premis kapisan \LeftR{\lif} uga diowahi dadi $\Gamma \Sequent !A$,
-tanpa suksedèn sisih.
-Yèn derivasi identitas ing pucuk uga ana ing~\Log{G1i},
-loro langkah negasi ing !!{proof} kapisan diidinaké. !!a{proof}
-kapindho nganggo $!B$ lan~$\lnot !B$ ing suksedèn sing padha.
+\Log{G1i} kaya \Log{G1c}, mung waé ing saben sekuen, sisih
+tengené diwatesi supaya ngemot paling akèh siji !!{formula}.
+Yèn $\Delta = \emptyset$, !!{proof} kapisan uga dadi !!a{proof}
+ing~\Log{G1i}, nanging sing kapindho ora, amarga ana sekuen
+sing ngemot $!B$ lan~$\lnot !B$ bebarengan ing sisih tengen.
 
 Gatekna yen sanajan ing \Log{G1c}, kita ora bisa
 nggunakake urutan aturan walikan ing kasus nalika
 $!A \ident \lforall[x][!B(x)]$. Iki \emph{dudu} !!a{proof}
-nalika $x$ ana bébas ing~$!B(x)$
 \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -314,7 +310,7 @@ Kita nggunakake hipotesis induksi kaping pindho:
 sapisan kanggo $!D = !B$, $\Pi = !C, \Gamma$, lan
 $\Lambda = \Delta$, kanggo oleh !!a{proof}~$\pi_1$
 kanggo $!B, !C, \Gamma \Sequent \Delta, !B$;
-lan sapisan kanggo $!D = !C$, $\Pi = !B, \Gamma$,
+lan sapisan kanggo $!D = !C$, $\Pi = !B, \Lambda$,
 lan $\Lambda = \Delta$, kanggo oleh !!a{proof}~$\pi_2$
 kanggo $!B, !C, \Gamma \Sequent \Delta, !C$.
 Iki !!{proof} kanggo~$!B \land !C, \Gamma \Sequent \Delta, !B \land !C$:
@@ -335,7 +331,7 @@ Iki !!{proof} kanggo~$!B \land !C, \Gamma \Sequent \Delta, !B \land !C$:
 \]
 
 Kanggo $!A \ident \lforall[x][!B(x)]$, pilih
-!!a{constant}~$c$ sing ora ana ing~$\lforall[x][!B(x)]$,
+!!a{constant} sing ora ana ing~$\lforall[x][!B(x)]$,
 $\Gamma$, utawa~$\Delta$. Trapna hipotesis induksi
 kanggo $!D = !B(c)$, $\Pi = \lforall[x][!B(x)], \Gamma$,
 lan $\Lambda = \Delta$. Iki menehi !!a{proof}~$\pi_1$
@@ -358,7 +354,7 @@ wis dicukupi kanthi pilihan~$c$ mau.
 \begin{prob}
   Terusna bukti \olref{prop:G3c-axioms} kanthi nindakake
   kasus nalika $!A \ident (!B \lif !C)$ lan
-  $!A \ident \lexists[x][!B(x)]$.
+  $!A \ident \lexists[x][B(x)]$.
 \end{prob}
 
 \end{document}

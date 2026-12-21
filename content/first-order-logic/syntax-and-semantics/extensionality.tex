@@ -15,7 +15,7 @@ Ekstensionalitas, kang kadhang diarani relevansi, sacara
 ora resmi bisa diandharake mangkene: siji-sijine faktor
 kang mengaruhi apa !!{formula}~$!A$ dicukupi ing
 !!a{structure}~$\Struct M$ relatif marang pangaji
-!!a{variable}~$s$ yaiku !!{domain} dhewe lan
+!!a{variable}~$s$ yaiku gedhéné !!{domain} lan
 nilai kang diwenehake~$\Struct M$ lan~$s$ marang
 unsur-unsur basa kang pancen katon ing~$!A$.
 
@@ -42,8 +42,7 @@ uga mesthi padha bab apa $!A$ iku bener.
 
 \begin{proof}
   Kaping pisan, buktèkna (kanthi induksi miturut~$t$)
-  yen kanggo saben terma kang kawangun saka simbol-simbol
-  kang katon ing formula kasebut,
+  yen kanggo saben terma,
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$.
  Banjur buktèkna proposisi kanthi induksi
   miturut~$!A$, nggunakake klaim kang mentas dibuktekake
@@ -101,7 +100,7 @@ Kanthi induksi miturut~$t$.
 \item Yen $t \ident \Atom{f}{t_1,\dots,t_n}$,
 mula kita nduweni:
 \begin{multline*}
-  \Value{\Subst{t}{t'}{x}}{M}[s] \\
+  \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
   \begin{aligned}[b]
 & = \Value{\Atom{f}{\Subst{t_1}{t'}{x}, \dots, \Subst{t_n}{t'}{x}}}{M}[s]\\
 & \qquad    \text{ miturut definisi $\Subst{t}{t'}{x}$}\\
@@ -120,7 +119,7 @@ mula kita nduweni:
 
 \begin{prop}\ollabel{prop:ext-formulas}
 Upamakna $\Struct M$ iku !!a{structure},
-$!A$ iku !!a{formula}, $t'$~terma kang bebas kanggo variabel kang diganti ing formula kasebut, lan $s$~pangaji
+$!A$ iku !!a{formula}, $t'$~terma, lan $s$~pangaji
 variabel. Mula $\Sat{M}{\Subst{!A}{t'}{x}}[s]$
 yen lan mung yen
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
@@ -136,7 +135,7 @@ Buktèkna \olref[fol][syn][ext]{prop:ext-formulas}
 
 \begin{explain}
   Maksud saka
-  \cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
+  \zcref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
   yaiku mangkene. Upamakna kita nduweni terma $t$ utawa
   !!a{formula}~$!A$ lan sawijining terma~$t'$, lan arep
   ngerti nilai saka $\Subst{t}{t'}{x}$ utawa apa
@@ -150,8 +149,8 @@ Buktèkna \olref[fol][syn][ext]{prop:ext-formulas}
   !!{variable} dadi~$\Subst{s}{m}{x}$, banjur nimbang
   nilai~$t$ ing $\Struct{M}$ lan~$\Subst{s}{m}{x}$,
   utawa apa $\Sat{M}{!A}[\Subst{s}{m}{x}]$.
-  \Cref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
-  njamin yen wangsulane padha, cara endi wae kang dipilih. Kanggo formula, terma panggantos kudu bebas kanggo variabel kang diganti.
+  \zcref[S]{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
+  njamin yen wangsulane padha, cara endi wae kang dipilih.
 \end{explain}
 
 \end{document}

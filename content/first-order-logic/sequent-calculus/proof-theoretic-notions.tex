@@ -6,7 +6,10 @@
 
 \begin{document}
 
-% Relasi derivabilitas lan konsistensi kanggo kalkulus sekuen.
+\begin{editorial}
+Bagean iki nglumpukaké definisi relasi kabuktenan lan konsistensi
+kanggo deduksi alami.
+\end{editorial}
 
 \iftag{FOL}
       {\olfileid[jv]{fol}{seq}{ptn}}
@@ -18,7 +21,7 @@
 Kaya nalika nemtokake sawetara gagasan semantis wigati (kesahan,
 akibat, lan bisa dicukupi), saiki kita nemtokake \emph{gagasan
 teoretis-bukti} kang cocog. Gagasan iki ora ditemtokake kanthi
-nggunakake panyukupan !!{sentence}s \iftag{FOL}{ing !!{structure}s}{déning !!{valuation}s}, nanging kanthi
+nggunakake panyukupan !!{sentence}s ing !!{structure}s, nanging kanthi
 nggunakake !!{derivability} utawa !!{nonderivability} sekuen-sekuen
 tartamtu. Panemuan wigati yaiku manawa gagasan-gagasan kasebut cocog
 siji lan sijine. Kacocogan iki dadi isi
@@ -35,9 +38,8 @@ ing~$\Log{LK}$ saka sekuen $\quad \Sequent !A$. Kita nulis $\Proves
 !!^a{sentence}~$!A$ \emph{!!{derivable} saka} himpunan
 !!{sentence}s~$\Gamma$, ditulis $\Gamma \Proves !A$, yen lan mung yen
 ana himpunan bagean winates~$\Gamma_0 \subseteq \Gamma$ lan urutan
-$\Gamma_0'$ kang nyathet kabèh !!{sentence}s ing~$\Gamma_0$,
-saéngga $\Log{LK}$ !!{derive}s $\Gamma_0' \Sequent !A$. Saben entri
-urutan asalé saka himpunan iku, lan saben ukara ing~$\Gamma_0$ muncul paling ora sapisan. Yen $!A$ ora !!{derivable}
+$\Gamma_0'$ saka !!{sentence}s ing~$\Gamma_0$,
+saéngga $\Log{LK}$ !!{derive}s $\Gamma_0' \Sequent !A$. Yen $!A$ ora !!{derivable}
 saka $\Gamma$, kita nulis $\Gamma \Proves/ !A$.
 \end{defn}
 
@@ -61,7 +63,7 @@ $\Gamma_0'' = \tuple{!C, !C, !B}$ kalorone iku urutan kang mung ngemot
 \end{prooftree}
 Wiwit saiki, yen $\Gamma_0$ iku himpunan winates saka !!{sentence}s,
 kita bakal ngarani $\Gamma_0 \Sequent !A$ sembarang sekuen kang
-antesedené nyathet kabèh !!{sentence}s ing~$\Gamma_0$ kanthi cara mau. Kita nganggep
+antesedené arupa urutan !!{sentence}s ing~$\Gamma_0$. Kita nganggep
 kontraksi, pertukaran, lan pelemahan wis kalebu yen perlu.
 
 \begin{defn}[Konsistensi]
@@ -109,9 +111,7 @@ lan !!a{derivation}~$\pi_0$ saka $\Gamma_0 \Sequent !A$. Yen
 $\{!A\} \cup \Delta \Proves !B$, mula kanggo sawijining himpunan
 bagean winates $\Delta_0 \subseteq \Delta$, ana
 !!a{derivation}~$\pi_1$ saka $!A, \Delta_0 \Sequent !B$.
-Yèn perlu, pelemahan lan pertukaran kiwa mapanaké $!A$ ing pucuk kiwa
-anteseden iki. Gatekna
-!!{derivation} iki:
+Gatekna !!{derivation} iki:
 \begin{prooftree}
   \AxiomC{}
   \RightLabel{$\pi_0$}

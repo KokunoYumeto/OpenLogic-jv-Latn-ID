@@ -39,7 +39,7 @@ rekursif parsial $f\colon \Nat
 \to \Nat$, ana $e \in \Nat$ kang ndadekake
 $\cfind{e}(x) \simeq f(x)$ kanggo saben~$x \in \Nat$.
 Malah, kanggo saben fungsi~$f$ kaya mangkono,
-indeks~$e$ iku ora mung siji, nanging tanpa wates cacahé. Pratelan cacah iki kanggo pangindeksan program baku kang ngidini instruksi tambahan tanpa ngowahi fungsi, kaya ing cathetan teorema wangun normal.
+indeks~$e$ iku ora mung siji, nanging tanpa wates cacahé.
 \emph{Fungsi mandheg}~$h$ ditegesi minangka
 \[
 h(e, x) =
@@ -48,8 +48,8 @@ h(e, x) =
 0 & \text{yen ora.}
 \end{cases}
 \]
-Gatekna yen $h(e, x) = 0$ yen $\cfind{e}(x) \fundefined$.
-Saben angka~$e$ minangka indeks sawijining fungsi rekursif parsial miturut definisi universal.
+Gatekna yen $h(e, x) = 0$ yen $\cfind{e}(x) \fundefined$,
+nanging uga yen~$e$ babar pisan dudu indeks fungsi rekursif parsial.
 
 \begin{thm}
 \ollabel{thm:halting-problem}
@@ -71,7 +71,7 @@ $d(y) \fundefined$ yen lan mung yen $h(y,y) \neq 0$.
 Saka definisi iki kita entuk
 \begin{enumerate}
 \item $d(y) \fdefined$ yen lan mung yen
-  $\cfind{y}(y) \fundefined$.
+$\cfind{y}(y) \fundefined$ utawa $y$ dudu indeks fungsi rekursif parsial.
 \item $d(y) \fundefined$ yen lan mung yen
   $\cfind{y}(y) \fdefined$.
 \end{enumerate}
@@ -86,13 +86,14 @@ lan~$1$.
   $\cfind{e_d} \simeq d$, lan $d(e_d)$
   ditegesi yen lan mung yen $h(e_d, e_d) = 0$.
   Dadi $h(e_d, e_d) \neq 1$.
-\item Yen $h(e_d, e_d) = 0$, mula
-  $\cfind{e_d}(e_d) \fundefined$. Nanging maneh,
+  \item Yen $h(e_d, e_d) = 0$, mula $e_d$ dudu indeks fungsi rekursif
+    parsial utawa dadi indeks fungsi rekursif parsial lan
+    $\cfind{e_d}(e_d) \fundefined$. Nanging maneh,
   $\cfind{e_d} \simeq d$, lan $d(e_d)$ ora
   ditegesi yen lan mung yen
   $\cfind{e_d}(e_d) \fdefined$.
 \end{enumerate}
- Asile, rong kemungkinan kanggo indeks sah $e_d$ kalorone menehi kontradiksi. Nanging yen $h$
+Asile, $e_d$ jebule ora bisa dadi indeks fungsi rekursif parsial. Nanging yen $h$
 rekursif parsial, $d$ uga rekursif parsial,
 mula panetepan $e_d$ minangka indekse iku sah.
 Mula kita kudu nyimpulake yen $h$ ora bisa

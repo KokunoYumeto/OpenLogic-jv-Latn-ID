@@ -12,41 +12,39 @@
 
 \olsection{Aturan lan \usetoken{P}{derivation}}
 
-Ing bab iki, $\ltrue$ iku cekakan saka $(\lfalse \lif \lfalse)$, lan
-$(!A \liff !B)$ iku cekakan saka $((!A \lif !B) \land (!B \lif !A))$.
-Cekakan iki kudu diudhar kanthi rekursif sadurunge ngetrapake aturan.
-
 \begin{explain}
 Sistem deduksi alami dirancang kanggo nyerupani penalaran informal
 kang digunakake ing bukti matématika (mula rada ``alami'').
 Bukti deduksi alami diwiwiti nganggo asumsi. Banjur aturan inferensi
 ditrapake. Asumsi ``!!{discharged}'' dening aturan inferensi
-\Intro{\lnot}, \Intro{\lif}, \FalseCl, \iftag{FOL}{\Elim{\lor} lan
+\Intro{\lnot}, \Intro{\lif}, \iftag{FOL}{\Elim{\lor} lan
   \Elim{\lexists}}{lan \Elim{\lor}}, lan label asumsi kang
 !!{discharged} diselehake ing sandhing inferensi supaya cetha.
 \end{explain}
 
 \begin{defn}[Asumsi]
-\emph{Asumsi} yaiku !!{sentence} ing posisi paling dhuwur ing sawijining
-cabang kang ora dibenerake dening inferensi tanpa premis.
+\emph{Asumsi} yaiku sembarang !!{sentence}
+ing posisi paling dhuwur ing sembarang cabang.
 \end{defn}
 
-!!^{derivation}s ing deduksi alami iku wit winates saka
-!!{sentence}s. Saben godhong iku asumsi utawa kesimpulan inferensi
-tanpa premis. Ing saben simpul kang dudu godhong, ukara ing simpul-simpul langsung ing ndhuwuré dadi premis
-saka siji panrapan aturan inferensi kang bener. Panrapan iki bisa
-nduwèni siji, loro, utawa telung premis. !!{sentence}s ing ndhuwur
-iku \emph{premis}, lan !!{sentence} ing ngisor iku
-\emph{kesimpulan}. Aturan introduksi nepungaké !!a{operator}
-minangka operator utama ing kesimpulan. Aturan eliminasi migunakaké
-!!a{operator} utama saka salah siji premis. Sawetara aturan
-ngidini asumsi tartamtu \emph{!!{discharged}}. Label kang padha
-nuduhaké asumsi endi kang !!{discharged} ing inferensi iku. Tulisen
-asumsi mawa label kaya mangkéné, $\Discharge{!A}{n}$.
+!!^{derivation}s ing deduksi alami iku wit-wit tartamtu saka
+!!{sentence}s. !!^{sentence}s kang paling dhuwur iku asumsi. Yèn
+!!a{sentence} ana ing sangisoring siji, loro, utawa telung sekuen
+liyané, iku kudu disimpulaké kanthi bener miturut aturan
+inferensi. !!^{sentence}s ing ndhuwur inferensi diarani \emph{premis},
+lan !!{sentence} ing ngisor diarani \emph{kesimpulan} inferensi iku.
+Aturané pasangan, yaiku aturan introduksi lan aturan eliminasi kanggo
+saben !!{operator}. Aturan iku nepungaké !!a{operator} ing kesimpulan
+utawa ngilangi !!a{operator} saka salah siji premis aturan kasebut.
+Sawetara aturan ngidini asumsi saka jinis tartamtu
+\emph{!!{discharged}}. Kanggo nuduhaké asumsi endi kang !!{discharged}
+déning inferensi endi, kita uga mènèhi label marang asumsi lan
+inferensi kasebut. Iki dituduhaké kanthi nulis asumsi kaya mangkéné
+$\Discharge{!A}{n}$.
 
 % Cathetan iki lumaku yèn ana operator ing ngisor iki kang ditetepaké.
 
-\iftag{defNot,defAnd,defOr,defIf,defFalse}{Aturan kanggo !!{operator}s $\land$, $\lor$, $\lif$, $\lnot$, lan $\lfalse$ uga lumaku yèn lambangé ditetepaké kanthi cekakan.}{}
+\iftag{defNot,defAnd,defOr,defIf}{Lumrahé kita nimbang aturan kanggo kabèh !!{operator}s $\land$, $\lor$, $\lif$, $\lnot$, lan $\lfalse$, senajan sawetara saka lambang iku ditetepaké kanthi dhéfinisi.}{}
 
 
 

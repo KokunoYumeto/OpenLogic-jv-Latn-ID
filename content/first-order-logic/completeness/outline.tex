@@ -39,11 +39,10 @@ Kita mung perlu nemtokake
   !!a{domain}~$\Domain{M}$ lan pamasangan kanggo~$P$ saengga
   $\Sat{M}{\Atom{P}{a_1,\ldots,a_n}}$. Iki ora angel: tetepna
   $\Domain{M} = \Nat$ lan $\Assign{\Obj c_i}{M} = i$.
-  Kanggo saben predikat $P$, interpretasine ngemot persis tupel saka
-  anggota himpunan. Kanggo saben
+  Kanggo saben
   $\Atom{P}{a_1,\ldots,a_n} \in \Gamma$, lebokna tupel $\tuple{k_1,
     \dots, k_n}$ menyang $\Assign{P}{M}$, kanthi $k_i$ minangka indeks
-  simbol konstanta~$a_i$ (yaiku, $a_i \ident \Obj c_{k_i}$). Fungsi kang ora dienggo bisa ditafsiraké sembarang.}{%
+  simbol konstanta~$a_i$ (yaiku, $a_i \ident \Obj c_{k_i}$).}{%
   !!a{valuation}~$\pAssign{v}$ saengga $\pSat{v}{p}$ kanggo saben
   $p \in \Gamma$. Tetepna wae $\pAssign{v}(p) = \True$ yen lan mung
   yen $p \in \Gamma$.}
@@ -68,19 +67,20 @@ ing~$\Gamma$.
 
 Iki nuwuhake gagasan mangkene: kita nambah !!{formula}s liyane
 menyang~$\Gamma$ supaya (a)~himpunan asile tetep konsisten,
-(b)~kanggo saben !!{sentence}~$!A$ ing basa kasebut, $!A$ utawa
+(b)~kanggo saben !!{sentence} atomik~$!A$ kang bisa ana, $!A$ utawa
 $\lnot !A$ ana ing himpunan asil kasebut, lan (c)~yen $!A \land !B$
 ana ing himpunan, $!A$ lan $!B$ kalorone uga ana; yen $!A \lor !B$
 ana ing himpunan, paling ora salah siji saka $!A$ utawa $!B$ uga ana;
 lan sateruse. Proses iki bisa diterusaké tanpa wates.
-$\Gamma^*$ yaiku gabungan $\Gamma$ lan kabèh formula kang ditambahaké.
-Himpunan formula kang nyukupi (b) diarani \emph{jangkep}.
-Konsistensi lan kajangkepan njamin sipat (c) kanggo konektif
-proposisional. \iftag{FOL}{Kanggo kuantor, kita uga butuh syarat jenuh kang diterangaké
-ing ngisor iki.}{} Kanthi sipat kasebut, konstruksi mènèhi
+Himpunan kabèh !!{formula}s kang ditambahaké kanthi cara iki kita sebut~$\Gamma^*$.
+Banjur konstruksi ing ndhuwur bakal mènèhi
 \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-kang nyukupi kabèh formula ing~$\Gamma^*$, lan mula uga kabeh ukara ing~$\Gamma$,
-amarga $\Gamma \subseteq \Gamma^*$.
+kang bisa kita buktekaké kanthi induksi yèn nyukupi kabèh ukara
+ing~$\Gamma^*$, lan mula uga kabeh ukara ing~$\Gamma$,
+amarga $\Gamma \subseteq \Gamma^*$. Pranyata cukup njamin (a) lan~(b).
+Himpunan ukara kang nyukupi (b) diarani \emph{jangkep}. Dadi tugas kita
+yaiku nggedhèkaké himpunan konsisten~$\Gamma$ dadi himpunan~$\Gamma^*$
+kang konsisten lan jangkep.
 
 \iftag{FOL}{%
 Ana siji alangan ing rancangan iki: yen $\lexists[x][!A(x)] \in
@@ -107,18 +107,18 @@ tinimbang nganggo $i$ kanggo napsirake $\Obj c_i$, gunakna himpunan
 !!{constant}s dhewe minangka ranah. Banjur $\Struct M$ bisa
 masangake saben !!{constant} marang awake dhewe:
 $\Assign{\Obj c_i}{M} = \Obj c_i$. Malah, yagene ora diterusake
-sakabehe: tetepna $\Domain{M}$ minangka kabeh \emph{terma katutup} ing basa
+sakabehe: tetepna $\Domain{M}$ minangka kabeh \emph{terma} ing basa
 kasebut. Kanthi mangkono, ana pamasangan fungsi kang cetha marang
 !!{function}s: fungsi kasebut njupuk terma minangka argumen lan
 ngasilake terma minangka nilai. Kita masangake marang
-!!{function}~$\Obj f^n_i$ fungsi kang, yen diwenehi $n$ terma katutup
+!!{function}~$\Obj f^n_i$ fungsi kang, yen diwenehi $n$ terma
 $t_1$, \dots,~$t_n$ minangka masukan, ngasilake terma
 $\Obj f^n_i(t_1, \dots, t_n)$ minangka nilai.
 
 Perangan pungkasan yaiku carane nangani~$\eq$.
 !!{predicate}~$\eq$ duwe interpretasi tetep:
 $\Sat{M}{\eq[t][t']}$ yen lan mung yen $\Value{t}{M} =
-\Value{t'}{M}$. Yen konstruksi digawe supaya !!{value} terma katutup~$t$
+\Value{t'}{M}$. Yen konstruksi digawe supaya !!{value} terma~$t$
 yaiku $t$ dhewe, !!{structure} iki ora bakal ndadekake
 \emph{samubarang} ukara awujud $\eq[t][t']$ bener kajaba $t$ lan
 $t'$ iku terma kang padha persis. Iki dadi masalah, amarga meh saben
@@ -126,9 +126,9 @@ teori kang wigati ing basa kanthi !!{function}s duwe teorema awujud
 $\eq[t][t']$ nalika $t$ lan $t'$ dudu terma kang padha (umpamane ing
 teori aritmetika: $\eq[(\Obj 0+ \Obj 0)][\Obj 0]$). Kanggo
 ngrampungake masalah iki, ranah~$\Struct M$ diowahi: tinimbang
-nganggo terma katutup minangka objek ing~$\Domain{M}$, kita nganggo
-kelas ekuivalensi terma katutup miturut pepadhan kang ditetepaké déning $\Gamma^*$.
-Saben kelas ngemot terma kang padha miturut pepadhan mau. Umpamane, yen
+nganggo terma minangka objek ing~$\Domain{M}$, kita nganggo himpunan
+terma. Saben himpunan ngemot kabèh terma kang miturut ukara-ukara
+ing~$\Gamma$ kudu padha. Umpamané, yèn
 $\Gamma$ iku teori aritmetika, salah siji himpunan iki bakal ngemot
 $\Obj 0$, $(\Obj 0 + \Obj 0)$, $(\Obj 0 \times \Obj 0)$, lan
 sateruse. Himpunan iki bakal dipasangake marang $\Obj 0$, lan
@@ -172,7 +172,7 @@ $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ yen lan mung
 yen $!A \in \Gamma^*$ (\olref[mod]{lem:truth}), lan mligine,
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\Gamma}$.
 \iftag{FOL}{Pungkasan, kita bakal nliti carane nemtokake model terma
-  yen basa uga ngemot~$\eq$
+  yen $\Gamma$ uga ngemot~$\eq$
   (\olref[ide]{defn:term-model-factor}) lan mbuktekake yen model iku
   nyukupi~$\Gamma^*$ (\olref[ide]{lem:truth}).}{}
 

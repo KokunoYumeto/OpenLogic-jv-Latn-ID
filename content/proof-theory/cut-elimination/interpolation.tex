@@ -11,7 +11,7 @@
 \olsection{Lema Maehara lan Teorema Interpolasi Craig}
 
 Teorema interpolasi saka William Craig mratélakaké yèn
-$!A \Entails !B$, banjur ana !!a{formula}~$!C$
+$!A \Entails !B$, banjur ana !!a{sentence}~$!C$
 (\emph{interpolan}) kang marakaké $!A \Entails !C$ lan
 $!C \Entails !B$. Kang wigati, interpolan~$!C$ bisa
 dipilih saéngga kabèh !!{constant}s lan !!{predicate}s
@@ -72,10 +72,7 @@ banjur ana !!a{formula}~$!C$ ing !!{language}~$\Lang L(!C)
 \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2)$ saéngga
 $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$ lan
 $\Log{G3c} \Proves !C, \Gamma_2 \Sequent \Delta_2$.
-Saben variabel bebas ing interpolan uga dipilih supaya ana ing
-kaloro pérangan sekèn.
 \end{lem}
-(Kontrol variabel bebas iki dijaga ing induksi bebarengan karo kontrol basa. Yen kabèh formula ing sekèn pungkasan iku ukara, interpolané uga ukara. Iki njlentrehaké panganggoné lema ing bukti Beth lan Robinson; ora ngisi solusi kahanan kang dipasrahaké dadi gladhen.)
 
 \begin{proof}
   Anggepen $\pi \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
@@ -83,8 +80,7 @@ kaloro pérangan sekèn.
   kanthi induksi tumrap $n=\pheight{\pi}$.
 
   Yèn $n=0$, banjur $\maeh{\Gamma_1}{\Gamma_2} \Sequent
-  \maeh{\Delta_1}{\Delta_2}$ iku aksioma. Dhisik anggepen
-  aksioma iku aksioma identitas atomik, mula ana
+\maeh{\Delta_1}{\Delta_2}$ iku aksioma, lan ana
   !!{formula}~$!A$ atomik ing $\Gamma_1, \Gamma_2$
   uga ing $\Delta_1, \Delta_2$. Ana patang kahanan,
   manut $!A$~ana ing pérangan kapisan utawa kapindho
@@ -98,7 +94,7 @@ kaloro pérangan sekèn.
     Sekèn kapisan wis aksioma tanpa gumantung pilihan~$!C$,
     amarga $!A$ ana ing kiwa lan tengen. Supaya
     $!C, \Gamma_2 \Sequent \Delta_2$ mesthi !!{provable},
-    salah siji pilihan kang tansah bisa dienggo yaiku $!C \ident \lfalse$.
+    siji-sijiné pilihan kita yaiku $!C \ident \lfalse$.
     \item $!A \in \Gamma_1$ lan $!A \in \Delta_2$.
     Banjur $\Gamma_1 \Sequent \Delta_1, !A$ lan
     $!A, \Gamma_2 \Sequent \Delta_2$ kaloroné aksioma,
@@ -106,8 +102,8 @@ kaloro pérangan sekèn.
     \item $!A \in \Gamma_2$ lan $!A \in \Delta_1$.
     Banjur $!A, \Gamma_1 \Sequent \Delta_1$ lan
     $\Gamma_2 \Sequent \Delta_2, !A$ dadi aksioma,
-    nanging~$!A$ ana ing sisih kang kliru. Aksioma iki ora langsung menehi rong sekèn kang dibutuhaké
-    supaya $!A$ dadi interpolan. Minangka gantiné, nganggo $\RightR{\lnot}$
+    nanging~$!A$ ana ing sisih kang kliru. Dadi $!A$ dudu
+    interpolané. Nanging, nganggo $\RightR{\lnot}$
     lan $\LeftR{\lnot}$ kita bisa !!{prove}
     $\Gamma_1 \Sequent \Delta_1, \lnot!A$ lan
     $\lnot !A, \Gamma_2 \Sequent \Delta_2$.
@@ -118,7 +114,6 @@ kaloro pérangan sekèn.
   \maeh{\Delta_1}{\Delta_2}$ dadi aksioma amarga
   $\lfalse \in \Gamma_1$ utawa $\lfalse \in \Gamma_2$
 dipasrahaké dadi gladhen.
-(Pilihan interpolan ing kéné minangka pambangunan seragam, ora pratelan yèn pilihané tunggal.)
 
   Yèn $n>0$, $\pi$ pungkasané nganggo inferènsi logis.
   Kahanané dibedakaké manut aturan kang dienggo lan
@@ -159,10 +154,8 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     uga dilebokaké ing pérangan kapisan premis. Iki
     pilihan kang bisa kita gawé. Hipotesis induksi uga
     bisa ditrapaké yèn formula aktif mau dilebokaké
-    ing pérangan liyané, nanging interpolan saka hipotesis induksi
-    banjur ora langsung menehi rong sekèn kang dibutuhaké ing ngisor
-    (gladhen: cobanen pambangunan iki).
-(Katrangan iki ngenani cara migunakaké hipotesis induksi. Teorema tetep njamin anané interpolan kanggo partisi konklusi.)
+    ing pérangan liyané, nanging banjur kita ora bakal bisa
+    nemokaké interpolan (gladhen: cobanen).
 
     Gatekna dhisik kahanan kapisan nalika $\lnot !A$~ana
     ing pérangan kapisan. Miturut hipotesis induksi,
@@ -387,8 +380,7 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     Kita bisa ngetrapaké $\RightR{\lforall}$ marang kang
     kapisan kanggo ngolèhaké
     $\Gamma_1 \Sequent \Delta_1, \lforall[x][!A(x)], !C_1$.
-    (Syarat variabel eigen kacukupan, amarga konstanta eigen ora ana ing interpolan, kaya
-    kang dipriksa saka watesan basa ing ngisor, lan wis kacukupan
+    (Syarat variabel eigen kacukupan, amarga wis kacukupan
     ing aturan \RightR{\lforall} ing pungkasan~$\pi$.)
     Mula $!C_1$ dadi interpolan yèn
     $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1, \lforall[x][!A(x)])
@@ -436,10 +428,8 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     $\Lang L(!C_1) \subseteq
     \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)], !A(t))
     \cap \Lang L(\Gamma_2, \Delta_2)$. Élinga yèn kita
-    nganggep ora ana !!{function}s. Mula suku~$t$ bisa !!a{variable} utawa !!a{constant}.
-    Yen suku mau variabel, ora ana simbol nonlogis anyar kang
-    kudu diilangi, mula kita njupuk~$!C_1$. Yen konstanta,
-    tulisen $t \ident b$.
+    nganggep ora ana !!{function}s. Tegesé, suku~$t$ mung bisa
+    awujud !!a{constant}, yaiku $t \ident b$.
     Yèn $b \notin \Lang L(!C_1)$ utawa
     $b \in \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)]) \cap
     \Lang L(\Gamma_2, \Delta_2)$, $!C_1$ bisa langsung
@@ -448,7 +438,7 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     $b \notin \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)]) \cap \Lang L(\Gamma_2, \Delta_2)$?
     Sepisan, kanthi ngganti saben kedadéan~$b$ ing~$!C_1$
-    nganggo !!a{variable}~$y$ kang seger lan ora ana ing~$!C_1$,
+    nganggo !!a{variable}~$y$,
     kita bisa nulis
     $!C_1 \ident \Subst{!C_1'}{b}{y}$ kanthi $!C_1'$~ora
     ngemot~$b$. Sabanjuré, $b \notin
@@ -485,7 +475,6 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     $b \notin \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)])$, lan $!C_1'$~wis ditegesaké
     supaya ora ngemot~$b$.
-(Suku variabel tetep ana ing basa tanpa simbol fungsi. Kanggo abstraksi konstanta, pilih variabel seger supaya substitusi ora njalari panangkepan.)
     
     Ing kahanan kapindho, kita nduwèni (saka hipotesis
     induksi lan admisibilitas pelemahan kanthi nambah
@@ -576,35 +565,28 @@ Waliké ora langsung cetha, nanging tetep bener:
 \begin{proof}
   Anggepen $\Gamma$ nemtokaké~$R$ kanthi implisit.
   Upama $R'$ lan $\Gamma'$ kaya ing ndhuwur, sarta
-  $\Lang L' = (\Lang L \setminus \{R\}) \cup \{R'\}$
-  minangka basa kang ditetepaké kanthi panggantos jeneng, saéngga
-  $\Lang L(\Gamma') \subseteq \Lang L'$. Miturut hipotesis, kita nduwèni
+  $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus \{R\}
+  \cup \{R'\}$. Miturut hipotesis, kita nduwèni
   \begin{align*}
     \Gamma, \Gamma' & 
     \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) 
     \liff R'(x_1, \dots, x_n))]]
-  \intertext{Upama $c_1$, \dots,~$c_n$ iku !!{constant}s kang béda saben pasangan lan ora ana ing~$\Gamma$. Miturut lema inversibilitas, kita nduwèni}
+  \intertext{Upama $c_1$, \dots,~$c_n$ iku !!{constant}s kang ora ana ing~$\Gamma$. Miturut lema inversibilitas, kita nduwèni}
     \Gamma, \Gamma', R(c_1,\dots,c_n) & \Sequent  R'(c_1, \dots, c_n)
   \intertext{Trapna Lema Maehara marang}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{kanggo nemokaké interpolan kang kita tulis minangka
-  $!A(c_1,\dots,c_n)$. Formula $!A(x_1,\dots,x_n)$ diasilaké kanthi
-  ngganti konstanta $c_i$ kasebut bebarengan nganggo variabel $x_i$,
-  kanthi ngganti jeneng variabel kaiket dhisik supaya ora ana
-  panangkepan. Banjur sekèn-sekèn}
+  \intertext{kanggo nemokaké~$!A \ident !A(x_1, \dots, x_n)$
+  saéngga sekèn-sekèn}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
-  \intertext{nduwèni !!{proof}s. Basa interpolan $!A(c_1,\dots,c_n)$
-  kalebu ing $\bigl(\Lang L(\Gamma) \setminus \{R\}\bigr)
-  \cup \{c_1,\dots,c_n\}$. Mliginé, $!A$ ora ngemot $R$ utawa $R'$.
+  \intertext{nduwèni !!{proof}s. Amarga $\Lang L(!A) = \Lang L_1 \cap
+  \Lang L_2 = \Lang L(\Gamma) \setminus \{R\}$, $!A$~ora ngemot~$R$.
   Gantenana $R'$ nganggo~$R$ ing saindhenging !!{proof} sekèn kapindho
   kanggo ngolèhaké !!a{proof} kanggo}
     !A(c_1, \dots, c_n), \Gamma & \Sequent R(c_1, \dots, c_n)
   \end{align*}
-  Trapna \RightR{\lif} marang kaloro sekèn, gabungna kaloro
-  implikasi nganggo \RightR{\land} (kanthi definisi lumrah $\liff$),
-  banjur trapna \RightR{\lforall} runtut kanggo ngolèhaké
+  Trapna \RightR{\lif} lan \RightR{\lforall} kanggo ngolèhaké
   !!a{proof} kanggo
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
@@ -612,16 +594,13 @@ Waliké ora langsung cetha, nanging tetep bener:
   Iki nuduhaké yèn $!A(x_1, \dots, x_n)$ nemtokaké
   $R$ kanthi eksplisit ing~$\Gamma$.
 \end{proof}
-(Basa interpolan mung dijamin minangka pérangan saka basa sesarengan, kang uga ngemot konstanta anyar. Simbol predikat ing dudutan ditulis tanpa tandha placeholder formula. Ekuivalènsi digawé saka konjungsi rong implikasi sadurungé generalisasi universal.)
 
 Asil katelu kang équivalèn karo interpolasi (lan kaya
 interpolasi, bisa dibuktekaké nganggo Lema Maehara)
 yaiku teorema iki: Yèn rong teori konsistèn~$\Gamma_1$
-lan $\Gamma_2$ ngemot teori $\Gamma$ kang komplet tumrap saben
-!!{sentence} ing basa sesarengan kabèh
-$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$, banjur
-$\Gamma_1 \cup \Gamma_2$ konsistèn.
-(Kakompletan dibutuhaké ing kabèh basa sesarengan. Rong ekstènsi konsistèn saka teori komplet ing basa cilik bisa bentrok ing predikat sesarengan kang anyar. Delengen McNulty, cathetan teori modèl, kaca 55.)
+lan $\Gamma_2$ ngemot teori komplet $\Gamma$ ing basa
+~$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$,
+banjur $\Gamma_1 \cup \Gamma_2$ konsistèn.
 
 Élinga yèn teori komplet iku teori kang kanggo saben
 !!{sentence}~$!A$ ing basané, $\Gamma \Proves !A$ utawa
@@ -639,9 +618,8 @@ $\Gamma \subseteq \Gamma_1$, kita ngolèhaké
 $\Gamma_1 \Entails \lnot !A$, kang ndadèkaké
 $\Gamma_1$ ora konsistèn. Dadi $\Gamma \Entails !A$,
 lan amarga $\Gamma \subseteq \Gamma_2$,
-$\Gamma_2 \Entails !A$. Mula $\Gamma_2 \Entails/
+$\Gamma_2 \Entails !A$. Mula $\Gamma \Entails/
 \lnot !A$; yèn ora, $\Gamma_2$ ora konsistèn.
-(Dudutan pungkasan ngenani teori kapindho. Konsistènsiné teori iki ngalangi entailment negasi ukara kang wis dadi akibaté.)
 
 Ora anané !!a{sentence}~$!A$ ing
 !!{language} sesarengan~$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$

@@ -78,9 +78,8 @@ himpunan~$s(Z)$. !!{formula}
 \begin{multline*}
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
-    \fn{Codes}(x, R, Z))])] \land {} \\
-  \lforall[x][(Y(x) \lif
-    \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
+    \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
 \end{multline*}
 nyatakake yen $s(Y)$ ngodhe miturut~$s(R)$
 himpunan pangkat saka~$s(X)$, yaiku
@@ -93,9 +92,9 @@ Kanthi cara iki kita bisa nyatakake pratelan ngenani
 himpunan pangkat kanthi nguwantifikasi kode
 subhimpunan, dudu subhimpunane dhewe. Umpamane,
 Teorema Cantor saiki bisa dinyatakake kanthi nyebut
-yen ora ana fungsi !!{injective} saka himpunan
-unsur kang dadi kode kanggo himpunan pangkat
-saka~$X$ menyang~$X$ dhewe. Sing dibandhingake iku unsur kode ing Y, dudu sakabehe domain relasi R.
+yen ora ana fungsi !!{injective} saka domain
+sembarang relasi kang ngodhe himpunan pangkat
+saka~$X$ menyang~$X$ dhewe.
 \end{explain}
 
 \begin{prop}
@@ -121,9 +120,9 @@ cukup gedhe kanggo ngodhe himpunan pangkat
 saka himpunan kang !!a{denumerable}, kita bisa
 nyatakake yen sawijining himpunan ukurane
 kontinuum kanthi nyebut yen himpunan iku
-padha cacahe karo sawijining himpunan~$Y$
+padha cacahe karo sembarang himpunan~$Y$
 kang ngodhe himpunan pangkat saka himpunan~$X$
-kang ukurane~$\aleph_0$, kanthi saben unsur Y ngodhe subhimpunan kang beda. Mung nyebut Y ngodhe kabeh subhimpunan durung cukup kanggo mesthekake Y ukurane kontinuum yen ana kode kang padha bola-bali; syarat unik ana ing rumus Cont. (Yen domaine ora
+kang ukurane~$\aleph_0$. (Yen domaine ora
 cukup gedhe, yaiku ora ngemot subhimpunan
 kang padha cacahe karo~$\Real$, mula uga
 ora ana relasi kang ngodhe~$\Pow{X}$.)
@@ -146,23 +145,23 @@ nyatakake yen $\cardeq{s(Y)}{\Real}$.
   $\fn{Pow}(Y, R, X)$ nyatakake yen $s(Y)$ ngodhe
   miturut~$s(R)$ himpunan pangkat
   saka~$s(X)$, kang miturut $\fn{Aleph}_0(X)$
-  tanpa wates lan bisa dienumerasi. Dadi $s(Y)$ paling ora
+  bisa dietung. Dadi $s(Y)$ paling ora
   padha gedhene karo kontinuum, sanadyan bisa
   luwih gedhe yen sawetara unsur $s(Y)$ ngodhe
   subhimpunan saka~$X$ kang padha.
   Kahanan iki dicegah dening konjungsi pungkasan,
   kang mbutuhake sesambungan antarane unsur
-  $s(Y)$ lan subhimpunan saka $s(X)$ lumantar
+  $s(Y)$ lan subhimpunan saka $s(Z)$ lumantar
   $s(R)$ iku !!{injective}.
 \end{proof}
 
 \begin{prop}
  $\cardeq{\Domain{M}}{\Real}$ yen lan mung yen
 \begin{multline*}
-  \Sat{M}{\lexists[Y][(\lforall[x][Y(x)] \land \fn{Cont}(Y))]}.
-\end{multline*}
+  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+        \end{multline*}
 \end{prop}
-Kardinalitas persis dipikolehi kanthi njupuk Y minangka kabèh domain lan mbutuhaké kode unik tumrap saben unsur.
 
 \begin{explain}
 Hipotesis Kontinuum iku pratelan yen ukuran

@@ -71,7 +71,7 @@ $\Obj S_\sigma$ diwenehake dening
 konfigurasi~$M$ sajrone lumaku nganggo
 masukan~$w$. Contone,
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$
-yen lan mung yen $M$, sawisé lumaku
+yen lan mung yen $T$, sawisé lumaku
 nganggo masukan~$w$ nganti $n$ langkah,
 ana ing kahanan~$q$ lan lagi maca
 kothak~$m$.
@@ -97,10 +97,10 @@ ing ngendi $q$ yaiku kahanan $M$ ing wektu~$n$,
 $M$ maca kothak~$m$ ing wektu~$n$, kothak~$i$
 ngemot simbol~$\sigma_i$ ing wektu~$n$ kanggo
 $0 \le i \le k$, lan $k$ yaiku kothak paling
-tengen kang dicakup masukan awal, kalebu simbol kosong pungkasan, ing wektu~$0$,
+tengen ing pita kang ora kosong ing wektu~$0$,
 utawa kothak paling tengen kang wis ditekani
 sirah maca-nulis sawisé $n$ langkah, endi
-wae kang luwih gedhé. Kothak masukan kapisan wis ditekani ing wektu nol, mula wates prefiks paling sithik siji. Simbol kosong ing pucuk masukan ora nyuda wates iki.
+wae kang luwih gedhé.
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -129,10 +129,10 @@ $!E(M, w)$:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-amarga $\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+amarga $\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
 \num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
 \num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$,
-amarga $\tuple{q,\sigma} \in X$.
+amarga $\tuple{q',\sigma'} \in X$.
 \end{proof}
 
 \begin{explain}
@@ -146,14 +146,14 @@ $!T(M, w) \Entails !C(M, w, n)$.
 \begin{lem}
 \ollabel{lem:config}
 Kanggo saben $n$, yen $M$ durung
-mandheg sadurunge $n$ langkah, mula
+mandheg sawisé $n$ langkah, mula
 $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-Landhesan induksi: Yen $n = 0$ lan $w$ ora kosong, konjungsi-konjungsi
+Landhesan induksi: Yen $n = 0$, konjungsi-konjungsi
 ing $!C(M, w, 0)$ uga ana ing $!T(M, w)$,
-mula bisa didudut saka iku. Kanggo masukan kosong, simbol kosong ing kothak siji ndhèrèk saka aksioma penerus lan klausa pita kosong. Saka transitivitas dipikolehi klausa tumrap kothak sawisé kothak siji. Induksi uga tekan konfigurasi mandheg kapisan. Saben langkah nggunakake hipotesis manawa mesin durung mandheg ing wektu sadurungé.
+mula bisa didudut saka iku.
 
 Hipotesis induksi: Yen $M$ durung mandheg
 sadurunge langkah kapangka-$n$, mula
@@ -163,7 +163,7 @@ $!C(M, w, n)$ njlentrehake konfigurasi
 mandheg), $!T(M, w) \Entails
 !C(M, w, n+1)$.
 
-Upamane $n \ge 0$ lan sawisé $n$ langkah,
+Upamane $n > 0$ lan sawisé $n$ langkah,
 $M$ kang diwiwiti nganggo $w$ ana ing
 kahanan~$q$ lan maca kothak~$m$.
 Amarga $M$ ora mandheg sawisé~$n$
@@ -211,7 +211,8 @@ Kita bakal nliti telung kasus iki siji-siji.
 \intertext{Saiki kita entuk}
 & \Obj Q_{q'}(\num{m}', \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-& \qquad \bigwedge_{\substack{0\le i\le k\\ i\neq m}}\Obj S_{\sigma_i}(\num{i},\num{n}') \land {}\\
+& \qquad\Obj S_{\sigma_0}(\num{0}, \num{n}') \land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}') \land {}\\
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 alesane kaya mangkene: Larik kapisan langsung
@@ -220,7 +221,6 @@ kanthi modus ponens. Saben konjungsi ing larik
 tengah---kang ora kalebu $\Obj S_{\sigma_m}(\num{m},\num{n}')$
 ---ndherek saka konjungsi kang cocog ing
 $!C(M, w, n)$ bebarengan karo $!A(\num{m},\num{n})$.
-Kanggo gerak tengen utawa kiwa, konjungsi njaga simbol ing kabèh kothak saliyané kothak asal. Instruksi menehi simbol anyar ing kothak asal mau.
 
 Yen $m < k$, $!T(M,w) \Proves \num{m} < \num {k}$
 (\olref[rep]{prop:mlessk}), lan saka transitivitas~$<$,
@@ -264,10 +264,10 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
-& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
+& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{iku konjungsi saka $!T(M,w)$.
   Yen $m>0$, tetepna $l = m - 1$
@@ -277,18 +277,19 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}', \num{n}))
+\num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Yen ora mangkono, tetepna
   $l = m = 0$ lan gatekna !!{sentence}
   ing ngisor iki kang ndherek saka
   konjungsi kapindho:}
-& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
 \intertext{Saben ukara iki nyebabake}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
-& \qquad \bigwedge_{\substack{0\le i\le k\\ i\neq m}}\Obj S_{\sigma_i}(\num{i},\num{n}') \land {}\\
+&\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
+  \Obj S_{\sigma_k}(\num{k}, \num{n}')  \land {} \\
 & \qquad  \lforall[x][(\num{k} < x
   \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
@@ -299,7 +300,7 @@ Nanging iki persis $!C(M, w, n+1)$.
 
 \item Kasus \olref{stay} ditinggal dadi latihan.
 \end{enumerate}
-Kita wis nuduhake yen kanggo sembarang~$n$ kang dicakup lumakune mesin, kalebu konfigurasi mandheg kapisan,
+Kita wis nuduhake yen kanggo sembarang~$n$,
 $!T(M, w) \Entails !C(M, w, n)$.
 \end{proof}
 
@@ -312,7 +313,7 @@ ing bukti \olref[tur][und][ver]{lem:config}.
  Wenehana !!a{derivation} kanggo
 $\Obj S_{\sigma_i}(\num{i}, \num{n}')$
 saka $\Obj S_{\sigma_i}(\num{i}, \num{n})$
-lan $!A(\num{m}, \num{n})$, bebarengan karo aksioma tuwuhe penerus lan transitivitas kanggo $<$ ing $!T(M,w)$ (kanthi nganggep $i \neq m$,
+lan $!A(m, n)$ (kanthi nganggep $i \neq m$,
 yaiku $i < m$ utawa $m < i$).
 \end{prob}
 
@@ -335,8 +336,7 @@ mula $!T(M, w) \lif !E(M, w)$ sah.
 \end{lem}
 
 \begin{proof}
-Miturut \olref{lem:config}, kanggo saben
-wektu~$n$ kang dicakup lumakune mesin, kalebu konfigurasi mandheg, andharan~$!C(M, w, n)$
+Miturut \olref{lem:config}, kita ngerti yen kanggo saben wektu~$n$, andharan~$!C(M, w, n)$
 ngenani konfigurasi $M$ ing wektu~$n$
 bisa didudut saka~$!T(M, w)$.
 Upamane $M$ mandheg sawisé $k$ langkah.
@@ -388,7 +388,7 @@ Kanthi tembung liya, kita mbangun
 !!{structure}~$\Struct{M}$ supaya
 njlentrehake tumindake $M$ kang
 diwiwiti nganggo masukan~$w$ kanthi
-saben langkah. Yen mesin wis mandheg, gunakna konfigurasi pungkasan kang padha kanggo interpretasi wektu sabanjure; ora ana instruksi kang cocog, mula klausa transisi ora njaluk owah anyar. Kanthi klausa iki,
+saben langkah. Cetha yen
 $\Sat{M}{!T(M, w)}$. Yen
 $\Entails !T(M, w) \lif !E(M, w)$,
 mula uga $\Sat{M}{!E(M, w)}$, yaiku

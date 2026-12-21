@@ -18,42 +18,41 @@ Kanthi nggabungake asil-asil iki, kita oleh teorema kelengkapan.
 
 \begin{thm}[Teorema Kelengkapan]
 \ollabel{thm:completeness}
-Upamana $\Gamma$ minangka himpunan !!{sentence}s\iftag{FOL}{ ing basa kang bisa dietung}{}. Yen $\Gamma$
+Upamana $\Gamma$ minangka himpunan !!{sentence}s. Yen $\Gamma$
 konsisten, himpunan kasebut bisa dicukupi.
 \end{thm}
 
 \begin{proof}
 Upamana $\Gamma$ konsisten.\iftag{FOL}{ Miturut
   \olref[hen]{lem:henkin}, ana himpunan konsisten kang jenuh
-  $\Gamma' \supseteq \Gamma$ ing basa Henkin~$\Lang{L'}$ saka
-  basa asli~$\Lang{L}$.}{} Miturut \olref[lin]{lem:lindenbaum},
+  $\Gamma' \supseteq \Gamma$.}{} Miturut \olref[lin]{lem:lindenbaum},
 ana $\Gamma^* \supseteq \iftag{FOL}{\Gamma'}{\Gamma}$ kang konsisten
 lan !!{complete}.
 \iftag{FOL}{
-  Gawea ekstensi iki ing basa Henkin~$\Lang{L'}$ kang padha.
   Amarga $\Gamma' \subseteq \Gamma^*$, kanggo saben
-  !!{formula}~$!A(x)$ kang variabel bebasé mung bisa $x$,
+  !!{formula}~$!A(x)$,
   $\Gamma^*$ ngemot !!a{sentence} kanthi wujud
   \iftag{prvEx}
         {$\lexists[x][!A(x)] \lif !A(c)$}
         {$\lnot\lforall[x][!A(x)] \lif \lnot !A(c)$}
-  lan mula $\Gamma^*$ jenuh. Yèn basané tanpa identitas,
-  model terma~$\Struct{M(\Gamma^*)}$ nyukupi persis ukara ing
-  $\Gamma^*$ miturut \olref[mod]{lem:truth}. Yèn basané mawa
-  identitas, model kelas~$\Struct{\equivclass{M}{\approx}}$ nyukupi
-  persis ukara ing $\Gamma^*$ miturut \olref[ide]{lem:truth}.
-  Jupuken reduk saka model kasebut menyang~$\Lang{L}$. Ranah lan
-  interpretasi simbol ing~$\Lang{L}$ tetep padha, mula saben
-  ukara ing~$\Gamma$ uga bener ing reduk iki.}{
-  Miturut \olref[mod]{lem:truth}, $\pSat{v(\Gamma^*)}{!A}$ yen lan
-  mung yen $!A \in \Gamma^*$. Amarga $\Gamma \subseteq \Gamma^*$,
-  valuasi iki nyukupi $\Gamma$.}
+  lan mula $\Gamma^*$ jenuh. Yèn $\Gamma$ ora ngemot~$\eq$,
+  banjur miturut}{Miturut}
+\olref[mod]{lem:truth},
+$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ yèn lan mung yèn
+$!A \in \Gamma^*$. Saka kéné, mligi kanggo saben $!A \in \Gamma$,
+$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$, mula
+$\Gamma$ bisa dicukupi.\iftag{FOL}{
+  Yèn $\Gamma$ ngemot~$\eq$, miturut \olref[ide]{lem:truth},
+  kanggo saben !!{sentence}~$!A$, $\Sat{\equivclass{M}{\approx}}{!A}$
+  yèn lan mung yèn $!A \in \Gamma^*$. Mligi,
+  $\Sat{\equivclass{M}{\approx}}{!A}$ kanggo saben $!A \in \Gamma$,
+  mula $\Gamma$ bisa dicukupi.}{}
 \end{proof}
 
 \begin{cor}[Kejangkeping, Wujud Kapindho]
 \ollabel{cor:completeness}
-Kanggo saben himpunan ukara~$\Gamma$ lan saben ukara~$!A$
-\iftag{FOL}{ing basa kang padha lan bisa dietung}{}, yèn $\Gamma \Entails !A$
+Kanggo saben $\Gamma$ lan !!{sentence}s~$!A$:
+yèn $\Gamma \Entails !A$
 mula $\Gamma \Proves !A$.
 \end{cor}
 
@@ -101,7 +100,7 @@ yen rong formulasi teorema kelengkapan kasebut ekuivalen.
 
 \tagprob{FOL}
 \begin{prob}
-Supaya sawijining sistem !!a{derivation} jangkep, aturan-aturane kudu cukup kuwat
+Supaya sawijining sistem !!{derivation} jangkep, aturan-aturane kudu cukup kuwat
 kanggo mbuktekake yen saben himpunan kang ora bisa dicukupi iku ora
 konsisten. Aturan !!{derivation} endi wae kang dibutuhake kanggo
 mbuktekake kelengkapan? Apa ana aturan kasebut kang ora digunakake ing
@@ -115,7 +114,7 @@ aturan kang ora kasebut kanthi cetha ing bukti-bukti kasebut.
 
 \tagprob{notFOL}
 \begin{prob}
-Supaya sawijining sistem !!a{derivation} jangkep, aturan-aturane kudu cukup kuwat
+Supaya sawijining sistem !!{derivation} jangkep, aturan-aturane kudu cukup kuwat
 kanggo mbuktekake yen saben himpunan kang ora bisa dicukupi iku ora
 konsisten. Aturan !!{derivation} endi wae kang dibutuhake kanggo
 mbuktekake kelengkapan? Apa ana aturan kasebut kang ora digunakake ing

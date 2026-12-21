@@ -23,11 +23,11 @@ $\Th{Q} \Proves !A$ (\olref{thm:sigma1-completeness}).
 \begin{defn}
 \ollabel{defn:bd-quant}
 \emph{!!{formula} eksistensial winates} awujud
-$\lexists[x][(x < t \land !A(x))]$ ing ngendi $t$ iku suku kang ora ngemot $x$ kanthi bebas,
+$\lexists[x][(x < t \land !A(x))]$ ing ngendi $t$ iku suku sembarang,
 kang lumrahe kita tulis $\bexists{x < t}{!A(x)}$.
 %
 \emph{!!{formula} universal winates} awujud
-$\lforall[x][(x < t \lif !A(x))]$ ing ngendi $t$ iku suku kang ora ngemot $x$ kanthi bebas,
+$\lforall[x][(x < t \lif !A(x))]$ ing ngendi $t$ iku suku sembarang,
 kang lumrahe kita tulis $\bforall{x < t}{!A(x)}$.
 \end{defn}
 
@@ -116,7 +116,7 @@ $n = \Value{t_1}{N}$ lan $m = \Value{t_2}{N}$.
 Upamana $!A \ident t_1 = t_2$. Miturut
 \olref{lem:q-proves-clterm-id},
 $\Th{Q} \Proves \eq[t_1][\num n]$ lan
-$\Th{Q} \Proves \eq[t_2][\num m]$.
+$\Th{Q} \Proves \eq[t_2][\num n]$.
 Yen $n = m$, mula $\Th{Q} \Proves \eq[\num n][\num m]$ lan
 $\Th{Q} \Proves \eq[t_1][t_2]$ miturut transitivitas identitas.
 Yen $n \neq m$, mula $\Th{Q} \Proves \eq/[\num n][\num m]$,
@@ -131,12 +131,12 @@ Upamana $\Sat{N}{t_1 < t_2}$. Mula ana $k \in \Nat$ saengga
 $n + k + 1 = m$. Miturut \olref{lem:q-proves-clterm-id},
 $\Th{Q} \Proves \eq[t_1][\num n]$ lan
 $\Th{Q} \Proves \eq[t_2][\num m]$, lan miturut bagean kapisan
-lema iki, $\Th{Q} \Proves \eq[{\num k}' + \num n][\num m]$.
+lema iki, $\Th{Q} \Proves \eq[\num n + {\num k}'][\num m]$.
 Miturut transitivitas identitas, mula
 $\Th{Q} \Proves \eq[{\num k}' + t_1][t_2]$,
 mula $\Th{Q} \Proves \lexists[z][\eq[z' + t_1][t_2]]$.
 Miturut arah saka tengen menyang kiwa saka~$!Q_8$,
-$\Th{Q} \Proves t_1 < t_2$. Évaluasi jumlah numeral kanthi urutan penerus k banjur numeral n. Substitusi pepadhan kanggo loro suku menehi saksi kang dibutuhaké déning Q8.
+$\Th{Q} \Proves t_1 < t_2$.
 
 Kosok baline, upamana $\Sat/{N}{t_1 < t_2}$, yaiku $m \leq n$.
 %
@@ -147,13 +147,13 @@ $\Th{Q} \Proves \eq[t_1][\num n]$ lan
 $\Th{Q} \Proves \eq[t_2][\num m]$, mula
 $\eq[z' + \num n][\num m]$.
 %
-Kanthi induksi ing njaba teori marang~$m$ nganggo~$!Q_5$ lan~$!Q_1$, kita entuk
+Kanthi induksi ing njaba teori marang~$m$ nganggo~$!Q_5$, kita entuk
 $\eq[z' + \num{n - m}][\Obj 0]$.
-Yen $m = n$, mula $\eq[z'][\Obj 0]$ miturut~$!Q_4$, kang menehi kontradiksi
-liwat~$!Q_2$. Yen $m < n$, mula
+Yen $m = n$, mula $\eq/[z'][\Obj 0]$, kang menehi kontradiksi
+liwat~$!Q_3$. Yen $m < n$, mula
 $\eq[(z' + \num{n - m - 1})'][\Obj 0]$ miturut~$!Q_5$ maneh,
-kang menehi kontradiksi liwat~$!Q_2$.
-Dadi $\Th{Q} \Proves \lnot(t_1 < t_2)$. Q1 mbatalaké penerus. Q4 menehi jumlah karo nol, lan Q2 nyegah penerus padha karo nol.
+kang menehi kontradiksi liwat~$!Q_3$.
+Dadi $\Th{Q} \Proves \lnot(t_1 < t_2)$.
 \end{proof}
 
 \begin{lem}
@@ -174,7 +174,7 @@ $k=\Value{t}{N}$. Mula
     ekivalensi bisa dibuktekake ing~$\Th{Q}$, amarga ora ana
     $x<\num 0$ miturut \olref[inc][req][min]{lem:less-zero}.
     Semono uga, kita bisa nganggep konjungsi kosong mung minangka
-    $\ltrue$, kang uga bisa dibuktekake ing~$\Th{Q}$. Konjungsi kosong ing kasus universal bener. Disjungsi kosong ing kasus eksistensial salah.
+    $\ltrue$, kang uga bisa dibuktekake ing~$\Th{Q}$.
     %
     Mula upamana $\Value{t}{N} = k+1$ kanggo sawijining
     wilangan natural~$k$. Miturut \olref{lem:q-proves-clterm-id}, kita
@@ -214,10 +214,7 @@ $\Struct{N}$, mula $\Th{Q} \Proves !A$.
 \end{lem}
 
 \begin{proof}
-Pangubung proposisional liyane luwih dhisik diganti nganggo ungkapan lumrah
-kanthi $\lnot$, $\land$, lan $\lor$; konstanta kabeneran ditangani nganggo
-logika. Kita nggunakake induksi marang cacahe pangubung iki lan kuantor
-winates. Substitusi numeral ora ngowahi cacah iki.
+Kita mbuktekake iki kanthi induksi marang keruwetan !!{formula}.
 %
 Kasus dhasar diwenehi dening \olref{lem:atomic-completeness},
 mula kita maju menyang langkah induksi. Supaya prasaja, kita
