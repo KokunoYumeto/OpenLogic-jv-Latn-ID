@@ -1,0 +1,63 @@
+{
+  "records": [
+    {
+      "file": "content/first-order-logic/axiomatic-deduction/provability.tex",
+      "type": "extra note environment",
+      "text": "\\begin{editorial}\nBagean iki nggunakake panyajian aksioma klasik kang kapisah. Ax0 dumadi\nsaka kabeh instansi tautologi proposisional. Ax1 dumadi saka\n$\\lforall[x][!A] \\lif \\Subst{!A}{t}{x}$, kanthi $t$ !!{free for} $x$;\nAx2 yaiku $\\lforall[x][(!A \\lif !B)] \\lif (\\lforall[x][!A] \\lif \\lforall[x][!B])$;\nlan Ax3 yaiku $!A \\lif \\lforall[x][!A]$ nalika $x$ ora bébas ing $!A$.\nKabeh penutupan universal winates saka aksioma iki uga aksioma.\nYèn kuantor eksistensial primitif, lebokna uga kabeh penutupan universal\nwinates saka $\\lexists[x][!A] \\liff \\lnot\\lforall[x][\\lnot !A]$.\nAturan inferensi siji-sijiné yaiku modus ponens. Ing kéné\n$\\mathsf{Thm}_\\Gamma$ iku himpunan kang diasilaké saka aksioma lan\n$\\Gamma$ nganggo aturan iku, mula saben !!{derivation} mung nggunakake\npremis kang cacahé winates. Jeneng Ax0--Ax3 lan bukti ing ngisor iki\nnuding marang panyajian iki, dudu aturan kuantor ing \\olref[qua]{sec}.\n\\end{editorial}"
+    },
+    {
+      "file": "content/many-valued-logic/three-valued-logics/lukasiewicz.tex",
+      "type": "extra footnote",
+      "text": "\\footnote{Kanggo taun publikasi 1920, delengen \\href{https://www.scribd.com/document/359602256/J-Lukasiewicz-Selected-Works-L-Borkowski-Editor}{Selected Works, 1970}, pambuka, kaca viii.}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/normalization.tex",
+      "type": "extra footnote",
+      "text": "\\footnote{Cakupan bukti: iki skètsa kasus kontraksi utama. Kasus redex njero liyane lan sesambungan karo konversi permutasi ora dibuktekaké ing argumen iki.}"
+    }
+  ],
+  "places": [
+    {
+      "file": "content/many-valued-logic/three-valued-logics/lukasiewicz.tex",
+      "type": "date in the opening sentence",
+      "before": "ing taun 1920.",
+      "restored": "ing taun 1921."
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/normalization.tex",
+      "type": "upstream induction and statement",
+      "before": "\\begin{thm}[Normalisasi ringkih jangkep]\n  Saben terma bukti kang tipené bener ing fragmen proposisional kasebut\n  nduwèni wujud normal jangkep. Saben deduksi intuisionistik kang cocog\n  nduwèni wujud normal miturut konversi bukti jangkep.\n\\end{thm}\n\n\\begin{proof}\n  Rekonstruksikna deduksi alami terma nganggo kontèks variabel bébasé.\n  Trapna teorema normalisasi sadurungé kanggo \\Log{N2i}, banjur wènèhana\n  terma marang deduksi-deduksi asilé. Miturut dhefinisi konversi terma\n  jangkep, saben konversi bukti diwakili konversi terma kang cocog.\n  Deduksi pungkasan lan termané normal jangkep. Konversi bisa mbuwang\n  asumsi kang ora dienggo; pelemahan mulihaké kontèks tipe lingkungan\n  kang luwih gedhé. Iki nganggo teorema normalisasi bukti sadurungé,\n  dudu lema pangkat lokal.\n\\end{proof}",
+      "restored": "\\begin{thm}\n  Kabèh terma bukti direduksi dadi wujud normal;\n  kabèh !!{derivation}s direduksi dadi !!{derivation}s normal.\n\\end{thm}\n\\begin{proof}\n  Pratelan kapindho iku akibat saka pratelan kapisan. Pratelan kapisan\n  kita buktekaké kanthi induksi jangkep tumrap $m=\\maxrank{M}$, kanthi\n  $M$ sawijining terma bukti.\n  \\begin{enumerate}\n  \\item Yèn $m=0$, $M$ wis normal.\n  \\item Yèn ora, kita nganggo induksi tumrap~$n$, yaiku cacahé\n    redex ing $M$ kang pangkat cut-é padha karo~$m$.\n    \\begin{enumerate}\n    \\item Yèn $n=1$, pilih sembarang redex $N$ kang\n      $m = \\cutrank{N} > \\cutrank{P}$ kanggo saben subterma sejati\n      $P$ kang uga redex. Redèks kaya mangkono mesthi ana, awit\n      saben terma mung nduwèni subterma kang cacahé winates.\n\n      Upamané $N'$ asil reduksi saka $N$. Miturut lema ing ndhuwur,\n      $\\maxrank{N'} < \\maxrank{N}$. Dadi bisa dideleng yèn $n$, yaiku\n      cacahé redex kanthi $\\cutrank=m$, suda. Mula $m$ suda\n      ($1$ utawa luwih), lan kita bisa ngetrapaké hipotesis induksi\n      tumrap~$m$.\n    \\item Kanggo langkah induksi, anggepen $n>1$. Carané padha,\n      mung waé $n$ suda nanging tetep positif, mula $m$ ora owah.\n      Kita mung perlu ngetrapaké hipotesis induksi tumrap~$n$.\n    \\end{enumerate}\n  \\end{enumerate}\n\\end{proof}"
+    },
+    {
+      "file": "content/proof-theory/propositions-as-types/normalization.tex",
+      "type": "normal forms and computation",
+      "before": "Terma $\\lambd$ mawa tipe bisa dinormalisasi beta yèn\n\\emph{nduwèni wujud normal beta}. Yèn kita nganggep reduksi\n$\\beta$ tumrap terma $\\lambd$ menyang wujud normal beta minangka nindakake\nkomputasi, lan wujud normal minangka nilai komputasi kasebut, normalisasi\nbeta ringkih tegesé\nana cara komputasi ing kalkulus $\\lambd$ mawa tipe kang mandheg lan\nngasilaké nilai.",
+      "restored": "Kasunyatan yèn terma $\\lambd$ mawa tipe bisa dinormalisasi\ntegesé saben terma kaya mangkono \\emph{nduwèni wujud normal}.\nYèn kita nganggep reduksi $\\beta$ tumrap terma $\\lambd$ menyang\nwujud normalé minangka nindakaké komputasi, lan wujud normal iku\nminangka nilai komputasi mau, iki tegesé saben komputasi ing\nkalkulus $\\lambd$ mawa tipe pungkasané mandheg lan ngasilaké nilai."
+    },
+    {
+      "file": "content/turing-machines/machines-computations/introduction.tex",
+      "type": "history paragraph",
+      "before": "Gatekna yèn iki limang taun sadurungé komputer guna umum kang\nkapisan bisa makarya digawé ing taun 1941 déning Konrad Zuse,\nwong Jerman (miturut naskah Inggris, ing ruang tamu omahé wong\ntuwané). Iki uga pitung taun sadurungé Tommy Flowers nggawé\nColossus kanggo mecahaké sandhi ing Bletchley Park (1943), sangang\ntaun sadurungé ana ENIAC ing Amérika (1945), rolas taun sadurungé\nkomputer guna umum kapisan ing Inggris---Manchester Small-Scale\nExperimental Machine---digawé ing Manchester (1948), lan telulas\ntaun sadurungé wong Amérika nyoba BINAC sepisanan (1949).\nKaluwihan Manchester SSEM yaiku dadi komputer kapisan kang\nnyimpen program ing memori. Mesin-mesin sadurungé maca program saka\npita kang dibolongi utawa kudu disambung ulang nganggo tangan kanggo\nsaben tugas anyar.\n",
+      "restored": "Gatekna yèn iki limang taun sadurungé komputer guna umum kang\nkapisan bisa makarya digawé ing taun 1941 (déning Konrad Zuse,\nwong Jerman, ing ruang tamu omahé wong tuwané), pitung taun\nsadurungé Turing lan kanca-kancané ing Bletchley Park nggawé\nColossus kanggo mecahaké sandhi (1943), sangang taun sadurungé\nana ENIAC ing Amérika (1945), rolas taun sadurungé komputer guna\numum kapisan ing Inggris---Manchester Small-Scale Experimental\nMachine---digawé ing Manchester (1948), lan telulas taun sadurungé\nwong Amérika nyoba BINAC sepisanan (1949).\nKaluwihan Manchester SSEM yaiku dadi komputer kapisan kang\nnyimpen program ing memori. Kabel mesin-mesin sadurungé kudu\ndisambung ulang nganggo tangan kanggo saben tugas anyar.\n"
+    }
+  ],
+  "changes": {
+    "content/first-order-logic/axiomatic-deduction/provability.tex": [
+      "0b1535772ccff7aa982e32f6404a1bd82ba2cb0181f55bed52f799e5bec120cc",
+      "b4552b59e1db75643de54b8b1c01da5694981849281f333c7a884ec0696688a6"
+    ],
+    "content/many-valued-logic/three-valued-logics/lukasiewicz.tex": [
+      "2beeba157fb6af4b5e6c310bc96fc31925d726495c8c87cf6f7e29508dfd25b2",
+      "9ae4c897041f132ae23ad78d7b71729d68b8e345e75d4da3862e062aafe61d5c"
+    ],
+    "content/proof-theory/propositions-as-types/normalization.tex": [
+      "ace1155566a4518eb136bcf43a18c24f5809d051c3505035b6d5d2e77cb190d4",
+      "fc1313537661c9238debfc324ef8b0b3c69207347e8c849029e1feb73b91a9dd"
+    ],
+    "content/turing-machines/machines-computations/introduction.tex": [
+      "c4aef44b3d7502098e6cb14462bef0efdb24a35d04cbdadeaedebff539e8d2e6",
+      "ba68c2ba8b290b517af1f27ac5a6de6401f50f3c213dafd54d6a42789dabdc75"
+    ]
+  }
+}
