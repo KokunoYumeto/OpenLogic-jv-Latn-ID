@@ -8,41 +8,41 @@
 
 \olfileid[jv]{cmp}{thy}{eqc}
 
-\olsection[Definisi Himpunan C. E.]{Definisi kang Setara kanggo
-  Himpunan kang Bisa Dienumerasi sacara Komputabèl}
+\olsection[Definisi Himpunan C. E.]{Definisi kang Ekuivalèn kanggo
+  Himpunan kang Bisa Didhaptar kanthi Komputasi}
 
 
 Ing ngisor iki ana sawetara pratélan penting
-kang setara bab teges bisa dienumerasi sacara
-komputabèl.
+kang ekuivalèn bab teges bisa didhaptar kanthi
+komputasi.
 
 \begin{thm}
 \ollabel{thm:ce-equiv}
 Tetepna $S$ minangka himpunan wilangan asli.
-Mula pratélan-pratélan iki setara:
+Mula pratélan-pratélan iki ekuivalèn:
 \begin{enumerate}
-\item\ollabel{case:ce} $S$ bisa dienumerasi sacara komputabèl.
-\item\ollabel{case:ran-pc} $S$ minangka citra fungsi komputabèl \emph{parsial}.
-\item\ollabel{case:ran-prim} $S$ kosong utawa minangka citra fungsi rekursif primitif.
-\item\ollabel{case:ce-domain} $S$ minangka \emph{domain} fungsi komputabèl parsial.
+\item\ollabel{case:ce} $S$ bisa didhaptar kanthi komputasi.
+\item\ollabel{case:ran-pc} $S$ minangka jangkauan fungsi komputabèl \emph{parsial}.
+\item\ollabel{case:ran-prim} $S$ kosong utawa minangka jangkauan fungsi rekursif primitif.
+\item\ollabel{case:ce-domain} $S$ minangka \emph{ranah} fungsi komputabèl parsial.
 \end{enumerate}
 \end{thm}
 
 \begin{explain}
 Telung klausa kapisan nyebut yèn saben himpunan
-ora kosong kang bisa dienumerasi sacara
-komputabèl bisa dienumerasi kanthi padha déning fungsi
+ora kosong kang bisa didhaptar kanthi
+komputasi bisa dienumerasi kanthi padha déning fungsi
 komputabèl, fungsi komputabèl parsial, utawa
 fungsi rekursif primitif. Klausa kapapat
-nyebut yèn $S$ bisa dienumerasi sacara
-komputabèl, mula kanggo sawenèhing indèks~$e$,
+nyebut yèn $S$ bisa didhaptar kanthi
+komputasi, mula kanggo sawenèhing indèks~$e$,
 \[
 S = \Setabs{x}{\cfind{e}(x) \fdefined}.
 \]
 Kanthi tembung liya, $S$ yaiku himpunan
 masukan kang ndadèkaké komputasi $\cfind{e}$
-mandheg. Mula himpunan kang bisa dienumerasi
-sacara komputabèl kadhang diarani
+mandheg. Mula himpunan kang bisa didhaptar
+kanthi komputasi kadhang diarani
 \emph{semi-bisa diputusaké}: yèn wilangan kalebu
 himpunan, pungkasané kita entuk wangsulan
 ``iya'', nanging yèn ora kalebu, kita ora
@@ -55,14 +55,14 @@ komputabèl lan saben fungsi komputabèl uga
 komputabèl parsial, \olref{case:ran-prim}
 ngakibataké \olref{case:ce}, déné
 \olref{case:ce} ngakibataké~\olref{case:ran-pc}.
-(Gatèkna yèn $S$ kosong, $S$~minangka citra
+(Gatèkna yèn $S$ kosong, $S$~minangka jangkauan
 fungsi komputabèl parsial kang ora ditegesi
 ing endi waé.) Yèn kita nuduhaké yèn
 \olref{case:ran-pc} ngakibataké
 \olref{case:ran-prim}, telung klausa
-kapisan wis kabuktèn setara.
+kapisan wis kabuktèn ekuivalèn.
 
-Mula upamané $S$ minangka citra fungsi
+Mula upamané $S$ minangka jangkauan fungsi
 komputabèl parsial $\cfind{e}$. Yèn $S$
 kosong, rampung. Yèn ora, tetepna $a$
 minangka unsur sembarang saka~$S$.
@@ -86,18 +86,18 @@ uga mangkono. \iftag{TMs}{Ing basa mesin Turing,
   yèn $z$ ngode pasangan $\tuple{(z)_0, (z)_1}$
   kang $(z)_1$ minangka komputasi mesin~$M_e$
   kang mandheg kanggo masukan $(z)_0$, mula $f$
-  ngasilaké output komputasi iku; yèn ora,
+  ngasilaké asil komputasi iku; yèn ora,
   ngasilaké~$a$.}{}
 
-Kita kudu nuduhaké yèn $S$ minangka citra~$f$,
+Kita kudu nuduhaké yèn $S$ minangka jangkauan~$f$,
 yaiku kanggo saben wilangan asli~$y$,
 $y \in S$ yèn lan mung yèn kalebu
-citra~$f$. Ing arah maju, upamané $y \in S$.
-Mula $y$ kalebu citra $\cfind{e}$, saéngga
+jangkauan~$f$. Ing arah maju, upamané $y \in S$.
+Mula $y$ kalebu jangkauan $\cfind{e}$, saéngga
 kanggo sawenèhing $x$ lan~$s$, $T(e,x,s)$
 lumaku lan $U(s) = y$. Nanging mula
 $y = f(\tuple{x,s})$. Kosok baliné,
-upamané $y$ kalebu citra~$f$. Mula $y = a$,
+upamané $y$ kalebu jangkauan~$f$. Mula $y = a$,
 utawa kanggo sawenèhing~$z$,
 $T(e,(z)_0,(z)_1)$ lan $U((z)_1) = y$.
 %
@@ -113,11 +113,11 @@ iku parsial.)
 
 Kanggo ngrampungaké bukti \olref{thm:ce-equiv},
 cukup nuduhaké yèn \olref{case:ce} lan
-\olref{case:ce-domain} setara. Kaping pisan,
+\olref{case:ce-domain} ekuivalèn. Kaping pisan,
 kita nuduhaké yèn \olref{case:ce}
 ngakibataké~\olref{case:ce-domain}.
 %
-Upamané $S$ minangka citra
+Upamané $S$ minangka jangkauan
 fungsi komputabèl~$f$, yaiku
 \[
 S = \Setabs{y}{\text{kanggo sawenèhing $x$, } f(x) = y}.
@@ -129,12 +129,12 @@ g(y) = \umin{x}{(f(x) = y)}.
 Mula $g$ fungsi komputabèl parsial, lan
 $g(y)$ ditegesi yèn lan mung yèn kanggo
 sawenèhing~$x$, $f(x) = y$. Kanthi tembung
-liya, ranah $g$~yaiku citra~$f$.
+liya, ranah $g$~yaiku jangkauan~$f$.
 \iftag{TMs}{Ing basa mesin Turing: yèn ana
 mesin Turing~$F$ kang ngenumerasi unsur-unsur
 saka~$S$, tetepna $G$ minangka mesin Turing
 kang semi-mutusaké $S$ kanthi nggolèki ing
-antarané output~$F$ apa unsur tartamtu kalebu
+antarané asil~$F$ apa unsur tartamtu kalebu
 himpunan; mesin iki mandheg yèn unsur kasebut
 ketemu, lan terus nggolèki tanpa wates yèn
 ora ketemu.}{}
@@ -156,7 +156,7 @@ a & \text{yèn ora.}
 \end{cases}
 \]
 Mula, kaya ing ndhuwur, wilangan $x$
-kalebu citra~$f$ yèn lan mung yèn
+kalebu jangkauan~$f$ yèn lan mung yèn
 $\cfind{e}(x) \fdefined$, yaiku yèn lan
 mung yèn $x \in S$. \iftag{TMs}{Ing basa mesin
 Turing: yèn ana mesin $M_e$ kang semi-mutusaké
@@ -169,22 +169,22 @@ kang cocog karo komputasi kang mandheg.}{}
 Klausa~\olref{case:ce-domain} ing
 \olref{thm:ce-equiv} mènèhi cara kang trep
 kanggo ngenumerasi himpunan kang bisa
-dienumerasi sacara komputabèl: kanggo
+didhaptar kanthi komputasi: kanggo
 saben~$e$, tetepna $W_e$ minangka ranah
 $\cfind{e}$, yaiku
 \[
 W_e = \Setabs{x}{\cfind{e}(x) \fdefined}.
 \] 
 Mula yèn $A$ minangka himpunan sembarang
-kang bisa dienumerasi sacara komputabèl,
+kang bisa didhaptar kanthi komputasi,
 $A = W_e$ kanggo sawenèhing~$e$.
 
 Ing ngisor iki ana ciri liyané kanggo himpunan
-kang bisa dienumerasi sacara komputabèl.
+kang bisa didhaptar kanthi komputasi.
 
 \begin{thm}
 \ollabel{thm:exists-char}
-Himpunan $S$ bisa dienumerasi sacara komputabèl
+Himpunan $S$ bisa didhaptar kanthi komputasi
 yèn lan mung yèn ana relasi komputabèl
 $R(x,y)$ kang ndadèkaké
 \[
@@ -193,8 +193,8 @@ S = \Setabs{ x }{ \lexists[y][R(x,y)] }.
 \end{thm}
 
 \begin{proof}
-Ing arah maju, upamané $S$ bisa dienumerasi
-sacara komputabèl. Mula kanggo sawenèhing
+Ing arah maju, upamané $S$ bisa didhaptar
+kanthi komputasi. Mula kanggo sawenèhing
 $e$, $S = W_e$. Kanggo nilai~$e$ iki,
 kita bisa nulis $S$ minangka
 \[

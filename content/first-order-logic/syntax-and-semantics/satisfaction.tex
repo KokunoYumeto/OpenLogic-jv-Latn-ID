@@ -19,8 +19,7 @@ yaiku \emph{!!{value}} saka terma lan \emph{relasi nyukupi}
 saka !!a{structure}---yèn terma iku mung konstanta, !!{value}-né
 yaiku objèk kang diwènèhaké marang konstanta déning !!{structure};
 yèn terma kawangun nganggo !!{function}s, !!{value}-né diitung saka
-!!{value}s konstanta lan fungsi kang diwènèhaké marang simbol fungsi
-ing terma kasebut. !!^a{formula} \emph{dicukupi} ing !!a{structure}
+!!{value}s konstanta lan fungsi kang diwènèhaké marang fungsi ing terma kasebut. !!^a{formula} \emph{dicukupi} ing !!a{structure}
 yèn interpretasi kang diwènèhaké marang predikat ndadèkaké
 !!{formula} iku bener ing ranah !!{structure} kasebut. Gagasan
 relasi nyukupi iki ditemtokaké kanthi induktif: spesifikasi
@@ -166,7 +165,7 @@ Kita ora bisa nemtokaké kapan $\lexists[x][!B(x)]$ dicukupi kanthi
 kandha ``kanggo paling ora siji $m \in \Domain{M}$,
 $\Sat{M}{!B(m)}$''.}{} Sebabé, yèn $m \in \Domain M$,
 unsur kasebut dudu simbol basa, mula $!B(m)$~dudu !!a{formula}
-(yaiku, $\Subst{!B}{m}{x}$ ora ditetepaké). Kita uga ora bisa
+(yaiku, $\Subst{!B}{m}{x}$ ora ditegesi). Kita uga ora bisa
 nganggep yèn kita nduwèni !!{constant}s utawa terma kang bisa mènèhi
 jeneng marang saben !!{element} saka~$\Struct{M}$, amarga definisi
 !!{structure}s ora mbutuhaké kuwi. Ing basa standar, himpunan
@@ -270,7 +269,7 @@ saka awaké dhéwé).
   \Sat{M}{\lexists[x][(R(b,x) \lor R(x,b))]}[s],
   \]
   amarga $\Sat{M}{R(b,x) \lor R(x, b)}[\Subst{s}{1}{x}]$
-  ($\Subst{s}{3}{x}$ uga bisa dadi paseksi). Nanging,
+  ($\Subst{s}{3}{x}$ uga bakal cocog). Nanging,
   \[
   \Sat/{M}{\lexists[x][(R(b,x) \land R(x,b))]}[s]
   \]
@@ -305,7 +304,7 @@ saka awaké dhéwé).
   \Sat{M}{\lexists[x][(R(b,x) \lor R(x,b))]}[s].
   \]
   Kaping pisan, $\Sat{M}{R(b,x) \lor R(x, b)}[\Subst{s}{1}{x}]$
-  ($\Subst{s}{3}{x}$ uga bisa dadi paseksi). Mula,
+  ($\Subst{s}{3}{x}$ uga bakal cocog). Mula,
   $\Sat/{M}{\lnot(R(b,x) \lor R(x,b))}[\Subst{s}{1}{x}]$,
   mula $\Sat/{M}{\lforall[x][\lnot(R(b,x) \lor R(x,b))]}[s]$,
   lan mula $\Sat{M}{\lnot\lforall[x][\lnot(R(b,x) \lor
@@ -316,7 +315,7 @@ saka awaké dhéwé).
   Iki amarga $\Sat{M}{\lforall[x][\lnot(R(b,x) \land
   R(x,b))]}[s]$, awit ora ana $m \in \Domain M$ kang
   ndadèkaké $\Sat{M}{R(b,x) \land R(x,b)}[\Subst{s}{m}{x}]$.
-  Kaya kang bisa dikira saka tuladha iki,
+  Kaya kang mbokmenawa bisa dikira saka tuladha iki,
   $\Sat{M}{\lexists[x][!A(x)]}[s]$ yèn lan mung yèn
   $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ kanggo paling ora
   siji $m \in \Domain M$.}{}
@@ -343,7 +342,7 @@ saka awaké dhéwé).
   \]
   amarga $\Sat/{M}{R(a,x) \lif R(x,a)}[\Subst{s}{2}{x}]$,
   mula $\Sat{M}{\lexists[x][\lnot(R(a,x) \lif R(x,a))]}[s]$.
-  Kaya kang bisa dikira saka tuladha iki,
+  Kaya kang mbokmenawa bisa dikira saka tuladha iki,
   $\Sat{M}{\lforall[x][!A(x)]}[s]$ yèn lan mung yèn
   $\Sat{M}{!A(x)}[\Subst{s}{m}{x}]$ kanggo saben
   $m \in \Domain M$.}{}
@@ -353,8 +352,7 @@ Kanggo kasus kang luwih rumit, gatèkna
 \lforall[x][(R(a,x) \lif \lexists[y][R(x,y)])].
 \]
 Amarga $\Sat/{M}{R(a,x)}[\Subst{s}{3}{x}]$ lan
-$\Sat/{M}{R(a,x)}[\Subst{s}{4}{x}]$, kasus kang kudu
-nggatèkaké konsekuen kondisional mung $m = 1$
+$\Sat/{M}{R(a,x)}[\Subst{s}{4}{x}]$, kasus narik kawigatèn kang kudu nggatèkaké konsekuen kondisional mung $m = 1$
 lan $m = 2$. Apa
 $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{1}{x}]$
 dicukupi? Iki bener yèn ana paling ora siji $n \in \Domain M$
@@ -390,8 +388,7 @@ utawa $\Sat{M}{\lexists[y][R(x,y)]}[\Subst{s}{m}{x}]$
 \]
 Kita nduwèni $\Sat{M}{R(a,x)}[\Subst{s}{m}{x}]$
 mung kanggo $m = 1$ lan $m = 2$. Nanging kanggo
-rong nilai~$m$ iku, ana manèh $n \in \Domain M$,
-yaiku $n = 4$ nalika $m = 1$ lan $n = 1$ nalika $m = 2$, kang ndadèkaké
+rong nilai~$m$ iku, ana manèh $n \in \Domain M$, upamané $n = 4$ nalika $m = 1$ lan $n = 1$ nalika $m = 2$, kang ndadèkaké
 $\Sat/{M}{R(x,y)}[\Subst{\Subst{s}{m}{x}}{n}{y}]$,
 mula $\Sat/{M}{\lforall[y][R(x,y)]}[\Subst{s}{m}{x}]$
 kanggo $m = 1$ lan $m = 2$. Dadi ora ana

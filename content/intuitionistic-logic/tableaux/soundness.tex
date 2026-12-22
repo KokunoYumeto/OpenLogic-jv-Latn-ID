@@ -8,7 +8,7 @@
 
 \olfileid[jv]{int}{tab}{sou}
 
-\olsection{Jaminan Semantis kanggo \usetoken{P}{tableau} Intuisionistik}
+\olsection{Kasahihan kanggo \usetoken{P}{tableau} Intuisionistik}
 
 \begin{explain}
   Kanggo nuduhaké yèn !!{tableau}s intuisionistik sahih, kita kudu nuduhaké yèn
@@ -23,13 +23,13 @@
   nuduhaké yèn asumsi wiwitan !!{tableau} bisa dicukupi. Stratègi
   buktiné yaiku nuduhaké yèn kabèh !!{formula}s mawa prefiks ing
   sawijining cabang !!a{tableau} bisa dicukupi, saben panrapan
-  aturan ngasilaké paling ora siji cabang ekstensi kang uga bisa
+  aturan ngasilaké paling ora siji cabang kang diambakaké lan uga bisa
   dicukupi. Amarga cabang katutup ora bisa dicukupi, saben !!{tableau}
   kanggo himpunan !!{formula}s mawa prefiks kang bisa dicukupi kudu
   nduwèni paling ora siji cabang kabuka.
 
   Kanggo ngetrapaké stratègi iki ing kasus modal, definisi
-  ``bisa dicukupi'' kudu ditambahi supaya nyakup relasional
+  ``bisa dicukupi'' kudu diambakaké supaya nyakup relasional
   lan prefiks. Nanging kanthi definisi iku, buktiné langsung.
 \end{explain}
 
@@ -85,7 +85,7 @@ $Rf(\sigma)f(\sigma.{*})$.
   $\mSat/{M}{!A}[f(\sigma.{*})]$ bebarengan.
 \end{proof}
 
-\begin{thm}[Jaminan Semantis]
+\begin{thm}[Kasahihan]
   \ollabel{thm:tableau-soundness}
   Yèn $\Gamma$ nduwèni !!{tableau} katutup, $\Gamma$ ora bisa dicukupi.
 \end{thm}
@@ -109,30 +109,30 @@ Upamané kita nduwèni !!{tableau} kang bisa dicukupi, yaiku
 !!a{tableau} kanthi paling ora siji cabang kang bisa dicukupi.
 Panrapan aturan inferènsi nambah !!{signed formula}s ing sawijining
 cabang utawa mecah cabang dadi loro. Yèn !!{tableau} nduwèni cabang
-kang bisa dicukupi lan ora ditambahi déning panrapan aturan iku,
+kang bisa dicukupi lan ora diambakaké déning panrapan aturan iku,
 cabang kasebut tetep bisa dicukupi ing !!{tableau} kang wis
-ditambahi, mula tableau iku bisa dicukupi. Dadi kita mung kudu
+diambakaké, mula tableau iku bisa dicukupi. Dadi kita mung kudu
 nimbang kasus nalika aturan ditrapaké ing cabang kang bisa dicukupi.
 
 Upamané $\Gamma$ iku himpunan !!{signed formula}s ing cabang kasebut,
 lan $\sFmla{S}{!A}[\sigma] \in \Gamma$ iku !!{signed formula} kang
 dadi sasaran panrapan aturan. Yèn aturan ora mecah cabang, kita
-kudu nuduhaké yèn cabang kang ditambahi, yaiku $\Gamma$ bebarengan
+kudu nuduhaké yèn cabang kang diambakaké, yaiku $\Gamma$ bebarengan
 karo kesimpulan aturan, isih bisa dicukupi. Yèn aturan mecah cabang,
 kita kudu nuduhaké yèn paling ora siji saka rong cabang kang
 kawangun bisa dicukupi.
 \begin{enumerate}
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\True}{\lnot}$ marang
-  $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Cabang kang ditambahi
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lnot}$ marang
+  $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Cabang kang diambakaké
   banjur ngemot !!{signed formula}s $\Gamma \cup
   \{\sFmla{\False}{!B}[\sigma.{*}]\}$. Upamané $\mSat{M}{\Gamma}[f]$.
   Mliginé, $\mSat{M}{\lnot !B}[f(\sigma)]$. Mula,
   $\mSat/{M}{!B}[w]$ kanggo saben $w$ kanthi $Rf(\sigma)w$, kalebu
   $f(\sigma.{*})$. Dadi $\mModel{M}$ nyukupi
   $\sFmla{\False}{!B}[\sigma.{*}]$ tumrap~$f$.
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\False}{\lnot}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lnot}$ marang
   $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$: Gladhèn.
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\True}{\land}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\land}$ marang
   $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilaké
   rong !!{signed formula}s anyar ing cabang:
   $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$.
@@ -141,9 +141,9 @@ kawangun bisa dicukupi.
   $\mSat{M}{!C}[f(\sigma)]$. Iki ateges $\mModel{M}$ nyukupi
   $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$
   loro-loroné tumrap~$f$.
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\False}{\lor}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lor}$ marang
   $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhèn.
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\False}{\lif}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lif}$ marang
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Iki ngasilaké rong
   !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}[\sigma.n]$ lan
   $\sFmla{\False}{!C}[\sigma.n]$, kanthi $\sigma.n$ minangka prefiks
@@ -170,7 +170,7 @@ kawangun bisa dicukupi.
 \end{enumerate}
 Saiki ayo nimbang inferènsi kang bisa ana kanthi rong premis.
 \begin{enumerate}
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\False}{\land}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\land}$ marang
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilaké
   rong cabang: cabang kiwa kang diterusaké liwat
   $\sFmla{\False}{!B}[\sigma]$ lan cabang tengen liwat
@@ -181,9 +181,9 @@ Saiki ayo nimbang inferènsi kang bisa ana kanthi rong premis.
   $\sFmla{\False}{!B}[\sigma]$, yaiku cabang kiwa bisa dicukupi.
   Ing kasus kapindho, $\mModel{M}, f$ nyukupi
   $\sFmla{\False}{!C}[\sigma]$, yaiku cabang tengen bisa dicukupi.
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\True}{\lor}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lor}$ marang
     $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$: Gladhèn.
-\item Cabang ditambahi kanthi ngetrapaké $\TRule{\True}{\lif}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lif}$ marang
     $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$: Gladhèn.
 \end{enumerate}
 \end{proof}

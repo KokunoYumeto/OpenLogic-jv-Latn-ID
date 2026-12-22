@@ -11,22 +11,22 @@
 
 Sanajan $\Th{Q}$ lan ekstensi-ekstensiné kang konsistèn lan bisa
 diaksiomatisasi ora jangkep, kita wis weruh yèn $\Th{Q}$ mbuktèkaké
-akèh fakta dhasar ngenani numeral. Nyatané, iki bisa dikembangaké
+akèh fakta dhasar ngenani numeral. Nyatané, iki bisa diambakaké
 luwih adoh. Kanggo mangertèni cakupan perkara kang bisa dibuktèkaké
 ing~$\Th{Q}$, kita ngenalaké !!{formula}s $\Delta_0$, $\Sigma_1$,
 lan $\Pi_1$. Kanthi kasar, !!{formula} $\Sigma_1$ awujud
-$\lexists[x][!B(x)]$, ing ngendi $!B$ dibangun mung saka pangubung
-proposisional lan kuantor winates. Kita bakal nuduhaké yèn $!A$ iku
+$\lexists[x][!B(x)]$, ing ngendi $!B$ dibangun mung saka konektif
+proposisional lan kuantor mawa wates. Kita bakal nuduhaké yèn $!A$ iku
 !!{sentence} $\Sigma_1$ kang bener ing $\Struct{N}$, mula
 $\Th{Q} \Proves !A$ (\olref{thm:sigma1-completeness}).
 
 \begin{defn}
 \ollabel{defn:bd-quant}
-\emph{!!{formula} èksistènsial winates} awujud
+\emph{!!{formula} èksistènsial mawa wates} awujud
 $\lexists[x][(x < t \land !A(x))]$ ing ngendi $t$ iku terma sembarang,
 kang lumrahé kita tulis $\bexists{x < t}{!A(x)}$.
 %
-\emph{!!{formula} universal winates} awujud
+\emph{!!{formula} universal mawa wates} awujud
 $\lforall[x][(x < t \lif !A(x))]$ ing ngendi $t$ iku terma sembarang,
 kang lumrahé kita tulis $\bforall{x < t}{!A(x)}$.
 \end{defn}
@@ -34,8 +34,8 @@ kang lumrahé kita tulis $\bforall{x < t}{!A(x)}$.
 \begin{defn}
 \ollabel{defn:delta0-sigma1-pi1-frm}
 !!{formula} $!B$ iku $\Delta_0$ yèn dibangun saka !!{formula}s
-atomik mung nganggo pangubung proposisional lan kuantifikasi
-winates.
+atomik mung nganggo konektif proposisional lan kuantifikasi
+mawa wates.
 %
 !!{formula} $!A$ iku $\Sigma_1$ yèn
 $!A \ident \lexists[x][!B(x)]$ ing ngendi $!B$ iku $\Delta_0$.
@@ -169,7 +169,7 @@ $k=\Value{t}{N}$. Mula
 \end{lem}
 
 \begin{proof}
-    Kita mbuktèkaké kasus kuantor universal winates.
+    Kita mbuktèkaké kasus kuantor universal mawa wates.
     Yèn $\Value{t}{N} = 0$, mula sisih kiwa saka
     ekuivalènsi bisa dibuktèkaké ing~$\Th{Q}$, amarga ora ana
     $x<\num 0$ miturut \olref[inc][req][min]{lem:less-zero}.
@@ -199,7 +199,7 @@ $k=\Value{t}{N}$. Mula
     $\bforall{x<\num{k+1}}{!A(x)}$ uga lumaku.
     
     Bukti ekuivalènsi kanggo !!{formula}s kanthi kuantor
-    èksistènsial winates padha carané.
+    èksistènsial mawa wates padha carané.
 \end{proof}
 
 \begin{prob}
@@ -255,22 +255,22 @@ $n < \Value{t}{N}$, mula $\Th{Q} \Proves
 Miturut \olref{lem:bounded-quant-equiv}, saka kéné
 $\Th{Q} \Proves \bforall{x<t}{!A(x)}$.
 %
-\item Kasus kuantor èksistènsial winates, nalika
+\item Kasus kuantor èksistènsial mawa wates, nalika
 kita duwé !!a{sentence} awujud $\bexists{x < t}{!A(x)}$,
-padha karo kasus kuantor universal winates.
+padha karo kasus kuantor universal mawa wates.
 %
 \item Upamana $\lnot \bforall{x<t}{!A(x)}$ bener
 ing~$\Struct{N}$, ing ngendi $t$ iku terma katutup.
 !!{sentence} iki ekuivalèn karo !!{sentence}
 $\bexists{x<t}{\lnot !A(x)}$, lan ekuivalènsiné bisa
-diturunaké ing~$\Th{Q}$, mula kita bisa nggunakaké
-argumèntasi kanggo kuantor èksistènsial winates.
+diderivasi ing~$\Th{Q}$, mula kita bisa nggunakaké
+argumèntasi kanggo kuantor èksistènsial mawa wates.
 %
 \item Semono uga, upamana $\lnot \bexists{x<t}!A(x)$
 bener ing $\Struct{N}$, ing ngendi $t$ iku terma katutup.
 !!{sentence} iki ekuivalèn ing $\Th{Q}$ karo
 $\bforall{x<t}{\lnot!A(x)}$, mula kita bisa nggunakaké
-argumèntasi kanggo kuantor universal winates.
+argumèntasi kanggo kuantor universal mawa wates.
 %
 \item Pungkasan, upamana $\lnot !A$ bener ing $\Struct{N}$.
 Kasus kang isih ana mung nalika $!A$ atomik lan nalika
@@ -299,9 +299,9 @@ ing~$\Struct{N}$, mula $\Th{Q} \Proves !A$.
 \begin{proof}
 Yèn $\lexists{x}!A(x)$ iku !!{sentence} $\Sigma_1$
 kang bener ing~$\Struct{N}$, mula ana wilangan asli~$n$
-lan panetepan variabèl~$s$ saéngga $s(x) = n$ lan
+lan pangaji variabèl~$s$ saéngga $s(x) = n$ lan
 $\Sat{N}{!A(x)}[s]$. Miturut fakta lumrah ngenani
-relasi kepuasan, saka kéné kita entuk $\Sat{N}{!A(\num n)}$.
+relasi nyukupi, saka kéné kita entuk $\Sat{N}{!A(\num n)}$.
 Nanging $!A(\num n)$ iku !!{formula} $\Delta_0$, mula
 miturut \olref{lem:delta0-completeness} kita nduwèni
 $\Th{Q} \Proves !A(\num n)$, lan kanthi logika uga

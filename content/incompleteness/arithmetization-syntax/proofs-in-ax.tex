@@ -12,8 +12,8 @@
 \begin{explain}
 Supaya bisa ngaritmetisasi !!{derivation}s aksiomatik, kita kudu
 makili !!{derivation}s minangka wilangan. Amarga !!{derivation}s
-iki mung urutan !!{formula}s, cara kang cetha yaiku ngodeaké
-saben !!{derivation} minangka kode saka urutan kode !!{formula}s
+iki mung rerangkèn !!{formula}s, cara kang cetha yaiku ngodeaké
+saben !!{derivation} minangka kode saka rerangkèn kode !!{formula}s
 ing njeroné.
 \end{explain}
 
@@ -58,8 +58,8 @@ iku rekursif primitif ing wilangan G\"odel $\delta$ lan~$!A$.
 Relasi-relasi iki rekursif primitif:
 \begin{enumerate}
 \item $!A$ iku aksioma.
-\item Baris kapangka-$i$ ing $\delta$ dibeneraké déning modus ponens.
-\item Baris kapangka-$i$ ing $\delta$ dibeneraké déning \QR.
+\item Larik kapangka-$i$ ing $\delta$ dibeneraké déning modus ponens.
+\item Larik kapangka-$i$ ing $\delta$ dibeneraké déning \QR.
 \item $\delta$ iku !!{derivation} kang bener.
 \end{enumerate}
 \end{prop}
@@ -94,36 +94,36 @@ relasi iki bener, $!B$ lan $!C$ loro-loroné sub-!!{formula}s saka~$!A$. Mula ki
   Yèn saben skema aksioma nduwèni definisi kaya mangkono,
   disjungsi definisi-definisi mau nemtokaké sipat $\fn{IsAx}(n)$,
   yaiku ``$n$~iku wilangan G\"odel saka aksioma.''
-\item Baris kapangka-$i$ ing $\delta$ dibeneraké déning modus
-  ponens yèn lan mung yèn ana baris $j$ lan $k < i$ kang
-  !!{sentence} ing baris~$j$ iku sawijining formula $!A$,
-  ukara ing baris~$k$ iku $!A \lif !B$, lan ukara ing
-  baris~$i$ iku~$!B$.
+\item Larik kapangka-$i$ ing $\delta$ dibeneraké déning modus
+  ponens yèn lan mung yèn ana larik $j$ lan $k < i$ kang
+  !!{sentence} ing larik~$j$ iku sawijining formula $!A$,
+  ukara ing larik~$k$ iku $!A \lif !B$, lan ukara ing
+  larik~$i$ iku~$!B$.
   \begin{multline*}
     \fn{MP}(d, i) \defiff \bexists{j < i}{\bexists{k < i}{}}\\
     (d)_k = \Gn{(} \concat (d)_j
       \concat \Gn{\lif} \concat (d)_i \concat \Gn{)}
   \end{multline*}
-  Amarga kuantifikasi winates, panyambungan, lan $=$ iku
+  Amarga kuantifikasi mawa wates, panyambungan, lan $=$ iku
   rekursif primitif, iki netepaké relasi rekursif primitif.
-\item Sawijining baris ing $\delta$ dibeneraké déning \QR{} yèn
-  wujudé $!B \lif \lforall[x][!A(x)]$, ana baris sadurungé
+\item Sawijining larik ing $\delta$ dibeneraké déning \QR{} yèn
+  wujudé $!B \lif \lforall[x][!A(x)]$, ana larik sadurungé
   kang awujud $!B \lif !A(c)$ kanggo sawijining !!{constant}~$c$,
   lan $c$ ora ana ing~$!B$. Iki lumaku yèn lan mung yèn
   \begin{enumerate}
   \item ana !!a{sentence}~$!B$ lan
   \item !!a{formula}~$!A(x)$ kanthi siji variabèl~$x$ kang bébas,
     saéngga
-  \item baris $i$ ngemot $!B \lif \lforall[x][!A(x)]$,
-  \item sawijining baris $j < i$ ngemot $!B \lif \Subst{!A}{c}{x}$
+  \item larik $i$ ngemot $!B \lif \lforall[x][!A(x)]$,
+  \item sawijining larik $j < i$ ngemot $!B \lif \Subst{!A}{c}{x}$
     kanggo sawijining konstanta~$c$,
   \item kang ora ana ing~$!B$.
   \end{enumerate}
   Kabèh iki bisa dipriksa kanthi rekursif primitif, amarga wilangan
   G\"odel saka $!B$, $!A(x)$, lan $x$ luwih cilik tinimbang
-  wilangan G\"odel saka formula ing baris~$i$, lan wilangan G\"odel
+  wilangan G\"odel saka formula ing larik~$i$, lan wilangan G\"odel
   saka $a$ luwih cilik tinimbang wilangan G\"odel saka formula ing
-  baris~$j$:
+  larik~$j$:
   \begin{multline*}
     \fn{QR}_1(d, i) \defiff \bexists{b < (d)_i}{\bexists{x <
         (d)_i}{\bexists{a < (d)_i}{\bexists{c < (d)_j}{(}}}}
@@ -145,7 +145,7 @@ relasi iki bener, $!B$ lan $!C$ loro-loroné sub-!!{formula}s saka~$!A$. Mula ki
 
   Vèrsi liyané saka \QR{} kita pasrahaké dadi gladhèn.
 \item $d$ iku wilangan G\"odel saka !!{derivation} kang bener
-  yèn lan mung yèn saben barisé iku aksioma, utawa dibeneraké
+  yèn lan mung yèn saben lariké iku aksioma, utawa dibeneraké
   déning modus ponens utawa~\QR. Mula:
   \[
   \fn{Deriv}(d) \defiff \bforall{i < \len{d}}{(\fn{IsAx}((d)_i) \lor
@@ -184,8 +184,8 @@ Miturut proposisi sadurungé, sipat $\fn{Deriv}(x)$, kang bener
 yèn lan mung yèn $x$ iku kode saka !!{derivation}~$\delta$
 kang bener, iku rekursif primitif. Nanging definisi mau durung
 nggatèkaké himpunan $\Gamma$ minangka cara tambahan kanggo
-mbeneraké baris ing !!{derivation}. Tès rekursif primitif kita
-apa sawijining baris dibeneraké déning \QR{} uga durung
+mbeneraké larik ing !!{derivation}. Tès rekursif primitif kita
+apa sawijining larik dibeneraké déning \QR{} uga durung
 nggatèkaké syarat yèn konstanta~$c$ ora kena ana ing~$\Gamma$.
 Definisi kita bisa didandani supaya langsung nggatèkaké $\Gamma$,
 nanging luwih gampang nggunakaké $\fn{Deriv}$ lan teorema
@@ -218,10 +218,10 @@ konsekuen:
   &\qquad\fn{Deriv}(x)).
 \end{align*}
 Wates kanggo~$s$ diduwèni kanthi nggatèkaké yèn saben $(s)_i$
-iku wilangan G\"odel saka sub-!!{formula} ing baris pungkasan
+iku wilangan G\"odel saka sub-!!{formula} ing larik pungkasan
 saka !!{derivation}, yaiku luwih cilik tinimbang
 $(x)_{\len{x}-1}$. Cacah antesèden $!B \in \Gamma$, yaiku
-dawané~$s$, luwih cilik tinimbang dawa baris pungkasan
+dawané~$s$, luwih cilik tinimbang dawa larik pungkasan
 ing~$x$.
 \end{proof}
 

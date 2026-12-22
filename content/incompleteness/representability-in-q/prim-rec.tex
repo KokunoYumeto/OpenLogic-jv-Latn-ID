@@ -10,27 +10,27 @@
 \olsection{Niru Rekursi Primitif}
 
 Saiki kita bisa nuduhaké yèn definisi liwat rekursi primitif bisa
-``ditiru'' nganggo panggolèkan tanpa wates regulèr liwat fungsi beta.
-Upamana kita duwé $f(\vec x)$ lan $g(\vec x, y, z)$. Mula fungsi~$h(x,\vec z)$ kang ditegesi saka $f$ lan~$g$ liwat rekursi primitif yaiku
+``ditiru'' nganggo minimisasi regulèr liwat fungsi beta.
+Upamana kita duwé $f(\vec x)$ lan $g(\vec x, y, z)$. Mula fungsi~$h(x,\vec z)$ kang ditetepaké saka $f$ lan~$g$ liwat rekursi primitif yaiku
 \begin{align*}
 h(\vec x, 0) & =  f(\vec x) \\
 h(\vec x, y+1) & =  g(\vec x, y, h(\vec x, y)).
 \end{align*}
-Kita kudu nuduhaké yèn $h$ bisa ditegesi saka $f$ lan~$g$ mung nganggo
-komposisi lan panggolèkan tanpa wates regulèr, kanthi nggunakaké
-fungsi dhasar lan fungsi kang ditegesi saka fungsi mau nganggo
-komposisi lan panggolèkan tanpa wates regulèr (kayata~$\beta$).
+Kita kudu nuduhaké yèn $h$ bisa ditetepaké saka $f$ lan~$g$ mung nganggo
+komposisi lan minimisasi regulèr, kanthi nggunakaké
+fungsi dhasar lan fungsi kang ditetepaké saka fungsi mau nganggo
+komposisi lan minimisasi regulèr (kayata~$\beta$).
 
 \begin{lem}
 \ollabel{lem:prim-rec}
-Yèn $h$ bisa ditegesi saka $f$ lan $g$ nganggo rekursi primitif, iku
-bisa ditegesi saka $f$, $g$, lan fungsi $\Zero$, $\Succ$,
+Yèn $h$ bisa ditetepaké saka $f$ lan $g$ nganggo rekursi primitif, iku
+bisa ditetepaké saka $f$, $g$, lan fungsi $\Zero$, $\Succ$,
 $\Proj{n}{i}$, $\Add$, $\Mult$, $\Char{=}$, nganggo komposisi lan
-panggolèkan tanpa wates regulèr.
+minimisasi regulèr.
 \end{lem}
 
 \begin{proof}
-Luwih dhisik, tegesna fungsi bantu $\hat h(\vec x, y)$ kang mbalèkaké
+Luwih dhisik, tetepna fungsi bantu $\hat h(\vec x, y)$ kang mbalèkaké
 wilangan paling cilik~$d$ saéngga $d$ ngodeaké rerangkèn kang nyukupi
 \begin{enumerate}
 \item $(d)_0 = f(\vec x)$, lan
@@ -43,7 +43,7 @@ x, y)}$. Kita bisa nulis $\hat h$ dadi
 \hat h(\vec x, y) = \umin{d}{(\beta(d,0) = f(\vec x) \land \bforall{i <
   y}{\beta(d,i+1) = g(\vec x, i,\beta(d,i))})}.
 \]
-Gatèkna: ing kéné ora perlu rekursi primitif, mung panggolèkan tanpa wates. Fungsi
+Gatèkna: ing kéné ora perlu rekursi primitif, mung minimisasi. Fungsi
 kang digolèki iku regulèr amarga lema fungsi beta
 \olref[bet]{lem:beta}.
 
@@ -51,8 +51,8 @@ Nanging saiki kita nduwèni
 \[
 h(\vec x, y) = \beta(\hat h(\vec x, y), y),
 \]
-mula $h$ bisa ditegesi saka fungsi dhasar mung nganggo komposisi
-lan panggolèkan tanpa wates regulèr.
+mula $h$ bisa ditetepaké saka fungsi dhasar mung nganggo komposisi
+lan minimisasi regulèr.
 \end{proof}
 
 \end{document}

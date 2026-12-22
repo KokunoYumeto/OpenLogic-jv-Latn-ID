@@ -10,13 +10,12 @@
 \olsection{Wilangan Prima}
 
 Kuantifikasi mawa wates lan minimisasi mawa wates mènèhi
-cukup akèh piranti kanggo nuduhaké yèn fungsi lan relasi
-ing wilangan asli iku rekursif primitif. Upamané, gatèkna
+cukup akèh piranti kanggo nuduhaké yèn fungsi lan relasi kang lumrah iku rekursif primitif. Upamané, gatèkna
 relasi ``$x$ mbagi $y$,'' kang ditulis $x \mid y$. Relasi
-$x \mid y$ bener yèn $y$ bisa dipara~$x$ tanpa turah,
+$x \mid y$ bener yèn $y$ bisa dibagi~$x$ tanpa sisa,
 yaiku yèn $y$ iku asil ping-pingan sawenèhing wilangan wutuh
-karo~$x$. (Yèn relasi iku ora bener, yaiku yèn turahan
-nalika $x$ dipara $y$ iku $> 0$, kita nulis $x \nmid y$.)
+karo~$x$. (Yèn relasi iku ora bener, yaiku yèn sisa
+nalika $x$ dibagi $y$ iku $> 0$, kita nulis $x \nmid y$.)
 Kanthi tembung liya, $x \mid y$ yèn lan mung yèn ana~$z$
 kanthi $x \cdot z = y$. Cetha yèn saben $z$ kang kaya mangkono,
 yèn ana, mesthi $\leq y$. Dadi $x \mid y$
@@ -35,10 +34,9 @@ utawa $1$ lan mung bisa dibagi déning $1$ lan
 awaké dhéwé. Kanthi tembung liya, kanggo wilangan
 prima, yèn $y \mid x$, mesthi $y = 1$ utawa~$y=x$.
 Kanggo mriksa apa $x$~prima, kita mung perlu mriksa
-$y \mid x$ kanggo kabèh $y \le x$, amarga yèn
-$y > x$, mesthi~$y \nmid x$. Dadi relasi
+$y \mid x$ kanggo kabèh $y \le x$, amarga yèn $y > x$, kanthi otomatis~$y \nmid x$. Dadi relasi
 $\fn{Prime}(x)$, kang bener yèn lan mung yèn $x$
-prima, bisa ditegesi kanthi
+prima, bisa ditetepaké kanthi
 \[
 \fn{Prime}(x) \defiff x \geq 2 \land \bforall{y \leq x}{(y \mid x \lif y
   = 1 \lor y = x)}
@@ -55,7 +53,7 @@ minangka $p_x$, kanthi $p_0=2$, $p_1=3$, lan saterusé.)
 Yèn kita nduwèni fungsi
 $\fn{nextPrime(x)}$, kang ngasilaké wilangan prima
 pisanan kang luwih gedhé tinimbang~$x$, $p$~bisa
-gampang ditegesi nganggo rekursi primitif:
+gampang ditetepaké nganggo rekursi primitif:
 \begin{align*}
   p(0) & = 2\\
   p(x+1) & = \fn{nextPrime}(p(x))
@@ -63,7 +61,7 @@ gampang ditegesi nganggo rekursi primitif:
 Amarga $\fn{nextPrime}(x)$ iku $y$ paling cilik
 kang nyukupi $y > x$ lan $y$~prima, fungsi iki
 bisa gampang diitung kanthi panggolèkan tanpa wates.
-Nanging fungsi iki uga bisa ditegesi kanthi minimisasi
+Nanging fungsi iki uga bisa ditetepaké kanthi minimisasi
 mawa wates, amarga asil saka Euclid: mesthi ana
 wilangan prima ing antarané $x$ lan $\fact{x}+1$.
 \[
@@ -85,14 +83,14 @@ $x$ lan~$p+1$. Ngapa? Upamana $p+1$ dudu prima.
 Banjur ana prima $q \mid p+1$ kang $q < p+1$.
 Ora ana prima $\le x$ kang mbagi $p+1$. (Miturut
 definisi~$p$, saben prima $p_i \le x$ mbagi~$p$,
-yaiku kanthi turah~$0$. Mula saben prima $p_i \le x$
-mbagi $p+1$ kanthi turah~$1$, dadi $p_i \nmid p+1$.)
+yaiku kanthi sisa~$0$. Mula saben prima $p_i \le x$
+mbagi $p+1$ kanthi sisa~$1$, dadi $p_i \nmid p+1$.)
 Mula $q$ iku prima $> x$ lan $< p+1$. Lan
 $p \le \fact{x}$, dadi ana prima $> x$ lan
 $\le \fact{x}+1$.)
 
 \begin{prob}
-Netepna pambagian wilangan wutuh $d(x, y)$ nganggo
+Tetepna pambagian wilangan wutuh $d(x, y)$ nganggo
 minimisasi mawa wates.
 \end{prob}
 

@@ -56,9 +56,9 @@ kanthi rekursif.
 Kita bisa netepaké fungsi kang luwih dhasar manèh, kayata
 panambahan lan ping-pingan, kanthi rekursi primitif. Nanging
 ing kéné fungsi kang dirembug nduwèni $2$ panggonan.
-Kita netepaké salah siji panggonan argumèn, lan nggunakaké
+Kita njaga salah siji panggonan argumèn tetep, lan nggunakaké
 liyané kanggo rekursi. Upamané, kanggo netepaké
-$\Add(x, y)$, kita bisa netepaké~$x$ lan nemtokaké biji
+$\Add(x, y)$, kita bisa njaga~$x$ tetep lan nemtokaké biji
 dhisik kanggo $y=0$, banjur kanggo $y+1$ adhedhasar~$y$.
 Amarga $x$ tetep, argumèn kasebut bakal katon ing sisih kiwa lan tengen
 persamaan definisiné.
@@ -113,7 +113,7 @@ $h(x_0, \dots, x_{k-1}, 0)$ tanpa ngrujuk marang~$h$.
 Persamaan kapindho netepaké biji $h(x_0,
 \dots, x_{k-1}, y+1)$ adhedhasar $h(x_0, \dots, x_{k-1}, y)$,
 argumèn liyané $x_0$, \dots,~$x_{k-1}$, lan~$y$.
-Mung biji sadurungé saka~$h$ kang langsung bisa digunakaké
+Mung biji~$h$ kang persis sadurungé kang olèh digunakaké
 ing persamaan kapindho. Yèn operasi ing sisih tengen rong
 persamaan kasebut dianggep minangka fungsi $f$ lan~$g$,
 mula pola umum kanggo netepaké fungsi anyar~$h$ kanthi
@@ -135,7 +135,7 @@ katelu):
 Ing kasus $\Mult$, kita nduwèni $f(x_0) = 0$
 (fungsi konstan kang tansah ngasilaké~$0$) lan
 $g(x_0, y, z) = \Add(z,x_0)$ (fungsi $3$ panggonan
-kang ngasilaké jumlah argumèn pungkasan lan kapisan):
+kang ngasilaké gunggung argumèn pungkasan lan kapisan):
 \begin{align*}
   \Mult(x_0,0) & =  f(x_0) = 0 \\
   \Mult(x_0,y+1) & =  g(x_0, y, \Mult(x_0,y)) =

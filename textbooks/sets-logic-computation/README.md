@@ -17,7 +17,7 @@ _[forall x](https://forallx.openlogicproject.org)_.
 - [Sampul (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-print-cover-jv.pdf)
 
 Terjemahan iki diprodhuksi déning AI lan durung dipriksa déning manungsa.
-Pambuka, ringkesan bab, lan glosarium buku iki diterjemahaké lan disunting
+Atur Pambuka, ringkesan bab, lan glosarium buku iki diterjemahaké lan disunting
 déning OpenAI Codex, GPT-6.1 Sol (Ultra); OpenAI Codex, GPT-6.3 Astra (upaya
 nalar max) nerjemahaké pérangan tambahan lan nyunting tèks; GPT-6 Astra (Ultra)
 nata buku lan mbeneraké notasi. Édhisi sadurungé disiapaké déning Claude Opus

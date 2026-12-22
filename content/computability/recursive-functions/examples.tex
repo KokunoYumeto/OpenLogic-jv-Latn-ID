@@ -13,7 +13,7 @@ Kita wis nduwèni sawetara tuladha fungsi rekursif primitif:
 fungsi panambahan lan ping-pingan~$\Add$ lan $\Mult$. Fungsi
 identitas $\fn{id}(x) = x$ iku rekursif primitif, amarga
 mung~$\Proj{1}{0}$. Fungsi konstan $\fn{const}_n(x) = n$
-uga rekursif primitif, amarga bisa ditegesi saka $\Zero$
+uga rekursif primitif, amarga bisa ditetepaké saka $\Zero$
 lan $\Succ$ kanthi komposisi kang ditrapaké bola-bali.
 Iki migunani nalika kita arep nganggo konstanta ing definisi
 rekursif primitif. Upamané, yèn kita arep netepaké fungsi
@@ -31,8 +31,7 @@ bakal nggunakaké cara iki.
   \begin{align*}
     \fn{exp}(x, 0) & = 1\\
     \fn{exp}(x, y+1) & = \Mult(x, \fn{exp}(x,y)).
-    \intertext{Miturut syarat kang tliti, iki durung dadi definisi
-      rekursif saka fungsi rekursif primitif. Nanging kanthi
+    \intertext{Miturut syarat kang tliti, iki dudu definisi rekursif saka fungsi rekursif primitif. Nanging kanthi
       wangun kang cocog karo aturan, kita nduwèni:}
     \fn{exp}(x, 0) & = f(x)\\
     \fn{exp}(x, y+1) & = g(x, y, \fn{exp}(x,y)).
@@ -40,12 +39,12 @@ bakal nggunakaké cara iki.
     f(x) & = \Succ(\Zero(x)) = 1\\
     g(x, y, z) & = \Mult(\Proj{3}{0}(x, y, z), \Proj{3}{2}(x, y, z)) = x \cdot z
   \end{align*}
-  mula $f$ lan $g$ ditegesi saka fungsi rekursif primitif
+  mula $f$ lan $g$ ditetepaké saka fungsi rekursif primitif
   kanthi komposisi.
 \end{proof}
 
 \begin{prop}
-  Fungsi pradésesor $\fn{pred}(y)$ kang ditegesi kanthi
+  Fungsi pandhisik $\fn{pred}(y)$ kang ditetepaké kanthi
   \[
   \fn{pred}(y) = \begin{cases}
     0 & \text{yèn $y=0$}\\
@@ -62,7 +61,7 @@ bakal nggunakaké cara iki.
    \fn{pred}(y+1) & = y.
  \end{align*}
  Iki mèh dadi definisi rekursif primitif. Nanging, miturut
- syarat kang tliti, iki durung cocog karo pola definisi
+ syarat kang tliti, iki ora cocog karo pola definisi
  kanthi rekursi primitif, amarga pola kasebut mbutuhaké
  paling ora siji argumèn tambahan~$x$. Uga katon anèh
  amarga $\fn{pred}(y)$ satemené ora digunakaké ing
@@ -95,13 +94,12 @@ $\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$.
       \Succ(\Proj{3}{1}(x, y, z)))$ banjur netepaké}
     \fn{fac}(y) & = h(\Proj{1}{0}(y), \Proj{1}{0}(y)) = h(y,y).
   \end{align*}
-  Wiwit saiki kita bakal luwih luwes lan ora mesthi mènèhi
-  definisi kang manut aturan kanthi komposisi lan rekursi
+  Wiwit saiki kita bakal luwih luwes lan ora mènèhi definisi kang manut aturan kanthi komposisi lan rekursi
   primitif.
 \end{proof}
 
 \begin{prop}
-  Pangurangan kang diwatesi ing nol, $x \tsub y$, kang ditegesi kanthi
+  Pangurangan kang diwatesi ing nol, $x \tsub y$, kang ditetepaké kanthi
   \[
   x \tsub y = \begin{cases}
     0 & \text{yèn $x < y$}\\
@@ -125,7 +123,7 @@ $\fn{pred}(x) = \fn{pred}'(\Zero(x), \Proj{1}{0}(x))$.
 
 \begin{proof}
   Kita nduwèni $\left| x-y \right| = (x \tsub y) + (y \tsub x)$,
-  mula jarak bisa ditegesi kanthi komposisi saka $+$ lan $\tsub$,
+  mula jarak bisa ditetepaké kanthi komposisi saka $+$ lan $\tsub$,
   kang kaloroné rekursif primitif.
 \end{proof}
 
@@ -176,7 +174,7 @@ nganggo rekursi primitif lan komposisi.
 Himpunan fungsi rekursif primitif katutup tumrap
 rong operasi iki:
 \begin{enumerate}
-\item Jumlah winates: yèn $f(\vec x, z)$ iku rekursif primitif,
+\item Gunggung winates: yèn $f(\vec x, z)$ iku rekursif primitif,
 mula fungsi
 \[
 g(\vec x, y) \defis \sum_{z = 0}^y f(\vec x, z).
@@ -192,7 +190,7 @@ uga rekursif primitif.
 \end{prop}
 
 \begin{proof}
-Upamané, jumlah winates ditegesi kanthi rekursif liwat
+Upamané, gunggung winates ditetepaké kanthi rekursif liwat
 persamaan iki:
 \begin{align*}
   g(\vec x, 0) & = f(\vec x, 0)\\

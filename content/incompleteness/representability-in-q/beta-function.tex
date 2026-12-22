@@ -12,20 +12,20 @@
 
 Kanggo nuduhaké yèn kita bisa nindakaké rekursi primitif nalika
 panambahan, ping-pingan, lan $\Char{=}$ kasedhiya, kita kudu
-ngembangaké fungsi kang nggarap urutan. (Yèn pangkat uga
+ngembangaké fungsi kang nggarap rerangkèn. (Yèn pangkat uga
 kasedhiya, tugas iki luwih gampang.) Nalika kita nduwèni rekursi
 primitif, kita bisa netepaké perkara kaya ``prima kaping-$n$,'' lan
 milih pangodean kang cukup langsung. Nanging ing kéné kita ora
 nduwèni rekursi primitif---malah kita arep nuduhaké yèn rekursi
-primitif bisa ditindakaké nganggo panggolèkan tanpa wates---mula kita kudu
+primitif bisa ditindakaké nganggo minimisasi---mula kita kudu
 nganggo cara kang luwih cerdik.
 
 \begin{lem}
 \ollabel{lem:beta}
 Ana fungsi $\beta(d,i)$ saéngga kanggo saben rerangkèn $a_0$,
 \dots,~$a_n$ ana wilangan~$d$ kang ndadèkaké, kanggo saben $i \le n$,
-$\beta(d,i) = a_i$. Kajaba iku, $\beta$ bisa ditegesi saka fungsi
-dhasar mung nganggo komposisi lan panggolèkan tanpa wates regulèr.
+$\beta(d,i) = a_i$. Kajaba iku, $\beta$ bisa ditetepaké saka fungsi
+dhasar mung nganggo komposisi lan minimisasi regulèr.
 \end{lem}
 
 Anggepen $d$ minangka kode rerangkèn $\tuple{a_0, \dots, a_n}$, lan
@@ -34,13 +34,13 @@ $\beta(d,i)$ mbalèkaké unsur kaping-$i$. (Gatèkna yèn ``pangodean'' iki
 Lema iki rada minimal; ora nyatakaké yèn kita bisa nyambungaké
 rerangkèn utawa nambah unsur ing pungkasané, utawa malah bisa
 \emph{ngitung}~$d$ saka $a_0$, \dots,~$a_n$ nganggo fungsi kang bisa
-ditegesi liwat komposisi lan panggolèkan tanpa wates regulèr. Lema
+didefinisikaké liwat komposisi lan minimisasi regulèr. Lema
 iki mung nyatakaké yèn ana fungsi ``dekode'' saéngga saben rerangkèn
 nduwèni ``kode.''
 
 Notasi $\beta$ iki saka G\"odel. Manèh, bab kang angèl nalika mbuktèkaké
 lema iki yaiku netepaké~$\beta$ kang cocog nganggo sarana kang katoné
-winates, yaiku mung komposisi lan panggolèkan tanpa wates---nanging kita olèh
+winates, yaiku mung komposisi lan minimisasi---nanging kita olèh
 nggunakaké panambahan, ping-pingan, lan~$\Char{=}$. Ana manéka cara
 mbuktèkaké lema iki, nanging salah siji kang paling cetha isih cara
 asliné G\"odel, kang nggunakaké fakta teori wilangan aran Teorema
@@ -55,7 +55,7 @@ ora ana faktor bebarengan liyané.
 \begin{defn}
 Wilangan asli $a$ lan $b$ diarani \emph{kongruen modulo~$c$},
 $a \equiv b \mod c$, yèn lan mung yèn $c \mid (a-b)$, yaiku $a$ lan $b$
-nduwèni sisa kang padha nalika dipara karo~$c$.
+nduwèni sisa kang padha nalika dibagi karo~$c$.
 \end{defn}
 
 Iki Teorema Sunzi:
@@ -112,18 +112,18 @@ kita nduwèni $y_i < j \leq m < x_i$.
 
 Saiki ayo mbuktèkaké lema fungsi $\beta$. Élinga yèn kita bisa nggunakaké
 $0$, fungsi panerus, panambahan, ping-pingan, $\Char{=}$, proyèksi, lan
-saben fungsi kang ditegesi saka fungsi mau liwat komposisi lan
-panggolèkan tanpa wates kang ditrapaké marang fungsi regulèr. Kita uga bisa
-nggunakaké relasi yèn fungsi karakteristiké bisa ditegesi kanthi
+saben fungsi kang ditetepaké saka fungsi mau liwat komposisi lan
+minimisasi kang ditrapaké marang fungsi regulèr. Kita uga bisa
+nggunakaké relasi yèn fungsi karakteristiké bisa didefinisikaké kanthi
 cara mangkono. Kaya sadurungé, kita bisa nuduhaké yèn relasi-relasi
-iki katutup tumrap kombinasi Boolean lan kuantifikasi winates;
+iki katutup tumrap kombinasi Boolean lan kuantifikasi mawa wates;
 upamané:
 \begin{align*}
 \fn{not}(x) & \defis \Char{=}(x,0)\\
 \bmin{x \leq z}{R(x,y)} & \defis \umin{x}{(R(x,y) \lor x = z)}\\
 \bexists{x \leq z}{R(x,y)} & \defiff R(\bmin{x \leq z}{R(x,y)}, y)
 \end{align*}
-Banjur kita bisa nuduhaké yèn kabèh iki uga bisa ditegesi tanpa
+Banjur kita bisa nuduhaké yèn kabèh iki uga bisa didefinisikaké tanpa
 rekursi primitif:
 \begin{enumerate}
 \item Fungsi pasangan, $J(x,y) = \frac{1}{2}[(x+y)(x+y+1)] + x$;
@@ -134,7 +134,7 @@ K(z) & = \bmin{x \leq z}{\bexists{y \leq z}{z = J(x,y)}},\\
 L(z) & = \bmin{y \leq z}{\bexists{x \leq z}{z = J(x,y)}};
 \end{align*}
 \item relasi luwih cilik tinimbang $x < y$;
-\item relasi bisa dipara $x \mid y$;
+\item relasi bisa dibagi $x \mid y$;
 % \item $x \tsub y$
 % \item $\fn{Prime}(x)$
 % \item Assuming $p$ is prime, the relation ``$x$ is a power of $p$'':
@@ -142,9 +142,9 @@ L(z) & = \bmin{y \leq z}{\bexists{x \leq z}{z = J(x,y)}};
 % \bforall{y \leq x}{(y \mid x \lif y = 1 \lor y = x)}.
 % \]
 \item fungsi $\fn{rem}(x,y)$ kang mbalèkaké sisa nalika
-  $y$ dipara karo~$x$.
+  $y$ dibagi karo~$x$.
 \end{enumerate}
-Saiki tegesna
+Saiki tetepna
 \begin{align*}
 \beta^*(d_0,d_1,i) & = \fn{rem}(1+(i+1) d_1,d_0) \text{ lan}\\
 \beta(d,i) & = \beta^*(K(d),L(d),i).
@@ -176,9 +176,9 @@ fungsi~$\beta$.
 
 \begin{prob}
   Tuduhna yèn relasi $x < y$, $x \mid y$, lan
-  fungsi~$\fn{rem}(x,y)$ bisa ditegesi tanpa rekursi primitif.
+  fungsi~$\fn{rem}(x,y)$ bisa ditetepaké tanpa rekursi primitif.
   Kowé olèh nggunakaké $0$, fungsi panerus, panambahan, ping-pingan,
-  $\Char{=}$, proyèksi, lan panggolèkan lan kuantifikasi winates.
+  $\Char{=}$, proyèksi, lan minimisasi lan kuantifikasi mawa wates.
 \end{prob}
 
 \end{document}

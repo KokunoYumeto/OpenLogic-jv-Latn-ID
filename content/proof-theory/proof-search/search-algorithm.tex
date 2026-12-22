@@ -24,24 +24,23 @@ Sipat wigati kang kudu diduwèni algoritma iki yaiku
 jaminan yèn saben !!{formula} ing $\Gamma \Sequent \Delta$,
 utawa ing sekuen kang diasilaké sajroné panelusuran bukti,
 ``direduksi'', yaiku
-dianggep rumus utama ing aturan inferènsi kang
+dianggep formula utama ing aturan inferènsi kang
 ditrapaké mundur, lan iki kelakon sakèhing kaping kang
 dibutuhaké. Sipat iki diarani \emph{kaadilan giliran}.
 
-Algoritma lumaku tataran demi tataran. Asil saben
-tataran iku wit sekuen; asil tataran sabanjuré
+Algoritma lumaku tahap demi tahap. Asil saben
+tahap iku wit sekuen; asil tahap sabanjuré
 diasilaké kanthi ngreduksi !!a{formula} ing saben
 sekuen paling dhuwur kang durung dadi aksioma.
 
-Ing tataran~$0$, kita miwiti saka
+Ing tahap~$0$, kita miwiti saka
 $\Gamma \Sequent \Delta$. Kanggo njamin kaadilan,
 kita mènèhi indèks angka marang !!{formula}s ing
 $\Gamma$ lan $\Delta$, kanthi !!{formula}s kang béda
 nampa angka kang béda. Tuladhané, kita bisa
 ngitung !!{formula}s saka kiwa menyang tengen.
-Angka mau ditulis minangka superskrip. Yèn kita
-nggolèki !!a{proof} tumrap $!A, !B \Sequent !C$,
-asil tataran~$0$ yaiku
+Angka mau ditulis minangka superskrip. Tuladhané, yèn kita nggolèki !!a{proof} tumrap $!A, !B \Sequent !C$,
+asil tahap~$0$ yaiku
 $!A^1, !B^2 \Sequent !C^3$. Angka~$n$ paling gedhé
 kang katon minangka superskrip ing sekuen mawa indèks
 iki diarani \emph{indèks maksimal} ($3$ ing tuladha iki).
@@ -58,14 +57,14 @@ tetep, mula bisa nyebut, tuladhané, ``!!{constant}
 kapisan kang ora katon ing $\Gamma \Sequent \Delta$.''
 Saben sekuen mawa indèks ing wit asil algoritma
 nduwèni himpunan !!{constant}s kang gegandhèngan.
-Himpunan !!{constant}s kanggo sekuen ing tataran~$0$
+Himpunan !!{constant}s kanggo sekuen ing tahap~$0$
 iku kabèh !!{constant}s kang katon ing sekuen iku
 (yèn ana), utawa $\{\Obj c_0\}$ yèn ora ana
 !!{constant}s.
 
-Anggep ing tataran~$n$ algoritma wis ngasilaké wit
+Anggep ing tahap~$n$ algoritma wis ngasilaké wit
 sekuen mawa indèks lan himpunan !!{constant}s kang
-gegandhèngan. Ing tataran~$n+1$, tumrap saben
+gegandhèngan. Ing tahap~$n+1$, tumrap saben
 sekuen paling dhuwur kita tindakaké langkah iki.
 
 Yèn ana !!a{formula} atomik~$!A$ kang katon ing sisih kiwa
@@ -153,11 +152,11 @@ terma kaya mangkono wis dienggo). Himpunan !!{constant}s
   padha carané lan dipasrahaké dadi gladhèn.
 \end{enumerate}
 
-Yèn ing tataran~$n+1$ ora ana sekuen anyar kang
+Yèn ing tahap~$n+1$ ora ana sekuen anyar kang
 ditambahaké ing sandhuwuré sekuen paling dhuwur
 endi waé, algoritma mandheg kanthi kasil. Ing kéné
 kita wis nemokaké !!a{proof} tumrap
-$\Gamma \Sequent \Delta$ saka wit ing tataran~$n+1$
+$\Gamma \Sequent \Delta$ saka wit ing tahap~$n+1$
 kanthi mbusak kabèh indèks. Kabèh sekuen paling
 dhuwur awujud $!A, \Pi \Sequent \Lambda, !A$ kanthi $!A$ atomik, utawa
 $\lfalse, \Pi \Sequent \Lambda$. Kabèh inferènsi
@@ -167,7 +166,7 @@ saben langkah, himpunan~$C$ saka !!{constant}s kang
 gegandhèngan karo sekuen ngemot kabèh !!{constant}s
 kang katon ing sekuen. Mula, ing reduksi kang nganggo
 \LeftR{\lexists} lan \RightR{\lforall}, syarat
-eigenvariabèl kapenuhi: eigenvariabèl~$c$ minangka
+eigenvariabèl dicukupi: eigenvariabèl~$c$ minangka
 !!a{constant} kang ora ana ing himpunan~$C$ kanggo
 kesimpulan, mula $c$ uga ora katon ing kesimpulan.
 Kita olèh:

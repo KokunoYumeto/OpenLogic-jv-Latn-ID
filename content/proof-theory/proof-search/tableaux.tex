@@ -34,13 +34,12 @@ bener, déné $!C$ lan $!D$ salah, yaiku
 $!A, !B \Sequent !C, !D$ ora valid.
 
 Simpul godhong (paling ngisor) ing tableau bisa
-ditambahi nganggo aturan pamranjangan cabang, kang
+ditambahi nganggo aturan pangambakan cabang, kang
 nambah simpul ing cabang kang padha utawa nambah loro
 simpul sedulur ing sangisoré, saéngga cabang pecah
 dadi loro cabang anyar. Aturan bisa ditrapaké marang
 saben !!{formula} mawa tandha ing sandhuwuré simpul
-iku ing cabang kang padha. Aturan pamranjangan cabang
-kanggo sistem tableau klasik \Log{Tc} kapacak ing
+iku ing cabang kang padha. Aturan pangambakan cabang kanggo sistem tableau klasik \Log{Tc} kapacak ing
 \olref{tab:Tc}.
 
 \subfile{rules-Tc}
@@ -48,7 +47,7 @@ kanggo sistem tableau klasik \Log{Tc} kapacak ing
 Kaya kang katon, aturan-aturan mau padha karo aturan
 \Log{G3c} kang diwalik arahé. Tandha $\True$
 lan $\False$ nuduhaké yèn !!a{formula} dadi
-rumus utama ing sisih kiwa utawa tengen
+formula utama ing sisih kiwa utawa tengen
 sekuen, kanthi urutan mau.
 
 Cabang tableau diarani \emph{katutup} yèn ngemot
@@ -131,14 +130,13 @@ mawa tandha kang ditrapi aturan iku (yaiku
 kang dituduhaké).
 
 Panelusuran bukti gampang ing tableau. Kita ngasilaké
-tableau tataran demi tataran. Ing tataran~$0$,
+tableau tahap demi tahap. Ing tahap~$0$,
 tulis !!{formula}s wiwitan ing pérangan paling dhuwur.
-Ing tataran~$n+1$, tindakna iki tumrap saben simpul godhong.
-Golèkana rumus nonatomik mawa tandha kapisan (paling dhuwur) kang
+Ing tahap~$n+1$, tindakna iki tumrap saben simpul godhong.
+Golèkana formula nonatomik mawa tandha kapisan (paling dhuwur) kang
 durung dicènthang lan ora awujud $\sFmla{\True}{\lforall}$ utawa
-$\sFmla{\False}{\lexists}$. Trapna aturan pamranjangan cabang
-marang rumus iku. Sawisé aturan ditrapaké ing saben cabang kang
-ngemot rumus mawa tandha iku, cènthangen rumus mau. (Tuladha ing
+$\sFmla{\False}{\lexists}$. Trapna aturan pangambakan cabang marang formula iku. Sawisé aturan ditrapaké ing saben cabang kang
+ngemot formula mawa tandha iku, cènthangen formula mau. (Tuladha ing
 ndhuwur diasilaké nganggo algoritma iki.)
 
 !!{formula}s mawa tandha kang awujud
@@ -149,7 +147,7 @@ kudu njamin yèn aturan $\TRule{\True}{\forall}$
 lan $\TRule{\False}{\lexists}$ pungkasané ditrapaké
 kanggo kabèh terma kang cocog. Iki bisa dijamin,
 tuladhané, kanthi ngetrapaké aturan mau ing saben
-tataran marang kabèh rumus kaya mangkono ing saben cabang
+tahap marang kabèh formula kaya mangkono ing saben cabang
 (sawisé ngurusi !!{formula} mawa tandha paling dhuwur kang ora
 awujud mangkono). Terma~$t$
 kang dienggo yaiku terma kapisan~$t$ kang bisa
@@ -178,16 +176,15 @@ lan $\Xi =
 
 Tableau kang diasilaké déning cara panelusuran bukti iki gampang
 diterjemahaké dadi bukti \Log{G3c} kanthi mènèhi sekuen marang
-saben simpul. Yèn rumus-rumus wiwitan cocog karo sekuen
+saben simpul. Yèn formula-formula wiwitan cocog karo sekuen
 $\Gamma \Sequent \Delta$, wènèhana labèl $\Gamma \Sequent \Delta$
-marang saben rumus wiwitan. Yèn cabang dipranjang kanthi ngetrapaké
-aturan pamranjangan cabang marang !!{formula} mawa tandha
+marang saben formula wiwitan. Yèn cabang diambakaké kanthi ngetrapaké aturan pangambakan cabang marang !!{formula} mawa tandha
 $\sFmla{\True}{!A}$, godhongé diwènèhi labèl $!A, \Pi \Sequent \Lambda$,
 lan yèn aturan iku ditrapaké marang !!{formula} mawa tandha
 $\sFmla{\False}{!A}$, godhongé diwènèhi labèl $\Pi \Sequent \Lambda, !A$.
 Ing panggonan tableau ngetrapaké aturan \TRule{\True}{\star},
 trapna aturan \LeftR{\star} marang sekuen (kanthi $!A$ minangka
-rumus utama). Ing panggonan tableau ngetrapaké aturan
+formula utama). Ing panggonan tableau ngetrapaké aturan
 \TRule{\False}{\star}, trapna aturan \RightR{\star}. Premis-premis
 aturan iku sekuen kang dadi labèl simpul-simpul kang cocog kang
 ditambahaké ing tableau. Sawisé tableau katutup nganggo

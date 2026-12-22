@@ -15,7 +15,7 @@ kang wis ana nganggo rekursi primitif lan komposisi.
 \begin{defn}
   \ollabel{defn:primitive-recursion} Upamana $f$ iku fungsi
   $k$ panggonan ($k\ge 1$) lan $g$ iku fungsi $(k+2)$ panggonan.
-  Fungsi kang ditegesi kanthi \emph{rekursi primitif saka $f$ lan $g$}
+  Fungsi kang ditetepaké kanthi \emph{rekursi primitif saka $f$ lan $g$}
   iku fungsi $(k+1)$ panggonan~$h$ kang ditemtokaké déning
   persamaan iki:
   \begin{align*}
@@ -27,7 +27,7 @@ kang wis ana nganggo rekursi primitif lan komposisi.
 \begin{defn}
   \ollabel{defn:composition} Upamana $f$ iku fungsi $k$ panggonan,
   lan $g_0$, \dots, $g_{k-1}$ iku $k$ fungsi kang kabèh nduwèni
-  $n$ panggonan. Fungsi kang ditegesi kanthi \emph{komposisi saka $f$
+  $n$ panggonan. Fungsi kang ditetepaké kanthi \emph{komposisi saka $f$
     lan $g_0$, \dots,~$g_{k-1}$} iku fungsi $n$ panggonan~$h$
   kang ditemtokaké déning
   \[
@@ -45,7 +45,7 @@ fungsi~$\Zero(x) = 0$ ing golongan fungsi rekursif primitif.
 
 \begin{defn}
   Himpunan fungsi rekursif primitif iku himpunan fungsi
-  saka $\Nat^n$ menyang $\Nat$, kang ditegesi kanthi induktif
+  saka $\Nat^n$ menyang $\Nat$, kang ditetepaké kanthi induktif
   liwat syarat-syarat iki:
   \begin{enumerate}
   \item $\Zero$ iku rekursif primitif.
@@ -56,7 +56,7 @@ fungsi~$\Zero(x) = 0$ ing golongan fungsi rekursif primitif.
     komposisi $f$ karo $g_0$, \dots,~$g_{k-1}$ uga rekursif
     primitif.
   \item Yèn $f$ iku fungsi rekursif primitif $k$ panggonan lan $g$ iku
-    fungsi rekursif primitif $k+2$ panggonan, fungsi kang ditegesi
+    fungsi rekursif primitif $k+2$ panggonan, fungsi kang ditetepaké
     kanthi rekursi primitif saka $f$ lan $g$ uga rekursif
     primitif.
 \end{enumerate}
@@ -100,7 +100,7 @@ Dadi $\Add$ iku rekursif primitif yèn $f$ lan $g$ uga
 rekursif primitif. $f(x_0) = x_0 = \Proj{1}{0}(x_0)$, lan fungsi
 proyèksi kalebu rekursif primitif, mula $f$ iku rekursif primitif.
 Fungsi $g$ iku fungsi telung panggonan $g(x_0, y, z)$ kang
-ditegesi kanthi
+ditetepaké kanthi
 \[
 g(x_0, y, z) = \Succ(z).
 \]
@@ -113,7 +113,7 @@ yaiku
 g(x_0, y, z) = \Succ(\Proj{3}{2}(x_0, y, z))
 \]
 Amarga $\Succ$ lan $\Proj{3}{2}$ kalebu fungsi rekursif
-primitif, $g$ uga mangkono, awit bisa ditegesi kanthi komposisi
+primitif, $g$ uga mangkono, awit bisa ditetepaké kanthi komposisi
 saka fungsi rekursif primitif.
 \end{proof}
 
@@ -148,13 +148,13 @@ ayo kita tambahaké argumèn semu lan netepaké fungsi~$h'$:
 h'(x_0, 0) & =  f(x_0) = 1 \\
 h'(x_0, y+1) & =  g(x_0, y, h'(x_0, y)) = 2 \cdot h'(x_0, y).
 \end{align*}
-Fungsi $f(x_0) = 1$ bisa ditegesi saka $\Succ$ lan $\Zero$
+Fungsi $f(x_0) = 1$ bisa ditetepaké saka $\Succ$ lan $\Zero$
 kanthi komposisi: $f(x_0) = \Succ(\Zero(x_0))$. Fungsi $g$ bisa
-ditegesi kanthi komposisi saka $g'(z) = 2 \cdot z$ lan fungsi
+ditetepaké kanthi komposisi saka $g'(z) = 2 \cdot z$ lan fungsi
 proyèksi:
 \begin{align*}
 g(x_0, y, z) & = g'(\Proj{3}{2}(x_0, y, z))
-\intertext{lan $g'$ banjur bisa ditegesi kanthi komposisi kaya mangkéné}
+\intertext{lan $g'$ banjur bisa ditetepaké kanthi komposisi kaya mangkéné}
 g'(z) & = \Mult(g''(z), \Proj{1}{0}(z))
 \intertext{lan}
 g''(z) & = \Succ(f(z)),
@@ -163,7 +163,7 @@ ing ngendi $f$ kaya ing ndhuwur: $f(z) = \Succ(\Zero(z))$.
 Saiki, sawisé nduwèni~$h'$, kita bisa nganggo komposisi manèh
 kanggo netepaké $h(y) =
 h'(\Proj{1}{0}(y),\Proj{1}{0}(y))$. Iki nuduhaké yèn $h$ bisa
-ditegesi saka fungsi dhasar liwat rerangkèn komposisi lan
+ditetepaké saka fungsi dhasar liwat rerangkèn komposisi lan
 rekursi primitif, mula $h$~iku rekursif primitif.
 \end{ex}
 

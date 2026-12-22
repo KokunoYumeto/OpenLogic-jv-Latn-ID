@@ -18,7 +18,7 @@ logis, lan sistem aksioma. Kanggo ancas kita,
 upamané matématika bisa diformalkan ing basa
 tataran kapisan. Tegesé, ana himpunan !!{constant}s,
 !!{function}s, lan !!{predicate}s kang, bebarengan
-karo panggandhèng lan kuantor logika tataran kapisan,
+karo konektif lan kuantor logika tataran kapisan,
 ngidini kita nyatakaké pratélan matématika.
 Akèh wong sarujuk yèn basa kaya mangkono ana:
 basa teori himpunan, kang mung nduwé $\in$
@@ -32,10 +32,10 @@ saiki kita watesi rembugan marang aritmetika,
 yaiku pérangan matématika kang ngurusi
 wilangan asli~$\Nat$. Basa kang lumrah kanggo
 nyatakaké fakta aritmetika yaiku~$\Lang L_A$.
-$\Lang L_A$ ngemot siji !!{predicate} rong papan~$<$,
+$\Lang L_A$ ngemot siji !!{predicate} rong panggonan~$<$,
 siji !!{constant}~$\Obj 0$, siji !!{function}
-siji papan~$\prime$, lan loro !!{function}s
-rong papan~$+$ lan~$\times$.
+siji panggonan~$\prime$, lan loro !!{function}s
+rong panggonan~$+$ lan~$\times$.
 
 \begin{defn}
 Himpunan !!{sentence}s~$\Gamma$ diarani
@@ -52,8 +52,8 @@ gatèkna !!{structure} kanggo $\Lang L_A$ kang
 nonlogis diinterpretasi kaya kang lumrah.
 
 \begin{defn}\ollabel{def:standard-model}
-\emph{Modèl baku aritmetika} yaiku
-!!{structure}~$\Struct N$ kang ditegesi kaya mangkéné:
+\emph{Modèl standar aritmetika} yaiku
+!!{structure}~$\Struct N$ kang ditetepaké kaya mangkéné:
 \begin{enumerate}
 \item $\Domain N = \Nat$
 \item $\Assign{\Obj 0}{N} = 0$
@@ -70,12 +70,12 @@ $\times$ iku simbol ing basa aritmetika.
 Mesthi waé, simbol iku dipilih supaya
 ngélingaké kita marang ping-pingan, nanging
 $\times$ dudu operasi ping-pingan; iku simbol
-fungsi rong papan (sacara resmi, $\Obj f^2_1$).
+fungsi rong panggonan (sacara resmi, $\Obj f^2_1$).
 Déné $\cdot$~\emph{pancèn} fungsi ping-pingan lumrah.
 Yèn ana tulisan kaya $n \cdot m$, tegesé asil
 ping-pingan wilangan $n$ lan~$m$; yèn ana tulisan
 kaya $x \times y$, kang dirembug yaiku terma
-ing basa aritmetika. Ing modèl baku, simbol
+ing basa aritmetika. Ing modèl standar, simbol
 fungsi~$\times$ diinterpretasi minangka fungsi
 $\cdot$ ing wilangan asli. Kanggo panambahan,
 kita nggunakaké $+$ minangka simbol fungsi
@@ -101,7 +101,7 @@ $\Sat{N}{!A}$, dadi $!A \in \Th{TA}$.
 Cara liyané kanggo netepaké teori~$\Gamma$
 yaiku minangka himpunan !!{sentence}s kang
 dadi akibat semantis saka himpunan ukara~$\Gamma_0$.
-Ing kahanan iki, $\Gamma$ iku ``panutupan''
+Ing kahanan iki, $\Gamma$ iku ``tutupan''
 $\Gamma_0$ tumrap akibat semantis. Netepaké
 teori kanthi cara iki mung narik kawigatèn yèn
 $\Gamma_0$ ditemtokaké kanthi cetha, upamané
@@ -276,8 +276,8 @@ $\Char{X}(!B) = 1$. Yèn ora, priksa apa iku
 instansi skema induksi. Iki bisa ditindakaké
 kanthi sistematis; ing kéné mbokmenawa paling gampang dideleng yèn iki bisa ditindakaké kaya mangkéné: Saben instansi
 skema induksi diwiwiti sawetara kuantor universal,
-banjur sub-!!{formula} kang wujudé implikasi.
-Konsekuen implikasi iku
+banjur sub-!!{formula} kang wujudé kondisional.
+Konsekuen kondisional iku
 $\lforall[x][!A(x, y_1, \dots, y_n)]$, ing ngendi
 $x$ lan $y_1$, \dots, $y_n$ iku kabèh variabèl
 bébas saka~$!A$, déné kuantor-kuantor wiwitan
@@ -285,7 +285,7 @@ ing~$!B$ ngiket variabèl~$y_1$, \dots,~$y_n$.
 Sawisé ngangkat~$!A$ iki lan mriksa yèn variabèl
 bébasé cocog karo variabèl kang diiket kuantor
 universal ing ngarep lan~$\lforall[x]$,
-kita mriksa apa antesèden implikasi iku cocog karo
+kita mriksa apa antesèden kondisional iku cocog karo
 \[
 !A(\Obj 0, y_1, \dots, y_n) \land \lforall[x][(!A(x, y_1, \dots, y_n)
 \lif !A(x', y_1, \dots, y_n))]
@@ -305,7 +305,7 @@ enumerasi saka~$X$.
 
 \begin{defn}
 Himpunan $X$ diarani \emph{!!{computably enumerable}}
-(disingkat !!{c.e.}) yèn lan mung yèn kosong
+(dicekak !!{c.e.}) yèn lan mung yèn kosong
 utawa nduwé enumerasi komputabèl.
 \end{defn}
 
@@ -337,7 +337,7 @@ teori iku uga kudu mbuktèkaké yèn ora ana
 wilangan liya kang dadi nilai~$f$ kanggo
 argumèn $n_1$,~$n_2$. Bab kang padha uga
 kanggo relasi !!{decidable}. Iki bakal
-ditegesi kanthi cetha ing rong definisi
+ditetepaké kanthi cetha ing rong definisi
 ing ngisor iki.
 
 \begin{defn}
@@ -371,7 +371,7 @@ Teori diarani ``cukup kuwat'' supaya
 teorema-teorema ora jangkep bisa ditrapaké
 yèn teori iku !!{represents} kabèh fungsi
 komputabèl lan kabèh relasi !!{decidable}.
-$\Th{Q}$~lan perluasané nyukupi syarat iki,
+$\Th{Q}$~lan ekstensiné nyukupi syarat iki,
 nanging kita isih perlu wektu kanggo netepaké
 iku---iki fakta kang ora prasaja ngenani apa
 kang bisa dibuktèkaké déning $\Th{Q}$,
@@ -380,13 +380,13 @@ nduwé sithik aksioma minangka landhesan
 mbuktèkaké kabèh fakta kasebut. Nanging
 $\Th{Q}$ iku teori kang ringkih banget.
 Mula sanajan angèl mbuktèkaké yèn
-$\Th{Q}$ nggambaraké kabèh fungsi komputabèl,
+$\Th{Q}$ merepresentasikaké kabèh fungsi komputabèl,
 akèh-akèhé teori kang narik kawigatèn luwih
 kuwat tinimbang~$\Th{Q}$, yaiku bisa
 mbuktèkaké luwih akèh tinimbang $\Th{Q}$.
 Yèn $\Th{Q}$ mbuktèkaké sawijining bab,
 teori kang luwih kuwat uga bisa; amarga
-$\Th{Q}$ nggambaraké kabèh fungsi komputabèl,
+$\Th{Q}$ merepresentasikaké kabèh fungsi komputabèl,
 saben teori kang luwih kuwat uga bisa.
 Iki ateges akèh teori kang narik kawigatèn
 nyukupi syarat teorema-teorema ora jangkep.

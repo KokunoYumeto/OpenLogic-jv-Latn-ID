@@ -30,7 +30,7 @@ wujud $\Char{R}(\vec
 x) = 1$, ing ngendi $\Char{R}$ iku fungsi rekursif primitif
 kang ngasilaké 1 utawa 0 kanggo sembarang masukan. Upamané,
 relasi $\fn{IsZero}(x)$, kang bener yèn lan mung yèn $x = 0$,
-cocog karo fungsi $\Char{\fn{IsZero}}$ kang ditegesi
+cocog karo fungsi $\Char{\fn{IsZero}}$ kang ditetepaké
 kanthi rekursi primitif:
 \begin{align*}
 \Char{\fn{IsZero}}(0) & = 1,\\
@@ -41,14 +41,14 @@ Cetha yèn kita bisa nyusun komposisi relasi karo fungsi
 rekursif primitif liyané. Mula ing ngisor iki uga rekursif
 primitif:
 \begin{enumerate}
-\item Relasi kesamaan, $x = y$, kang ditegesi kanthi
+\item Relasi kesamaan, $x = y$, kang ditetepaké kanthi
   $\fn{IsZero}(\left|x -
   y\right|)$
 %
 %
 %
 \item Relasi kurang saka, $x \leq y$, kang
-  ditegesi kanthi $\fn{IsZero}(x
+  ditetepaké kanthi $\fn{IsZero}(x
   \tsub y)$.
 \end{enumerate}
 
@@ -117,14 +117,14 @@ primitif:
   kaya asil kali winates utawa minimum kang diulang,
   yaiku yèn $P(\vec x, y) \defiff \bforall{z <
   y}{R(\vec x, z)}$, mula $\Char{P}(\vec x, y)$
-  bisa ditegesi kanthi
+  bisa ditetepaké kanthi
   \begin{align*}
     \Char{P}(\vec x, 0) & = 1\\
     \Char{P}(\vec x, y+1) & =
     \fn{min}(\Char{P}(\vec x, y), \Char{R}(\vec x, y)).
   \end{align*}
-  Kuantifikasi èksistènsial mawa wates uga bisa ditegesi
-  nganggo $\fn{max}$. Utawa, bisa ditegesi saka
+  Kuantifikasi èksistènsial mawa wates uga bisa ditetepaké
+  nganggo $\fn{max}$. Utawa, bisa ditetepaké saka
   kuantifikasi universal mawa wates, nganggo ekuivalènsi
   $\bexists{z < y}{R(\vec x, z)}
   \liff \lnot \bforall{z < y}{\lnot R(\vec x, z)}$.
@@ -140,13 +140,13 @@ primitif:
 \end{prob}
 
 Fungsi rekursif primitif liyané kang migunani yaiku
-fungsi kondisional, $\fn{cond}(x,y,z)$, kang ditegesi kanthi
+fungsi kondisional, $\fn{cond}(x,y,z)$, kang ditetepaké kanthi
 \begin{align*}
   \fn{cond}(x,y,z) & = \begin{cases}
   y & \text{yèn $x = 0$} \\
   z & \text{yèn ora}.
 \end{cases}
-\intertext{Fungsi iki ditegesi kanthi rekursif liwat}
+\intertext{Fungsi iki ditetepaké kanthi rekursif liwat}
 \fn{cond}(0,y,z) & = y,\\
 \fn{cond}(x+1,y,z) & = z.
 \end{align*}
@@ -157,7 +157,7 @@ rekursif primitif miturut kasus saka relasi rekursif primitif:
 Yèn $g_0(\vec x)$, \dots,~$g_m(\vec x)$ iku fungsi rekursif
 primitif, lan $R_0(\vec
 x)$, \dots, $R_{m-1}(\vec x)$ iku relasi rekursif primitif,
-mula fungsi $f$ kang ditegesi kanthi
+mula fungsi $f$ kang ditetepaké kanthi
 \[
 f(\vec x) = \begin{cases}
     g_0(\vec x) & \text{yèn $R_0(\vec{x})$} \\
@@ -173,7 +173,7 @@ uga rekursif primitif.
 \end{prop}
 
 \begin{proof}
-  Yèn $m = 1$, iki mung fungsi kang ditegesi kanthi
+  Yèn $m = 1$, iki mung fungsi kang ditetepaké kanthi
   \[
   f(\vec x) = \fn{cond}(\Char{\lnot R_0}(\vec x),g_0(\vec x),g_1(\vec
   x)).
