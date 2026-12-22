@@ -231,40 +231,45 @@
 
 \usetikzlibrary{babel}
 
-% The words of the bibliography, see `open-logic-locale.sty` in the main
-% directory; those not given here are the same as in English.
+% The words of the bibliography, for biblatex (it has no file for this
+% language: British English is the base)
+\DeclareLanguageMapping{javanese}{british}
+\DefineBibliographyStrings{javanese}{%
+  bibliography = {Kapustakan},
+  and = {lan},
+  andothers = {lan liyané},
+  andmore = {lan liyané},
+  editor = {ed.},
+  editors = {ed.},
+  byeditor = {disunting déning},
+  volume = {jil.},
+  jourvol = {jil.},
+  number = {no.},
+  chapter = {bab},
+  page = {kc.},
+  pages = {kc.},
+  phdthesis = {disertasi},
+  mathesis = {tésis magister},
+  techreport = {laporan tèknis},
+  nodate = {t.t.},
+  in = {ing},
+  correctedreprint = {cithak ulang kanthi koreksi},
+  audiorecording = {rekaman swara},
+  audiobooks = {koleksi buku audio domain publik},
+  interview = {wawancara},
+  motionpicture = {film},
+  podcast = {audio podcast},
+  videointerview = {wawancara video},
+  videolecture = {kuliah video},
+  englishtranslationin = {terjemahan basa Inggris ing},
+  translationin = {terjemahan ing},
+  reprintedtranslatedin = {dicithak ulang lan diterjemahaké ing},
+  correctedreprintof = {cithak ulang kanthi koreksi saka},}
 
-\setlocalecaption{javanese}{biband}{lan}
-\setlocalecaption{javanese}{bibetal}{lan liyané}
-\setlocalecaption{javanese}{bibeditors}{ed.}
-\setlocalecaption{javanese}{bibedby}{disunting déning}
-\setlocalecaption{javanese}{bibvolume}{jil.}
-\setlocalecaption{javanese}{bibVolume}{Jil.}
-\setlocalecaption{javanese}{bibchapter}{bab}
-\setlocalecaption{javanese}{bibpages}{kc.}
-\setlocalecaption{javanese}{bibof}{saka}
-\setlocalecaption{javanese}{bibin}{ing}
-\setlocalecaption{javanese}{bibIn}{Ing}
-\setlocalecaption{javanese}{bibtechrep}{Laporan tèknis}
-\setlocalecaption{javanese}{bibmthesis}{Tésis magister}
-\setlocalecaption{javanese}{bibphdthesis}{Disertasi}
-\setlocalecaption{javanese}{bibdissertation}{Disertasi}
-\setlocalecaption{javanese}{bibnodate}{t.t.}
-\setlocalecaption{javanese}{bibcorrectedreprint}{Cithak ulang kanthi koreksi}
-\setlocalecaption{javanese}{bibaudiorecording}{Rekaman swara}
-\setlocalecaption{javanese}{bibaudiobooks}{Koleksi buku audio domain publik}
-\setlocalecaption{javanese}{bibinterview}{Wawancara}
-\setlocalecaption{javanese}{bibmotionpicture}{Film}
-\setlocalecaption{javanese}{bibpodcast}{Audio podcast}
-\setlocalecaption{javanese}{bibvideointerview}{Wawancara video}
-\setlocalecaption{javanese}{bibvideolecture}{Kuliah video}
-
-\def\bibtranslationin#1{Terjemahan basa Inggris ing #1}
-\def\bibtranslatedin#1{Terjemahan ing #1}
-\def\bibreprintedin#1{Dicithak ulang lan diterjemahaké ing #1}
-\def\bibcorrectedreprintof#1{Cithak ulang kanthi koreksi saka #1}
-\def\bibordinal#1{kaping #1}
-\def\bibedition#1#2{édhisi #1.}
+\DefineBibliographyExtras{javanese}{%
+  \let\finalandcomma=\empty
+}
+\DeclareFieldFormat{edition}{\ifinteger{#1}{\ifcapital{Édhisi}{édhisi} kaping #1}{#1}}
 
 % The imprint of the textbooks is longer here than in English, because it names
 % the models that made the translation. All of it is set in the size of the
