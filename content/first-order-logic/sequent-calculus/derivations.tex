@@ -13,11 +13,11 @@
 \olsection{\usetoken{P}{derivation}}
 
 \begin{explain}
-Kita wis nerangake wujude sekuen wiwitan lan wis menehi aturan
-inferensi. !!^{derivation}s ing kalkulus sekuen dibangkitake kanthi
+Kita wis nerangaké wujudé sekuen wiwitan lan wis mènèhi aturan
+inferènsi. !!^{derivation}s ing kalkulus sekuen dibangkitaké kanthi
 induktif saka rong perkara iku: saben !!{derivation} iku sekuen
-wiwitan dhewe, utawa dumadi saka siji utawa rong !!{derivation}s kang
-diterusake dening sawijining inferensi.
+wiwitan dhéwé, utawa dumadi saka siji utawa rong !!{derivation}s kang
+diterusaké déning sawijining inferènsi.
 \end{explain}
 
 \begin{defn}[$\Log{LK}$ !!{derivation}]
@@ -27,35 +27,35 @@ saka sekuen kang nyukupi syarat-syarat iki:
 \item Saben godhong iku sekuen wiwitan.
 \item Sekuen ing oyod, yaiku simpul paling ngisor, iku~$S$.
 \item Saben sekuen ing wit kajaba $S$ iku premis saka panrapan
-  aturan inferensi kang bener. Kesimpulané ana pas ing sangisoring
+  aturan inferènsi kang bener. Kesimpulané ana pas ing sangisoring
   sekuen iku ing wit.
 \end{enumerate}
 Banjur kita ngarani $S$ \emph{sekuen-pungkasan} saka !!{derivation}
-lan kandha yen $S$ \emph{!!{derivable} ing $\Log{LK}$} (utawa
+lan kandha yèn $S$ \emph{!!{derivable} ing $\Log{LK}$} (utawa
 $\Log{LK}$-!!{derivable}).
 \end{defn}
 
 \begin{ex}
-Saben sekuen wiwitan, upamane $!C \Sequent !C$, iku
-!!a{derivation}. Kita bisa ngasilake !!{derivation} anyar saka iki
-kanthi ngetrapake, umpamane, aturan $\LeftR{\Weakening}$,
+Saben sekuen wiwitan, upamané $!C \Sequent !C$, iku
+!!a{derivation}. Kita bisa ngasilaké !!{derivation} anyar saka iki
+kanthi ngetrapaké, upamané, aturan $\LeftR{\Weakening}$,
 \begin{prooftree}
 \Axiom$ \Gamma \fCenter \Delta $
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$ !A, \Gamma \fCenter \Delta$
 \end{prooftree}
-Nanging, aturan kasebut dimaksudake supaya bisa digunakake kanthi umum:
-$!A$ ing aturan bisa diganti nganggo sembarang !!{sentence}, upamane
-uga nganggo~$!D$. Yen premis cocog karo sekuen wiwitan $!C \Sequent
-!C$, iki ateges $\Gamma$ lan $\Delta$ kalorone mung~$!C$, mula
-kesimpulane dadi $!D, !C \Sequent !C$. Dadi, iki !!a{derivation}:
+Nanging, aturan kasebut dimaksudaké supaya bisa digunakaké kanthi umum:
+$!A$ ing aturan bisa diganti nganggo sembarang !!{sentence}, upamané
+uga nganggo~$!D$. Yèn premis cocog karo sekuen wiwitan $!C \Sequent
+!C$, iki ateges $\Gamma$ lan $\Delta$ kaloroné mung~$!C$, mula
+kesimpulané dadi $!D, !C \Sequent !C$. Dadi, iki !!a{derivation}:
 \begin{prooftree}
 \Axiom$ !C \fCenter !C $
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$ !D, !C \fCenter !C$
 \end{prooftree}
-Saiki kita bisa ngetrapake aturan liyane, upamane
-$\LeftR{\Exchange}$, kang ngidini kita ngijolake rong !!{sentence}s ing
+Saiki kita bisa ngetrapaké aturan liyané, upamané
+$\LeftR{\Exchange}$, kang ngidini kita ngijolaké rong !!{sentence}s ing
 sisih kiwa. Dadi, iki uga !!{derivation} kang bener:
 \begin{prooftree}
 \Axiom$ !C \fCenter !C $
@@ -64,22 +64,22 @@ sisih kiwa. Dadi, iki uga !!{derivation} kang bener:
 \RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !C, !D \fCenter !C$
 \end{prooftree}
-Ing panrapan aturan iki, kang diwenehake kanthi wujud
+Ing panrapan aturan iki, kang diwènèhaké kanthi wujud
 \begin{prooftree}
 \Axiom$ \Gamma, !A, !B, \Pi \fCenter \Delta $
 \RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ \Gamma, !B, !A, \Pi \fCenter \Delta,$
 \end{prooftree}
-$\Gamma$ lan $\Pi$ kalorone kosong, $\Delta$ yaiku $!C$, lan peran
-$!A$ lan $!B$ dilakoni dening $!D$ lan~$!C$, kanthi urut. Kanthi cara
-kang meh padha, kita uga bisa weruh yen
+$\Gamma$ lan $\Pi$ kaloroné kosong, $\Delta$ yaiku $!C$, lan peran
+$!A$ lan $!B$ dilakoni déning $!D$ lan~$!C$, kanthi urut. Kanthi cara
+kang mèh padha, kita uga bisa weruh yèn
 \begin{prooftree}
 \Axiom$ !D \fCenter !D $
 \RightLabel{\LeftR{\Weakening}}
 \UnaryInf$ !C, !D \fCenter !D$
 \end{prooftree}
 iku !!a{derivation}. Saiki kita bisa njupuk rong !!{derivation}s iki
-lan nggabungake nganggo $\RightR{\land}$. Aturan kasebut yaiku
+lan nggabungaké nganggo $\RightR{\land}$. Aturan kasebut yaiku
 \begin{prooftree}
 \Axiom$\Gamma \fCenter \Delta, !A$
 \Axiom$ \Gamma \fCenter \Delta, !B$
@@ -87,9 +87,9 @@ lan nggabungake nganggo $\RightR{\land}$. Aturan kasebut yaiku
 \BinaryInf$ \Gamma \fCenter \Delta, !A \land !B $
 \end{prooftree}
 Ing kasus iki, premis loro mau kudu cocog karo sekuen-pungkasan saka
-rong !!{derivation}s kang arep digabungake. Iki ateges $\Gamma$ yaiku
+rong !!{derivation}s kang arep digabungaké. Iki ateges $\Gamma$ yaiku
 $!C, !D$, $\Delta$ kosong, $!A$ yaiku $!C$, lan $!B$ yaiku $!D$. Mula,
-yen inferensine bener, kesimpulane yaiku $!C, !D \Sequent !C \land
+yèn inferènsiné bener, kesimpulané yaiku $!C, !D \Sequent !C \land
 !D$.
 \begin{prooftree}
 \Axiom$ !C \fCenter !C $
@@ -103,7 +103,7 @@ yen inferensine bener, kesimpulane yaiku $!C, !D \Sequent !C \land
 \RightLabel{\RightR{\land}}
 \BinaryInf$ !C, !D \fCenter !C \land !D $
 \end{prooftree}
-Mesthi wae, kita uga bisa ngijolake premis loro mau, mula $!A$ dadi
+Mesthi waé, kita uga bisa ngijolaké premis loro mau, mula $!A$ dadi
 $!D$ lan $!B$ dadi~$!C$.
 \begin{prooftree}
 \Axiom$ !D \fCenter !D $

@@ -1,0 +1,41 @@
+\textbf{Kalkulus lambda} iku modèl komputasi wiwitan.
+Sintaksisé prasaja banget: terma-$\lambd$ diasilaké kanthi induktif saka
+variabèl $x$, $y$, \dots{} lan konstanta $f$, $g$, \dots{} lumantar
+operasi \textbf{aplikasi} lan \textbf{abstraksi lambda}. Yèn
+$M$ lan~$N$ iku terma-$\lambd$, mula aplikasi $M$ marang~$N$,
+$(MN)$, iku terma. Lan yèn $N$ iku terma lan $x$ variabèl, mula
+$\lambd[x][M]$ iku terma. Sacara intuitif, terma-terma kalkulus lambda
+nglambangaké fungsi. Terma aplikasi ($MN)$ nglambangaké asil
+panrapan fungsi $M$ marang~$N$. Lan yèn $M$ iku terma, mula
+$\lambd[x][M]$ iku fungsi saka~$x$ kang ditemtokaké déning~$M$. Ing
+$\lambd[x][M]$, saben kedadéyan~$x$ kaiket déning $\lambd[x]$ kanthi cara kang
+mèh padha kaya ing, upamané, $\lforall[x][A]$.
+
+Terma lambda kang awujud $(\lambd[x][M])N$ bisa disederhanakaké dadi
+$\Subst{M}{N}{x}$ kanthi ngganti saben kedadéyan bébas saka~$x$ ing~$M$
+nganggo~$N$. Langkah panyederhanaan kang urut ngasilaké konsèp
+(\textbf{reduksi-$\beta$}). Kita nulis $M \red N$ kanggo teges yèn $M$
+bisa disederhanakaké dadi~$N$ sajroning cacah langkah kang winates. Terma kang
+ora bisa direduksi-$\beta$ dadi terma liya diarani \textbf{wujud normal}.
+\textbf{Wujud normal} sawijining terma iku tunggal yèn ana. (Iki
+dadi akibat saka \textbf{sipat Church-Rosser}.) Ora saben terma
+direduksi dadi wujud normal.
+
+Kita bisa njupuk terma-$\lambd$ mligi kanggo merepresentasikaké wilangan asli.
+\textbf{Numeral Church}~$\num{n}$ kanggo~$n$ yaiku terma
+$\lambd[x][f^n(x)]$, ing ngendi $f^n(x)$ nglambangaké $(f(f(\dots(f x))))$ mawa
+$n$ kedadéyan~$f$. Migunakaké numeral-numeral iki, kita bisa netepaké kapan
+fungsi~$h\colon \Nat \to \Nat$ iku \textbf{bisa ditetepaké nganggo $\lambd$},
+yaiku nalika ana terma~$H$ saéngga $(H\, \num{n})$
+direduksi-$\beta$ dadi wujud normal~$\num{m}$, kapan waé $h(n) = m$.
+Migunakaké \textbf{Currying}, kita bisa ngambakaké definisi iki kanggo
+fungsi kanthi luwih saka siji argumèn.
+
+Jebul fungsi-fungsi kang bisa ditetepaké nganggo $\lambd$ iku persis
+fungsi rekursif parsial. Iki dibuktèkaké kanthi nuduhaké yèn
+fungsi wiwitan $\Zero$, $\Succ$, lan~$\Proj{i}{j}$ bisa ditetepaké
+nganggo $\lambd$, lan kajaba iku fungsi-fungsi kang bisa ditetepaké nganggo $\lambd$
+katutup tumrap komposisi, rekursi primitif, lan
+minimisasi tanpa wates. Iki nuduhaké yèn kabèh fungsi rekursif parsial
+bisa ditetepaké nganggo $\lambd$. Migunakaké pangodean terma-$\lambd$ bisa dituduhaké
+kosok baliné, yèn saben fungsi kang komputabèl-$\lambd$ iku rekursif parsial.

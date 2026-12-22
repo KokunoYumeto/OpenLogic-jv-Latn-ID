@@ -11,50 +11,44 @@
 \olsection{Teorema Deduksi mawa Kuantor}
 
 \begin{thm}[Teorema Deduksi]
-\ollabel{thm:deduction-thm-q} Yen $\Gamma \cup \{!A\} \Proves !B$,
+\ollabel{thm:deduction-thm-q} Yèn $\Gamma \cup \{!A\} \Proves !B$,
 mula $\Gamma \Proves !A \lif !B$.
 \end{thm}
 
 \begin{proof}
-Pilih himpunan premis winates kanggo !!{derivation} kang diwènèhaké,
-lan ganti jeneng eigenkonstanta aturan kuantor kaya ing
-\olref[ptn]{prop:transitivity}, supaya $!A$ bisa ditambahaké minangka
-premis. Cukup mbuktekaké pratelan kanggo himpunan winates premis liyané
-iki, kang kita sebut $\Gamma$ manèh; asil kanggo himpunan wiwitan ndhèrèk
-saka monotonisitas.
-Kita lumaku maneh kanthi induksi miturut dawane !!{derivation} kang
-formula pungkasane $!B$ saka $\Gamma \cup \{!A\}$.
+Kita lumaku manèh kanthi induksi miturut dawané !!{derivation} kang
+formula pungkasané $!B$ saka $\Gamma \cup \{!A\}$.
 
 Bukti kanggo kasus dhasar induksi padha karo bukti
 ing \olref[ded]{thm:deduction-thm}.
 
-Kanggo langkah induktif, upamana maneh yen !!{derivation} kang formula
-pungkasane $!B$ saka $\Gamma \cup \{!A\}$ nduweni langkah
-pungkasan~$!B$ kang dhasare aturan inferensi. Yen aturan inferensi
+Kanggo langkah induktif, upamana manèh yèn !!{derivation} kang formula
+pungkasané $!B$ saka $\Gamma \cup \{!A\}$ nduwèni langkah
+pungkasan~$!B$ kang dhasaré aturan inferènsi. Yèn aturan inferènsi
 kang dadi dhasar iku modus ponens, kita lumaku kaya ing bukti
-\olref[ded]{thm:deduction-thm}. Yen aturan kasebut \QR, kita
-nimbang dhisik kasus universal, nalika $!B \ident !C \lif \lforall[x][!D(x)]$ lan !!a{formula}
+\olref[ded]{thm:deduction-thm}. Yèn aturan kasebut \QR, kita
+ngerti yèn $!B \ident !C \lif \lforall[x][!D(x)]$ lan !!a{formula}
 awujud $!C \lif !D(a)$ muncul luwih dhisik ing !!{derivation}, kanthi
-$a$ absèn saka $!C$, $!A$, $\Gamma$, lan matriks $!D(x)$. Dadi, kita duwe
+$a$ ora muncul ing~$!C$, $!A$, utawa $\Gamma$. Dadi, kita duwé
 \begin{align*}
   \Gamma \cup \{!A\} & \Proves !C \lif !D(a),\\
-  \intertext{lan hipotesis induksi lumaku, mula kita duwe}
+  \intertext{lan hipotesis induksi lumaku, mula kita duwé}
     \Gamma & \Proves !A \lif (!C \lif !D(a)).\\
   \intertext{Miturut}
   & \Proves (!A \lif (!C \lif !D(a))) \lif ((!A \land !C) \lif !D(a))\\
   \intertext{lan modus ponens, kita entuk}
   \Gamma & \Proves (!A \land !C) \lif !D(a).\\
-  \intertext{Amarga syarat eigenvariabel isih dicukupi, kita bisa nambahake langkah marang !!{derivation} iki kanthi dhasar \QR, lan entuk}
+  \intertext{Amarga syarat eigenvariabèl isih dicukupi, kita bisa nambahaké langkah marang !!{derivation} iki kanthi dhasar \QR, lan entuk}
     \Gamma & \Proves (!A \land !C) \lif \lforall[x][!D(x)].\\
-    \intertext{Kita uga duwe}
+    \intertext{Kita uga duwé}
     & \Proves ((!A \land !C) \lif \lforall[x][!D(x)]) \lif (!A \lif (!C \lif \lforall[x][!D(x)])),\\
     \intertext{mula miturut modus ponens,}
     \Gamma & \Proves !A \lif (!C \lif \lforall[x][!D(x)]),
 \end{align*}
 yaiku $\Gamma \Proves !A \lif !B$.
 
-Kasus nalika $!B$ nduweni dhasar aturan \QR, nanging awujud
-$\lexists[x][!D(x)] \lif !C$, ditinggalake minangka gladhen.
+Kasus nalika $!B$ nduwèni dhasar aturan \QR, nanging awujud
+$\lexists[x][!D(x)] \lif !C$, ditinggalaké minangka gladhèn.
 \end{proof}
 
 \begin{prob}

@@ -8,19 +8,19 @@
 
 \olfileid[jv]{nml}{fil}{euc}
 
-\olsection{Filtrasi Model Euklidean}
+\olsection{Filtrasi Modèl Euklidean}
 
-Cara ing \olref[acc]{sec} ora lumaku kanggo model kang Euklidean
-utawa serial lan Euklidean. Gatekna model ing pérangan ndhuwur
-\olref{fig:ser-eucl}, kang Euklidean lan serial. Upamane
-$\Gamma = \{p, \Box p \}$. Nalika nggawe filtrasi liwat $\Gamma$,
-mula $[w_1] = [w_3]$ amarga $w_1$ lan $w_3$ iku siji-sijine donya
-kang padha nilaine tumrap~$\Gamma$. Saben filtrasi uga nduweni panah
-warisan saka $\mModel{M}$, kaya ing \olref{fig:ser-eucl2}. Model iku
-ora Euklidean. Kajaba iku, kita ora bisa nambah panah ing model iku
-supaya dadi Euklidean. Kita kudu nambah panah bolak-balik antarane
-$[w_2]$ lan $[w_4]$, banjur uga antarane $w_2$ lan~$w_5$. Nanging $\Box
-p$ kudune bener ing~$w_2$, dene $p$ salah ing~$w_5$.
+Cara ing \olref[acc]{sec} ora lumaku kanggo modèl kang Euklidean
+utawa serial lan Euklidean. Gatèkna modèl ing pérangan ndhuwur
+\olref{fig:ser-eucl}, kang Euklidean lan serial. Upamané
+$\Gamma = \{p, \Box p \}$. Nalika nggawé filtrasi liwat $\Gamma$,
+mula $[w_1] = [w_3]$ amarga $w_1$ lan $w_3$ iku siji-sijiné donya
+kang padha nilainé tumrap~$\Gamma$. Saben filtrasi uga nduwèni panah
+warisan saka $\mModel{M}$, kaya ing \olref{fig:ser-eucl2}. Modèl iku
+ora Euklidean. Kajaba iku, kita ora bisa nambah panah ing modèl iku
+supaya dadi Euklidean. Kita kudu nambah panah bolak-balik antarané
+$[w_2]$ lan $[w_4]$, banjur uga antarané $w_2$ lan~$w_5$. Nanging $\Box
+p$ kuduné bener ing~$w_2$, déné $p$ salah ing~$w_5$.
 
 \begin{figure}[htpb]
   \centering
@@ -52,7 +52,7 @@ p$ kudune bener ing~$w_2$, dene $p$ salah ing~$w_5$.
     \draw[->, bend left] (w5) to (w4);
     \draw[reflexive above] (w5) to (w5);     
   \end{tikzpicture}
-  \caption{Model serial lan Euklidean. Loop ing donya kapindho dibutuhake dening Euklidean lan diwarisake ing filtrasi.}
+  \caption{Modèl serial lan Euklidean.}
   \ollabel{fig:ser-eucl}
 \end{figure}
 
@@ -83,48 +83,48 @@ p$ kudune bener ing~$w_2$, dene $p$ salah ing~$w_5$.
     \draw[->, bend left] (w5) to (w4);
     \draw[reflexive above] (w5) to (w5);     
   \end{tikzpicture}
-  \caption{Filtrasi model ing \olref{fig:ser-eucl}.}
+  \caption{Filtrasi modèl ing \olref{fig:ser-eucl}.}
   \ollabel{fig:ser-eucl2}
 \end{figure}
 
-Mligine, kanggo ngasilake filtrasi Euklidean, ora cukup yen mung
-nggatekake filtrasi liwat $\Gamma$ sembarang kang katutup tumrap
-sub-!!{formula}s. Kosok baline, kita kudu nggatekake himpunan $\Gamma$
+Mliginé, kanggo ngasilaké filtrasi Euklidean, ora cukup yèn mung
+nggatèkaké filtrasi liwat $\Gamma$ sembarang kang katutup tumrap
+sub-!!{formula}s. Kosok baliné, kita kudu nggatèkaké himpunan $\Gamma$
 kang \emph{katutup modal} (delengen \olref[pre]{defn:modallyclosed}).
-Himpunan ukara mangkono iku tanpa wates, mula ora langsung ngasilake
-sipat model winates utawa katerputusan kanggo sistem kang cocog.
+Himpunan ukara mangkono iku tanpa wates, mula ora langsung ngasilaké
+sipat modèl winates utawa desidabilitas kanggo sistem kang cocog.
 
 \begin{thm}\ollabel{thm:modal-closed-filt}
-  Upamane $\Gamma$ katutup modal, $\mModel{M}=\tuple{W,R,V}$,
+  Upamané $\Gamma$ katutup modal, $\mModel{M}=\tuple{W,R,V}$,
   lan $\mModel{M^*} = \tuple{W^*,R^*,V^*}$ sawijining filtrasi paling
   kasar saka $\mModel{M}$.
   \begin{enumerate}
-  \item Yen $\mModel{M}$ simetris, $\mModel{M^*}$ uga simetris.
-  \item Yen $\mModel{M}$ transitif, $\mModel{M^*}$ uga transitif.
-  \item Yen $\mModel{M}$ Euklidean, $\mModel{M^*}$ uga Euklidean.
+  \item Yèn $\mModel{M}$ simètris, $\mModel{M^*}$ uga simètris.
+  \item Yèn $\mModel{M}$ transitif, $\mModel{M^*}$ uga transitif.
+  \item Yèn $\mModel{M}$ Euklidean, $\mModel{M^*}$ uga Euklidean.
   \end{enumerate}
 \end{thm}
 
 \begin{proof}
 \begin{enumerate}
-  \item Gladhen. Gunakna kasunyatan yen \Ax{B} lan $\Ax{B_\Diamond}$
-    valid ing saben model simetris.
-  \item Yen $\mModel{M^*}$ iku filtrasi paling kasar, miturut definisi
-    $R^*[u][v]$ kawujud yen lan mung yen $C_1(u,v)$. Kanggo transitivitas,
-    upamane $C_1(u,v)$ lan $C_1(v,w)$; kita kudu nuduhake
-    $C_1(u,w)$. \iftag{prvBox}{Upamane $\mSat{M}{\Box !A}[u]$; mula
+  \item Gladhèn. Gunakna kasunyatan yèn \Ax{B} lan $\Ax{B_\Diamond}$
+    valid ing saben modèl simètris.
+  \item Yèn $\mModel{M^*}$ iku filtrasi paling kasar, miturut definisi
+    $R^*[u][v]$ kawujud yèn lan mung yèn $C_1(u,v)$. Kanggo transitivitas,
+    upamané $C_1(u,v)$ lan $C_1(v,w)$; kita kudu nuduhaké
+    $C_1(u,w)$. \iftag{prvBox}{Upamané $\mSat{M}{\Box !A}[u]$; mula
       $\mSat{M}{\Box\Box!A}[u]$ amarga \Ax{4} valid ing saben
-      model transitif; amarga $\Box\Box!A \in \Gamma$ miturut katutupan,
+      modèl transitif; amarga $\Box\Box!A \in \Gamma$ miturut katutupan,
       $C_1(u,v)$ uga njalari $\mSat{M}{\Box!A}[v]$, lan $C_1(v,w)$
-      uga njalari $\mSat{M}{!A}[w]$. }{}\iftag{prvDiamond}{Upamane
+      uga njalari $\mSat{M}{!A}[w]$. }{}\iftag{prvDiamond}{Upamané
       $\mSat{M}{!A}[w]$; mula $\mSat{M}{\Diamond !A}[v]$ miturut
       $C_1(v,w)$, amarga $\Diamond !A \in \Gamma$ miturut katutupan modal. Miturut
       $C_1(u,v)$, kita entuk $\mSat{M}{\Diamond\Diamond !A}[u]$ amarga
       $\Diamond\Diamond!A \in \Gamma$ miturut katutupan modal. Amarga
-      $\Ax{4}_\Diamond$ valid ing saben model transitif,
+      $\Ax{4}_\Diamond$ valid ing saben modèl transitif,
       $\mSat{M}{\Diamond!A}[u]$.}{}
-  \item Gladhen. Gunakna kasunyatan yen \Ax{5} lan $\Ax{5_\Diamond}$
-    loro-lorone valid ing saben model Euklidean.
+  \item Gladhèn. Gunakna kasunyatan yèn \Ax{5} lan $\Ax{5_\Diamond}$
+    loro-loroné valid ing saben modèl Euklidean.
 \end{enumerate}
 \end{proof}
 

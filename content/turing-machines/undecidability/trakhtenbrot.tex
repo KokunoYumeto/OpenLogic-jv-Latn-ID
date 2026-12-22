@@ -10,36 +10,36 @@
 \olsection{Teorema Trakhtenbrot}
 
 \begin{explain}
-  Ing \olref[rep]{sec} kita netepake !!{sentence}s
+  Ing \olref[rep]{sec} kita netepaké !!{sentence}s
   $!T(M,w)$ lan~$!E(M,w)$ kanggo mesin Turing~$M$
-  lan rerangken masukan~$w$. Banjur ing
+  lan rerangkèn masukan~$w$. Banjur ing
   \olref[ver]{lem:valid-if-halt} lan
-  \olref[ver]{lem:halt-if-valid} kita nuduhake yen
-  $!T(M,w) \lif !E(M,w)$ sah yen lan mung yen $M$,
-  nalika diwiwiti nganggo masukan~$w$, pungkasane mandheg.
-  Amarga Masalah Mandheg ora bisa diputusake, iki
-  ateges kasahihan lan panyukupan !!{sentence}s
-  logika tataran kapisan ora bisa diputusake
+  \olref[ver]{lem:halt-if-valid} kita nuduhaké yèn
+  $!T(M,w) \lif !E(M,w)$ valid yèn lan mung yèn $M$,
+  nalika diwiwiti nganggo masukan~$w$, pungkasané mandheg.
+  Amarga Masalah Mandheg ora bisa diputusaké, iki
+  ateges validitas lan panyukupan !!{sentence}s
+  logika tataran kapisan ora bisa diputusaké
   (\zcref{tur:und:uns:thm:decision-prob,tur:und:uns:cor:undecidable-sat}).
 
-  Nanging kasahihan lan panyukupan ukara ditegesi
+  Nanging validitas lan panyukupan ukara ditegesi
   tumrap sembarang !!{structure}s, kang winates utawa
   tanpa wates. Bisa uga kok kira luwih gampang
-  mutusake apa !!a{sentence} bisa dicukupi ing
-  !!{structure} winates (utawa sah ing kabeh
-  !!{structure}s winates). Bukti yen masalah putusan
-  ora bisa dirampungake bisa kita adaptasi kanggo
-  nuduhake yen prakara iki uga ora luwih gampang.
+  mutusaké apa !!a{sentence} bisa dicukupi ing
+  !!{structure} winates (utawa valid ing kabèh
+  !!{structure}s winates). Bukti yèn masalah putusan
+  ora bisa dirampungaké bisa kita adaptasi kanggo
+  nuduhaké yèn prakara iki uga ora luwih gampang.
 
-  Kapisan, yen bali menyang bukti
-  \olref[ver]{lem:halt-if-valid}, bakal katon yen ing kana
-  kita mbangun model~$\Struct M$ saka~$!T(M,w)$ kang
-  njlentrehake persis tumindake mesin~$M$ nalika
-  diwiwiti nganggo masukan~$w$. Ranahé model iku
-  yaiku~$\Nat$, dadi tanpa wates. Nanging yen $M$
-  pancen mandheg nganggo masukan~$w$, kita bisa
-  mbangun model winates~$\Struct M'$ kanthi cara
-  kang padha. Upamane $M$ kang diwiwiti nganggo
+  Kapisan, yèn bali menyang bukti
+  \olref[ver]{lem:halt-if-valid}, bakal katon yèn ing kana
+  kita mbangun modèl~$\Struct M$ saka~$!T(M,w)$ kang
+  njlèntrèhaké persis tumindaké mesin~$M$ nalika
+  diwiwiti nganggo masukan~$w$. Ranahé modèl iku
+  yaiku~$\Nat$, dadi tanpa wates. Nanging yèn $M$
+  pancèn mandheg nganggo masukan~$w$, kita bisa
+  mbangun modèl winates~$\Struct M'$ kanthi cara
+  kang padha. Upamané $M$ kang diwiwiti nganggo
   masukan~$w$ mandheg sawisé~$k$ langkah. Dadekna
   ranah~$\Domain{M'}$ minangka himpunan
   $\{0, \dots, n\}$, ing ngendi $n$ iku nilai
@@ -48,38 +48,38 @@
   \[
     \Assign{\prime}{M'}(x) = 
     \begin{cases}
-      x + 1 &\text{yen $x < n$}\\
-      n &\text{yen ora,}
+      x + 1 &\text{yèn $x < n$}\\
+      n &\text{yèn ora,}
     \end{cases}
   \]
-  sarta $\tuple{x,y} \in \Assign{<}{M'}$ yen lan
-  mung yen $x < y$ utawa $x = y = n$. Kanggo
-  bagean liyane, $\Struct{M'}$ ditegesi kaya~$\Struct{M}$.
+  sarta $\tuple{x,y} \in \Assign{<}{M'}$ yèn lan
+  mung yèn $x < y$ utawa $x = y = n$. Kanggo
+  bagéyan liyané, $\Struct{M'}$ ditegesi kaya~$\Struct{M}$.
   Miturut definisi~$\Struct{M'}$, kaya ing bukti
   \olref[ver]{lem:halt-if-valid}, $\Sat{M'}{!T(M,w)}$.
   Lan amarga kita nganggep $M$ mandheg nganggo
   masukan~$w$, $\Sat{M'}{!E(M,w)}$. Dadi,
-  $\Struct{M'}$ iku model winates saka
-  $!T(M,w) \land !E(M,w)$ (gatekna yen $\lif$
+  $\Struct{M'}$ iku modèl winates saka
+  $!T(M,w) \land !E(M,w)$ (gatèkna yèn $\lif$
   wis diganti dadi~$\land$).
   
   Iki wis separo dalan menyang bukti: kita wis
-  nuduhake yen $M$ mandheg nganggo masukan~$w$,
-  mula $!T(M,w) \land !E(M,w)$ nduwé model winates.
-  Sayange, kosok baline ora bener: ana mesin Turing
+  nuduhaké yèn $M$ mandheg nganggo masukan~$w$,
+  mula $!T(M,w) \land !E(M,w)$ nduwé modèl winates.
+  Sayangé, kosok baliné ora bener: ana mesin Turing
   kang ora mandheg kanggo masukan~$w$ tartamtu,
   nanging $!T(M,w) \land !E(M,w)$ tetep nduwé
-  model winates. Tuladhane, gatekna mesin~$M$
+  modèl winates. Tuladhané, gatèkna mesin~$M$
   kang mung nduwé kahanan $q_0$ lan instruksi
   $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$.
-  Yen diwiwiti nganggo masukan kosong~$w = \emptyseq$,
+  Yèn diwiwiti nganggo masukan kosong~$w = \emptyseq$,
   mesin iki ora bakal mandheg: mesin iki lumaku
   ing daur tanpa wates, nanging ora ngowahi pita
-  utawa mindhah sirah. Kabeh konfigurasine padha
+  utawa mindhah sirah. Kabèh konfigurasiné padha
   (kahanan, posisi sirah, lan isi pita padha).
-  Kita bisa netepake !!{structure} winates~$\Struct{M''}$
+  Kita bisa netepaké !!{structure} winates~$\Struct{M''}$
   kang nyukupi $!T(M,\emptyseq) \land !E(M,\emptyseq)$
-  (gladhen). Nanging, kita bisa ngowahi~$!T(M,w)$
+  (gladhèn). Nanging, kita bisa ngowahi~$!T(M,w)$
   kanthi cara kang trep supaya !!{structure}s
   kaya mangkono ora mungkin.
 
@@ -94,34 +94,34 @@
     $\Assign{<}{M''} = \{\tuple{0,1}, \tuple{1,1}, \tuple{2,2}\}$.
     Tetepna $\Assign{\Obj Q_{q_0}}{M''}$,
     $\Assign{\Obj S_{\TMblank}}{M''}$, lan
-    $\Assign{\Obj S_{\TMendtape}}{M''}$ saengga
+    $\Assign{\Obj S_{\TMendtape}}{M''}$ saéngga
     $!T(M,\emptyseq)$ lan $!E(M,\emptyseq)$
-    dadi bener, banjur terangna alesane. Pituduh:
-    Gatekna yen $\delta(q_0, \TMendtape)$ ora ditegesi.
+    dadi bener, banjur terangna alesané. Pituduh:
+    Gatèkna yèn $\delta(q_0, \TMendtape)$ ora ditegesi.
     Priksa supaya
     \begin{align*}
     & \Obj Q_{q_0}(\num{1}, \num{n}) \land \Obj S_{\TMendtape}(\num{0}, \num{n})
       \land 
-      \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad kanggo kabeh $n \in \Nat$}\\
+      \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad kanggo kabèh $n \in \Nat$}\\
     & \lexists[y][(\Obj Q_{q_0}(\num{0}, y) \land \Obj S_{\TMendtape}(\num{0}, y))]
     \end{align*}
-    loro-lorone bener ing~$\Struct{M''}$.
+    loro-loroné bener ing~$\Struct{M''}$.
   \end{prob}
 \end{explain}
 
-Gatekna !!{sentence}s kang njlentrehake tumindake
+Gatèkna !!{sentence}s kang njlèntrèhaké tumindaké
 mesin Turing~$M$ nganggo masukan
 $w = \sigma_{i_1}\dots\sigma_{i_k}$:
 \begin{enumerate}
-\item Aksioma kang njlentrehake angka lan~$<$
+\item Aksioma kang njlèntrèhaké angka lan~$<$
   (kaya ing definisi~$!T(M,w)$ ing \olref[rep]{sec}).
-\item Aksioma kang njlentrehake konfigurasi masukan:
+\item Aksioma kang njlèntrèhaké konfigurasi masukan:
   kaya ing definisi~$!T(M,w)$.
-\item Aksioma kang njlentrehake transisi saka
-  sawijining konfigurasi menyang konfigurasi sabanjure:
+\item Aksioma kang njlèntrèhaké transisi saka
+  sawijining konfigurasi menyang konfigurasi sabanjuré:
 
 Kanggo ing ngisor iki, tetepna $!A(x, y)$ kaya
-sadurunge, lan tetepna
+sadurungé, lan tetepna
 \[
   !B(y) \ident \lforall[x][(x < y \lif \eq/[x][y])].
 \]
@@ -158,12 +158,12 @@ sadurunge, lan tetepna
 !A(x, y) \land !B(y')))
 \end{align*}
 \end{enumerate}
-Kaya kang katon, !!{sentence}s kang njlentrehake
-transisine~$M$ padha karo !!{sentence} kang cocog
-ing~$!T(M,w)$, kajaba kita nambahake $!B(y')$
-ing pungkasan. $!B(y')$~njamin yen angka $y'$
-tumrap konfigurasi ``sabanjure'' béda saka kabeh
-angka sadurunge $\Obj 0$, $\Obj 0'$, \dots.
+Kaya kang katon, !!{sentence}s kang njlèntrèhaké
+transisiné~$M$ padha karo !!{sentence} kang cocog
+ing~$!T(M,w)$, kajaba kita nambahaké $!B(y')$
+ing pungkasan. $!B(y')$~njamin yèn angka $y'$
+tumrap konfigurasi ``sabanjuré'' béda saka kabèh
+angka sadurungé $\Obj 0$, $\Obj 0'$, \dots.
 % \item Sentences that express consistency conditions:
 % \begin{enumerate}
 %   \item\ollabel{rep-con-symb}%
@@ -188,13 +188,13 @@ angka sadurunge $\Obj 0$, $\Obj 0'$, \dots.
 %   for every pair $q$, $q'$ of states of~$T$.
 % \end{enumerate}
 \end{enumerate}
-Tetepna $!T'(M, w)$ minangka konjungsi kabeh
+Tetepna $!T'(M, w)$ minangka konjungsi kabèh
 !!{sentence}s ing ndhuwur kanggo mesin Turing~$M$
 lan masukan~$w$.
 
 \begin{lem}\ollabel{lem:halts-sat}
-  Yen $M$ kang diwiwiti nganggo masukan~$w$ mandheg,
-  mula $!T'(M,w) \land !E(M,w)$ nduwé model winates.
+  Yèn $M$ kang diwiwiti nganggo masukan~$w$ mandheg,
+  mula $!T'(M,w) \land !E(M,w)$ nduwé modèl winates.
 \end{lem}
 
 \begin{proof}
@@ -204,114 +204,113 @@ lan masukan~$w$.
     \Domain{M'} & = \{0, \dots, n\},\\
     \Assign{\prime}{M'}(x) & = 
     \begin{cases}
-      x + 1 &\text{yen $x < n$}\\
-      n &\text{yen ora,}
+      x + 1 &\text{yèn $x < n$}\\
+      n &\text{yèn ora,}
     \end{cases} \\
-    \tuple{x,y} \in \Assign{<}{M'} &\text{yen lan mung yen $x < y$ utawa $x = y = n$,}
+    \tuple{x,y} \in \Assign{<}{M'} &\text{yèn lan mung yèn $x < y$ utawa $x = y = n$,}
   \end{align*}
   ing ngendi $n = \max(k,\len{w})$ lan $k$~iku
-  angka paling cilik saengga $M$ kang diwiwiti
+  angka paling cilik saéngga $M$ kang diwiwiti
   nganggo masukan~$w$ wis mandheg sawisé~$k$
-  langkah. Pamriksan yen
+  langkah. Pamriksan yèn
   $\Sat{M'}{!T'(M,w) \land !E(M,w)}$
-  kita tinggalake dadi gladhen.
+  kita tinggalaké dadi gladhèn.
 \end{proof}
 
 \begin{prob}
   Rampungna bukti \olref[tur][und][tra]{lem:halts-sat}
-  kanthi mbuktekake yen
+  kanthi mbuktèkaké yèn
   $\Sat{M'}{!T(M,w) \land E(M,w)}$.
 \end{prob}
 
 \begin{lem}\ollabel{lem:sat-halts}
-  Yen $!T'(M,w) \land !E(M,w)$ nduwé model winates,
+  Yèn $!T'(M,w) \land !E(M,w)$ nduwé modèl winates,
   mula $M$ kang diwiwiti nganggo masukan~$w$ mandheg.
 \end{lem}
 
 \begin{proof}
-  Kita nuduhake kontraposisine. Upamane $M$ kang
-  diwiwiti nganggo~$w$ ora mandheg. Yen
-  $!T'(M,w) \land !E(M,w)$ ora nduwé model babar pisan,
-  bukti wis rampung. Mula upamane $\Struct{M}$
-  model saka~$!T(M,w) \land !E(M, w)$.
-  Kita kudu nuduhake yen model iki ora mungkin winates.
+  Kita nuduhaké kontraposisiné. Upamané $M$ kang
+  diwiwiti nganggo~$w$ ora mandheg. Yèn
+  $!T'(M,w) \land !E(M,w)$ ora nduwé modèl babar pisan,
+  bukti wis rampung. Mula upamané $\Struct{M}$
+  modèl saka~$!T(M,w) \land !E(M, w)$.
+  Kita kudu nuduhaké yèn modèl iki ora mungkin winates.
   
-  Kita bisa mbuktekake, kaya ing
-  \olref[ver]{lem:config}, yen~$M$ kang diwiwiti
+  Kita bisa mbuktèkaké, kaya ing
+  \olref[ver]{lem:config}, yèn~$M$ kang diwiwiti
   nganggo masukan~$w$ durung mandheg sawisé~$n$
   langkah, mula $!T'(M,w) \Entails !C(M, w, n)
   \land !B(\num{n})$. Amarga $M$ kang diwiwiti
   nganggo masukan~$w$ ora mandheg, mula
   $!T'(M,w) \Entails !C(M, w, n) \land
-  !B(\num{n})$ kanggo kabeh~$n \in \Nat$.
-  Gatekna yen miturut \olref[rep]{prop:mlessk},
+  !B(\num{n})$ kanggo kabèh~$n \in \Nat$.
+  Gatèkna yèn miturut \olref[rep]{prop:mlessk},
   $!T'(M,w) \Entails \num{k} < \num{n}$
-  kanggo kabeh~$k < n$. Kajaba iku,
+  kanggo kabèh~$k < n$. Kajaba iku,
   $!B(\num{n}) \Entails \num{k} < \num{n} \lif
   \eq/[\num{k}][\num{n}]$. Dadi,
   $\Sat{M}{\eq/[\num{k}][\num{n}]}$ kanggo
-  kabeh~$k < n$. Tegese, tanpa wates akeh
-  suku~$\num{k}$ mau kudu nduwé nilai kang
+  kabèh~$k < n$. Tegesé, tanpa wates akèh
+  terma~$\num{k}$ mau kudu nduwé nilai kang
   béda-béda ing~$\Struct{M}$. Nanging iki
-  mbutuhake $\Domain{M}$ tanpa wates, mula
-  $\Struct{M}$ ora bisa dadi model winates
+  mbutuhaké $\Domain{M}$ tanpa wates, mula
+  $\Struct{M}$ ora bisa dadi modèl winates
   saka~$!T'(M,w) \land !E(M, w)$.
 \end{proof}
 
 \begin{prob}
   Rampungna bukti \olref[tur][und][tra]{lem:sat-halts}
-  kanthi mbuktekake yen~$M$ kang diwiwiti
+  kanthi mbuktèkaké yèn~$M$ kang diwiwiti
   nganggo masukan~$w$ durung mandheg sawisé~$n$
   langkah, mula $!T'(M,w) \Entails !B(\num{n})$.
 \end{prob}
 
 \begin{thm}[Teorema Trakhtenbrot]
   \ollabel{thm:trakhtenbrodt}
-  Ora bisa diputusake apa sembarang !!{sentence}
-  logika tataran kapisan nduwé model winates
+  Ora bisa diputusaké apa sembarang !!{sentence}
+  logika tataran kapisan nduwé modèl winates
   (yaiku bisa dicukupi sacara winates).
 \end{thm}
 
 \begin{proof}
-  Upamane ana mesin Turing~$F$ kang bisa mutusake
-  masalah panyukupan sacara winates. Banjur yen
-  diwenehi sembarang mesin Turing~$M$ lan
+  Upamané ana mesin Turing~$F$ kang bisa mutusaké
+  masalah panyukupan sacara winates. Banjur yèn
+  diwènèhi sembarang mesin Turing~$M$ lan
   masukan~$w$, kita bisa ngitung
   ukara~$!T'(M,w) \land !E(M,w)$, banjur
-  nggunakake~$F$ kanggo mutusake apa ukara iku
-  nduwé model winates. Miturut
+  nggunakaké~$F$ kanggo mutusaké apa ukara iku
+  nduwé modèl winates. Miturut
   \zcref{tur:und:tra:lem:halts-sat,tur:und:tra:lem:sat-halts},
-  ukara iku nduwé model winates yen lan mung yen
+  ukara iku nduwé modèl winates yèn lan mung yèn
   $M$ kang diwiwiti nganggo masukan~$w$ mandheg.
-  Mula kita bisa nggunakake $F$ kanggo ngrampungake
-  masalah mandheg, kang wis dimangerteni ora bisa
-  dirampungake.
+  Mula kita bisa nggunakaké $F$ kanggo ngrampungaké
+  masalah mandheg, kang wis dimangertèni ora bisa
+  dirampungaké.
 \end{proof}
 
 \begin{cor}\ollabel{cor:fproof-incomp}%
-  Ora mungkin ana sistem !!{derivation} kang ngemu
-  jaminan semantis lan jangkep tumrap kasahihan
+  Ora mungkin ana sistem !!{derivation} kang sahih lan jangkep tumrap validitas
   \emph{winates}, yaiku
   sawijining sistem !!{derivation} kang nduwé $\Proves !B$
-  yen lan mung yen $\Sat{M}{!B}$ kanggo saben
+  yèn lan mung yèn $\Sat{M}{!B}$ kanggo saben
   !!{structure} winates~$\Struct{M}$.
 \end{cor}
 
 \begin{proof}
-  Gladhen.
+  Gladhèn.
 \end{proof}
 
 \begin{prob}
-  Buktekna \olref[tur][und][tra]{cor:fproof-incomp}.
-  Gatekna yen $!B$ dicukupi ing saben
-  !!{structure} winates yen lan mung yen
+  Buktèkna \olref[tur][und][tra]{cor:fproof-incomp}.
+  Gatèkna yèn $!B$ dicukupi ing saben
+  !!{structure} winates yèn lan mung yèn
   $\lnot !B$ ora bisa dicukupi sacara winates.
   Terangna sebabé panyukupan sacara winates
-  iku semi-bisa diputusake miturut teges ing
+  iku semi-bisa diputusaké miturut teges ing
   \olref[tur][und][uns]{thm:valid-ce}. Gunakna
-  iki kanggo nuduhake yen seandhane ana
-  sawijining sistem !!{derivation} tumrap kasahihan winates,
-  panyukupan sacara winates bakal bisa diputusake.
+  iki kanggo nuduhaké yèn seandhané ana
+  sawijining sistem !!{derivation} tumrap validitas winates,
+  panyukupan sacara winates bakal bisa diputusaké.
 \end{prob}
 
 

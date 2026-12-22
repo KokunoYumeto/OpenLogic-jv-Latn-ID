@@ -5,13 +5,12 @@
 \olfileid[jv]{sth}{spine}{rank}
 \olsection{Rank}
 
-Saiki tataran-tataran wis ditetepake minangka
-$V_\alpha$, lan kita ngerti yen saben himpunan
-iku himpunan bagean saka sawijining tataran.
-Mula kita bisa netepake \emph{rank} sawijining
-himpunan. Miturut intuisi, rank $A$ iku indeks
-tataran paling awal kang unsur-unsure wis cukup
-kanggo mbentuk $A$. Luwih persis:
+Saiki tataran-tataran wis ditetepaké minangka
+$V_\alpha$, lan kita ngerti yèn saben himpunan
+iku subhimpunan saka sawijining tataran.
+Mula kita bisa netepaké \emph{rank} sawijining
+himpunan. Miturut intuisi, rank $A$ iku wektu
+kapisan nalika $A$ kawangun. Luwih persis:
 
 \begin{defn}\ollabel{defnsetrank}
 Kanggo saben himpunan $A$, $\setrank{A}$ iku
@@ -22,29 +21,29 @@ $A \subseteq V_\alpha$.
 	$\setrank{A}$ ana kanggo saben $A$.
 \end{prop}
 \begin{proof}
-	Dipasrahake minangka gladhen.
+	Dipasrahaké minangka gladhèn.
 \end{proof}
 \begin{prob}
-	Buktekna \olref[sth][spine][rank]{ranksexist}.
+	Buktèkna \olref[sth][spine][rank]{ranksexist}.
 \end{prob}
 \noindent 
 Amarga rank-rank terurut becik, kita bisa
-mbuktekake sawetara asil kang wigati:
+mbuktèkaké sawetara asil kang wigati:
 \begin{prop}\ollabel{valphalowerrank}
 Kanggo saben ordinal $\alpha$,
 $V_\alpha = \Setabs{x}{\setrank{x} \in \alpha}$.
 \end{prop}
 
 \begin{proof}
-Yen $\setrank{x} \in \alpha$, mula
+Yèn $\setrank{x} \in \alpha$, mula
 $x \subseteq V_{\setrank{x}} \in V_\alpha$,
-saengga $x \in V_\alpha$ amarga $V_\alpha$
-poten (kanthi nggunakake
+saéngga $x \in V_\alpha$ amarga $V_\alpha$
+poten (kanthi nggunakaké
 \olref[Valphabasic]{Valphabasicprops} kaping pirang-pirang).
-Kosok baline, yen $x \in V_\alpha$, mula
+Kosok baliné, yèn $x \in V_\alpha$, mula
 $x \subseteq V_\alpha$, dadi
 $\setrank{x} \leq \alpha$; induksi transfinit
-prasaja banjur nuduhake yen
+prasaja banjur nuduhaké yèn
 $x \notin V_\alpha$.
 \end{proof}
 \begin{prob}
@@ -52,7 +51,7 @@ Rampungna induksi transfinit prasaja kang disebut ing \olref[sth][spine][rank]{v
 \end{prob}
 
 \begin{prop}\ollabel{rankmemberslower}
-Yen $B \in A$, mula $\setrank{B} \in \setrank{A}$.
+Yèn $B \in A$, mula $\setrank{B} \in \setrank{A}$.
 \end{prop}
 
 \begin{proof}
@@ -60,9 +59,9 @@ $A \subseteq V_{\setrank{A}} = \Setabs{x}{\setrank{x} \in
 \setrank{A}}$ miturut \olref{valphalowerrank}.
 \end{proof}
 \noindent
-Kanthi kasunyatan iki, kita bisa mbuktekake
-asil kang ngidini kita mbuktekake pratelan
-babagan \emph{kabeh himpunan} liwat sawijining
+Kanthi kasunyatan iki, kita bisa mbuktèkaké
+asil kang ngidini kita mbuktèkaké pratélan
+babagan \emph{kabèh himpunan} liwat sawijining
 wujud induksi:
 
 \begin{thm}[Skema Induksi-$\in$]
@@ -73,30 +72,30 @@ Kanggo saben formula $\phi$:
 \end{thm}
 
 \begin{proof}
-Kita bakal mbuktekake kontrapositif. Upamane
+Kita bakal mbuktèkaké kontrapositif. Upamané
 $\lnot \forall A \phi(A)$. Miturut Induksi
 Transfinit (\olref[ordinals][basic]{ordinductionschema}),
 ana sawijining kang dudu-$\phi$ kanthi rank
 paling cilik; yaiku\ ana $A$ kang nyukupi
 $\lnot \phi(A)$ lan
 $\forall x(\setrank{x} \in \setrank{A}
-\lif \phi(x))$. Saiki yen $x \in A$, mula
+\lif \phi(x))$. Saiki yèn $x \in A$, mula
 $\setrank{x} \in \setrank{A}$ miturut
-\olref{rankmemberslower}, saengga $\phi(x)$;
+\olref{rankmemberslower}, saéngga $\phi(x)$;
 yaiku\ $(\forall x \in A)\phi(x) \land
 \lnot \phi(A)$.
-\end{proof}\noindent Pratelan kang kuwat iki
-bisa diterangake kanthi ora formal mangkene.
-$\phi$ diarani \emph{herediter} yen lan mung yen:
-yen kabeh !!{element} sawijining himpunan nyukupi
-$\phi$, himpunan iku dhewe uga nyukupi
-$\phi$. Mula Induksi-$\in$ nerangake yen
-$\phi$ iku herediter, saben himpunan nyukupi
+\end{proof}\noindent Pratélan kang kuwat iki
+bisa diterangaké kanthi ora formal mangkéné.
+$\phi$ diarani \emph{hereditèr} yèn lan mung yèn:
+yèn kabèh !!{element} sawijining himpunan nyukupi
+$\phi$, himpunan iku dhéwé uga nyukupi
+$\phi$. Mula Induksi-$\in$ nerangaké yèn
+$\phi$ iku hereditèr, saben himpunan nyukupi
 $\phi$.
 
 Kanggo mungkasi rembugan rank (sauntara iki),
-kita bakal mbuktekake sawetara pratelan kang
-wis bola-bali diwenehi pratandha sadurunge.
+kita bakal mbuktèkaké sawetara pratélan kang
+wis bola-bali diwènèhi pratandha sadurungé.
 
 \begin{prop}\ollabel{ranksupstrict}
 $\setrank{A} = \supstrict_{x \in A}\setrank{x}$.
@@ -105,9 +104,9 @@ $\setrank{A} = \supstrict_{x \in A}\setrank{x}$.
 \begin{proof}
 Tetepna $\alpha = \supstrict_{x \in A}\setrank{x}$.
 Miturut \olref{rankmemberslower},
-$\alpha \leq \setrank{A}$. Nanging, yen
+$\alpha \leq \setrank{A}$. Nanging, yèn
 $x \in A$, mula $\setrank{x} \in \alpha$,
-saengga $x \in V_\alpha$ miturut
+saéngga $x \in V_\alpha$ miturut
 \olref{valphalowerrank}, lan mula
 $A \subseteq V_\alpha$, yaiku
 $\setrank{A} \leq \alpha$. Dadi
@@ -120,7 +119,7 @@ $\setrank{\alpha} = \alpha$.
 \end{cor}
 
 \begin{proof}
-Kanggo induksi transfinit, upamane
+Kanggo induksi transfinit, upamané
 $\setrank{\beta} = \beta$ kanggo saben
 $\beta \in \alpha$. Saiki
 $\setrank{\alpha} = \supstrict_{\beta \in
@@ -147,24 +146,24 @@ $\setrank{\alpha} = \supstrict_{\beta \in
 %	kaping pindho.
 \end{proof}
 
-Pungkasan, iki bukti cekak asil kang dijanjekake
+Pungkasan, iki bukti cekak asil kang dijanjèkaké
 ing pungkasan \olref[foundation]{sec}, yaiku
-$\ZFminus$ mbuktekake implikasi
+$\ZFminus$ mbuktèkaké implikasi
 $\emph{Regularitas} \Rightarrow \emph{Landhesan}$.
-(Elinga yen gagasan ``rank'' lan
-\olref{rankmemberslower} bisa digunakake ing
+(Élinga yèn gagasan ``rank'' lan
+\olref{rankmemberslower} bisa digunakaké ing
 bukti iki, amarga---kaya kang kasebut ing
-wiwitan bagean iki---loro-lorone bisa
-ditetepake kanthi $\ZFminus + \text{Regularitas}$.)
+wiwitan bagéyan iki---loro-loroné bisa
+ditetepaké kanthi $\ZFminus + \text{Regularitas}$.)
 
 \begin{prop}[ing $\ZFminus + \text{Regularitas}$]\ollabel{zfminusregularityfoundation} Landhesan lumaku.
 \end{prop}
 
 \begin{proof}
 Tetepna $A \neq \emptyset$, lan pilih
-$B \in A$ kanthi rank paling cilik. Yen
+$B \in A$ kanthi rank paling cilik. Yèn
 $c \in B$, mula $\setrank{c} \in \setrank{B}$
-miturut \olref{rankmemberslower}, saengga
+miturut \olref{rankmemberslower}, saéngga
 $c \notin A$ amarga pilihan $B$.
 \end{proof}
 

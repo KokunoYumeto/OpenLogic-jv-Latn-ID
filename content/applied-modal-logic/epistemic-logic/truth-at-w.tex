@@ -11,54 +11,54 @@
 
 \olsection{Kabeneran ing Sawijining Donya}
 
-Kaya ing logika modal lumrah, saben model epistemik nemtokake !!{formula}s
-endi kang bener ing saben donya ing model iku. Kita nggunakake notasi kang
-padha, ``model $\mModel{M}$ ndadekake !!{formula}~$!A$ bener ing
+Kaya ing logika modal lumrah, saben modèl epistemik nemtokaké !!{formula}s
+endi kang bener ing saben donya ing modèl iku. Kita nggunakaké notasi kang
+padha, ``modèl $\mModel{M}$ ndadèkaké !!{formula}~$!A$ bener ing
 donya~$w$,'' kanggo gagasan dhasar semantik relasional. Relasi kabeneran
-iki ditetepake kanthi induksi lan padha karo ing logika modal lumrah
-kanggo kabeh operator nonmodal.
+iki ditetepaké kanthi induksi lan padha karo ing logika modal lumrah
+kanggo kabèh operator nonmodal.
 
 \begin{defn}\ollabel{defn:mmodels}
   \emph{Kabeneran !!a{formula}~$!A$ ing~$w$} sajroning~$\mModel M$,
-  kang dinotasikake $\mSat{M}{!A}[w]$, ditetepake kanthi induksi
-  kaya mangkene:
+  kang dinotasikaké $\mSat{M}{!A}[w]$, ditetepaké kanthi induksi
+  kaya mangkéné:
   \begin{enumerate}
-  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ ora nate kelakon}.}{}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ ora naté kelakon}.}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ tansah kelakon}.}{}
-  \item $\mSat{M}{p}[w]$ yen lan mung yen $w \in V(p)$
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+  \item $\mSat{M}{p}[w]$ yèn lan mung yèn $w \in V(p)$
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat/{M}{!B}[w]$}.}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$}.}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
-    $\mSat{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$} (utawa loro-lorone).}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
+    $\mSat{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$} (utawa loro-loroné).}{}
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat/{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$}.}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
-    $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-lorone kelakon,
-    utawa $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-lorone ora kelakon}.}{}
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
+    $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-loroné kelakon,
+    utawa $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-loroné ora kelakon}.}{}
   \item\ollabel{defn:sub:mmodels-box}
-    \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+    \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat{M}{!B}[w']$ kanggo saben $w' \in W$ kang nyukupi $R_a ww'$}
   \end{enumerate} 
 \end{defn}
 
-Nanging, ing kene kita kudu mikirake watesan tumrap relasi
+Nanging, ing kéné kita kudu mikiraké watesan tumrap relasi
 aksesibilitas. Miturut klausa~\olref{defn:sub:mmodels-box},
-!!a{formula}~$\Knows_a !B$ bener ing~$w$ yen ora ana~$w'$ kang
+!!a{formula}~$\Knows_a !B$ bener ing~$w$ yèn ora ana~$w'$ kang
 nyukupi $R_a ww'$. Iki padha karo klausa ing logika modal lumrah:
-yen sawijining donya ora duwe penerus, kabeh rumus mawa
-$\Box$ bener kanthi kosong ing donya iku. Tafsiran iki angel
-ditampa yen $\Knows$ dianggep nglambangake \emph{kawruh}.
-Kita lumrahe nganggep \emph{ora ana} kahanan kang ndadekake sawijining agen
+yèn sawijining donya ora duwé panerus, kabèh rumus mawa
+$\Box$ bener kanthi kosong ing donya iku. Tafsiran iki angèl
+ditampa yèn $\Knows$ dianggep nglambangaké \emph{kawruh}.
+Kita lumrahé nganggep \emph{ora ana} kahanan kang ndadèkaké sawijining agèn
 ngerti $!A$ lan $\lnot !A$ bebarengan.
 
-Salah siji cara kanggo ngatasi prakara iki yaiku mesthekake yen
+Salah siji cara kanggo ngatasi prakara iki yaiku mesthèkaké yèn
 relasi aksesibilitas ing logika epistemik tansah \emph{refleksif}.
-Iki kurang luwih cocog karo gagasan yen donya nyata selaras karo
-informasi kang diduweni sawijining agen. Logika epistemik biasane
-nggunakake S5, nanging ana uga kang nggunakake sistem luwih ringkih,
-gumantung marang apa kang dikarepake supaya diwakili dening operator
+Iki kurang luwih cocog karo gagasan yèn donya nyata selaras karo
+informasi kang diduwèni sawijining agèn. Logika epistemik biasané
+nggunakaké S5, nanging ana uga kang nggunakaké sistem luwih ringkih,
+gumantung marang apa kang dikarepaké supaya diwakili déning relasi
 $\Knows_a$.
 
 \begin{figure}
@@ -76,12 +76,12 @@ $\Knows_a$.
       \draw[->,loop below] (w3) to node {$a,b$} (w3) ;
     \end{tikzpicture}
   \end{center}
-  \caption{Sawijining model epistemik prasaja.}
+  \caption{Sawijining modèl epistemik prasaja.}
   \ollabel{fig:simple}
 \end{figure}
 
 \begin{prob}
-  Temtokna endi saka pratelan ing ngisor iki kang bener ing
+  Temtokna endi saka pratélan ing ngisor iki kang bener ing
   \olref[aml][el][trw]{fig:simple}:
   \begin{enumerate}
     \item $\mSat{M}{\lnot q}[w_1]$;
@@ -93,27 +93,27 @@ $\Knows_a$.
     \end{enumerate}
 \end{prob}
 
-Sawise menehi definisi dhasar kabeneran ing sawijining donya, kita
-bisa ngetrapake pangertèn semantik liyane saka logika modal lumrah,
-kayata validitas modal lan konsekuensi logis, marang cara anyar iki
-kanggo napsirake operator modal.
+Sawisé mènèhi definisi dhasar kabeneran ing sawijining donya, kita
+bisa ngetrapaké pangertèn semantik liyané saka logika modal lumrah,
+kayata validitas modal lan konsekuènsi logis, marang cara anyar iki
+kanggo nafsiraké operator modal.
 
-Saiki kita uga bisa menehi syarat kabeneran kanggo operator kawruh
-umum~$\CKnows_G$. Elinga saka \olref[sfr][rel][ops]{sec} yen
-\emph{panutupan transitif}~$R^+$ saka relasi~$R$ ditetepake minangka
+Saiki kita uga bisa mènèhi syarat kabeneran kanggo operator kawruh
+umum~$\CKnows_G$. Élinga saka \olref[sfr][rel][ops]{sec} yèn
+\emph{panutupan transitif}~$R^+$ saka relasi~$R$ ditetepaké minangka
 \begin{align*}
   R^+ &= \bigcup_{ n \in \mathbb{N}} R^n, 
-\intertext{ing kene}
+\intertext{ing kéné}
   R^0 & = R \text{ lan}\\ 
   R^{n+1} & = \Setabs{\tuple{x, z}}{\exists y (R^n xy \land Ryz)}.
 \end{align*}
-Banjur, yen $G$ iku klompok agen, kita netepake $R_G = ( \bigcup_{b
+Banjur, yèn $G$ iku klompok agèn, kita netepaké $R_G = ( \bigcup_{b
 \in G} R_b )^+$ minangka panutupan transitif saka gabungan relasi
-aksesibilitas kabeh agen ing klompok iku.
+aksesibilitas kabèh agèn ing klompok iku.
 
 \begin{defn}
-Yen $G' \subseteq G$, kita netepake $\mSat{M}{\CKnows_{G'} !A}[ w]$
-yen lan mung yen kanggo saben $w'$ kang nyukupi $R_{G'} w w'$,
+Yèn $G' \subseteq G$, kita netepaké $\mSat{M}{\CKnows_{G'} !A}[ w]$
+yèn lan mung yèn kanggo saben $w'$ kang nyukupi $R_{G'} w w'$,
 $\mSat{M}{!A}[w']$ kelakon.
 \end{defn}
 

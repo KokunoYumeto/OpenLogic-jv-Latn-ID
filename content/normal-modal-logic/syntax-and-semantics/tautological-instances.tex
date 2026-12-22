@@ -11,32 +11,32 @@
 \olsection{Instansi Tautologis}
 
 \begin{explain}
-Sawijining formula tanpa modal iku tautologi yen bener kanggo saben
-penetapan nilai kabeneran. Cetha yen saben tautologi bener ing saben
-donya ing saben model. Nanging kanggo !!{formula}s kang ngemot $\Box$
-lan~$\Diamond$, gagasan tautologi ora ditetepake. Apa, upamane,
+Sawijining formula tanpa modal iku tautologi yèn bener kanggo saben
+panetepan nilai kabeneran. Cetha yèn saben tautologi bener ing saben
+donya ing saben modèl. Nanging kanggo !!{formula}s kang ngemot $\Box$
+lan~$\Diamond$, gagasan tautologi ora ditetepaké. Apa, upamané,
 $\Box p \lor \lnot \Box p$---instansi prinsip tengah kang
-dikecualekake---valid? Gagasan \emph{instansi tautologis} mbiyantu:
+dikecualèkaké---valid? Gagasan \emph{instansi tautologis} mbiyantu:
 !!a{formula} kang dadi instansi substitusi saka tautologi (nonmodal).
-Ora nggumunake, nanging tetep kudu dibuktekake, yen saben instansi
+Ora nggumunaké, nanging tetep kudu dibuktèkaké, yèn saben instansi
 tautologis valid.
 \end{explain}
 
 \begin{defn}
-  Sawijining !!{formula} modal~$!B$ iku \emph{instansi tautologis} yen
-  lan mung yen ana tautologi tanpa modal~$!A$ kang nduweni !!{propositional
+  Sawijining !!{formula} modal~$!B$ iku \emph{instansi tautologis} yèn
+  lan mung yèn ana tautologi tanpa modal~$!A$ kang nduwèni !!{propositional
     variable}s $p_1$, \dots,~$p_n$ lan !!{formula}s $!D_1$,
-  \dots,~$!D_n$ saengga $!B \ident \SSubst{!A}{\subst{!D_1}{p_1},
+  \dots,~$!D_n$ saéngga $!B \ident \SSubst{!A}{\subst{!D_1}{p_1},
     \dots, \subst{!D_n}{p_n}}$.
 \end{defn}
 
 \begin{lem}\ollabel{lem:valid-taut}
-  Upamane $!A$ sawijining !!{formula} tanpa modal kang !!{propositional
-  variable}s-e yaiku $p_1$, \dots, $p_n$, lan $!D_1$, \dots,
-  $!D_n$ iku !!{formula}s modal. Mula kanggo sembarang penetapan $\pAssign{v}$,
-  sembarang model $\mModel{M} = \tuple{W, R, V}$, lan sembarang $w \in W$
-  kang nyukupi $\pAssign{v}(p_i) = \True$ yen lan mung yen $\mSat{M}{!D_i}[w]$,
-  kita duwe $\pSat{v}{!A}$ yen lan mung yen
+  Upamané $!A$ sawijining !!{formula} tanpa modal kang !!{propositional
+  variable}s-é yaiku $p_1$, \dots, $p_n$, lan $!D_1$, \dots,
+  $!D_n$ iku !!{formula}s modal. Mula kanggo sembarang panetepan $\pAssign{v}$,
+  sembarang modèl $\mModel{M} = \tuple{W, R, V}$, lan sembarang $w \in W$
+  kang nyukupi $\pAssign{v}(p_i) = \True$ yèn lan mung yèn $\mSat{M}{!D_i}[w]$,
+  kita duwé $\pSat{v}{!A}$ yèn lan mung yèn
   $\mSat{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
       \subst{!D_n}{p_n}}}[w]$.
 \end{lem}
@@ -44,9 +44,9 @@ tautologis valid.
 \begin{proof}
   Kanthi induksi marang $!A$.
   \begin{enumerate}
-  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Loro-lorone $\pSat/{v}{\lfalse}$
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{Loro-loroné $\pSat/{v}{\lfalse}$
       lan $\mSat/{M}{\lfalse}[w]$}.}{}
-  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{Loro-lorone $\pSat{v}{\ltrue}$
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{Loro-loroné $\pSat{v}{\ltrue}$
       lan $\mSat{M}{\ltrue}[w]$}.}{}
   \item \indcase{!A}{p_i}{%
     \begin{align*}
@@ -147,11 +147,11 @@ tautologis valid.
 \end{prop}
 
 \begin{proof}
-  Kanthi kontraposisi, upamane $!A$ saengga
+  Kanthi kontraposisi, upamané $!A$ saéngga
   $\mSat/{M}{\SSubst{!A}{\subst{!D_1}{p_1}, \dots,
-  \subst{!D_n}{p_n}}}[w]$, kanggo sawenehing model $\mModel{M}$ lan donya~$w$.
-  Tetepna sawijining penetapan $\pAssign{v}$ saengga $\pAssign{v}(p_i) =
-  \True$ yen lan mung yen $\mSat{M}{!D_i}[w]$ (lan $\pAssign{v}$ menehi
+  \subst{!D_n}{p_n}}}[w]$, kanggo sawenèhing modèl $\mModel{M}$ lan donya~$w$.
+  Tetepna sawijining panetepan $\pAssign{v}$ saéngga $\pAssign{v}(p_i) =
+  \True$ yèn lan mung yèn $\mSat{M}{!D_i}[w]$ (lan $\pAssign{v}$ mènèhi
   nilai sembarang marang $q \notin \{p_1, \dots, p_n \}$). Mula miturut
   \olref{lem:valid-taut}, $\pSat/{v}{!A}$, dadi $!A$ dudu tautologi.
 \end{proof}

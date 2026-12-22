@@ -6,22 +6,22 @@
 \olsection{Lampiran: Aksiomatisasi Winates}
 Kita mungkasi bab iki kanthi njupuk sawetara asil saka Panggantian. Asil kapisan asalé saka \citet{Montague1961}; wigatèkna yèn iki dudu bukti \emph{ing sajroning} $\ZF$, nanging bukti \emph{babagan} $\ZF$:
 \begin{thm}\ollabel{zfnotfinitely}
-	Yen teori iki konsisten, $\ZF$ ora bisa diaksiomatisasi kanthi winates. Luwih umum: yèn $\Th{T}$ winates lan $\Th{T} \Proves \ZF$, mula $\Th{T}$ ora konsisten.
+	$\ZF$ ora bisa diaksiomatisasi kanthi winates. Luwih umum: yèn $\Th{T}$ winates lan $\Th{T} \Proves \ZF$, mula $\Th{T}$ ora konsistèn.
 	
-	(Ing kéné, kanthi meneng-meneng kita matesi rembugan marang ukara-ukara orde kapisan kang mung nduwèni $\in$ minangka simbol primitif nonlogis, lan kita nulis $\Th{T} \Proves \ZF$ kanggo nuduhaké yèn $\Th{T} \Proves \phi$ kanggo saben $\phi \in \ZF$.)
+	(Ing kéné, kanthi meneng-meneng kita matesi rembugan marang ukara-ukara tataran kapisan kang mung nduwèni $\in$ minangka simbol primitif nonlogis, lan kita nulis $\Th{T} \Proves \ZF$ kanggo nuduhaké yèn $\Th{T} \Proves \phi$ kanggo saben $\phi \in \ZF$.)
 \end{thm}
 \begin{proof}
-	Tetepna $\Th{T}$ winates kang nyukupi $\Th{T} \Proves \ZF$. Mula $\Th{T}$ mbuktèkaké Refleksi, yaiku\ \olref[sth][replacement][ref]{reflectionschema}. Amarga $\Th{T}$ winates, kita bisa nulis manèh minangka siji konjungsi, $\theta$. Kanthi nerapaké Refleksi marang formula iki, $\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$. Amarga cetha $\Th{T} \Proves \theta$, kita olèh $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$.
+	Tetepna $\Th{T}$ winates kang nyukupi $\Th{T} \Proves \ZF$. Mula $\Th{T}$ mbuktèkaké Refleksi, yaiku\ \olref[sth][replacement][ref]{reflectionschema}. Amarga $\Th{T}$ winates, kita bisa nulis manèh minangka siji konjungsi, $\theta$. Kanthi ngetrapaké Refleksi marang formula iki, $\Th{T} \Proves \exists \beta(\theta \liff \theta^{V_\beta})$. Amarga cetha $\Th{T} \Proves \theta$, kita olèh $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$.
 	
 	Saiki, gunakna $\psi(X)$ minangka cekakan kanggo:
 	\[
 		\theta^X \land X\text{ transitif} \land (\forall Y \in X)(Y\text{ transitif}\lif \lnot \theta^{Y})
 	\]
-kanthi kasar tegesé: $X$ iku model transitif kanggo $\theta$, lan minimal miturut $\in$ ing babagan iki. Saiki, kanthi ngélingi yèn $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$, miturut kasunyatan dhasar babagan rank ing $\ZF$ lan kanthi mangkono uga ing $\Th{T}$, kita olèh:
+kanthi kasar tegesé: $X$ iku modèl transitif kanggo $\theta$, lan minimal miturut $\in$ ing babagan iki. Saiki, kanthi ngélingi yèn $\Th{T} \Proves \exists \beta\ \theta^{V_\beta}$, miturut kasunyatan dhasar babagan rank ing $\ZF$ lan kanthi mangkono uga ing $\Th{T}$, kita olèh:
 	\begin{equation}
 		\Th{T} \Proves \exists M \psi(M). \tag{*}\label{Mpsi}
 	\end{equation}
-	Kanthi migunakaké konjung kapisan ing $\psi(X)$, saben $\Th{T} \Proves \sigma$ menehi $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Mula, miturut \eqref{Mpsi}:
+	Kanthi migunakaké konjung kapisan ing $\psi(X)$, saben $\Th{T} \Proves \sigma$ mènèhi $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Mula, miturut \eqref{Mpsi}:
 	\begin{align*}
 		\Th{T} &\Proves \forall X(\psi(X) \lif (\exists N \psi(N))^X)\\
 	\intertext{Kanthi migunakaké iki lan \eqref{Mpsi} manèh:}
@@ -31,23 +31,23 @@ kanthi kasar tegesé: $X$ iku model transitif kanggo $\theta$, lan minimal mitur
 	\intertext{Mula, kanthi panalaran dhasar babagan transitivitas:}
 		\Th{T} &\Proves \exists M(\psi(M) \land (\exists N \in M)(N\text{ transitif} \land \theta^N))
 	\end{align*} 
-	Iki ndadèkaké $\Th{T}$ ora konsisten.\footnote{“Panalaran dhasar” iki mbutuhaké bukti sawetara kasunyatan “absolut” kanggo himpunan transitif.}
+	Iki ndadèkaké $\Th{T}$ ora konsistèn.\footnote{``Panalaran dhasar'' iki kalebu mbuktèkaké ``kasunyatan absolut'' tartamtu kanggo himpunan transitif.}
 \end{proof}
 
 Iki asil kang mirip, dicathet déning \citet[223]{Potter2004}:
 
 \begin{prop}\ollabel{finiteextensionofZ}
-	Upamané $\Th{T}$ ngluwihi $\Z$ kanthi nambah aksioma anyar kang cacahé winates. Yèn $\Th{T} \Proves \ZF$, mula $\Th{T}$ ora konsisten. (Ing kéné kita nganggo watesan kang padha karo ing \olref{zfnotfinitely}.)
+	Upamané $\Th{T}$ ngluwihi $\Z$ kanthi nambah aksioma anyar kang cacahé winates. Yèn $\Th{T} \Proves \ZF$, mula $\Th{T}$ ora konsistèn. (Ing kéné kita nganggo watesan kang padha karo ing \olref{zfnotfinitely}.)
 \end{prop}
 \begin{proof}
-	Gunakna $\theta$ kanggo konjungsi kabèh aksioma $\Th{T}$ \emph{kajaba} pratelan-pratelan ing skema Pamisahan (kang cacahé tanpa wates). Kanthi netepaké $\psi$ saka $\theta$ kaya ing \olref{zfnotfinitely}, kita bisa nuduhaké $\Th{T} \Proves \exists M \psi(M)$. 
+	Gunakna $\theta$ kanggo konjungsi kabèh aksioma $\Th{T}$ \emph{kajaba} pratélan-pratélan ing skema Pamisahan (kang cacahé tanpa wates). Kanthi netepaké $\psi$ saka $\theta$ kaya ing \olref{zfnotfinitely}, kita bisa nuduhaké $\Th{T} \Proves \exists M \psi(M)$. 
 	
-	Kaya ing \olref{zfnotfinitely}, kita bisa netepaké skema iki: saben $\Th{T} \Proves \sigma$ menehi $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Banjur buktiné rampung persis kaya ing \olref{zfnotfinitely}.
+	Kaya ing \olref{zfnotfinitely}, kita bisa netepaké skema iki: saben $\Th{T} \Proves \sigma$ mènèhi $\Th{T} \Proves \forall X(\psi(X) \lif \sigma^X)$. Banjur buktiné rampung persis kaya ing \olref{zfnotfinitely}.
 	
-	Nanging, netepaké skema iki mbutuhaké gawé kang luwih akèh tinimbang ing \olref{zfnotfinitely}. Pratelan-pratelan ing skema Pamisahan pancèn kalebu ing $\Th{T}$, nanging dudu konjungsi ing $\theta$. Alangan iki bisa diatasi kanthi mbuktèkaké $\Th{T} \Proves \forall X(X\text{ transitif} \lif \sigma^X)$ kanggo saben pratelan ing skema Pamisahan $\sigma$. Buktiné kita pasrahaké marang pamaos. 
+	Nanging, netepaké skema iki mbutuhaké gawé kang luwih akèh tinimbang ing \olref{zfnotfinitely}. Pratélan-pratélan ing skema Pamisahan pancèn kalebu ing $\Th{T}$, nanging dudu konjungsi ing $\theta$. Alangan iki bisa diatasi kanthi mbuktèkaké $\Th{T} \Proves \forall X(X\text{ transitif} \lif \sigma^X)$ kanggo saben pratélan ing skema Pamisahan $\sigma$. Buktiné kita pasrahaké marang pamaos. 
 \end{proof}
 \begin{prob}
-	Tuduhna yèn kanggo saben pratelan ing skema Pamisahan $\sigma$, kita nduwèni: 
+	Tuduhna yèn kanggo saben pratélan ing skema Pamisahan $\sigma$, kita nduwèni: 
 $\Z \Proves \forall X(X\text{ transitif} \lif \sigma^X)$.
 	 (Kita migunakaké skema iki ing \olref[sth][replacement][finiteaxiomatizability]{finiteextensionofZ}.)
 \end{prob}
@@ -59,7 +59,7 @@ $\Z \Proves \forall X(X\text{ transitif} \lif \sigma^X)$.
 \end{prob}
 
 Kaya kang wis dicathet ing \olref[sth][replacement][absinf]{sec}, iki nuduhaké yèn Panggantian luwih kuwat sacara ketat tinimbang
-\olref[ordinals][ordtype]{thmOrdinalRepresentation}. Utawa, kanthi pratelan kang luwih tliti: yèn $\Z$ + “saben pengurutan becik isomorfis karo ordinal kang tunggal” konsisten, mula teori iki ora bisa mbuktèkaké sawetara pratelan ing skema Panggantian.
+\olref[ordinals][ordtype]{thmOrdinalRepresentation}. Utawa, kanthi pratélan kang luwih tliti: yèn $\Z$ + ``saben pengurutan becik isomorfis karo ordinal kang tunggal'' konsistèn, mula teori iki ora bisa mbuktèkaké sawetara pratélan ing skema Panggantian.
 
 
 	%	Miturut panganggep, $\psi^{V_\alpha}$ nduwèni wujud: 

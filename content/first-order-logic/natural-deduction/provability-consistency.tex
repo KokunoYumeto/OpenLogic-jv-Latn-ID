@@ -10,15 +10,15 @@
       {\olfileid[jv]{fol}{ntd}{prv}}
       {\olfileid[jv]{pl}{ntd}{prv}}
 
-\olsection{\usetoken{S}{derivability} lan Konsistensi}
+\olsection{\usetoken{S}{derivability} lan Konsistènsi}
 
-Saiki kita bakal netepake sawetara sipat relasi !!{derivability}.
-Sipat kasebut narik kawigaten dhewe-dhewe, nanging saben sipat bakal
-nduweni peran ing bukti teorema kelengkapan.
+Saiki kita bakal netepaké sawetara sipat relasi !!{derivability}.
+Sipat kasebut narik kawigatèn dhéwé-dhéwé, nanging saben sipat bakal
+nduwèni peran ing bukti teorema kelengkapan.
 
 \begin{prop}\ollabel{prop:provability-contr}
-  Yen $\Gamma \Proves !A$ lan $\Gamma \cup \{!A\}$ ora konsisten,
-  mula $\Gamma$ ora konsisten.
+  Yèn $\Gamma \Proves !A$ lan $\Gamma \cup \{!A\}$ ora konsistèn,
+  mula $\Gamma$ ora konsistèn.
 \end{prop}
 
 \begin{proof}
@@ -37,22 +37,21 @@ minangka~$\delta_2$. Banjur kita bisa !!{derive}:
 \RightLabel{\Elim{\lnot}}
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
-Ing !!{derivation} anyar iki, kabèh asumsi mbukak tambahan
-kanthi wujud $!A$ wis !!{discharged}, mula iki !!a{derivation}
-adhedhasar~$\Gamma$.
+Ing !!{derivation} anyar iki, asumsi~$!A$ wis !!{discharged}, mula iki
+!!a{derivation} adhedhasar~$\Gamma$.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ yen lan mung yen $\Gamma \cup \{\lnot !A\}$ ora
-konsisten.
+$\Gamma \Proves !A$ yèn lan mung yèn $\Gamma \cup \{\lnot !A\}$ ora
+konsistèn.
 \end{prop}
 
 \begin{proof}
 Sepisan, upamana $\Gamma \Proves !A$, yaiku ana
 !!a{derivation}~$\delta_0$ saka~$!A$ adhedhasar asumsi-asumsi
 !!{undischarged} ing~$\Gamma$. Kita entuk !!a{derivation} saka $\lfalse$
-adhedhasar $\Gamma \cup \{\lnot !A\}$ kaya mangkene:
+adhedhasar $\Gamma \cup \{\lnot !A\}$ kaya mangkéné:
 \begin{prooftree}
   \AxiomC{$\lnot !A$}
   \AxiomC{$\Gamma$}
@@ -62,11 +61,11 @@ adhedhasar $\Gamma \cup \{\lnot !A\}$ kaya mangkene:
   \BinaryInfC{$\lfalse$}
 \end{prooftree}
 
-Saiki upamana $\Gamma \cup \{\lnot !A\}$ ora konsisten, lan tetepna
+Saiki upamana $\Gamma \cup \{\lnot !A\}$ ora konsistèn, lan tetepna
 $\delta_1$ minangka !!{derivation} kang cocog saka~$\lfalse$ adhedhasar
 asumsi !!{undischarged} ing~$\Gamma \cup \{\lnot !A\}$. Kita entuk
-!!a{derivation} saka~$!A$ adhedhasar $\Gamma$ wae kanthi
-nggunakake~$\FalseCl$:
+!!a{derivation} saka~$!A$ adhedhasar $\Gamma$ waé kanthi
+nggunakaké~$\FalseCl$:
 \begin{prooftree}
   \AxiomC{$\Gamma, \Discharge{\lnot !A}{1}$}
   \RightLabel{$\delta_1$}
@@ -78,18 +77,18 @@ nggunakake~$\FalseCl$:
 \end{proof}
 
 \begin{prob}
-Buktekna yen $\Gamma \Proves \lnot !A$ yen lan mung yen $\Gamma \cup
-\{!A\}$ ora konsisten.
+Buktèkna yèn $\Gamma \Proves \lnot !A$ yèn lan mung yèn $\Gamma \cup
+\{!A\}$ ora konsistèn.
 \end{prob}
 
 \begin{prop}\ollabel{prop:explicit-inc}
-  Yen $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$, mula $\Gamma$
-  ora konsisten.
+  Yèn $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$, mula $\Gamma$
+  ora konsistèn.
 \end{prop}
 
 \begin{proof}
   Upamana $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$. Banjur ana
-  !!a{derivation}~$\delta$ saka~$!A$ adhedhasar~$\Gamma$. Gatekna
+  !!a{derivation}~$\delta$ saka~$!A$ adhedhasar~$\Gamma$. Gatèkna
   aplikasi prasaja aturan $\Elim{\lnot}$ iki:
   \begin{prooftree}
     \AxiomC{$\lnot !A$}
@@ -99,19 +98,19 @@ Buktekna yen $\Gamma \Proves \lnot !A$ yen lan mung yen $\Gamma \cup
     \RightLabel{\Elim{\lnot}}
     \BinaryInfC{$\lfalse$}
   \end{prooftree}
-  Amarga $\lnot !A \in \Gamma$, kabeh asumsi !!{undischarged} kalebu
-  ing~$\Gamma$, mula iki nuduhake yen $\Gamma \Proves \lfalse$.
+  Amarga $\lnot !A \in \Gamma$, kabèh asumsi !!{undischarged} kalebu
+  ing~$\Gamma$, mula iki nuduhaké yèn $\Gamma \Proves \lfalse$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:provability-exhaustive}
-  Yen $\Gamma \cup \{!A\}$ lan $\Gamma \cup \{\lnot !A\}$ kalorone
-  ora konsisten, mula $\Gamma$ ora konsisten.
+  Yèn $\Gamma \cup \{!A\}$ lan $\Gamma \cup \{\lnot !A\}$ kaloroné
+  ora konsistèn, mula $\Gamma$ ora konsistèn.
 \end{prop}
 
 \begin{proof}
 Ana !!{derivation}s $\delta_1$ lan $\delta_2$ saka~$\lfalse$ adhedhasar
   $\Gamma \cup \{ !A \}$ lan saka $\lfalse$ adhedhasar $\Gamma \cup
-  \{ \lnot !A \}$, miturut urutane. Banjur kita bisa !!{derive}
+  \{ \lnot !A \}$, miturut urutané. Banjur kita bisa !!{derive}
 \begin{prooftree}
 \AxiomC{$\Gamma, \Discharge{\lnot !A}{2}$}
 \RightLabel{$\delta_2$}
@@ -127,8 +126,8 @@ Ana !!{derivation}s $\delta_1$ lan $\delta_2$ saka~$\lfalse$ adhedhasar
 \BinaryInfC{$\lfalse$}
 \end{prooftree}
 Amarga asumsi $!A$ lan $\lnot !A$ wis !!{discharged}, iki
-!!a{derivation} saka~$\lfalse$ adhedhasar~$\Gamma$ wae. Mula $\Gamma$
-ora konsisten.
+!!a{derivation} saka~$\lfalse$ adhedhasar~$\Gamma$ waé. Mula $\Gamma$
+ora konsistèn.
 \end{proof}
 
 \end{document}

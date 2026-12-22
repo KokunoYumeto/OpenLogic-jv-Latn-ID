@@ -11,82 +11,82 @@
 \olsection{\printtoken{P}{subformula}}
 
 \begin{explain}
-Kerep migunani kanggo ngrembug !!{formula}s kang nyusun sawijining
+Kerep migunani kanggo ngrembug !!{formula}s kang ``nyusun'' sawijining
 !!{formula}. Iki diarani \emph{!!{subformula}s} saka formula kasebut.
-Saben !!{formula} dianggep !!a{subformula} saka awake dhewe;
-subformula saka $!A$ kang dudu $!A$ dhewe diarani
+Saben !!{formula} dianggep !!a{subformula} saka awaké dhéwé;
+subformula saka $!A$ kang dudu $!A$ dhéwé diarani
 \emph{!!{subformula} sejati}.
 \end{explain}
 
 \begin{defn}[!!^{subformula} Langsung]
-Yen $!A$ iku !!a{formula}, \emph{!!{subformula}s langsung}
-saka $!A$ ditetepake kanthi induktif kaya mangkene:
+Yèn $!A$ iku !!a{formula}, \emph{!!{subformula}s langsung}
+saka $!A$ ditetepaké kanthi induktif kaya mangkéné:
 \begin{enumerate}
-\item !!{formula}s atomik ora nduweni !!{subformula}s langsung.
+\item !!{formula}s atomik ora nduwèni !!{subformula}s langsung.
 
-\tagitem{prvNot}{\indcase{!A}{\lnot !B}{Siji-sijine
+\tagitem{prvNot}{\indcase{!A}{\lnot !B}{Siji-sijiné
     !!{subformula} langsung saka $\indfrm$ yaiku~$!B$.}}{}
 
 \item \indcase{!A}{(!B \ast !C)}{!!{subformula}s langsung saka
   $\indfrm$ yaiku $!B$ lan $!C$ ($\ast$ iku salah siji saka konektif
   rong panggonan).}
 
-\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{Siji-sijine
+\tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{Siji-sijiné
     !!{subformula} langsung saka $\indfrm$ yaiku~$!B$.}}{}
 
-\tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{Siji-sijine
+\tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{Siji-sijiné
     !!{subformula} langsung saka $\indfrm$ yaiku~$!B$.}}{}
 \end{enumerate}
 \end{defn}
 
 \begin{defn}[!!^{subformula} Sejati]
-Yen $!A$ iku !!a{formula}, \emph{!!{subformula}s sejati}
-saka $!A$ ditetepake kanthi rekursif kaya mangkene:
+Yèn $!A$ iku !!a{formula}, \emph{!!{subformula}s sejati}
+saka $!A$ ditetepaké kanthi rekursif kaya mangkéné:
 \begin{enumerate}
-\item !!{formula}s atomik ora nduweni !!{subformula}s sejati.
+\item !!{formula}s atomik ora nduwèni !!{subformula}s sejati.
 
 \tagitem{prvNot}{\indcase{!A}{\lnot !B}{!!{subformula}s sejati saka
-    $\indfrm$ yaiku~$!B$ bebarengan karo kabeh !!{subformula}s sejati
+    $\indfrm$ yaiku~$!B$ bebarengan karo kabèh !!{subformula}s sejati
     saka~$!B$.}}{}
 
 \item \indcase{!A}{(!B \ast !C)}{!!{subformula}s sejati saka
-  $\indfrm$ yaiku $!B$, $!C$, bebarengan karo kabeh !!{subformula}s
+  $\indfrm$ yaiku $!B$, $!C$, bebarengan karo kabèh !!{subformula}s
   sejati saka $!B$ lan saka~$!C$.}
 
 \tagitem{prvAll}{\indcase{!A}{\lforall[x][!B]}{!!{subformula}s
-    sejati saka $\indfrm$ yaiku~$!B$ bebarengan karo kabeh
+    sejati saka $\indfrm$ yaiku~$!B$ bebarengan karo kabèh
     !!{subformula}s sejati saka~$!B$.}}{}
 
 \tagitem{prvEx}{\indcase{!A}{\lexists[x][!B]}{!!{subformula}s
-    sejati saka $\indfrm$ yaiku~$!B$ bebarengan karo kabeh
+    sejati saka $\indfrm$ yaiku~$!B$ bebarengan karo kabèh
     !!{subformula}s sejati saka~$!B$.}}{}
 \end{enumerate}
 \end{defn}
 
 \begin{defn}[!!^{subformula}]
-!!{subformula}s saka $!A$ yaiku $!A$ dhewe bebarengan karo kabeh
-!!{subformula}s sejatine.
+!!{subformula}s saka $!A$ yaiku $!A$ dhéwé bebarengan karo kabèh
+!!{subformula}s sejatiné.
 \end{defn}
 
 \begin{explain}
-Gatekna prabédan alus ing carane kita nemtokake !!{subformula}s
+Gatèkna prabédan alus ing carané kita nemtokaké !!{subformula}s
 langsung lan !!{subformula}s sejati. Ing kasus kapisan, kita
-langsung nemtokake !!{subformula}s langsung saka sawijining
+langsung nemtokaké !!{subformula}s langsung saka sawijining
 formula~$!A$ kanggo saben wujud $!A$ kang mungkin. Iki definisi
-eksplisit miturut kasus, lan kasus-kasuse niru definisi induktif
+èksplisit miturut kasus, lan kasus-kasusé niru definisi induktif
 himpunan !!{formula}s. Ing kasus kapindho, kita uga niru cara
-himpunan kabeh !!{formula}s ditetepake, nanging ing saben kasus kita
+himpunan kabèh !!{formula}s ditetepaké, nanging ing saben kasus kita
 uga nyakup !!{subformula}s sejati saka !!{formula}s kang luwih cilik,
-yaiku $!B$, $!C$, saliyane !!{formula}s kasebut dhewe. Iki ndadekake
-definisi kasebut \emph{rekursif}. Umume, definisi sawijining fungsi
-ing himpunan kang ditetepake kanthi induktif (ing kene, !!{formula}s)
-iku rekursif yen kasus-kasus ing definisi fungsi mau nggunakake
-fungsi kasebut dhewe. Nanging supaya definisine sah, kita kudu
-mesthekake yen nilai fungsi kang digunakake mung kanggo argumen
-kang teka luwih dhisik tinimbang argumen kang lagi ditetepake---ing
-kene, nalika nemtokake "!!{subformula} sejati" kanggo $(!B \ast !C)$,
-kita mung nggunakake !!{subformula}s sejati saka !!{formula}s
-kang luwih dhisik, yaiku $!B$ lan $!C$.
+yaiku $!B$, $!C$, saliyané !!{formula}s kasebut dhéwé. Iki ndadèkaké
+definisi kasebut \emph{rekursif}. Umumé, definisi sawijining fungsi
+ing himpunan kang ditetepaké kanthi induktif (ing kéné, !!{formula}s)
+iku rekursif yèn kasus-kasus ing definisi fungsi mau nggunakaké
+fungsi kasebut dhéwé. Nanging supaya definisiné sah, kita kudu
+mesthèkaké yèn nilai fungsi kang digunakaké mung kanggo argumèn
+kang teka ``luwih dhisik'' tinimbang argumèn kang lagi ditetepaké---ing
+kéné, nalika nemtokaké ``!!{subformula} sejati'' kanggo $(!B \ast !C)$,
+kita mung nggunakaké !!{subformula}s sejati saka !!{formula}s
+kang ``luwih dhisik'', yaiku $!B$ lan $!C$.
 \end{explain}
 
 \begin{prop}
@@ -103,7 +103,7 @@ Buktèkna \olref[fol][syn][sbf]{prop:subfrm-trans}.
 \begin{prop}
 \ollabel{prop:count-subfrms}
 Upamana $!A$ iku formula kanthi $n$ konektif lan kuantor.
-Mula $!A$ nduweni paling akeh $2n+1$ subformula.
+Mula $!A$ nduwèni paling akèh $2n+1$ subformula.
 \end{prop}
 
 \begin{prob}

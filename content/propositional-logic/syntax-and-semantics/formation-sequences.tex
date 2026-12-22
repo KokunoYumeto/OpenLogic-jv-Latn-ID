@@ -8,19 +8,19 @@
 
 \olfileid[jv]{pl}{syn}{fseq}
 
-\olsection{Urutan Pambentukan}
+\olsection{Rerangkèn Pambentukan}
 
-Nemtokake !!{formula}s nganggo definisi induktif, lan teknik kanggo
-mbuktekake sipat !!{formula}s kanthi induksi kang nglengkapi cara mau,
-iku pendekatan kang endah lan efisien. Nanging, uga bisa migunani yen
-kita nggatekake pendekatan liyane saka ngisor menyang ndhuwur, langkah
-mbaka langkah, kanggo mbangun !!{formula}s. Ing kene pendekatan iki kita
-lakoni kanthi gagasan \emph{urutan pambentukan}.
+Nemtokaké !!{formula}s nganggo definisi induktif, lan tèknik kanggo
+mbuktèkaké sipat !!{formula}s kanthi induksi kang nglengkapi cara mau,
+iku pendekatan kang éndah lan éfisièn. Nanging, uga bisa migunani yèn
+kita nggatèkaké pendekatan liyané saka ngisor menyang ndhuwur, langkah
+mbaka langkah, kanggo mbangun !!{formula}s. Ing kéné pendekatan iki kita
+lakoni kanthi gagasan \emph{rerangkèn pambentukan}.
 
-\begin{defn}[Urutan pambentukan kanggo formula]
+\begin{defn}[Rerangkèn pambentukan kanggo formula]
 \ollabel{defn:fseq-frm}
-Urutan winates $\tuple{!A_0,\dotsc,!A_n}$ saka rerangken simbol ing
-basa~$\Lang L_0$ diarani \emph{urutan pambentukan} kanggo $!A$ yen
+Rerangkèn winates $\tuple{!A_0,\dotsc,!A_n}$ saka rerangkèn simbol ing
+basa~$\Lang L_0$ diarani \emph{rerangkèn pambentukan} kanggo $!A$ yèn
 $!A \ident !A_n$ lan kanggo saben $i \leq n$, $!A_i$ iku formula
 atomik utawa ana $j,k < i$ saéngga salah siji saka klausa-klausa
 ing ngisor iki lumaku.
@@ -42,7 +42,7 @@ ing ngisor iki lumaku.
     \lnot (\Obj p_1 \land \Obj p_0)
 }
 \]
-iku urutan pambentukan kanggo
+iku rerangkèn pambentukan kanggo
 $\lnot (\Obj p_1 \land \Obj p_0)$, semono uga
 \[
 \tuple{
@@ -55,78 +55,78 @@ $\lnot (\Obj p_1 \land \Obj p_0)$, semono uga
 }.
 \]
 %
-Kaya kang katon saka tuladha kapindho, urutan pambentukan bisa ngemot
-``sampah'': formula kang ora dibutuhake utawa ora nyumbang tumrap
+Kaya kang katon saka tuladha kapindho, rerangkèn pambentukan bisa ngemot
+`sampah': formula kang ora dibutuhaké utawa ora nyumbang tumrap
 pambentukan.
 \end{ex}
 
 \begin{prop}
 \ollabel{prop:formed}
-Saben !!{formula}~$!A$ ing~$\Frm[L_0]$ nduweni urutan pambentukan.
+Saben !!{formula}~$!A$ ing~$\Frm[L_0]$ nduwèni rerangkèn pambentukan.
 \end{prop}
 
 \begin{proof}
-Upamakna $!A$ iku atomik. Banjur urutan~$\tuple{!A}$ iku urutan
+Upamakna $!A$ iku atomik. Banjur rerangkèn~$\tuple{!A}$ iku rerangkèn
 pambentukan kanggo~$!A$.
 %
-Saiki upamakna $!B$ lan~$!C$ nduweni urutan pambentukan
+Saiki upamakna $!B$ lan~$!C$ nduwèni rerangkèn pambentukan
 $\tuple{!B_0,\dotsc,!B_n}$ lan $\tuple{!C_0,\dotsc,!C_m}$
-miturut urutane.
+miturut urutané.
 %
 \begin{enumerate}
-  \tagitem{prvNot}{Yen $!A \ident \lnot !B$,
+  \tagitem{prvNot}{Yèn $!A \ident \lnot !B$,
       mula $\tuple{!B_0,\dotsc,!B_n,\lnot !B_n}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvAnd}{Yen $!A \ident (!B \land !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvAnd}{Yèn $!A \ident (!B \land !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \land !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvOr}{Yen $!A \ident (!B \lor !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvOr}{Yèn $!A \ident (!B \lor !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \lor !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvIf}{Yen $!A \ident (!B \lif !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvIf}{Yèn $!A \ident (!B \lif !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \lif !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvIff}{Yen $!A \ident (!B \liff !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvIff}{Yèn $!A \ident (!B \liff !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \liff !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
 \end{enumerate}
-Miturut asas induksi ing !!{formula}s, saben !!{formula} nduweni urutan
+Miturut asas induksi ing !!{formula}s, saben !!{formula} nduwèni rerangkèn
 pambentukan.
 \end{proof}
 
-Kita uga bisa mbuktekake walikane. Iki wigati amarga nuduhake yen rong
-cara nemtokake formula iku ekuivalen: kalorone menehi asil kang padha.
-Iki uga ateges kita bisa mbuktekake teorema ngenani formula kanthi
-induksi lumrah miturut dawane urutan pambentukan.
+Kita uga bisa mbuktèkaké walikané. Iki wigati amarga nuduhaké yèn rong
+cara nemtokaké formula iku ekuivalèn: kaloroné mènèhi asil kang padha.
+Iki uga ateges kita bisa mbuktèkaké teorema ngenani formula kanthi
+induksi lumrah miturut dawané rerangkèn pambentukan.
 
 \begin{lem}
 \ollabel{lem:fseq-init}
-Upamakna $\tuple{!A_0,\dotsc,!A_n}$ iku urutan pambentukan kanggo~$!A_n$,
-lan $k \leq n$. Banjur $\tuple{!A_0,\dotsc,!A_k}$ iku urutan
+Upamakna $\tuple{!A_0,\dotsc,!A_n}$ iku rerangkèn pambentukan kanggo~$!A_n$,
+lan $k \leq n$. Banjur $\tuple{!A_0,\dotsc,!A_k}$ iku rerangkèn
 pambentukan kanggo~$!A_k$.
 \end{lem}
 
 \begin{proof}
-Gladhen.
+Gladhèn.
 \end{proof}
 
 \begin{thm}
 \ollabel{thm:fseq-frm-equiv}
-$\Frm[L_0]$ iku himpunan kabeh rerangken simbol ing basa~$\Lang L_0$
-kang nduweni urutan pambentukan.
+$\Frm[L_0]$ iku himpunan kabèh rerangkèn simbol ing basa~$\Lang L_0$
+kang nduwèni rerangkèn pambentukan.
 \end{thm}
 
 \begin{proof}
-Tetepna $F$ minangka himpunan kabeh rerangken simbol ing basa~$\Lang L_0$
-kang nduweni urutan pambentukan. Ing \olref[pl][syn][fseq]{prop:formed} kita
-wis weruh yen $\Frm[L_0] \subseteq F$, mula saiki kita mbuktekake
-walikane.
+Tetepna $F$ minangka himpunan kabèh rerangkèn simbol ing basa~$\Lang L_0$
+kang nduwèni rerangkèn pambentukan. Ing \olref[pl][syn][fseq]{prop:formed} kita
+wis weruh yèn $\Frm[L_0] \subseteq F$, mula saiki kita mbuktèkaké
+walikané.
 
-Upamakna $!A$ nduweni urutan pambentukan $\tuple{!A_0,\dotsc,!A_n}$.
-Kita mbuktekake yen $!A \in \Frm[L_0]$ kanthi induksi kuwat ing~$n$.
-Hipotesis induksi kita yaiku saben rerangken simbol kanthi urutan
-pambentukan kang dawane $m < n$ kalebu ing~$\Frm[L_0]$.
-Miturut definisi urutan pambentukan, $!A_n$ iku atomik utawa
+Upamakna $!A$ nduwèni rerangkèn pambentukan $\tuple{!A_0,\dotsc,!A_n}$.
+Kita mbuktèkaké yèn $!A \in \Frm[L_0]$ kanthi induksi kuwat ing~$n$.
+Hipotesis induksi kita yaiku saben rerangkèn simbol kanthi urutan
+pambentukan kang dawané $m < n$ kalebu ing~$\Frm[L_0]$.
+Miturut definisi rerangkèn pambentukan, $!A_n$ iku atomik utawa
 kudu ana $j,k < n$ saéngga salah siji saka klausa-klausa ing
 ngisor iki lumaku.
 \begin{enumerate}
@@ -140,8 +140,8 @@ Saiki kita nalar miturut kasus. Yèn $!A_n$ atomik, mula
 $!A_n \in \Frm[L_0]$. Saiki upamakna $!A \equiv
 (!A_j \land !A_k)$. Miturut \olref[pl][syn][fseq]{lem:fseq-init},
 $\tuple{!A_0,\dotsc,!A_j}$ lan $\tuple{!A_0,\dotsc,!A_k}$ iku
-urutan pambentukan kanggo $!A_j$ lan~$!A_k$, miturut urutané.
-Amarga loro-loroné iku suburutan wiwitan sejati saka urutan
+rerangkèn pambentukan kanggo $!A_j$ lan~$!A_k$, miturut urutané.
+Amarga loro-loroné iku suburutan wiwitan sejati saka rerangkèn
 pambentukan kanggo~$!A$, dawané loro-loroné kurang
 saka~$n$. Mula miturut hipotesis induksi, $!A_j$ lan~$!A_k$
 kalebu ing~$\Frm[L_0]$, lan miturut definisi !!a{formula},

@@ -7,45 +7,45 @@
 \begin{document}
 
 \olfileid[jv]{mod}{mar}{cmp}
-\section{Model Aritmetika Komputabel}
+\section{Modèl Aritmetika Komputabèl}
 
 \begin{explain}
-Model standar~$\Struct{N}$
-nduweni rong sipat kang becik.
-Ranahe yaiku wilangan asli~$\Nat$,
-tegese unsur-unsuré pancen
-prekara kang arep dirembug
+Modèl standar~$\Struct{N}$
+nduwèni rong sipat kang becik.
+Ranahé yaiku wilangan asli~$\Nat$,
+tegesé unsur-unsuré pancèn
+prakara kang arep dirembug
 nganggo basa aritmetika,
 lan term angka standar~$\num{n}$
-pancen nunjuk~$n$.
-Sipat becik liyane:
-interpretasi kabeh simbol
+pancèn nunjuk~$n$.
+Sipat becik liyané:
+interpretasi kabèh simbol
 nonlogis saka~$\Lang{L_A}$
-iku \emph{komputabel}.
-Fungsi penerus, panjumlahan,
+iku \emph{komputabèl}.
+Fungsi panerus, panambahan,
 lan pingan kang dadi
 $\Assign{\prime}{N}$,
 $\Assign{+}{N}$,
 lan $\Assign{\times}{N}$
 iku fungsi wilangan
-kang komputabel.
-(Upamane bisa diitung
-dening mesin Turing,
+kang komputabèl.
+(Upamané bisa diitung
+déning mesin Turing,
 utawa ditegesi nganggo
 rekursi primitif.)
 Relasi kurang-saka
 ing~$\Struct{N}$,
 yaiku $\Assign{<}{N}$,
-uga bisa diputusake.
+uga bisa diputusaké.
 
-Model nonstandar saka
+Modèl nonstandar saka
 teori aritmetika kayata
 $\Th{Q}$ lan
 $\Th{PA}$ kudu
 ngemot unsur nonstandar.
-Mula ranahe lumrahe
+Mula ranahé lumrahé
 ngemot !!{element}s
-saliyane~$\Nat$.
+saliyané~$\Nat$.
 Nanging saben
 !!{structure} kang
 bisa didhaptar
@@ -53,17 +53,17 @@ bisa dibangun ing
 sembarang himpunan kang
 !!{denumerable},
 kalebu~$\Nat$.
-Mula uga ana model
+Mula uga ana modèl
 nonstandar kanthi
 ranah~$\Nat$.
-Ing model~$\Struct{M}$
+Ing modèl~$\Struct{M}$
 kaya mangkono,
 mesthi paling ora
-sawenehing wilangan
-ora nindakake peran
+sawenèhing wilangan
+ora nindakaké peran
 kang lumrah,
-amarga sawenehing~$k$
-kudu beda saka
+amarga sawenèhing~$k$
+kudu béda saka
 $\Value{\num{n}}{M}$
 kanggo saben~$n \in \Nat$.
 \end{explain}
@@ -71,44 +71,44 @@ kanggo saben~$n \in \Nat$.
 \begin{defn}
 !!^a{structure}~$\Struct{M}$
 kanggo $\Lang{L_A}$
-iku \emph{komputabel}
-yen lan mung yen
+iku \emph{komputabèl}
+yèn lan mung yèn
 $\Domain{M} = \Nat$
 lan $\Assign{\prime}{M}$,
 $\Assign{+}{M}$,
 $\Assign{\times}{M}$
-iku fungsi komputabel,
-dene $\Assign{<}{M}$
+iku fungsi komputabèl,
+déné $\Assign{<}{M}$
 iku relasi kang
-bisa diputusake.
+bisa diputusaké.
 \end{defn}
 
 \begin{ex}\ollabel{ex:comp-model-q}
-Elinga struktur
+Élinga struktur
 $\Struct{K}$
 saka
 \olref[mdq]{ex:model-K-of-Q}.
-Ranahe yaiku
+Ranahé yaiku
 $\Domain{K} = \Nat
 \cup \{a\}$
-lan interpretasine
+lan interpretasiné
 \begin{align*}
   \Assign{\Obj{0}}{K} & = 0\\
   \Assign{\prime}{K}(x) & =
   \begin{cases}
-    x+1 & \text{yen $x\in \Nat$}\\
-    a & \text{yen $x = a$}
+    x+1 & \text{yèn $x\in \Nat$}\\
+    a & \text{yèn $x = a$}
   \end{cases}\\
   \Assign{+}{K}(x, y) & =
   \begin{cases}
-    x+y & \text{yen $x$, $y \in\Nat$}\\
-    a & \text{yen ora mangkono}
+    x+y & \text{yèn $x$, $y \in\Nat$}\\
+    a & \text{yèn ora mangkono}
   \end{cases}\\
   \Assign{\times}{K}(x, y) & =
   \begin{cases}
-    xy & \text{yen $x$, $y \in\Nat$}\\
-    0 & \text{yen $x=0$ utawa $y=0$}\\
-    a & \text{yen ora mangkono}\\
+    xy & \text{yèn $x$, $y \in\Nat$}\\
+    0 & \text{yèn $x=0$ utawa $y=0$}\\
+    a & \text{yèn ora mangkono}\\
   \end{cases}\\
   \Assign{<}{K} & =
   \Setabs{\tuple{x,y}}{x, y \in \Nat \text{ lan } x<y} \cup
@@ -118,30 +118,30 @@ Nanging $\Domain{K}$
 iku !!{denumerable}
 lan mula ekwinumerik
 karo~$\Nat$.
-Upamane,
+Upamané,
 $g\colon \Nat \to \Domain{K}$
 kanthi $g(0) =
 a$ lan $g(n) = n+1$
 kanggo $n>0$
 iku !!a{bijection}.
-Kita bisa nggunakake
+Kita bisa nggunakaké
 pemetaan iki kanggo
-ngasilake isomorfisme
-antarane model anyar~$\Struct{K'}$
+ngasilaké isomorfisme
+antarané modèl anyar~$\Struct{K'}$
 saka~$\Th{Q}$
 lan $\Struct{K}$.
 Ing $\Struct{K'}$,
-kita kudu menehi fungsi
-lan relasi kang beda
+kita kudu mènèhi fungsi
+lan relasi kang béda
 marang simbol-simbol
 saka~$\Lang{L_A}$,
 amarga !!{element}s
-beda saka~$\Nat$
+béda saka~$\Nat$
 nglakoni peran
 wilangan standar
 lan nonstandar.
 
-Mligine, $0$
+Mliginé, $0$
 saiki nglakoni
 peran~$a$,
 dudu wilangan standar
@@ -150,65 +150,65 @@ Wilangan standar
 paling cilik saiki~$1$.
 Mula kita tetepna
 $\Assign{\Obj{0}}{K'} = 1$.
-Fungsi penerus
-uga saiki beda:
-yen diwenehi
+Fungsi panerus
+uga saiki béda:
+yèn diwènèhi
 wilangan standar,
 yaiku $n > 0$,
-asile isih
+asilé isih
 $n+1$.
 Nanging $0$
 saiki nglakoni
 peran~$a$,
-kang dadi penerus
-kanggo awake dhewe.
+kang dadi panerus
+kanggo awaké dhéwé.
 Mula
 $\Assign{\prime}{K'}(0) = 0$.
-Kanggo panjumlahan
+Kanggo panambahan
 lan pingan,
-kita uga nduweni
+kita uga nduwèni
 \begin{align*}
 \Assign{+}{K'}(x, y) & =
   \begin{cases}
-    x+y-1 & \text{yen $x$, $y >0$}\\
-    0 & \text{yen ora mangkono}
+    x+y-1 & \text{yèn $x$, $y >0$}\\
+    0 & \text{yèn ora mangkono}
   \end{cases}\\
   \Assign{\times}{K'}(x, y) & =
   \begin{cases}
-    1 & \text{yen $x = 1$ utawa $y = 1$}\\
-    xy - x - y + 2 & \text{yen $x$, $y > 1$}\\
-    0 & \text{yen ora mangkono}\\
+    1 & \text{yèn $x = 1$ utawa $y = 1$}\\
+    xy - x - y + 2 & \text{yèn $x$, $y > 1$}\\
+    0 & \text{yèn ora mangkono}\\
   \end{cases}
 \end{align*}
 Lan
 $\tuple{x, y} \in \Assign{<}{K'}$
-yen lan mung yen
+yèn lan mung yèn
 $x < y$
 lan $x > 0$
 lan $y > 0$,
-utawa yen
+utawa yèn
 $y = 0$.
 
-Kabeh fungsi iki
-komputabel minangka
+Kabèh fungsi iki
+komputabèl minangka
 fungsi wilangan asli,
 lan $\Assign{<}{K'}$
 iku relasi kang
-bisa diputusake
+bisa diputusaké
 ing~$\Nat$.
 Nanging fungsi-fungsi iki
-beda saka fungsi
-penerus, panjumlahan,
+béda saka fungsi
+panerus, panambahan,
 lan pingan lumrah
 ing~$\Nat$,
 lan $\Assign{<}{K'}$
-uga beda saka
+uga béda saka
 relasi~$<$
 ing~$\Nat$.
 \end{ex}
 
 \begin{prob}
-Wenehana !!a{structure}~$\Struct{L'}$
+Wènèhana !!a{structure}~$\Struct{L'}$
 kanthi $\Domain{L'} = \Nat$
 kang isomorfis
 karo~$\Struct{L}$
@@ -218,24 +218,23 @@ saka
 
 \begin{explain}
 \Olref{ex:comp-model-q}
-nuduhake yen $\Th{Q}$
-nduweni model nonstandar
-komputabel kanthi
+nuduhaké yèn $\Th{Q}$
+nduwèni modèl nonstandar
+komputabèl kanthi
 ranah~$\Nat$.
 Nanging asil ing ngisor
-iki nuduhake yen
+iki nuduhaké yèn
 kahanan mangkono
 ora dumadi kanggo
-model saka~$\Th{PA}$
+modèl saka~$\Th{PA}$
 (lan mula uga
-model saka~$\Th{TA}$).
+modèl saka~$\Th{TA}$).
 \end{explain}
 
 \begin{thm}[Teorema Tennenbaum]
 $\Struct{N}$
-iku siji-sijine model
-komputabel saka~$\Th{PA}$
-nganti isomorfisme.
+iku siji-sijiné modèl
+komputabèl saka~$\Th{PA}$.
 \end{thm}
   
 \end{document}

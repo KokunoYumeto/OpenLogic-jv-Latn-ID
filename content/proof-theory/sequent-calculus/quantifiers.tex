@@ -8,34 +8,34 @@
 
 \olfileid[jv]{pt}{seq}{qua}
 
-\olsection{Bukti Reguler lan Substitusi}
+\olsection{Bukti Regulèr lan Substitusi}
 
-Aturan kuantor ndadekake ana kerumitan amarga ``syarat
-eigenvariabel'' kanggo aturan \LeftR{\lexists} lan~\RightR{\lforall}.
-Umume kerumitan iki bisa ditangani kanthi njamin
-!!{constant}~$a$ ing inferensi kasebut ora digunakake maneh.
-Kita ngenalake dhefinisi iki.
+Aturan kuantor njalari sawetara keruwetan amarga ``syarat
+eigenvariabèl'' kang lumaku kanggo aturan \LeftR{\lexists} lan~\RightR{\lforall}.
+Akèh-akèhé keruwetan iki bisa dirampungaké kanthi njamin
+yèn !!{constant}~$a$ ing inferènsi mau ora tau dienggo manèh.
+Kita ngenalaké definisi iki.
 
 \begin{defn}
 !!^a{proof}~$\pi$ ing \Log{G1c} utawa \Log{G3c} diarani
-\emph{reguler} yen
+\emph{regulèr} yèn
 \begin{enumerate}
-  \item ora ana eigenvariabel~$a$ sing digunakake minangka
-  eigenvariabel luwih saka siji inferensi
+  \item ora ana eigenvariabèl~$a$ kang digunakaké minangka
+  eigenvariabèl luwih saka siji inferènsi
   \LeftR{\lexists} utawa~\RightR{\lforall}, lan
-  \item yen $a$ minangka eigenvariabel inferensi
-  \LeftR{\lexists} utawa~\RightR{\lforall}, variabel iki
-  mung ana ing ndhuwur inferensi kasebut ing~$\pi$.
+  \item yèn $a$ minangka eigenvariabèl inferènsi
+  \LeftR{\lexists} utawa~\RightR{\lforall}, variabèl iki
+  mung ana ing ndhuwur inferènsi kasebut ing~$\pi$.
 \end{enumerate}
 \end{defn}
 
 \begin{lem}\ollabel{lem:subst-regular}
-Yen $\pi$ reguler, dipungkasi ing $\Gamma \Sequent \Delta$,
-$c$ minangka !!a{constant} sing ora digunakake minangka
-eigenvariabel ing~$\pi$, lan $t$~minangka terma sing ora
-ngemot eigenvariabel saka~$\pi$, mula $\Subst{\pi}{t}{c}$
-sing dijupuk saka~$\pi$ kanthi ngganti saben kedadeyan~$c$
-nganggo~$t$ minangka !!{proof} reguler. Sekuen pungkasan
+Yèn $\pi$ regulèr, dipungkasi ing $\Gamma \Sequent \Delta$,
+$c$ minangka !!a{constant} kang ora digunakaké minangka
+eigenvariabèl ing~$\pi$, lan $t$~minangka terma kang ora
+ngemot eigenvariabèl saka~$\pi$, mula $\Subst{\pi}{t}{c}$
+kang dijupuk saka~$\pi$ kanthi ngganti saben kedadéyan~$c$
+nganggo~$t$ minangka !!{proof} regulèr. Sekuen pungkasan
 $\Subst{\pi}{t}{c}$ yaiku $\Subst{\Gamma}{t}{c} \Sequent
 \Subst{\Delta}{t}{c}$, kanthi $\Subst{\Gamma}{t}{c} =
 \Setabs{!A(t)}{!A(c) \in \Gamma}$.
@@ -43,19 +43,19 @@ $\Subst{\pi}{t}{c}$ yaiku $\Subst{\Gamma}{t}{c} \Sequent
 
 \begin{proof}
   Kanthi induksi tumrap $\pheight{\pi}$.
-  Yen $\pheight{\pi} = 0$, bukti mung kasusun saka aksioma.
+  Yèn $\pheight{\pi} = 0$, bukti mung kasusun saka aksioma.
   Mula $\Subst{\pi}{t}{c}$ uga aksioma, amarga saben
   !!{formula}~$!A(c)$ ing aksioma kasebut dadi $!A(t)$.
 
-Yen $\pheight{\pi} > 0$, kita misahake kasus
-  miturut inferensi pungkasan ing~$\pi$. Kasus aturan
+Yèn $\pheight{\pi} > 0$, kita misahaké kasus
+  miturut inferènsi pungkasan ing~$\pi$. Kasus aturan
   struktural (ing \Log{G1c}) lan aturan logis kanggo
-  panyambung proposisional gampang lan ditinggal
-  minangka latihan. Kita ngrembug kasus nalika
-  $\pi$ dipungkasi nganggo inferensi kuantor.
+  konektif proposisional gampang lan ditinggal
+  minangka gladhèn. Kita ngrembug kasus nalika
+  $\pi$ dipungkasi nganggo inferènsi kuantor.
   \begin{enumerate}
-    \item Yen inferensi pungkasan yaiku $\RightR{\lforall}$,
-    $\pi$ duwe wujud
+    \item Yèn inferènsi pungkasan yaiku $\RightR{\lforall}$,
+    $\pi$ duwé wujud
     \[
     \AxiomC{}
     \RightLabel{$\pi'$}
@@ -65,9 +65,9 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
     \DisplayProof
     \]
     Miturut hipotesis induksi, $\Subst{\pi'}{t}{c}$ minangka
-    !!{proof} reguler kanggo $\Gamma(t) \fCenter \Delta'(t), !A(a,t)$.
-    Amarga $a$ minangka eigenvariabel saka~$\pi$,
-    $a$~ora ana ing~$t$. Mula inferensi pungkasan
+    !!{proof} regulèr kanggo $\Gamma(t) \fCenter \Delta'(t), !A(a,t)$.
+    Amarga $a$ minangka eigenvariabèl saka~$\pi$,
+    $a$~ora ana ing~$t$. Mula inferènsi pungkasan
     ing $\Subst{\pi}{t}{c}$,
     \[
     \AxiomC{}
@@ -77,9 +77,9 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
     \UnaryInf$\Gamma(t) \fCenter \Delta'(t), \lforall[x][!A(x,t)]$
     \DisplayProof
     \]
-    bener: kesimpulane ora ngemot~$a$.
-    \item Yen inferensi pungkasan yaiku $\LeftR{\lforall}$
-    ing \Log{G3c}, $\pi$ duwe wujud
+    bener: kesimpulané ora ngemot~$a$.
+    \item Yèn inferènsi pungkasan yaiku $\LeftR{\lforall}$
+    ing \Log{G3c}, $\pi$ duwé wujud
     \[
     \AxiomC{}
     \RightLabel{$\pi'$}
@@ -89,8 +89,8 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
     \DisplayProof
     \]
     Miturut hipotesis induksi, $\Subst{\pi'}{t}{c}$ minangka
-    !!{proof} reguler kanggo $!A(s(t),t), \lforall[x][!A(x,t)],
-    \Gamma(t) \fCenter \Delta'(t)$. Inferensi pungkasan
+    !!{proof} regulèr kanggo $!A(s(t),t), \lforall[x][!A(x,t)],
+    \Gamma(t) \fCenter \Delta'(t)$. Inferènsi pungkasan
     ing $\Subst{\pi}{t}{c}$,
     \[
     \AxiomC{}
@@ -102,45 +102,45 @@ Yen $\pheight{\pi} > 0$, kita misahake kasus
     \]
     bener. Kasus \LeftR{\lforall} ing~\Log{G1c} padha,
     nanging rada luwih prasaja.
-    \item Inferensi pungkasan yaiku \RightR{\lexists}
-    utawa \LeftR{\lexists}: minangka latihan.
+    \item Inferènsi pungkasan yaiku \RightR{\lexists}
+    utawa \LeftR{\lexists}: minangka gladhèn.
   \end{enumerate}
-  Ing saben kasus, kita nambahake sekuen ing pungkasan
-  !!{proof} reguler (utawa rong !!{proof}s reguler
-  kanggo aturan rong premis). Sekuen anyar beda saka
+  Ing saben kasus, kita nambahaké sekuen ing pungkasan
+  !!{proof} regulèr (utawa rong !!{proof}s regulèr
+  kanggo aturan rong premis). Sekuen anyar béda saka
   sekuen pungkasan $\pi$ mung amarga $c$ wis diganti
-nganggo terma~$t$. Kajaba iku, eigenvariabel saka $\pi$
+nganggo terma~$t$. Kajaba iku, eigenvariabèl saka $\pi$
 lan $\Subst{\pi}{t}{c}$ padha. Amarga wis dianggep yèn $t$
-ora ngemot eigenvariabel saka~$\pi$, sekuen pungkasan anyar
-ora ngemot eigenvariabel saka $\Subst{\pi}{t}{c}$.
-  Mula $\Subst{\pi}{t}{c}$ reguler.
+ora ngemot eigenvariabèl saka~$\pi$, sekuen pungkasan anyar
+ora ngemot eigenvariabèl saka $\Subst{\pi}{t}{c}$.
+  Mula $\Subst{\pi}{t}{c}$ regulèr.
 \end{proof}
 
 \begin{prop}
-Yen $\pi$ minangka !!a{proof} ing \Log{G1c} utawa
-\Log{G3c}, mula ana !!{proof} reguler~$\pi'$
-kanthi struktur sing padha (mligine !!{height}
-sing padha), sing beda saka $\pi$ mung amarga
-eigenvariabele diganti.
+Yèn $\pi$ minangka !!a{proof} ing \Log{G1c} utawa
+\Log{G3c}, mula ana !!{proof} regulèr~$\pi'$
+kanthi struktur kang padha (mliginé !!{height}
+kang padha), kang béda saka $\pi$ mung amarga
+eigenvariabèlé diganti.
 \end{prop}
 
 \begin{proof}
-Mung kanggo ancas bukti iki, inferensi eigenvariabel
-ing~$\pi$ diarani \emph{resik} yen eigenvariabele
-ora dadi eigenvariabel inferensi liyane lan ora
-ana ing panggonan liyane ing~$\pi$ kajaba ing
-sub-!!{proof} langsung saka inferensi kasebut;
-yen ora, inferensi diarani \emph{reged}.
-Upamane $n$ minangka cacah inferensi eigenvariabel
-reged ing~$\pi$. Kita nuduhake kanthi induksi
-tumrap~$n$ yen $\pi$~bisa diowahi dadi
-!!{proof} reguler~$\pi'$ sing dibutuhake.
-Yen $n=0$, kabeh inferensi eigenvariabel ing~$\pi$
-resik, mula $\pi$ reguler lan ora ana sing perlu
-dibuktekake. Yen ora, pilih inferensi eigenvariabel
-sing paling ndhuwur, upamane \RightR{\lforall}.
-Sub-!!{proof}~$\pi_1$ saka~$\pi$ sing dipungkasi
-nganggo inferensi iki duwe wujud
+Mung kanggo ancas bukti iki, inferènsi eigenvariabèl
+ing~$\pi$ diarani \emph{resik} yèn eigenvariabèlé
+ora dadi eigenvariabèl inferènsi liyané lan ora
+ana ing panggonan liyané ing~$\pi$ kajaba ing
+sub-!!{proof} langsung saka inferènsi kasebut;
+yèn ora, inferènsi diarani \emph{reged}.
+Upamané $n$ minangka cacah inferènsi eigenvariabèl
+reged ing~$\pi$. Kita nuduhaké kanthi induksi
+tumrap~$n$ yèn $\pi$~bisa diowahi dadi
+!!{proof} regulèr~$\pi'$ kang dibutuhaké.
+Yèn $n=0$, kabèh inferènsi eigenvariabèl ing~$\pi$
+resik, mula $\pi$ regulèr lan ora ana kang perlu
+dibuktèkaké. Yèn ora, pilih inferènsi eigenvariabèl
+kang paling ndhuwur, upamané \RightR{\lforall}.
+Sub-!!{proof}~$\pi_1$ saka~$\pi$ kang dipungkasi
+nganggo inferènsi iki duwé wujud
 \[
     \AxiomC{}
     \RightLabel{$\pi_2$}
@@ -149,17 +149,17 @@ nganggo inferensi iki duwe wujud
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
     \DisplayProof
     \]
-Gatekna yen amarga $c$ minangka eigenvariabel,
+Gatèkna yèn amarga $c$ minangka eigenvariabèl,
 konstanta iki ora ana ing~$\Gamma$, $\Delta$,
-utawa $\lforall[x][!A(x)]$. Bukti $\pi_2$ reguler,
-amarga ora ngemot inferensi eigenvariabel babar pisan.
+utawa $\lforall[x][!A(x)]$. Bukti $\pi_2$ regulèr,
+amarga ora ngemot inferènsi eigenvariabèl babar pisan.
 Pilih $a$ minangka
-!!a{constant} sing ora ana ing~$\pi$.
+!!a{constant} kang ora ana ing~$\pi$.
 Miturut \olref{lem:subst-regular},
-$\Subst{\pi_2}{a}{c}$ minangka bukti reguler
+$\Subst{\pi_2}{a}{c}$ minangka bukti regulèr
 kanggo $\Gamma \fCenter \Delta, !A(a)$,
-lan kita bisa ngetrapake~$\RightR{\lforall}$.
-Yen $\pi_1$ ing~$\pi$ diganti nganggo bukti
+lan kita bisa ngetrapaké~$\RightR{\lforall}$.
+Yèn $\pi_1$ ing~$\pi$ diganti nganggo bukti
 $\pi_1'$,
 \[
     \AxiomC{}
@@ -169,18 +169,18 @@ $\pi_1'$,
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
     \DisplayProof
     \]
-kita wis ngganti inferensi eigenvariabel reged
-dadi inferensi resik, lan prabedane mung
-panggantian eigenvariabel $c$ nganggo~$a$.
-Bukti asile duwe inferensi eigenvariabel reged
-sing cacahe $n-1$, lan asil sing
-dibutuhake ditampa saka hipotesis induksi.
+kita wis ngganti inferènsi eigenvariabèl reged
+dadi inferènsi resik, lan prabédané mung
+panggantian eigenvariabèl $c$ nganggo~$a$.
+Bukti asilé duwé inferènsi eigenvariabèl reged
+kang cacahé $n-1$, lan asil kang
+dibutuhaké ditampa saka hipotesis induksi.
 \end{proof}
 
-Kita ora bakal nyebut proposisi sing lagi
-dibuktekake iki kanthi eksplisit, nanging bakal
-nganggep kabeh !!{proof}s sing dirembug reguler---
-yen durung reguler, eigenvariabele mesthi bisa
-diganti supaya dadi reguler.
+Kita ora bakal nyebut proposisi kang lagi
+dibuktèkaké iki kanthi èksplisit, nanging bakal
+nganggep kabèh !!{proof}s kang dirembug regulèr---
+yèn durung regulèr, eigenvariabèlé mesthi bisa
+diganti supaya dadi regulèr.
 
 \end{document}

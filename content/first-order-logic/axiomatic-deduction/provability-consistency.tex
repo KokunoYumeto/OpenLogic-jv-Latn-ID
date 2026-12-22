@@ -10,60 +10,60 @@
       {\olfileid[jv]{fol}{axd}{prv}}
       {\olfileid[jv]{pl}{axd}{prv}}
 
-\olsection{\usetoken{S}{derivability} lan Konsistensi}
+\olsection{\usetoken{S}{derivability} lan Konsistènsi}
 
-Saiki kita bakal netepake sawetara sipat relasi !!{derivability}.
-Sipat kasebut narik kawigaten dhewe-dhewe, nanging saben sipat bakal
-duwe peran ing bukti teorema kelengkapan.
+Saiki kita bakal netepaké sawetara sipat relasi !!{derivability}.
+Sipat kasebut narik kawigatèn dhéwé-dhéwé, nanging saben sipat bakal
+duwé peran ing bukti teorema kelengkapan.
 
 \begin{prop}\ollabel{prop:provability-contr}
-  Yen $\Gamma \Proves !A$ lan $\Gamma \cup \{!A\}$ ora konsisten,
-  mula $\Gamma$ ora konsisten.
+  Yèn $\Gamma \Proves !A$ lan $\Gamma \cup \{!A\}$ ora konsistèn,
+  mula $\Gamma$ ora konsistèn.
 \end{prop}
 
 \begin{proof}
-  Yen $\Gamma \cup \{!A\}$ ora konsisten, mula $\Gamma \cup \{!A\}
+  Yèn $\Gamma \cup \{!A\}$ ora konsistèn, mula $\Gamma \cup \{!A\}
 \Proves \lfalse$. Miturut \olref[ptn]{prop:reflexivity}, $\Gamma
 \Proves !B$ kanggo saben $!B \in \Gamma$. Amarga miturut hipotesis
-kita uga duwe $\Gamma \Proves !A$, mula $\Gamma \Proves !B$ kanggo
+kita uga duwé $\Gamma \Proves !A$, mula $\Gamma \Proves !B$ kanggo
 saben $!B \in \Gamma \cup \{!A\}$. Miturut
 \olref[ptn]{prop:transitivity}, $\Gamma \Proves \lfalse$, yaiku
-$\Gamma$ ora konsisten.
+$\Gamma$ ora konsistèn.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:prov-incons}
-$\Gamma \Proves !A$ yen lan mung yen $\Gamma \cup \{\lnot !A\}$ ora
-konsisten.
+$\Gamma \Proves !A$ yèn lan mung yèn $\Gamma \cup \{\lnot !A\}$ ora
+konsistèn.
 \end{prop}
 
 \begin{proof}
 Kaping pisan, upamana $\Gamma \Proves !A$. Banjur $\Gamma \cup \{\lnot
 !A\} \Proves !A$ miturut \olref[ptn]{prop:monotonicity}. $\Gamma \cup
 \{\lnot !A\} \Proves \lnot !A$ miturut
-\olref[ptn]{prop:reflexivity}. Kita uga duwe $\Proves \lnot !A \lif
+\olref[ptn]{prop:reflexivity}. Kita uga duwé $\Proves \lnot !A \lif
 (!A \lif \lfalse)$ miturut \olref[prp]{ax:lnot2}. Mula, nganggo rong
-aplikasi \olref[ded]{prop:mp}, kita duwe $\Gamma \cup \{\lnot !A\}
+aplikasi \olref[ded]{prop:mp}, kita duwé $\Gamma \cup \{\lnot !A\}
 \Proves \lfalse$.
 
-Saiki upamana $\Gamma \cup \{\lnot !A\}$ ora konsisten, yaiku $\Gamma
+Saiki upamana $\Gamma \cup \{\lnot !A\}$ ora konsistèn, yaiku $\Gamma
 \cup \{\lnot !A\} \Proves \lfalse$. Miturut teorema deduksi, $\Gamma
 \Proves \lnot !A \lif \lfalse$. $\Gamma \Proves (\lnot !A \lif
 \lfalse) \lif \lnot\lnot !A$ miturut \olref[prp]{ax:lfalse2}, mula
 $\Gamma \Proves \lnot\lnot !A$ miturut \olref[ded]{prop:mp}. Amarga
 $\Gamma \Proves \lnot\lnot !A \lif !A$ (\olref[prp]{ax:dne}), kita
-entuk $\Gamma \Proves !A$ kanthi nggunakake
-\olref[ded]{prop:mp} maneh.
+entuk $\Gamma \Proves !A$ kanthi nggunakaké
+\olref[ded]{prop:mp} manèh.
 \end{proof}
 
 \begin{prob}
-Buktekna yen $\Gamma \Proves \lnot !A$ yen lan mung yen $\Gamma \cup
-\{!A\}$ ora konsisten.
+Buktèkna yèn $\Gamma \Proves \lnot !A$ yèn lan mung yèn $\Gamma \cup
+\{!A\}$ ora konsistèn.
 \end{prob}
 
 \begin{prop}\ollabel{prop:explicit-inc}
-  Yen $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$, mula $\Gamma$
-  ora konsisten.
+  Yèn $\Gamma \Proves !A$ lan $\lnot !A \in \Gamma$, mula $\Gamma$
+  ora konsistèn.
 \end{prop}
 
 \begin{proof}
@@ -74,23 +74,23 @@ Buktekna yen $\Gamma \Proves \lnot !A$ yen lan mung yen $\Gamma \cup
 
 
 \begin{prop}\ollabel{prop:provability-exhaustive}
-  Yen $\Gamma \cup \{!A\}$ lan $\Gamma \cup \{\lnot !A\}$ kalorone
-  ora konsisten, mula $\Gamma$ ora konsisten.
+  Yèn $\Gamma \cup \{!A\}$ lan $\Gamma \cup \{\lnot !A\}$ kaloroné
+  ora konsistèn, mula $\Gamma$ ora konsistèn.
 \end{prop}
 
 \begin{proof}
-Gladhen.
+Gladhèn.
 \end{proof}
 
 \tagprob{FOL}
 \begin{prob}
-  Buktekna \olref[fol][axd][prv]{prop:provability-exhaustive}
+  Buktèkna \olref[fol][axd][prv]{prop:provability-exhaustive}
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-  Buktekna \olref[pl][axd][prv]{prop:provability-exhaustive}
+  Buktèkna \olref[pl][axd][prv]{prop:provability-exhaustive}
 \end{prob}
 \tagendprob
 

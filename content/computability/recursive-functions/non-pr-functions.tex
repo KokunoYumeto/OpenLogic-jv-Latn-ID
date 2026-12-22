@@ -9,57 +9,57 @@
 \olfileid[jv]{cmp}{rec}{npr}
 \olsection{Fungsi kang Dudu Rekursif Primitif}
 
-Fungsi rekursif primitif ora nyakup kabeh fungsi
-kang sacara intuitif komputabel. Sacara intuitif,
-kita bisa nggawe dhaptar kabeh fungsi rekursif
+Fungsi rekursif primitif ora nyakup kabèh fungsi
+kang sacara intuitif komputabèl. Sacara intuitif,
+kita bisa nggawé dhaptar kabèh fungsi rekursif
 primitif unèr, yaiku $f_0$, $f_1$, $f_2$,~\dots,
-kanthi cara kang ndadekake kita bisa ngitung nilai
-$f_x$ kanggo input $y$ kanthi efektif. Kanthi
-tembung liya, fungsi $g(x,y)$ kang ditegesi dening
+kanthi cara kang ndadèkaké kita bisa ngitung nilai
+$f_x$ kanggo masukan $y$ kanthi èfèktif. Kanthi
+tembung liya, fungsi $g(x,y)$ kang ditegesi déning
 \[
 g(x,y) = f_x(y)
 \]
-iku komputabel. Nanging fungsi iki uga komputabel:
+iku komputabèl. Nanging fungsi iki uga komputabèl:
 \begin{eqnarray*}
 h(x) & = & g(x,x) + 1 \\
 & = & f_x(x) +1.
 \end{eqnarray*}
 Kanggo saben fungsi rekursif primitif $f_i$,
 nilai $h$ lan $f_i$ béda ing $i$. Dadi $h$
-komputabel nanging dudu rekursif primitif;
-pratelan kang padha uga bener kanggo $g$.
-Iki wangun ``efektif'' saka argumen
+komputabèl nanging dudu rekursif primitif;
+pratélan kang padha uga bener kanggo $g$.
+Iki wangun ``èfèktif'' saka argumèn
 diagonalisasi Cantor.
 
-Kita uga bisa menehi tuladha kang luwih cetha
-saka fungsi komputabel kang dudu rekursif
-primitif. Umpamane, notasi $g^n(x)$ nglambangake
+Kita uga bisa mènèhi tuladha kang luwih cetha
+saka fungsi komputabèl kang dudu rekursif
+primitif. Upamané, notasi $g^n(x)$ nglambangaké
 $g(g(\dots g(x)))$, kanthi $n$ panyusunan
-$g$ kabeh; banjur tegese rerangken fungsi
+$g$ kabèh; banjur tegesé rerangkèn fungsi
 $g_0,g_1,\dots$ kanthi
 \begin{eqnarray*}
 g_0(x) & = & x+1 \\
 g_{n + 1}(x) & = & g_n^x(x)
 \end{eqnarray*}
-Kita bisa mriksa yen saben fungsi $g_n$
-rekursif primitif. Saben fungsi sabanjure
-tuwuh luwih cepet tinimbang kang sakdurunge;
+Kita bisa mriksa yèn saben fungsi $g_n$
+rekursif primitif. Saben fungsi sabanjuré
+tuwuh luwih cepet tinimbang kang sadurungé;
 $g_1(x)$ padha karo $2x$, $g_2(x)$ padha
-karo $2^x \cdot x$, lan $g_3(x)$ tuwuhe
-kurang luwih kaya tumpukan eksponen saka
+karo $2^x \cdot x$, lan $g_3(x)$ tuwuhé
+kurang luwih kaya tumpukan èksponèn saka
 $x$ angka $2$. Fungsi Ackermann--P\'eter
-pancen meh padha karo fungsi $G(x) = g_x(x)$,
-lan bisa dibuktekake yen fungsi iki tuwuh
+pancèn mèh padha karo fungsi $G(x) = g_x(x)$,
+lan bisa dibuktèkaké yèn fungsi iki tuwuh
 luwih cepet tinimbang fungsi rekursif
-primitif endi wae.
+primitif endi waé.
 
 Saiki kita bali menyang prakara enumerasi
-fungsi rekursif primitif. Elinga yen kita wis
-menehi notasi simbolis kanggo saben fungsi
+fungsi rekursif primitif. Élinga yèn kita wis
+mènèhi notasi simbolis kanggo saben fungsi
 rekursif primitif; mula cukup kanggo
 ngenumerasi notasi-notasi kasebut. Kita bisa
-menehi wilangan asli $\#(F)$ marang saben
-notasi $F$ kanthi rekursif kaya mangkene:
+mènèhi wilangan asli $\#(F)$ marang saben
+notasi $F$ kanthi rekursif kaya mangkéné:
 \begin{eqnarray*}
 \#(0) & = & \langle 0 \rangle \\
 \#(S) & = & \langle 1 \rangle \\
@@ -68,59 +68,59 @@ notasi $F$ kanthi rekursif kaya mangkene:
 3,k,l,\#(H),\#(G_0),\dots,\#(G_{k-1}) \rangle \\
 \#(\fn{Rec}_l[G,H]) & = & \langle 4, l, \#(G), \#(H) \rangle
 \end{eqnarray*}
-Ing kéné kita nggunakake kasunyatan yen saben
-rerangken wilangan bisa dianggep minangka
-wilangan asli, nganggo kode saka bagean sadurunge.
-Asile, saben kode oleh wilangan asli.
-Mesthi wae, sawenehing rerangken (lan mula
-sawenehing wilangan) ora cocog karo notasi;
-nanging kita bisa netepake $f_i$ dadi fungsi
+Ing kéné kita nggunakaké kasunyatan yèn saben
+rerangkèn wilangan bisa dianggep minangka
+wilangan asli, nganggo kode saka bagéyan sadurungé.
+Asilé, saben kode olèh wilangan asli.
+Mesthi waé, sawenèhing rerangkèn (lan mula
+sawenèhing wilangan) ora cocog karo notasi;
+nanging kita bisa netepaké $f_i$ dadi fungsi
 rekursif primitif unèr kang notasiné dikode
-dening $i$, yen $i$ ngode notasi kaya mangkono;
-yen ora, fungsi kasebut dadi fungsi konstan $0$.
-Kanthi mangkono, kita nduwé cara eksplisit
+déning $i$, yèn $i$ ngode notasi kaya mangkono;
+yèn ora, fungsi kasebut dadi fungsi konstan $0$.
+Kanthi mangkono, kita nduwé cara èksplisit
 kanggo ngenumerasi fungsi rekursif primitif
 unèr.
 
-(Pancen, sawenehing fungsi, kaya fungsi
+(Pancèn, sawenèhing fungsi, kaya fungsi
 konstan nol, bakal katon luwih saka sepisan
 ing dhaptar. Iki ora mung akibat saka cara
 pangodean, nanging uga amarga fungsi konstan
 nol nduwé luwih saka siji notasi. Mengko kita
-bakal weruh yen ulangan iki ora bisa disingkiri kanthi komputasi. Upamane,
-ora ana fungsi komputabel kang bisa mutusake
-apa sawiji notasi nglambangake fungsi
+bakal weruh yèn ulangan iki ora bisa disingkiri kanthi komputasi. Upamané,
+ora ana fungsi komputabèl kang bisa mutusaké
+apa sawiji notasi nglambangaké fungsi
 konstan nol utawa ora.)
 
 Saiki fungsi $g(x,y)$ bisa kita anggep
-ditetepake dening $f_x(y)$, kanthi $f_x$
-nuduhake enumerasi kang lagi wae diandharake.
-Kepiye kita ngerti yen $g(x,y)$ komputabel?
+ditetepaké déning $f_x(y)$, kanthi $f_x$
+nuduhaké enumerasi kang lagi waé diandharaké.
+Kepriyé kita ngerti yèn $g(x,y)$ komputabèl?
 Sacara intuitif iki cetha: kanggo ngitung
 $g(x,y)$, luwih dhisik ``bongkar'' $x$
 lan priksa apa iku notasi kanggo fungsi
-unèr. Yen iya, itung nilai fungsi kasebut
-kanggo input~$y$.
+unèr. Yèn iya, itung nilai fungsi kasebut
+kanggo masukan~$y$.
 
 \begin{tagblock}{TMs}
 \begin{digress}
-Mbokmenawa sampeyan wis yakin yen (kanthi
+Mbokmenawa sampeyan wis yakin yèn (kanthi
 upaya tartamtu!) kita bisa nulis program
-(umpamane ing Java utawa C++) kang nindakake
-iki; lan saiki kita bisa nggunakake tesis
-Church--Turing, kang nyatakake yen apa wae
-kang sacara intuitif komputabel bisa diitung
-dening mesin Turing.
+(upamané ing Java utawa C++) kang nindakaké
+iki; lan saiki kita bisa nggunakaké tèsis
+Church--Turing, kang nyatakaké yèn apa waé
+kang sacara intuitif komputabèl bisa diitung
+déning mesin Turing.
 
-Mesthi wae, cara kang luwih langsung kanggo
-nuduhake yen $g(x,y)$ komputabel yaiku
-ngandharake kanthi eksplisit mesin Turing
+Mesthi waé, cara kang luwih langsung kanggo
+nuduhaké yèn $g(x,y)$ komputabèl yaiku
+ngandharaké kanthi èksplisit mesin Turing
 kang ngitung fungsi kasebut. Kanthi mangkono,
-kita ora perlu nggunakake tesis Church--Turing
-utawa intuisi. Sedhela maneh kita bakal
-nduwé piranti kang cukup kanggo nuduhake
-yen $g(x,y)$ komputabel kanthi nggunakake
-model komputasi kang bisa \emph{ditiru}
+kita ora perlu nggunakaké tèsis Church--Turing
+utawa intuisi. Sedhéla manèh kita bakal
+nduwé piranti kang cukup kanggo nuduhaké
+yèn $g(x,y)$ komputabèl kanthi nggunakaké
+modèl komputasi kang bisa \emph{ditiru}
 ing mesin Turing, yaiku fungsi rekursif.
 \end{digress}
 \end{tagblock}

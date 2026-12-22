@@ -8,65 +8,65 @@
 
 \olfileid[jv]{fol}{syn}{fseq}
 
-\olsection{Urutan Pambentukan}
+\olsection{Rerangkèn Pambentukan}
 
-Nemtokake !!{formula}s liwat definisi induktif, lan teknik pelengkap
-kanggo mbuktekake sipat-sipat !!{formula}s liwat induksi, iku cara kang
-endah lan efisien. Nanging, bisa uga migunani kanggo ndeleng
-pambentukan !!{formula}s saka unsur paling dhasar, saka tahap siji menyang tahap sabanjure.
-Ing kene kita nindakake iki nganggo konsep \emph{urutan pambentukan}.
+Nemtokaké !!{formula}s liwat definisi induktif, lan tèknik pelengkap
+kanggo mbuktèkaké sipat-sipat !!{formula}s liwat induksi, iku cara kang
+éndah lan éfisièn. Nanging, bisa uga migunani kanggo ndeleng
+pambentukan !!{formula}s saka unsur paling dhasar, saka tahap siji menyang tahap sabanjuré.
+Ing kéné kita nindakaké iki nganggo konsèp \emph{rerangkèn pambentukan}.
 %
-Kanggo nuduhake carane terma lan !!{formula}s bisa dikenalake kanthi
-cara iki tanpa nyandhak definisi induktife, dhisik kita ngenalake
-konsep rerangken simbol sembarang kang dijupuk saka sawijining
+Kanggo nuduhaké carané terma lan !!{formula}s bisa dikenalaké kanthi
+cara iki tanpa nyandhak definisi induktifé, dhisik kita ngenalaké
+konsèp rerangkèn simbol sembarang kang dijupuk saka sawijining
 basa~$\Lang L$.
 
-\begin{defn}[Rerangken simbol]
+\begin{defn}[Rerangkèn simbol]
 \ollabel{defn:string}
 Upamana $\Lang L$ iku basa logika tataran kapisan. Sawijining
-\emph{rerangken~$\Lang L$} yaiku urutan winates simbol-simbol
-saka~$\Lang L$. Yen basa~$\Lang L$ wis cetha saka konteks, kita
-kerep nyebut rerangken~$\Lang L$ mung minangka \emph{rerangken}.
+\emph{rerangkèn~$\Lang L$} yaiku rerangkèn winates simbol-simbol
+saka~$\Lang L$. Yèn basa~$\Lang L$ wis cetha saka kontèks, kita
+kerep nyebut rerangkèn~$\Lang L$ mung minangka \emph{rerangkèn}.
 \end{defn}
 
 \begin{ex}
-Kanggo saben basa logika tataran kapisan $\Lang L$, kabeh
-!!{formula}s ing~$\Lang L$ iku rerangken~$\Lang L$, nanging kosok baline
-ora mesthi bener. Umpamane, \[)(\Obj v_0\lif\lexists\] iku
-rerangken~$\Lang L$ nanging dudu !!{formula} ing~$\Lang L$.
+Kanggo saben basa logika tataran kapisan $\Lang L$, kabèh
+!!{formula}s ing~$\Lang L$ iku rerangkèn~$\Lang L$, nanging kosok baliné
+ora mesthi bener. Upamané, \[)(\Obj v_0\lif\lexists\] iku
+rerangkèn~$\Lang L$ nanging dudu !!{formula} ing~$\Lang L$.
 \end{ex}
 
-\begin{defn}[Urutan pambentukan kanggo terma]
+\begin{defn}[Rerangkèn pambentukan kanggo terma]
 \ollabel{defn:fseq-trm}
-Urutan winates rerangken~$\Lang L$, yaiku $\tuple{t_0,\dotsc,t_n}$,
-iku \emph{urutan pambentukan} kanggo terma $t$ yen $t \ident t_n$
+Rerangkèn winates rerangkèn~$\Lang L$, yaiku $\tuple{t_0,\dotsc,t_n}$,
+iku \emph{rerangkèn pambentukan} kanggo terma $t$ yèn $t \ident t_n$
 lan kanggo saben $i \leq n$, $t_i$ iku !!a{variable} utawa
 !!a{constant}, utawa $\Lang L$ ngemot $k$-panggonan !!{function}~$f$
-lan ana $m_0,\dotsc,m_k < i$ saengga
-$t_i \ident f(t_{m_0},\dotsc,t_{m_k})$. Yen perlu mbedakake,
-kita nyebut urutan pambentukan kanggo terma minangka
-\emph{urutan pambentukan terma}.
+lan ana $m_0,\dotsc,m_k < i$ saéngga
+$t_i \ident f(t_{m_0},\dotsc,t_{m_k})$. Yèn perlu mbédakaké,
+kita nyebut rerangkèn pambentukan kanggo terma minangka
+\emph{rerangkèn pambentukan terma}.
 \end{defn}
 
 \begin{ex}
-Urutan
+Rerangkèn
 \[
     \tuple{\Obj c_0, \Obj v_0, \Atom{\Obj f^2_0}{\Obj c_0, \Obj v_0}, \Atom{\Obj f^1_0}{\Atom{\Obj f^2_0}{\Obj c_0, \Obj v_0}}}
 \]
-iku urutan pambentukan kanggo terma $\Atom{\Obj f^1_0}{\Atom{\Obj
+iku rerangkèn pambentukan kanggo terma $\Atom{\Obj f^1_0}{\Atom{\Obj
 f^2_0}{\Obj c_0, \Obj v_0}}$, semono uga
 \[
     \tuple{\Obj v_0, \Obj c_0, \Atom{\Obj f^2_0}{\Obj c_0, \Obj v_0}, \Atom{\Obj f^1_0}{\Atom{\Obj f^2_0}{\Obj c_0, \Obj v_0}}}.
 \]
 \end{ex}
 
-\begin{defn}[Urutan pambentukan kanggo formula]
+\begin{defn}[Rerangkèn pambentukan kanggo formula]
 \ollabel{defn:fseq-frm}
-Urutan winates rerangken~$\Lang L$, yaiku
-$\tuple{!A_0,\dotsc,!A_n}$, iku \emph{urutan pambentukan}
-kanggo~$!A$ yen $!A \ident !A_n$ lan kanggo saben $i \leq n$,
+Rerangkèn winates rerangkèn~$\Lang L$, yaiku
+$\tuple{!A_0,\dotsc,!A_n}$, iku \emph{rerangkèn pambentukan}
+kanggo~$!A$ yèn $!A \ident !A_n$ lan kanggo saben $i \leq n$,
 $!A_i$ iku !!{formula} atomik utawa ana $j,k < i$ lan
-!!a{variable}~$x$ saengga salah siji saka syarat iki lumaku:
+!!a{variable}~$x$ saéngga salah siji saka syarat iki lumaku:
 \begin{enumerate}
     \tagitem{prvNot}{$!A_i \ident \lnot !A_j$.}{}%
     \tagitem{prvAnd}{$!A_i \ident (!A_j \land !A_k)$.}{}%
@@ -76,8 +76,8 @@ $!A_i$ iku !!{formula} atomik utawa ana $j,k < i$ lan
     \tagitem{prvAll}{$!A_i \ident \lforall[x][!A_j]$.}{}%
     \tagitem{prvEx}{$!A_i \ident \lexists[x][!A_j]$.}{}%
 \end{enumerate}
-Yen perlu mbedakake, kita nyebut urutan pambentukan kanggo
-formula minangka \emph{urutan pambentukan formula}.
+Yèn perlu mbédakaké, kita nyebut rerangkèn pambentukan kanggo
+formula minangka \emph{rerangkèn pambentukan formula}.
 \end{defn}
 
 \begin{ex}
@@ -89,7 +89,7 @@ formula minangka \emph{urutan pambentukan formula}.
     \lexists[\Obj v_0][(\Atom{\Obj A^1_1}{\Obj c_1} \land \Atom{\Obj A^1_0}{\Obj v_0})]
 }
 \]
-iku urutan pambentukan kanggo
+iku rerangkèn pambentukan kanggo
 $\lexists[\Obj v_0][(\Atom{\Obj A^1_1}{\Obj
 c_1} \land \Atom{\Obj A^1_0}{\Obj v_0})]$, semono uga
 \begin{multline*}
@@ -103,64 +103,64 @@ c_1} \land \Atom{\Obj A^1_0}{\Obj v_0})]$, semono uga
 }.
 \end{multline*}
 %
-Kaya kang katon ing tuladha kapindho, urutan pambentukan bisa
-ngemot unsur kang ora perlu: !!{formula}s kang diulang utawa ora
-menehi sumbangan kanggo pambentukan.
+Kaya kang katon ing tuladha kapindho, rerangkèn pambentukan bisa
+ngemot ``sampah'': !!{formula}s kang diulang utawa ora
+mènèhi sumbangan kanggo pambentukan.
 \end{ex}
 
 \begin{prop}\ollabel{prop:formed}
-Saben !!{formula}~$!A$ ing~$\Frm[L]$ nduweni urutan pambentukan.
+Saben !!{formula}~$!A$ ing~$\Frm[L]$ nduwèni rerangkèn pambentukan.
 \end{prop}
 
 \begin{proof}
-Upamana $!A$ atomik. Mula urutan $\tuple{!A}$ iku
-urutan pambentukan kanggo~$!A$.
+Upamana $!A$ atomik. Mula rerangkèn $\tuple{!A}$ iku
+rerangkèn pambentukan kanggo~$!A$.
 %
-Saiki upamana $!B$ lan~$!C$ nduweni urutan pambentukan
+Saiki upamana $!B$ lan~$!C$ nduwèni rerangkèn pambentukan
 $\tuple{!B_0,\dotsc,!B_n}$ lan $\tuple{!C_0,\dotsc,!C_m}$
-miturut urutane.
+miturut urutané.
 %
 \begin{enumerate}
-  \tagitem{prvNot}{Yen $!A \ident \lnot !B$,
+  \tagitem{prvNot}{Yèn $!A \ident \lnot !B$,
       mula $\tuple{!B_0,\dotsc,!B_n,\lnot !B_n}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvAnd}{Yen $!A \ident (!B \land !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvAnd}{Yèn $!A \ident (!B \land !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \land !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvOr}{Yen $!A \ident (!B \lor !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvOr}{Yèn $!A \ident (!B \lor !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \lor !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvIf}{Yen $!A \ident (!B \lif !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvIf}{Yèn $!A \ident (!B \lif !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \lif !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvIff}{Yen $!A \ident (!B \liff !C)$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvIff}{Yèn $!A \ident (!B \liff !C)$,
       mula $\tuple{!B_0,\dotsc,!B_n,!C_0,\dotsc,!C_m,(!B_n \liff !C_m)}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvAll}{Yen $!A \ident \lforall[x][!B]$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvAll}{Yèn $!A \ident \lforall[x][!B]$,
       mula $\tuple{!B_0,\dotsc,!B_n,\lforall[x][!B_n]}$
-      iku urutan pambentukan kanggo~$!A$.}{}
-  \tagitem{prvEx}{Yen $!A \ident \lexists[x][!B]$,
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
+  \tagitem{prvEx}{Yèn $!A \ident \lexists[x][!B]$,
       mula $\tuple{!B_0,\dotsc,!B_n,\lexists[x][!B_n]}$
-      iku urutan pambentukan kanggo~$!A$.}{}
+      iku rerangkèn pambentukan kanggo~$!A$.}{}
 \end{enumerate}
 Miturut prinsip induksi tumrap !!{formula}s,
-saben !!{formula} nduweni urutan pambentukan.
+saben !!{formula} nduwèni rerangkèn pambentukan.
 \end{proof}
 
-Kita uga bisa mbuktekake kosok baline. Iki wigati amarga nuduhake
-yen rong cara kita kanggo nemtokake formula iku ekuivalen: asil
-loro-lorone padha. Iki uga ateges kita bisa mbuktekake teorema
-ngenani formula nganggo induksi biasa marang dawa urutan pambentukan.
+Kita uga bisa mbuktèkaké kosok baliné. Iki wigati amarga nuduhaké
+yèn rong cara kita kanggo nemtokaké formula iku ekuivalèn: asil
+loro-loroné padha. Iki uga ateges kita bisa mbuktèkaké teorema
+ngenani formula nganggo induksi biasa marang dawa rerangkèn pambentukan.
 
 \begin{lem}
 \ollabel{lem:fseq-init}
-Upamana $\tuple{!A_0,\dotsc,!A_n}$ iku urutan pambentukan
+Upamana $\tuple{!A_0,\dotsc,!A_n}$ iku rerangkèn pambentukan
 kanggo~$!A_n$, lan $k \leq n$. Mula $\tuple{!A_0,\dotsc,!A_k}$
-iku urutan pambentukan kanggo~$!A_k$.
+iku rerangkèn pambentukan kanggo~$!A_k$.
 \end{lem}
 
 \begin{proof}
-Latihan.
+Gladhèn.
 \end{proof}
 
 \begin{prob}
@@ -169,25 +169,25 @@ Buktèkna \olref[fol][syn][fseq]{lem:fseq-init}.
 
 \begin{thm}
 \ollabel{thm:fseq-frm-equiv}
-$\Frm[L]$ iku himpunan kabeh rerangken~$\Lang L$ kang awujud~$!A$
-saengga ana urutan pambentukan formula kanggo~$!A$.
+$\Frm[L]$ iku himpunan kabèh rerangkèn~$\Lang L$ kang awujud~$!A$
+saéngga ana rerangkèn pambentukan formula kanggo~$!A$.
 \end{thm}
 
 \begin{proof}
-Upamana $F$ iku himpunan kabeh rerangken simbol ing basa~$\Lang L$
-kang nduweni urutan pambentukan. Kita wis ndeleng ing
-\olref[fol][syn][fseq]{prop:formed} yen $\Frm[L] \subseteq F$,
-mula saiki kita mbuktekake kosok baline.
+Upamana $F$ iku himpunan kabèh rerangkèn simbol ing basa~$\Lang L$
+kang nduwèni rerangkèn pambentukan. Kita wis ndeleng ing
+\olref[fol][syn][fseq]{prop:formed} yèn $\Frm[L] \subseteq F$,
+mula saiki kita mbuktèkaké kosok baliné.
 
-Upamana $!A$ nduweni urutan pambentukan
-$\tuple{!A_0,\dotsc,!A_n}$. Kita mbuktekake yen
+Upamana $!A$ nduwèni rerangkèn pambentukan
+$\tuple{!A_0,\dotsc,!A_n}$. Kita mbuktèkaké yèn
 $!A \in \Frm[L]$ kanthi induksi kuwat marang~$n$.
-Hipotesis induksi kita yaiku saben rerangken simbol kang nduweni
-urutan pambentukan kanthi dawa $m < n$ ana ing
-$\Frm[L]$. Miturut definisi urutan pambentukan,
-$!A \ident !A_n$ lan rerangken pungkasan kasebut atomik,
+Hipotesis induksi kita yaiku saben rerangkèn simbol kang nduwèni
+rerangkèn pambentukan kanthi dawa $m < n$ ana ing
+$\Frm[L]$. Miturut definisi rerangkèn pambentukan,
+$!A \ident !A_n$ lan rerangkèn pungkasan kasebut atomik,
 utawa ana $j,k < n$
-saengga salah siji saka kasus ing ngisor iki lumaku:
+saéngga salah siji saka kasus ing ngisor iki lumaku:
 \begin{enumerate}
     \tagitem{prvNot}{$!A \ident \lnot !A_j$.}{}%
     \tagitem{prvAnd}{$!A \ident (!A_j \land !A_k)$.}{}%
@@ -197,73 +197,73 @@ saengga salah siji saka kasus ing ngisor iki lumaku:
     \tagitem{prvAll}{$!A \ident \lforall[x][!A_j]$.}{}%
     \tagitem{prvEx}{$!A \ident \lexists[x][!A_j]$.}{}%
 \end{enumerate}
-Saiki kita nalar miturut kasus. Yen $!A$ atomik, mula
-$!A_n \in \Frm[L_0]$. Yen ora, upamana
+Saiki kita nalar miturut kasus. Yèn $!A$ atomik, mula
+$!A_n \in \Frm[L_0]$. Yèn ora, upamana
 $!A \equiv (!A_j \land !A_k)$. Miturut
 \olref[fol][syn][fseq]{lem:fseq-init},
 $\tuple{!A_0,\dotsc,!A_j}$ lan $\tuple{!A_0,\dotsc,!A_k}$
-iku urutan pambentukan kanggo $!A_j$ lan~$!A_k$ miturut urutane.
-Amarga loro-lorone minangka bagean wiwitan sejati saka urutan
+iku rerangkèn pambentukan kanggo $!A_j$ lan~$!A_k$ miturut urutané.
+Amarga loro-loroné minangka bagéyan wiwitan sejati saka rerangkèn
 pambentukan kanggo~$!A$, dawané padha-padha luwih cilik tinimbang~$n$.
 Mula miturut hipotesis induksi, $!A_j$ lan~$!A_k$ ana ing~$\Frm[L_0]$,
 lan miturut definisi !!a{formula}, mangkono uga
-$(!A_j \land !A_k)$. Kasus liyane lumaku kanthi nalar kang padha.
+$(!A_j \land !A_k)$. Kasus liyané lumaku kanthi nalar kang padha.
 \end{proof}
 
-Urutan pambentukan kanggo terma nduweni sipat kang padha karo urutan
+Rerangkèn pambentukan kanggo terma nduwèni sipat kang padha karo rerangkèn
 pambentukan kanggo !!{formula}s.
 
 \begin{prop}
 \ollabel{prop:fseq-trm-equiv}
-$\Trm[L]$ iku himpunan kabeh rerangken~$\Lang L$ awujud $t$
-saengga ana urutan pambentukan terma kanggo~$t$.
+$\Trm[L]$ iku himpunan kabèh rerangkèn~$\Lang L$ awujud $t$
+saéngga ana rerangkèn pambentukan terma kanggo~$t$.
 \end{prop}
 
 \begin{proof}
-Latihan.
+Gladhèn.
 \end{proof}
 
 \begin{prob}
 Buktèkna \olref[fol][syn][fseq]{prop:fseq-trm-equiv}.
-Pituduh: gunakna cara kang padha karo kang digunakake ing bukti
+Pituduh: gunakna cara kang padha karo kang digunakaké ing bukti
 \olref[fol][syn][fseq]{thm:fseq-frm-equiv}.
 \end{prob}
 
-Ana rong jinis unsur kang ora perlu ing urutan pambentukan:
+Ana rong jinis ``sampah'' kang bisa ana ing rerangkèn pambentukan:
 unsur kang diulang lan unsur kang ora magepokan karo pambentukan
-formula utawa terma. Loro-lorone bisa disingkirake kanthi ndeleng
-urutan pambentukan minimal.
+!!{formula} utawa terma. Loro-loroné bisa disingkiraké kanthi ndeleng
+rerangkèn pambentukan minimal.
 
-\begin{defn}[Urutan pambentukan minimal]
+\begin{defn}[Rerangkèn pambentukan minimal]
 \ollabel{defn:minimal-fseq}
-Urutan pambentukan $\tuple{!A_0, \ldots, !A_n}$ kanggo
-formula~$!A$ iku \emph{urutan pambentukan minimal} kanggo~$!A$
-yen kanggo saben urutan pambentukan liyane~$s$ kanggo~$!A$,
-dawa~$s$ luwih gedhe utawa padha karo~$n+1$.
+Rerangkèn pambentukan $\tuple{!A_0, \ldots, !A_n}$ kanggo
+formula~$!A$ iku \emph{rerangkèn pambentukan minimal} kanggo~$!A$
+yèn kanggo saben rerangkèn pambentukan liyané~$s$ kanggo~$!A$,
+dawa~$s$ luwih gedhé utawa padha karo~$n+1$.
 
-Semono uga, urutan pambentukan $\tuple{t_0, \ldots, t_n}$
-kanggo terma~$t$ iku \emph{urutan pambentukan minimal}
-kanggo~$t$ yen kanggo saben urutan pambentukan liyane~$s$ kanggo~$t$,
-dawa~$s$ luwih gedhe utawa padha karo~$n+1$.
+Semono uga, rerangkèn pambentukan $\tuple{t_0, \ldots, t_n}$
+kanggo terma~$t$ iku \emph{rerangkèn pambentukan minimal}
+kanggo~$t$ yèn kanggo saben rerangkèn pambentukan liyané~$s$ kanggo~$t$,
+dawa~$s$ luwih gedhé utawa padha karo~$n+1$.
 \end{defn}
 
-Elinga yen sawijining formula utawa terma bisa duwe luwih saka
-siji urutan pambentukan minimal, nanging kabeh urutan kasebut
-ngemot rerangken kang persis padha.
+Élinga yèn sawijining formula utawa terma bisa duwé luwih saka
+siji rerangkèn pambentukan minimal, nanging kabèh rerangkèn kasebut
+ngemot rerangkèn kang persis padha.
 
 \begin{prop}
 \ollabel{prop:subformula-equivs}
-Syarat-syarat iki ekuivalen:
+Syarat-syarat iki ekuivalèn:
 \begin{enumerate}
     \item $!B$ iku sub-!!{formula} saka~$!A$.
-    \item $!B$ muncul ing saben urutan pambentukan kanggo~$!A$.
-    \item $!B$ muncul ing sawijining urutan pambentukan minimal
+    \item $!B$ muncul ing saben rerangkèn pambentukan kanggo~$!A$.
+    \item $!B$ muncul ing sawijining rerangkèn pambentukan minimal
       kanggo~$!A$.
 \end{enumerate}
 \end{prop}
 
 \begin{proof}
-Latihan.
+Gladhèn.
 \end{proof}
 
 \begin{prob}
@@ -271,9 +271,9 @@ Buktèkna \olref[fol][syn][fseq]{prop:subformula-equivs}.
 \end{prob}
 
 \begin{history}
-Urutan pambentukan dikenalake dening Raymond Smullyan ing
-buku teks \emph{First-Order Logic} \citep{Smullyan1968}.
-Sipat-sipat tambahan urutan pambentukan ditemtokake dening
+Rerangkèn pambentukan dikenalaké déning Raymond Smullyan ing
+buku ajar \emph{First-Order Logic} \citep{Smullyan1968}.
+Sipat-sipat tambahan rerangkèn pambentukan ditemtokaké déning
 \citet{Zuckerman1973}.
 \end{history}
 

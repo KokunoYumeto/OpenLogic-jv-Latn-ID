@@ -11,13 +11,13 @@
 
 
 \begin{defn}
-Relasi $R(\vec x)$ diarani rekursif primitif yen fungsi
-karakteristike,
+Relasi $R(\vec x)$ diarani rekursif primitif yèn fungsi
+karakteristiké,
 \[
 \Char{R}(\vec x) = \left\{
   \begin{array}{ll}
-  1 & \mbox{yen $R(\vec x)$} \\
-  0 & \mbox{yen ora}
+  1 & \mbox{yèn $R(\vec x)$} \\
+  0 & \mbox{yèn ora}
   \end{array}
 \right.
 \]
@@ -28,8 +28,8 @@ Kanthi tembung liya, nalika kita nyebut relasi rekursif
 primitif $R(\vec x)$, kang dimaksud yaiku relasi kanthi
 wujud $\Char{R}(\vec
 x) = 1$, ing ngendi $\Char{R}$ iku fungsi rekursif primitif
-kang ngasilake 1 utawa 0 kanggo sembarang input. Umpamane,
-relasi $\fn{IsZero}(x)$, kang bener yen lan mung yen $x = 0$,
+kang ngasilaké 1 utawa 0 kanggo sembarang masukan. Upamané,
+relasi $\fn{IsZero}(x)$, kang bener yèn lan mung yèn $x = 0$,
 cocog karo fungsi $\Char{\fn{IsZero}}$ kang ditegesi
 kanthi rekursi primitif:
 \begin{align*}
@@ -37,8 +37,8 @@ kanthi rekursi primitif:
 \Char{\fn{IsZero}}(x+1) & = 0.
 \end{align*}
 
-Cetha yen kita bisa nyusun komposisi relasi karo fungsi
-rekursif primitif liyane. Mula ing ngisor iki uga rekursif
+Cetha yèn kita bisa nyusun komposisi relasi karo fungsi
+rekursif primitif liyané. Mula ing ngisor iki uga rekursif
 primitif:
 \begin{enumerate}
 \item Relasi kesamaan, $x = y$, kang ditegesi kanthi
@@ -55,7 +55,7 @@ primitif:
 
 \begin{prop}
   Himpunan relasi rekursif primitif katutup tumrap operasi
-  Boolean, yaiku yen $P(\vec x)$ lan $Q(\vec x)$ rekursif
+  Boolean, yaiku yèn $P(\vec x)$ lan $Q(\vec x)$ rekursif
   primitif, mula relasi iki uga:
   \begin{enumerate}
   \item $\lnot P(\vec x)$
@@ -67,25 +67,25 @@ primitif:
 
 \begin{proof}
   Upamana $P(\vec x)$ lan $Q(\vec x)$ rekursif primitif,
-  yaiku fungsi karakteristike $\Char{P}$ lan $\Char{Q}$
-  rekursif primitif. Kita kudu nuduhake yen fungsi
-  karakteristik saka $\lnot P(\vec x)$ lan sakbanjure
+  yaiku fungsi karakteristiké $\Char{P}$ lan $\Char{Q}$
+  rekursif primitif. Kita kudu nuduhaké yèn fungsi
+  karakteristik saka $\lnot P(\vec x)$ lan sabanjuré
   uga rekursif primitif.
   \[
   \Char{\lnot P}(\vec x) = \begin{cases}
-    0 & \text{yen $\Char{P}(\vec x) = 1$}\\
-    1 & \text{yen ora}
+    0 & \text{yèn $\Char{P}(\vec x) = 1$}\\
+    1 & \text{yèn ora}
   \end{cases}
   \]
-  Kita bisa netepake $\Char{\lnot P}(\vec x)$ minangka
+  Kita bisa netepaké $\Char{\lnot P}(\vec x)$ minangka
   $1 \tsub \Char{P}(\vec x)$.
   \[
   \Char{P \land Q}(\vec x) = \begin{cases}
-    1 & \text{yen $\Char{P}(\vec x) = \Char{Q}(\vec x) = 1$}\\
-    0 & \text{yen ora}
+    1 & \text{yèn $\Char{P}(\vec x) = \Char{Q}(\vec x) = 1$}\\
+    0 & \text{yèn ora}
   \end{cases}
   \]
-  Kita bisa netepake $\Char{P \land Q}(\vec x)$ minangka
+  Kita bisa netepaké $\Char{P \land Q}(\vec x)$ minangka
   $\Char{P}(\vec x) \cdot
   \Char{Q}(\vec x)$ utawa minangka $\fn{min}(\Char{P}(\vec x), \Char{Q}(\vec
   x))$. Kanthi cara kang padha,
@@ -98,25 +98,24 @@ primitif:
 
 \begin{prop}
   Himpunan relasi rekursif primitif katutup tumrap
-  kuantifikasi mawa wates, yaiku yen $R(\vec x, z)$
+  kuantifikasi mawa wates, yaiku yèn $R(\vec x, z)$
   relasi rekursif primitif, mula relasi iki uga:
   \begin{align*}
     & \bforall{z < y}{R(\vec x, z)} \text{ lan}\\
     & \bexists{z < y}{R(\vec x, z)}.
   \end{align*}
   $\bforall{z < y}{R(\vec x, z)}$ bener kanggo $\vec x$
-  lan $y$ yen lan mung yen $R(\vec x, z)$ bener kanggo
+  lan $y$ yèn lan mung yèn $R(\vec x, z)$ bener kanggo
   saben~$z$ kang kurang saka~$y$; semono uga kanggo
   $\bexists{z < y}{R(\vec x, z)}$.
 \end{prop}
 
 \begin{proof}
   Miturut konvensi, $\bforall{z < 0}{R(\vec x, z)}$
-  dianggep bener (amarga ora ana $z$ kang kurang
-  saka~$0$) lan $\bexists{z < 0}{R(\vec x, z)}$
-  dianggep luput. Kuantor universal mawa wates tumindak
+  dianggep bener (amarga alesan kang sepélé yèn ora ana $z$ kang kurang saka~$0$) lan $\bexists{z < 0}{R(\vec x, z)}$
+  dianggep salah. Kuantor universal mawa wates tumindak
   kaya asil kali winates utawa minimum kang diulang,
-  yaiku yen $P(\vec x, y) \defiff \bforall{z <
+  yaiku yèn $P(\vec x, y) \defiff \bforall{z <
   y}{R(\vec x, z)}$, mula $\Char{P}(\vec x, y)$
   bisa ditegesi kanthi
   \begin{align*}
@@ -124,62 +123,62 @@ primitif:
     \Char{P}(\vec x, y+1) & =
     \fn{min}(\Char{P}(\vec x, y), \Char{R}(\vec x, y)).
   \end{align*}
-  Kuantifikasi eksistensial mawa wates uga bisa ditegesi
+  Kuantifikasi èksistènsial mawa wates uga bisa ditegesi
   nganggo $\fn{max}$. Utawa, bisa ditegesi saka
-  kuantifikasi universal mawa wates, nganggo ekuivalensi
+  kuantifikasi universal mawa wates, nganggo ekuivalènsi
   $\bexists{z < y}{R(\vec x, z)}
   \liff \lnot \bforall{z < y}{\lnot R(\vec x, z)}$.
-  Gatekna yen, umpamane, kuantor mawa wates kanthi
+  Gatèkna yèn, upamané, kuantor mawa wates kanthi
   wujud $\bexists{x \leq y}{\dots
-  x\dots}$ ekuivalen karo
+  x\dots}$ ekuivalèn karo
   $\bexists{x < y+1}{\dots x \dots}$.
 \end{proof}
 
 \begin{prob}
-  Tuduhna yen relasi telung panggonan $x \equiv y \mod n$
-  (kongruensi modulo~$n$) iku rekursif primitif.
+  Tuduhna yèn relasi telung panggonan $x \equiv y \mod n$
+  (kongruènsi modulo~$n$) iku rekursif primitif.
 \end{prob}
 
-Fungsi rekursif primitif liyane kang migunani yaiku
+Fungsi rekursif primitif liyané kang migunani yaiku
 fungsi kondisional, $\fn{cond}(x,y,z)$, kang ditegesi kanthi
 \begin{align*}
   \fn{cond}(x,y,z) & = \begin{cases}
-  y & \text{yen $x = 0$} \\
-  z & \text{yen ora}.
+  y & \text{yèn $x = 0$} \\
+  z & \text{yèn ora}.
 \end{cases}
 \intertext{Fungsi iki ditegesi kanthi rekursif liwat}
 \fn{cond}(0,y,z) & = y,\\
 \fn{cond}(x+1,y,z) & = z.
 \end{align*}
-Iki bisa digunakake kanggo mbenerake definisi fungsi
+Iki bisa digunakaké kanggo mbeneraké definisi fungsi
 rekursif primitif miturut kasus saka relasi rekursif primitif:
 
 \begin{prop}
-Yen $g_0(\vec x)$, \dots,~$g_m(\vec x)$ iku fungsi rekursif
+Yèn $g_0(\vec x)$, \dots,~$g_m(\vec x)$ iku fungsi rekursif
 primitif, lan $R_0(\vec
 x)$, \dots, $R_{m-1}(\vec x)$ iku relasi rekursif primitif,
 mula fungsi $f$ kang ditegesi kanthi
 \[
 f(\vec x) = \begin{cases}
-    g_0(\vec x) & \text{yen $R_0(\vec{x})$} \\
-    g_1(\vec x) & \text{yen $R_1(\vec{x})$ lan dudu $R_0(\vec{x})$} \\
+    g_0(\vec x) & \text{yèn $R_0(\vec{x})$} \\
+    g_1(\vec x) & \text{yèn $R_1(\vec{x})$ lan dudu $R_0(\vec{x})$} \\
     \vdots & \\
-    g_{m-1}(\vec x) & \text{yen $R_{m-1}(\vec{x})$ lan ora ana
-      syarat sadurunge kang bener}
+    g_{m-1}(\vec x) & \text{yèn $R_{m-1}(\vec{x})$ lan ora ana
+      syarat sadurungé kang bener}
     \\
-    g_m(\vec x) & \mbox{yen ora}
+    g_m(\vec x) & \mbox{yèn ora}
 \end{cases}
 \]
 uga rekursif primitif.
 \end{prop}
 
 \begin{proof}
-  Yen $m = 1$, iki mung fungsi kang ditegesi kanthi
+  Yèn $m = 1$, iki mung fungsi kang ditegesi kanthi
   \[
   f(\vec x) = \fn{cond}(\Char{\lnot R_0}(\vec x),g_0(\vec x),g_1(\vec
   x)).
   \]
-  Kanggo $m$ luwih gedhe tinimbang $1$, kita cukup
+  Kanggo $m$ luwih gedhé tinimbang $1$, kita cukup
   nyusun komposisi definisi kanthi wujud iki.
 \end{proof}
 \end{document}

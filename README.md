@@ -1,61 +1,64 @@
-<!-- olp-0c87d6b9-banner -->
-> **2026-12-21 (`OpenLogic@0c87d6b9`, `zref-clever`):** `main` now holds the uniform `locale/jv` tree on upstream `0c87d6b9` (all 722 content units, 11 photo credits, `INDEX.md`, single root `latexmkrc`, and `textbooks/sets-logic-computation/`). See [`INDEX.md`](INDEX.md) and release [`v2026-12-21`](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/tag/v2026-12-21). The earlier `a699128f` branch is preserved at [`archive/edition-2026-12`](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/archive/edition-2026-12). AI translation and build checks by OpenAI Codex (`GPT-6.3 Astra`, reasoning effort max); public GitHub synchronization by `Gemini 4 Neon` (Google) at extra high effort. No independent human or native-speaker review is claimed.
+# Open Logic Text: terjemahan basa Jawa
 
-# Open Logic — Basa Jawa
+Iki terjemahan basa Jawa saka [Open Logic Text](https://openlogicproject.org/), buku logika kang bébas lan modular kanggo mahasiswa kang wis nempuh kuliah pambuka logika formal. Isiné: himpunan, relasi, lan fungsi; logika proposisional lan logika tataran kapisan; teori model; komputabilitas; mesin Turing; ora jangkep; logika tataran kapindho; kalkulus lambda; logika mawa akèh nilai, logika modal, logika intuisionistik, lan kontrafaktual; teori bukti; teori himpunan; metodhe pambuktèn; lan sajarah logika.
 
-## Mbangun lan mbenerake
+**[Undhuh tèks jangkep (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/open-logic-complete-jv.pdf)**
 
-Klon repositori iki dadi locale/jv ing OpenLogic. Prentah ing ngisor iki mbangun tèks lengkap, versi debug, lan siji bab. Kirim pull request kanggo berkas ing content/. Delengen TERMS.tsv kanggo tetembungan lan bukak issue “tetembungan X becik diterjemahake dadi Y”.
+**Buku ajar:**
 
-```sh
-latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -pdf sets
-latexmk -pdf basics
-```
+- _[Himpunan, Logika, Komputasi](textbooks/sets-logic-computation)_, terjemahan buku _Sets, Logic, Computation_ anggitané Richard Zach: [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-print-cover-jv.pdf).
+- _[Ora Jangkep lan Komputabilitas](textbooks/incompleteness-computability)_ (_Incompleteness and Computability_): [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/ic-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/ic-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/ic-print-cover-jv.pdf).
+- _[Kothak lan Wajik](textbooks/boxes-and-diamonds)_ (_Boxes and Diamonds_): [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/bd-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/bd-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/bd-print-cover-jv.pdf).
+- _[Teori Himpunan: Pambuka Kabuka](textbooks/set-theory)_ (_Set Theory: An Open Introduction_): [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/settheory-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/settheory-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/settheory-print-cover-jv.pdf).
+- _[Logika Madya](textbooks/intermediate-logic)_ (_Intermediate Logic_): [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/il-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/il-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/il-print-cover-jv.pdf).
+- _[Kepriyé Yèn?](textbooks/what-if)_ (_What If?_): [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/wi-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/wi-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/wi-print-cover-jv.pdf).
+- _[Sekuen, Bukti, Tipe](textbooks/sequents-proofs-types)_ (_Sequents, Proofs, Types_): [kanggo maca ing layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/spt-screen-jv.pdf), [kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/spt-print-jv.pdf), [sampul cithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/spt-print-cover-jv.pdf).
 
+## Ngompilasi
 
-# Open Logic — Javanese
-
-Clone upstream OpenLogic, then clone this repository as `OpenLogic/locale/jv`. Start the following commands in `locale/jv`. The root `latexmkrc` selects pdf; a command started in a content subdirectory names its engine explicitly. Install TeX Live with the packages and fonts in BUILD.md.
+Repositori iki nganggo tata letak lokalisasi OpenLogic ([LOCALIZATION.md](https://github.com/OpenLogicProject/OpenLogic/blob/master/locale/LOCALIZATION.md)): klonen dadi `locale/jv` ing sajroning repositori OpenLogic. Butuh distribusi TeX kang anyar mawa latexmk. Berkas `latexmkrc` milih pdfLaTeX lan nambahi `-jv` ing jeneng PDF.
 
 ```sh
+git clone https://github.com/OpenLogicProject/OpenLogic
+cd OpenLogic/assets
+git clone https://github.com/OpenLogicProject/photos
+git clone https://github.com/OpenLogicProject/portraits
+cd ../locale
+git clone https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID jv
+cd jv
 latexmk open-logic-complete
-latexmk open-logic-debug
-cd content/sets-functions-relations/sets
-latexmk -pdf sets
-latexmk -pdf basics
+cd content/first-order-logic/completeness
+latexmk -r ../../../latexmkrc completeness
 ```
 
-Use the corresponding filename for any part, chapter, or standalone section. The files in `include/` are templates loaded by content files.
+Rong larik pungkasan ngompilasi siji bab. Pérangan liyané dikompilasi kanthi cara kang padha.
 
-Send a pull request changing a file under `content/`. For a terminology correction, consult `TERMS.tsv`, identify the token and its `set_in` location, and open an issue saying “term X should be translated as Y”. `STATUS.tsv` records the source revision and hashes. The 2e19d095 English baseline hash records that commit; separately documented proposed corrections are part of the translation's provenance.
+*In English:* this repository has the layout of an OpenLogic localization. Clone it as `locale/jv` of an OpenLogic checkout and run `latexmk` (pdfLaTeX) as above, on the complete text or on any section, chapter or part. Corrections are welcome as pull requests to the files in `content/`, or as remarks on a term (“X should be translated as Y”) in an issue.
 
-The original credits and licenses remain in this repository. This migration and its added documentation are AI-produced by GPT-6 Astra Pro in ChatGPT; the effort setting was not exposed. No human review is claimed.
+## Mbeneraké
 
-## Provenance and earlier instructions
+Kirimna koreksi tèks minangka *pull request* kanggo berkas ing `content/`. Yèn ana tetembungan kang becik diterjemahaké dadi tembung liya, bukaken *issue*: “tetembungan X becik diterjemahaké dadi Y”. Istilah-istilahé ana ing `open-logic-config.sty` lan [TERMS.tsv](TERMS.tsv).
 
-The supplied release instructions and credits are preserved byte for byte:
+## Krédit lan lisènsi
 
-- [README.md](edition/README.original.md)
+Tèks asliné anggitané [Open Logic Project](https://openlogicproject.org/) lan para panyumbangé. Asal-usul saben pérangan kacathet ing berkas-berkas ing `content/`.
 
-The commands above use the current common layout. Historical release and packaging commands remain in those linked originals.
+Terjemahan, panyuntingan, lan tata letaké digarap déning kacerdhasan gawéan (koleksi KokunoYumeto); durung ana manungsa kang mriksa.
 
-[Contribution guide](CONTRIBUTING.md) · [Terminology](TERMS.tsv) · [Source status](STATUS.tsv) · [Exact migration record](README_MIGRATION.json)
+- Terjemahan lan panyuntingan sadurungé: OpenAI Codex (GPT-5.6 Sol, GPT-6 Sol, lan GPT-6.1 Sol, reasoning effort ultra)
+- Panyelarasan karo tèks Inggris lan tata letak: GPT-6.0 Astra lan GPT-6 Astra (ChatGPT Pro)
+- Panggabungan bahan lan pamriksan: Claude Opus 5.5 (Anthropic, effort max)
+- Terjemahan, panyuntingan, lan tata letak miturut tèks Inggris revisi `0c87d6b9`: OpenAI Codex (GPT-6.3 Astra, reasoning effort max)
+- Pambandhingan karo tèks Inggris, sarta mbusak koreksi lan tambahané kita dhéwé supaya terjemahan mung manut tèks Inggris: Claude Opus 5.6 (Anthropic, effort high)
+- Tèks khusus *Sets, Logic, Computation*: OpenAI Codex (GPT-6.1 Sol lan GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), dibandhingaké karo tèks Inggris saiki déning Claude Opus 5.6 (Anthropic, effort high); tèks khusus enem buku ajar liyané: Claude Opus 5.6 (Anthropic, effort max), saka draf gawéané Gemini 4 Neon (Google, effort extra high)
+- Tata letak saiki, kompilasi, lan pamriksan: Claude Opus 5.6 (Anthropic, effort max)
+- Terbitan sadurungé, 21 Desember 2026: Gemini 4 Neon (Google, effort extra high)
+- Koordinasi: Floris Alderliefste
 
-[Published editions](EDITIONS.tsv)
+Andharan logika tataran kapisan uga nganggo karya Jeremy Avigad. Pethikan layang Hilbert marang Frege kapethik saka terjemahan basa Inggris déning Hans Kaal (*Philosophical and Mathematical Correspondence*, 1980, kaca 39–40).
 
-[LICENSE.md](LICENSE.md)
+Édhisi sadurungé, cathetan, lan rekamané ana ing cabang [archive/codex-layout-2026-12-21](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/archive/codex-layout-2026-12-21) lan [archive/edition-2026-12](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/tree/archive/edition-2026-12), sarta ing kaca [rilis](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases).
 
-[Earlier migrated README, preserved exactly](edition/README.before-instruction-migration.md)
+Tèks iki diterbitaké miturut [lisènsi Creative Commons Atribusi 4.0 Internasional](https://creativecommons.org/licenses/by/4.0/). [Foto-foto](https://github.com/OpenLogicProject/photos) duwé katemtuan dhéwé-dhéwé, kang kacathet ing Atribusi Foto ing pungkasané buku.
 
-This documentation was finalized by GPT-6 Astra, ChatGPT Pro mode, OLP_WHOLE_FINISH. AI-produced; no human review is claimed. New documentation: CC BY 4.0.
-
-
-## Berkas asil / Output filenames (26.12)
-
-- `open-logic-complete-jv.pdf`
-- `open-logic-debug-jv.pdf`
-
-The source filenames stay unchanged. `latexmk` writes `<source>-jv.pdf`, including commands run in `content/`. The matching auxiliary files use the same suffix. Each driver supplies its original basename as `\oljobname`, so the complete-text tags are loaded.
+[Terjemahan liyané](https://kokunoyumeto.github.io/OpenLogic-translations/)

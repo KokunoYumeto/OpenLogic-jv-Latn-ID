@@ -19,76 +19,76 @@ Mula $g$ uga !!{lambda definable}.
 \end{lem}
 
 \begin{proof}
-Gagasane kira-kira kaya mangkene. Yen
-diwenehi $x$, kita bakal nggunakake
-suku lambda titik tetep $Y$ kanggo
-netepake fungsi $h_x(n)$ kang nggoleki~$y$
+Gagasané kira-kira kaya mangkéné. Yèn
+diwènèhi $x$, kita bakal nggunakaké
+terma lambda titik tetep $Y$ kanggo
+netepaké fungsi $h_x(n)$ kang nggolèki~$y$
 wiwit saka~$n$; banjur $g(x)$ mung
-$h_x(0)$. Fungsi~$h_x$ bisa diwujudake
+$h_x(0)$. Fungsi~$h_x$ bisa diwujudaké
 minangka solusi persamaan titik tetep:
 \[
 h_x(n) \simeq
 \begin{cases}
-n & \text{yen $f(x,n) = 0$} \\
-h_x(n+1) & \text{yen ora.}
+n & \text{yèn $f(x,n) = 0$} \\
+h_x(n+1) & \text{yèn ora.}
 \end{cases}
 \]
 
-Mangkene rinciane. Amarga $f$ rekursif primitif, mula fungsi iki
-!!{lambda defined} dening sawijining
-suku $F$.
-Elinga yen kita uga duwe suku
-lambda~$D$, saengga
+Mangkéné rinciané. Amarga $f$ rekursif primitif, mula fungsi iki
+!!{lambda defined} déning sawijining
+terma $F$.
+Élinga yèn kita uga duwé terma
+lambda~$D$, saéngga
 $D(M, N, \bar{0}) \red M$ lan
 $D(M, N, \bar{1}) \red N$.
 Saiki kanggo sawetara wektu tetepna
 $x$; kanggo !!{lambda define} $h_x$
-kita kudu nemokake suku~$H$
+kita kudu nemokaké terma~$H$
 (kang gumantung marang~$x$)
 kang nyukupi
 \[
 H(\num{n}) \equiv D(\num{n}, H(S(\num{n})), F(x, \num{n})).
 \]
-Iki bisa ditindakake nganggo suku
+Iki bisa ditindakaké nganggo terma
 titik tetep~$Y$. Sepisanan, tetepna
-$U$ minangka suku
+$U$ minangka terma
 \[
 \lambd[h][\lambd[z][D(z,(h(Sz)),F(x,z))]],
 \]
-banjur tetepna $H$ minangka suku~$YU$.
-Gatekna yen siji-sijine variabel bebas
-ing~$H$ yaiku~$x$. Kita bakal nuduhake
-yen $H$ nyukupi persamaan ing ndhuwur.
+banjur tetepna $H$ minangka terma~$YU$.
+Gatèkna yèn siji-sijiné variabèl bébas
+ing~$H$ yaiku~$x$. Kita bakal nuduhaké
+yèn $H$ nyukupi persamaan ing ndhuwur.
 
-Miturut definisi $Y$, kita duwe
+Miturut definisi $Y$, kita duwé
 \[
 H = YU \equiv U(YU) = U(H).
 \]
-Mligine, kanggo saben wilangan asli~$n$,
-kita duwe
+Mliginé, kanggo saben wilangan asli~$n$,
+kita duwé
 \begin{align*}
 H(\num{n}) & \equiv U(H, \num{n}) \\
 & \red D(\num{n}, H(S(\num{n})), F(x, \num{n})),
 \end{align*}
-kaya kang dikarepake. Gatekna yen
+kaya kang dikarepaké. Gatèkna yèn
 nalika numeral $\num{m}$ disubstitusi
 kanggo~$x$ ing larik pungkasan,
-ekspresi kasebut direduksi dadi
-$\num{n}$ yen $F(\num{m},
+èksprèsi kasebut direduksi dadi
+$\num{n}$ yèn $F(\num{m},
 \num{n})$ direduksi dadi $\num{0}$,
 lan direduksi dadi
-$H(S(\num{n}))$ yen
+$H(S(\num{n}))$ yèn
 $F(\num{m}, \num{n})$ direduksi
-dadi numeral liyane.
+dadi numeral liyané.
 
-Kanggo ngrampungake bukti, tetepna
+Kanggo ngrampungaké bukti, tetepna
 $G$ minangka $\lambd[x][H(\num 0)]$.
 Banjur $G$ !!{lambda define}s~$g$;
-tegese, kanggo saben~$m$,
+tegesé, kanggo saben~$m$,
 $G(\num m)$ direduksi dadi
-$\overline {g(m)}$ yen $g(m)$
-nduweni nilai, lan ora nduweni
-wujud normal yen ora.
+$\overline {g(m)}$ yèn $g(m)$
+nduwèni nilai, lan ora nduwèni
+wujud normal yèn ora.
 \end{proof}
 
 \end{document}

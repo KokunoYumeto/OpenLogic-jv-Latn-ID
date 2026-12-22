@@ -11,13 +11,13 @@
 \olsection{Substitusi}
 
 \begin{defn}[Substitusi ing terma]
-Kita nemtokake $\Subst{s}{t}{x}$, yaiku asil saka \emph{nyubstitusikake}
-$t$ kanggo saben muncule~$x$ ing $s$, kanthi rekursif:
+Kita nemtokaké $\Subst{s}{t}{x}$, yaiku asil saka \emph{nyubstitusikaké}
+$t$ kanggo saben munculé~$x$ ing $s$, kanthi rekursif:
 \begin{enumerate}
 \item \indcase{s}{c}{$\Subst{\indfrm}{t}{x}$ mung $s$.}
 
 \item \indcase{s}{y}{$\Subst{\indfrm}{t}{x}$ uga mung~$s$,
-  yen $y$ iku variabel lan $y \not\ident x$.}
+  yèn $y$ iku variabèl lan $y \not\ident x$.}
 
 \item \indcase{s}{x}{$\Subst{\indfrm}{t}{x}$ yaiku~$t$.}
 
@@ -27,25 +27,25 @@ $t$ kanggo saben muncule~$x$ ing $s$, kanthi rekursif:
 \end{defn}
 
 \begin{defn}
-Terma~$t$ iku \emph{!!{free for}} $x$ ing $!A$ yen ora ana muncule
-bebas~$x$ ing $!A$ kang dumunung ing cakupan kuantor kang ngiket
-sawijining variabel ing~$t$.
+Terma~$t$ iku \emph{!!{free for}} $x$ ing $!A$ yèn ora ana munculé
+bébas~$x$ ing $!A$ kang dumunung ing cakupan kuantor kang ngiket
+sawijining variabèl ing~$t$.
 \end{defn}
 
 \begin{ex} ~
 \begin{enumerate}
-\item $\Obj v_8$ iku bebas kanggo $\Obj v_1$ ing $\lexists[\Obj
+\item $\Obj v_8$ iku bébas kanggo $\Obj v_1$ ing $\lexists[\Obj
   v_3]\Atom{\Obj A^2_4}{\Obj v_3,\Obj v_1}$
 
-\item $\Obj f^2_1(\Obj v_1, \Obj v_2)$ \emph{ora} bebas kanggo $\Obj
+\item $\Obj f^2_1(\Obj v_1, \Obj v_2)$ \emph{ora} bébas kanggo $\Obj
   v_0$ ing $\lforall[\Obj v_2]\Atom{\Obj A^2_4}{\Obj v_0,\Obj v_2}$
 \end{enumerate}
 \end{ex}
 
 \begin{defn}[Substitusi ing !!a{formula}]
-Yen $!A$ iku !!a{formula}, $x$~iku !!a{variable}, lan $t$~iku terma
+Yèn $!A$ iku !!a{formula}, $x$~iku !!a{variable}, lan $t$~iku terma
 kang !!{free for}~$x$ ing~$!A$, mula $\Subst{!A}{t}{x}$ yaiku asil saka
-nyubstitusikake $t$ kanggo kabeh muncule bebas~$x$ ing~$!A$.
+nyubstitusikaké $t$ kanggo kabèh munculé bébas~$x$ ing~$!A$.
 \begin{enumerate}
 \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\Subst{\indfrm}{t}{x}$
     yaiku $\lfalse$.}}{}
@@ -81,47 +81,47 @@ nyubstitusikake $t$ kanggo kabeh muncule bebas~$x$ ing~$!A$.
 
 \tagitem{prvAll}{
 \indcase{!A}{\lforall[y][!B]}{$\Subst{\indfrmp}{t}{x}$
-    yaiku $\lforall[y][\Subst{!B}{t}{x}]$, yen $y$ iku variabel
-    saliyane $x$; yen ora, $\Subst{\indfrmp}{t}{x}$
+    yaiku $\lforall[y][\Subst{!B}{t}{x}]$, yèn $y$ iku variabèl
+    saliyané $x$; yèn ora, $\Subst{\indfrmp}{t}{x}$
     mung $\indfrm$.}}{}
 
 \tagitem{prvEx}{
 \indcase{!A}{\lexists[y][!B]}{$\Subst{\indfrmp}{t}{x}$
-    yaiku $\lexists[y][\Subst{!B}{t}{x}]$, yen $y$ iku variabel
-    saliyane $x$; yen ora, $\Subst{\indfrmp}{t}{x}$
+    yaiku $\lexists[y][\Subst{!B}{t}{x}]$, yèn $y$ iku variabèl
+    saliyané $x$; yèn ora, $\Subst{\indfrmp}{t}{x}$
     mung $\indfrm$.}}{}
 \end{enumerate}
 \end{defn}
 
 \begin{explain}
-Gatekna yen substitusi bisa tanpa pangaribawa: yen $x$ ora muncul ing
+Gatèkna yèn substitusi bisa tanpa pangaribawa: yèn $x$ ora muncul ing
 $!A$ babar pisan, mula $\Subst{!A}{t}{x}$ mung~$!A$.
 
 Syarat manawa $t$ kudu !!{free for}~$x$ ing~$!A$ perlu kanggo
-nyingkirake kasus kaya ing ngisor iki. Yen $!A \ident \lexists[y][x < y]$
+nyingkiraké kasus kaya ing ngisor iki. Yèn $!A \ident \lexists[y][x < y]$
 lan $t \ident y$, mula $\Subst{!A}{t}{x}$ bakal dadi $\lexists[y][y <
-  y]$. Ing kasus iki, variabel bebas $y$ ditangkep dening
-kuantor $\lexists[y]$ nalika substitusi, lan iki ora dikarepake.
-Contone, kita pengin yen $\lforall[x][!B]$ bener, banjur
-$\Subst{!B}{t}{x}$ uga bener. Nanging gatekna
-$\lforall[x][\lexists[y][x < y]]$ (ing kene $!B$ yaiku $\lexists[y][x <
-  y]$). Iki ukara kang bener, upamane, tumrap wilangan asli:
-kanggo saben wilangan~$x$ ana wilangan~$y$ kang luwih gedhe tinimbang
-wilangan kasebut. Yen $y$ diidini dadi panggantos kanggo~$x$, kita bakal entuk
-$\Subst{!B}{y}{x} \ident \lexists[y][y < y]$, kang luput. Kita
-nyegah iki kanthi syarat supaya ora ana variabel bebas ing~$t$ kang
-bakal dadi kaiket dening kuantor ing~$!A$.
+  y]$. Ing kasus iki, variabèl bébas $y$ ``ditangkep'' déning
+kuantor $\lexists[y]$ nalika substitusi, lan iki ora dikarepaké.
+Tuladhané, kita péngin yèn $\lforall[x][!B]$ bener, banjur
+$\Subst{!B}{t}{x}$ uga bener. Nanging gatèkna
+$\lforall[x][\lexists[y][x < y]]$ (ing kéné $!B$ yaiku $\lexists[y][x <
+  y]$). Iki ukara kang bener, upamané, tumrap wilangan asli:
+kanggo saben wilangan~$x$ ana wilangan~$y$ kang luwih gedhé tinimbang
+wilangan kasebut. Yèn $y$ diidini dadi panggantos kanggo~$x$, kita bakal entuk
+$\Subst{!B}{y}{x} \ident \lexists[y][y < y]$, kang salah. Kita
+nyegah iki kanthi syarat supaya ora ana variabèl bébas ing~$t$ kang
+bakal dadi kaiket déning kuantor ing~$!A$.
 \end{explain}
 
-Kita kerep nggunakake pranatan ing ngisor iki supaya notasi ora
-ruwet: yen $!A$ iku !!a{formula} kang bisa ngemot !!{variable}~$x$
-kanthi bebas, kita uga nulis~$!A(x)$ kanggo nuduhake iki. Yen wis
-cetha $!A$ lan~$x$ kang dimaksud, lan $t$ iku terma (dianggep bebas
+Kita kerep nggunakaké pranatan ing ngisor iki supaya notasi ora
+ruwet: yèn $!A$ iku !!a{formula} kang bisa ngemot !!{variable}~$x$
+kanthi bébas, kita uga nulis~$!A(x)$ kanggo nuduhaké iki. Yèn wis
+cetha $!A$ lan~$x$ kang dimaksud, lan $t$ iku terma (dianggep bébas
 kanggo $x$ ing $!A(x)$), mula kita nulis $!A(t)$ minangka cekakan
-kanggo $\Subst{!A}{t}{x}$. Dadi, upamane, kita bisa ngarani
-$!A(t)$ sawijining instansi saka~$\lforall[x][!A(x)]$.
-Tegese, yen $!A$~iku sembarang !!{formula}, $x$~!!a{variable},
-lan $t$~terma kang bebas kanggo~$x$ ing~$!A$, mula
+kanggo $\Subst{!A}{t}{x}$. Dadi, upamané, kita bisa kandha, ``kita ngarani
+$!A(t)$ sawijining instansi saka~$\lforall[x][!A(x)]$.''
+Tegesé, yèn $!A$~iku sembarang !!{formula}, $x$~!!a{variable},
+lan $t$~terma kang bébas kanggo~$x$ ing~$!A$, mula
 $\Subst{!A}{t}{x}$ iku instansi saka~$\lforall[x][!A]$.
 
 \end{document}

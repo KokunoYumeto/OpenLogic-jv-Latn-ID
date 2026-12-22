@@ -8,176 +8,175 @@
 
 \olfileid[jv]{nml}{tab}{sou}
 
-\olsection{Kesahihan kanggo \Log{K}}
+\olsection{Kasahihan kanggo \Log{K}}
 
 \begin{editorial}
 Bukti kasahihan iki migunakaké manèh bukti kasahihan kanggo logika proposisional klasik, yaiku mbuktèkaké kabèh wiwit saka dhasar. Iki cocog yèn kita mbutuhaké bukti kasahihan kang bisa diwaca kanthi mandhiri. Yèn wis nyinaoni kasahihan tableau lumrah, akèh bab bakal dibalèni. Ana rancangan supaya bisa milih antarané vèrsi mandhiri lan vèrsi kang adhedhasar kasus nonmodal.
 \end{editorial}
 
 \begin{explain}
-  Kanggo nuduhake yen !!{tableau}s mawa prefiks iku sah, kita kudu
-  nuduhake yen manawa
+  Kanggo nuduhaké yèn !!{tableau}s mawa prefiks iku sahih, kita kudu
+  nuduhaké yèn manawa
   \[
   \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1], \sFmla{\False}{!A}[1]
   \]
-  nduweni !!{tableau} katutup, mula $!B_1, \dots, !B_n \Entails !A$.
-  Luwih gampang mbuktekake kontraposisine: yen ana $\mModel{M}$ lan
-  donya~$w$ kang nyukupi $\mSat{M}{!B_i}[w]$ kanggo kabeh $i=1$,
+  nduwèni !!{tableau} katutup, mula $!B_1, \dots, !B_n \Entails !A$.
+  Luwih gampang mbuktèkaké kontraposisiné: yèn ana $\mModel{M}$ lan
+  donya~$w$ kang nyukupi $\mSat{M}{!B_i}[w]$ kanggo kabèh $i=1$,
   \dots,~$n$, nanging $\mSat/{M}{!A}[w]$, mula ora ana !!{tableau}
-  kang bisa katutup. Kontramodel mangkono nuduhake yen asumsi wiwitan
-  !!{tableau} bisa dicukupi. Strategi buktine yaiku nuduhake yen saben
+  kang bisa katutup. Kontramodèl mangkono nuduhaké yèn asumsi wiwitan
+  !!{tableau} bisa dicukupi. Stratègi buktiné yaiku nuduhaké yèn saben
   !!{formula}s mawa prefiks ing sawijining cabang !!a{tableau} bisa
-  dicukupi, ngetrapake aturan apa wae bakal ngasilake paling ora siji
-  cabang kang wis dikembangake lan isih bisa dicukupi. Amarga cabang
+  dicukupi, ngetrapaké aturan apa waé bakal ngasilaké paling ora siji
+  cabang kang wis dikembangaké lan isih bisa dicukupi. Amarga cabang
   katutup ora bisa dicukupi, saben !!{tableau} kanggo himpunan
-  !!{formula}s mawa prefiks kang bisa dicukupi mesthi nduweni paling
+  !!{formula}s mawa prefiks kang bisa dicukupi mesthi nduwèni paling
   ora siji cabang bukak.
 
-  Kanggo ngetrapake strategi iki ing kasus modal, definisi ``bisa
-  dicukupi'' kudu diambakake menyang model modal lan prefiks. Sawise
-  iku, buktine dadi langsung.
+  Kanggo ngetrapaké stratègi iki ing kasus modal, definisi ``bisa
+  dicukupi'' kudu diambakaké menyang modèl modal lan prefiks. Nanging kanthi definisi iku, buktiné langsung.
 \end{explain}
 
 \begin{defn}
-  Upamane $P$ sawijining himpunan prefiks, yaiku $P \subseteq (\PosInt)^*
-  \setminus \{\emptyseq\}$, lan upamane $\mModel{M}$ sawijining model.
+  Upamané $P$ sawijining himpunan prefiks, yaiku $P \subseteq (\PosInt)^*
+  \setminus \{\emptyseq\}$, lan upamané $\mModel{M}$ sawijining modèl.
   Fungsi~$f\colon P \to W$ iku \emph{interpretasi saka}~$P$
-  ing~$\mModel{M}$ yen, saben $\sigma$ lan $\sigma.n$ loro-lorone
+  ing~$\mModel{M}$ yèn, saben $\sigma$ lan $\sigma.n$ loro-loroné
   ana ing~$P$, mula $Rf(\sigma)f(\sigma.n)$.
 
-  Relatif marang interpretasi prefiks~$P$, kita bisa netepake:
+  Relatif marang interpretasi prefiks~$P$, kita bisa netepaké:
   \begin{enumerate}
-  \item $\mModel{M}$ nyukupi $\sFmla{\True}{!A}[\sigma]$ yen lan mung yen
+  \item $\mModel{M}$ nyukupi $\sFmla{\True}{!A}[\sigma]$ yèn lan mung yèn
     $\mSat{M}{!A}[f(\sigma)]$.
-  \item $\mModel{M}$ nyukupi $\sFmla{\False}{!A}[\sigma]$ yen lan mung yen
+  \item $\mModel{M}$ nyukupi $\sFmla{\False}{!A}[\sigma]$ yèn lan mung yèn
     $\mSat/{M}{!A}[f(\sigma)]$.
   \end{enumerate}
 \end{defn}
 
 \begin{defn}
-  Upamane $\Gamma$ sawijining himpunan !!{formula}s mawa prefiks, lan
-  $P(\Gamma)$ himpunan prefiks kang katon ing kono. Yen $f$
+  Upamané $\Gamma$ sawijining himpunan !!{formula}s mawa prefiks, lan
+  $P(\Gamma)$ himpunan prefiks kang katon ing kono. Yèn $f$
   interpretasi saka~$P(\Gamma)$ ing $\mModel{M}$, kita nyebut
   $\mModel{M}$ nyukupi $\Gamma$ relatif marang~$f$,
-  $\mSat{M}{\Gamma}[f]$, yen $\mModel{M}$ nyukupi saben !!{formula}
+  $\mSat{M}{\Gamma}[f]$, yèn $\mModel{M}$ nyukupi saben !!{formula}
   mawa prefiks ing~$\Gamma$ relatif marang~$f$. $\Gamma$
-  \emph{bisa dicukupi} yen lan mung yen ana model~$\mModel{M}$ lan
+  \emph{bisa dicukupi} yèn lan mung yèn ana modèl~$\mModel{M}$ lan
   interpretasi~$f$ saka $P(\Gamma)$ kang nyukupi
   $\mSat{M}{\Gamma}[f]$.
 \end{defn}
 
 \begin{prop}
-  Yen $\Gamma$ ngemot $\sFmla{\True}{!A}[\sigma]$ lan
+  Yèn $\Gamma$ ngemot $\sFmla{\True}{!A}[\sigma]$ lan
   $\sFmla{\False}{!A}[\sigma]$, kanggo sawijining !!{formula}~$!A$
   lan prefiks~$\sigma$, mula $\Gamma$ ora bisa dicukupi.
 \end{prop}
 
 \begin{proof}
-  Ora bisa ana model~$\mModel{M}$ lan interpretasi~$f$ saka
+  Ora bisa ana modèl~$\mModel{M}$ lan interpretasi~$f$ saka
   $P(\Gamma)$ kang nyukupi $\mSat{M}{!A}[f(\sigma)]$ lan
   $\mSat/{M}{!A}[f(\sigma)]$.
 \end{proof}
 
-\begin{thm}[Kesahihan]
+\begin{thm}[Kasahihan]
   \ollabel{thm:tableau-soundness}
-  Yen $\Gamma$ nduweni !!{tableau} katutup, $\Gamma$ ora bisa dicukupi.
+  Yèn $\Gamma$ nduwèni !!{tableau} katutup, $\Gamma$ ora bisa dicukupi.
 \end{thm}
 
 \begin{proof}
-Cabang saka !!a{tableau} diarani bisa dicukupi yen lan mung yen
+Cabang saka !!a{tableau} diarani bisa dicukupi yèn lan mung yèn
 himpunan !!{signed formula}s ing cabang iku bisa dicukupi; !!a{tableau}
-diarani bisa dicukupi yen ngemot paling ora siji cabang kang bisa
+diarani bisa dicukupi yèn ngemot paling ora siji cabang kang bisa
 dicukupi.
 
-Kita nuduhake pratelan iki: ngambakake !!{tableau} kang bisa dicukupi
-kanthi salah siji aturan inferensi mesthi ngasilake !!{tableau} kang
-isih bisa dicukupi. Iki bakal mbuktekake teorema: saben !!{tableau}
-katutup diasilake kanthi ngetrapake aturan inferensi marang
-!!{tableau} kang mung dumadi saka asumsi saka~$\Gamma$. Dadi yen
+Kita nuduhaké pratélan iki: ngambakaké !!{tableau} kang bisa dicukupi
+kanthi salah siji aturan inferènsi mesthi ngasilaké !!{tableau} kang
+isih bisa dicukupi. Iki bakal mbuktèkaké teorema: saben !!{tableau}
+katutup diasilaké kanthi ngetrapaké aturan inferènsi marang
+!!{tableau} kang mung dumadi saka asumsi saka~$\Gamma$. Dadi yèn
 $\Gamma$ bisa dicukupi, saben !!{tableau} kanggo himpunan iku uga bisa
 dicukupi. Nanging !!{tableau} katutup cetha ora bisa dicukupi, amarga
-kabeh cabange katutup lan cabang katutup ora bisa dicukupi.
+kabèh cabangé katutup lan cabang katutup ora bisa dicukupi.
 
-Upamane kita nduweni !!{tableau} kang bisa dicukupi, yaiku
-!!a{tableau} kang nduweni paling ora siji cabang kang bisa dicukupi.
-Ngetrapake aturan inferensi bisa nambah !!{signed formula}s ing
-sawijining cabang utawa mecah cabang dadi loro. Yen !!{tableau} duwe
-cabang kang bisa dicukupi lan ora diambakake dening aturan kasebut,
-cabang iku tetep bisa dicukupi ing !!{tableau} kang wis dikembangake,
-mula tableau kang wis dikembangake uga bisa dicukupi. Dadi kita mung
-kudu nggatekake kasus nalika aturan ditrapake marang cabang kang bisa
+Upamané kita nduwèni !!{tableau} kang bisa dicukupi, yaiku
+!!a{tableau} kang nduwèni paling ora siji cabang kang bisa dicukupi.
+Ngetrapaké aturan inferènsi bisa nambah !!{signed formula}s ing
+sawijining cabang utawa mecah cabang dadi loro. Yèn !!{tableau} duwé
+cabang kang bisa dicukupi lan ora diambakaké déning aturan kasebut,
+cabang iku tetep bisa dicukupi ing !!{tableau} kang wis dikembangaké,
+mula tableau kang wis dikembangaké uga bisa dicukupi. Dadi kita mung
+kudu nggatèkaké kasus nalika aturan ditrapaké marang cabang kang bisa
 dicukupi.
 
-Upamane $\Gamma$ himpunan !!{signed formula}s ing cabang kasebut,
+Upamané $\Gamma$ himpunan !!{signed formula}s ing cabang kasebut,
 lan $\sFmla{S}{!A}[\sigma] \in \Gamma$ iku !!{signed formula} kang
-dikenani aturan. Yen aturan iku ora mecah cabang, kita kudu nuduhake
-yen cabang kang wis dikembangake, yaiku $\Gamma$ bebarengan karo
-kesimpulan aturan iku, isih bisa dicukupi. Yen aturan iku mecah cabang,
-kita kudu nuduhake yen paling ora siji saka rong cabang asile bisa
+dikenani aturan. Yèn aturan iku ora mecah cabang, kita kudu nuduhaké
+yèn cabang kang wis dikembangaké, yaiku $\Gamma$ bebarengan karo
+kesimpulan aturan iku, isih bisa dicukupi. Yèn aturan iku mecah cabang,
+kita kudu nuduhaké yèn paling ora siji saka rong cabang asilé bisa
 dicukupi.
 \tagfalse{prvDiamond}
-Kaping pisan, kita nggatekake inferensi kang bisa ditindakake mung nganggo siji premis.
+Kaping pisan, kita nggatèkaké inferènsi kang bisa ditindakaké mung nganggo siji premis.
 \begin{enumerate}
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lnot}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lnot}$ marang
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Banjur cabang kang
-  wis diambakake ngemot !!{signed formula}s $\Gamma \cup
-  \{\sFmla{\False}{!B}[\sigma]\}$. Upamane $\mSat{M}{\Gamma}[f]$.
-  Mligine, $\mSat{M}{\lnot !B}[f(\sigma)]$. Mula,
+  wis diambakaké ngemot !!{signed formula}s $\Gamma \cup
+  \{\sFmla{\False}{!B}[\sigma]\}$. Upamané $\mSat{M}{\Gamma}[f]$.
+  Mliginé, $\mSat{M}{\lnot !B}[f(\sigma)]$. Mula,
   $\mSat/{M}{!B}[f(\sigma)]$, yaiku $\mModel{M}$ nyukupi
   $\sFmla{\False}{!B}[\sigma]$ relatif marang~$f$.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lnot}$ marang
-  $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\land}$ marang
-  $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilake
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lnot}$ marang
+  $\sFmla{\False}{\lnot !B}[\sigma] \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\land}$ marang
+  $\sFmla{\True}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilaké
   rong !!{signed formula}s anyar ing cabang:
-  $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$. Upamane
-  $\mSat{M}{\Gamma}[f]$, mligine $\mSat{M}{!B \land
+  $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$. Upamané
+  $\mSat{M}{\Gamma}[f]$, mliginé $\mSat{M}{!B \land
     !C}[f(\sigma)]$. Banjur $\mSat{M}{!B}[f(\sigma)]$ lan
   $\mSat{M}{!C}[f(\sigma)]$. Iki ateges $\mModel{M}$ nyukupi
   $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$
-  loro-lorone relatif marang~$f$.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lor}$ marang
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lif}$ marang
-  $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Iki ngasilake rong
+  loro-loroné relatif marang~$f$.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lor}$ marang
+  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lif}$ marang
+  $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Iki ngasilaké rong
   !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}[\sigma]$ lan
-  $\sFmla{\False}{!C}[\sigma]$. Upamane
-  $\mSat{M}{\Gamma}[f]$, mligine
+  $\sFmla{\False}{!C}[\sigma]$. Upamané
+  $\mSat{M}{\Gamma}[f]$, mliginé
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$. Banjur
   $\mSat{M}{!B}[f(\sigma)]$ lan
   $\mSat/{M}{!C}[f(\sigma)]$. Iki ateges
   $\mModel{M}, f$ nyukupi
-  $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\False}{!C}[\sigma]$ loro-lorone.
+  $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\False}{!C}[\sigma]$ loro-loroné.
 
 \iftag{prvBox}{%
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\Box}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\Box}$ marang
   $\sFmla{\True}{\Box !B}[\sigma] \in \Gamma$:
-  \iftag{probBox}{Gladhen.}{Iki nambah !!{signed
+  \iftag{probBox}{Gladhèn.}{Iki nambah !!{signed
       formula}~$\sFmla{\True}{!B}[\sigma.n]$ anyar ing cabang, kanggo
     sawijining $\sigma.n \in P(\Gamma)$ (amarga $\sigma.n$ kudu wis
-    dienggo). Upamane $\mSat{M}{\Gamma}[f]$, mligine $\mSat{M}{\Box
+    dienggo). Upamané $\mSat{M}{\Gamma}[f]$, mliginé $\mSat{M}{\Box
       !B}[f(\sigma)]$. Amarga $f$ interpretasi prefiks lan
-    $\sigma$ uga $\sigma.n \in P(\Gamma)$, kita ngerti yen
+    $\sigma$ uga $\sigma.n \in P(\Gamma)$, kita ngerti yèn
     $Rf(\sigma)f(\sigma.n)$. Mula $\mSat{M}{!B}[f(\sigma.n)]$,
     yaiku $\mModel{M}, f$ nyukupi $\sFmla{\True}{!B}[\sigma.n]$.}
 
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\Box}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\Box}$ marang
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
-  \iftag{probBox}{Gladhen.}{Iki ngasilake !!{signed
+  \iftag{probBox}{Gladhèn.}{Iki ngasilaké !!{signed
       formula}~$\sFmla{\False}{!A}[\sigma.n]$ anyar, kanthi $\sigma.n$
     minangka prefiks anyar ing cabang, yaiku $\sigma.n \notin P(\Gamma)$.
     Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan
     interpretasi~$f$ saka $P(\Gamma)$ kang nyukupi $\mSat{M}{\Gamma}[f]$,
-    mligine $\mSat/{M}{\Box !B}[f(\sigma)]$. Kita kudu nuduhake
-    yen $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$ bisa
-    dicukupi. Kanggo iku, kita netepake interpretasi saka $P(\Gamma)
-    \cup \{\sigma.n\}$ kaya mangkene.
+    mliginé $\mSat/{M}{\Box !B}[f(\sigma)]$. Kita kudu nuduhaké
+    yèn $\Gamma \cup \{\sFmla{\False}{!B}[\sigma.n]\}$ bisa
+    dicukupi. Kanggo iku, kita netepaké interpretasi saka $P(\Gamma)
+    \cup \{\sigma.n\}$ kaya mangkéné.
 
   Amarga $\mSat/{M}{\Box !B}[f(\sigma)]$, ana $w \in W$ kang nyukupi
-  $Rf(\sigma)w$ lan $\mSat/{M}{!B}[w]$. Upamane $f'$ padha karo $f$,
-  kajaba yen $f'(\sigma.n) = w$. Amarga $f'(\sigma) = f(\sigma)$ lan
+  $Rf(\sigma)w$ lan $\mSat/{M}{!B}[w]$. Upamané $f'$ padha karo $f$,
+  kajaba yèn $f'(\sigma.n) = w$. Amarga $f'(\sigma) = f(\sigma)$ lan
   $Rf(\sigma)w$, kita entuk $Rf'(\sigma)f'(\sigma.n)$, mula $f'$ iku
-  interpretasi saka $P(\Gamma) \cup \{\sigma.n\}$. Cetha yen
+  interpretasi saka $P(\Gamma) \cup \{\sigma.n\}$. Cetha yèn
   $\mSat/{M}{!B}[f'(\sigma.n)]$. Amarga $f(\sigma') = f'(\sigma')$
   kanggo saben prefiks $\sigma' \in P(\Gamma)$,
   $\mSat{M}{\Gamma}[f']$. Mula $\mModel{M}, f'$ nyukupi $\Gamma \cup
@@ -185,57 +184,57 @@ Kaping pisan, kita nggatekake inferensi kang bisa ditindakake mung nganggo siji 
   }{}
 
 \iftag{prvDiamond}{%
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\Diamond}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\Diamond}$ marang
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
-  \iftag{probDiamond}{Gladhen.}{Iki ngasilake !!{signed
+  \iftag{probDiamond}{Gladhèn.}{Iki ngasilaké !!{signed
       formula}~$\sFmla{\True}{!A}[\sigma.n]$ anyar, kanthi $\sigma.n$
     minangka prefiks anyar ing cabang, yaiku $\sigma.n \notin P(\Gamma)$.
     Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan
     interpretasi~$f$ saka $P(\Gamma)$ kang nyukupi $\mSat{M}{\Gamma}[f]$,
-    mligine $\mSat{M}{\Diamond !B}[f(\sigma)]$. Kita kudu nuduhake
-    yen $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$ bisa
-    dicukupi. Kanggo iku, kita netepake interpretasi saka $P(\Gamma)
-    \cup \{\sigma.n\}$ kaya mangkene.
+    mliginé $\mSat{M}{\Diamond !B}[f(\sigma)]$. Kita kudu nuduhaké
+    yèn $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n]\}$ bisa
+    dicukupi. Kanggo iku, kita netepaké interpretasi saka $P(\Gamma)
+    \cup \{\sigma.n\}$ kaya mangkéné.
 
   Amarga $\mSat{M}{\Diamond !B}[f(\sigma)]$, ana $w \in W$ kang nyukupi
-  $Rf(\sigma)w$ lan $\mSat{M}{!B}[w]$. Upamane $f'$ padha karo $f$,
-  kajaba yen $f'(\sigma.n) = w$. Amarga $f'(\sigma) = f(\sigma)$ lan
+  $Rf(\sigma)w$ lan $\mSat{M}{!B}[w]$. Upamané $f'$ padha karo $f$,
+  kajaba yèn $f'(\sigma.n) = w$. Amarga $f'(\sigma) = f(\sigma)$ lan
   $Rf(\sigma)w$, kita entuk $Rf'(\sigma)f'(\sigma.n)$, mula $f'$ iku
-  interpretasi saka $P(\Gamma) \cup \{\sigma.n\}$. Cetha yen
+  interpretasi saka $P(\Gamma) \cup \{\sigma.n\}$. Cetha yèn
   $\mSat{M}{!B}[f'(\sigma.n)]$. Amarga $f(\sigma') = f'(\sigma')$
   kanggo saben prefiks $\sigma' \in P(\Gamma)$,
   $\mSat{M}{\Gamma}[f']$. Mula $\mModel{M}, f'$ nyukupi $\Gamma \cup
   \{\sFmla{\True}{!B}[\sigma.n]\}$.}
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\Diamond}$ marang
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\Diamond}$ marang
   $\sFmla{\False}{\Diamond !B}[\sigma] \in \Gamma$:
-  \iftag{probDiamond}{Gladhen.}{Iki nambah !!{signed
+  \iftag{probDiamond}{Gladhèn.}{Iki nambah !!{signed
       formula}~$\sFmla{\False}{!B}[\sigma.n]$ anyar ing cabang,
     kanggo sawijining $\sigma.n \in P(\Gamma)$ (amarga $\sigma.n$
-    kudu wis dienggo). Upamane $\mSat{M}{\Gamma}[f]$, mligine
+    kudu wis dienggo). Upamané $\mSat{M}{\Gamma}[f]$, mliginé
     $\mSat/{M}{\Diamond
       !B}[f(\sigma)]$. Amarga $f$ interpretasi prefiks lan
-    $\sigma$ uga $\sigma.n \in P(\Gamma)$, kita ngerti yen
+    $\sigma$ uga $\sigma.n \in P(\Gamma)$, kita ngerti yèn
     $Rf(\sigma)f(\sigma.n)$. Mula $\mSat/{M}{!B}[f(\sigma.n)]$,
     yaiku $\mModel{M}, f$ nyukupi $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Saiki kita nggatekake inferensi kang bisa ditindakake nganggo rong premis.
+Saiki kita nggatèkaké inferènsi kang bisa ditindakaké nganggo rong premis.
 \begin{enumerate}
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\land}$ marang
-  $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilake
-  rong cabang: cabang kiwa nerusake liwat
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\land}$ marang
+  $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilaké
+  rong cabang: cabang kiwa nerusaké liwat
   $\sFmla{\False}{!B}[\sigma]$ lan cabang tengen liwat
-  $\sFmla{\False}{!C}[\sigma]$. Upamane $\mSat{M}{\Gamma}[f]$,
-  mligine $\mSat/{M}{!B \land !C}[f(\sigma)]$. Banjur
+  $\sFmla{\False}{!C}[\sigma]$. Upamané $\mSat{M}{\Gamma}[f]$,
+  mliginé $\mSat/{M}{!B \land !C}[f(\sigma)]$. Banjur
   $\mSat/{M}{!B}[f(\sigma)]$ utawa $\mSat/{M}{!C}[f(\sigma)]$.
   Ing kasus kapisan, $\mModel{M}, f$ nyukupi
   $\sFmla{\False}{!B}[\sigma]$, yaiku cabang kiwa bisa dicukupi.
   Ing kasus kapindho, $\mModel{M}, f$ nyukupi
   $\sFmla{\False}{!C}[\sigma]$, yaiku cabang tengen bisa dicukupi.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lor}$ marang
-    $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lif}$ marang
-    $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$: Gladhen.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lor}$ marang
+    $\sFmla{\True}{!B \lor !C}[\sigma] \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lif}$ marang
+    $\sFmla{\True}{!B \lif !C}[\sigma] \in \Gamma$: Gladhèn.
 \end{enumerate}
 \end{proof}
 
@@ -245,27 +244,27 @@ Jangkepna bukti \olref[nml][tab][sou]{thm:tableau-soundness}.
 
 \begin{cor}
 \ollabel{cor:entailment-soundness}
-Yen $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
+Yèn $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
 \end{cor}
 
 \begin{proof}
-  Yen $\Gamma \Proves !A$, mula kanggo sawetara $!B_1$, \dots,
+  Yèn $\Gamma \Proves !A$, mula kanggo sawetara $!B_1$, \dots,
   $!B_n \in \Gamma$, himpunan $\Delta = \{\sFmla{\False}{!A}[1],
-  \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1]\}$ nduweni
-  !!{tableau} katutup. Kita arep nuduhake yen $\Gamma \Entails !A$.
-  Upamane ora mangkono, mula ana $\mModel{M}$ lan $w$ kang nyukupi
+  \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1]\}$ nduwèni
+  !!{tableau} katutup. Kita arep nuduhaké yèn $\Gamma \Entails !A$.
+  Upamané ora mangkono, mula ana $\mModel{M}$ lan $w$ kang nyukupi
   $\mSat{M}{!B_i}[w]$ kanggo $i=1$, \dots,~$n$, nanging
-  $\mSat/{M}{!A}[w]$. Upamane $f(1) = w$; banjur $f$ iku interpretasi
+  $\mSat/{M}{!A}[w]$. Upamané $f(1) = w$; banjur $f$ iku interpretasi
   saka~$P(\Delta)$ menyang~$\mModel{M}$, lan $\mModel{M}$ nyukupi~$\Delta$
   relatif marang~$f$. Nanging miturut
   \olref{thm:tableau-soundness}, $\Delta$ ora bisa dicukupi amarga
-  nduweni !!{tableau} katutup; iki kontradiksi. Dadi mesthi
+  nduwèni !!{tableau} katutup; iki kontradiksi. Dadi mesthi
   $\Gamma \Proves !A$.
 \end{proof}
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-Yen $\Proves !A$, mula $!A$ bener ing saben model.
+Yèn $\Proves !A$, mula $!A$ bener ing saben modèl.
 \end{cor}
 
 \end{document}

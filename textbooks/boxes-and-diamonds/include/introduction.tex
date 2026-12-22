@@ -1,0 +1,90 @@
+% !TeX root = ../bd-screen.tex
+
+\chapter{Pambuka}
+
+Logika modal iku pangembangan logika klasik nganggo operator $\Box$
+(``kothak'') lan $\Diamond$ (``wajik''), kang nèmpèl ing !!{formula}s.
+Sacara intuitif, $\Box$ bisa diwaca minangka ``mesthi'' lan $\Diamond$ minangka
+``bisa uga,'' mula $\Box p$ iku ``$p$ mesthi bener'' lan $\Diamond
+p$ iku ``$p$ bisa uga bener.'' Amarga keniscayan lan kamungkinan iku
+konsèp metafisika kang dhasar, logika modal cetha narik kawigatèn
+filosofis kang gedhé. Logika iki ngidini formalisasi prinsip-prinsip
+metafisika kayata ``$\Box p \lif p$'' (yèn $p$ iku mesthi, mula iku
+bener) utawa ``$\Diamond p \lif \Box\Diamond p$'' (yèn $p$ bisa kelakon, mula
+iku mesthi bisa kelakon).
+
+Operator $\Box$ lan $\Diamond$ iku \emph{intensional}. Iki tegesé
+yèn bab apa $\Box !A$ utawa $\Diamond !A$ lumaku iku ora mung gumantung marang
+apa $!A$ lumaku utawa ora. Operator kang ora intensional
+iku \emph{ekstensional}. Negasi iku ekstensional: $\lnot !A$ lumaku yèn lan mung yèn
+$!A$ ora; mula apa $\lnot !A$ lumaku mung gumantung marang apa
+$!A$ lumaku utawa ora. $\Box$ lan $\Diamond$ ora kaya mangkono:
+apa $\Box !A$ utawa $\Diamond !A$ lumaku uga gumantung marang
+tegesé~$!A$. Déné semantik lumrah kang fungsional tumrap bebener wis cukup kanggo nangani
+operator ekstensional, operator intensional kaya $\Box$ lan
+$\Diamond$ mbutuhaké jinis semantik kang béda. Salah siji semantik kaya mangkono
+kang dadi pokok ing buku iki yaiku semantik relasional (uga
+diarani semantik donya kang bisa ana utawa semantik Kripke).
+
+Kanggo logika kang cocog karo interpretasi $\Box$ minangka
+``mesthi,'' semantik iki relatif prasaja: tinimbang
+masangaké nilai kabeneran marang !!{propositional variable}s,
+interpretasi~$\mModel{M}$ masangaké himpunan ``donya'' marang
+variabèl-variabèl iku---sacara intuitif, donya-donya~$w$ ing ngendi $p$ diinterpretasi minangka bener.
+Adhedhasar interpretasi kaya mangkono, kita bisa netepaké relasi
+nyukupi. Definisi relasi nyukupi iki ndadèkaké $\Box !A$ dicukupi ing donya~$w$ yèn lan mung yèn $!A$
+dicukupi ing \emph{kabèh} donya: $\mSat{M}{\Box !A}[w]$ yèn lan mung yèn
+$\mSat{M}{!A}[v]$ kanggo kabèh donya~$v$. Iki cocog karo gagasan
+Leibniz yèn apa kang mesthi bener yaiku apa kang bener ing saben donya kang bisa ana.
+
+``Mesthi'' dudu siji-sijiné cara nginterpretasi operator $\Box$,
+nanging iku kang standar---``mesthi'' lan ``bisa uga'' iku
+apa kang diarani modalitas \emph{aletik}. Interpretasi liyané maca $\Box$
+minangka ``dingertèni (déning sawijining wong~$A$) yèn,'' minangka ``sawijining wong $A$
+percaya yèn,'' ``kuduné kelakon yèn,'' utawa ``bakal tansah
+bener yèn.'' Kabèh mau modalitas epistemik, doksastik, deontik, lan temporal,
+kanthi urut. Interpretasi $\Box$ kang béda bakal
+ndadèkaké !!{formula}s kang béda bener sacara logis, lan nyatakaké inferènsi kang béda
+minangka valid. Upamané, kabèh kang mesthi lan kabèh kang
+dingertèni iku bener, mula $\Box !A \lif !A$ iku bebener logis ing interpretasi
+aletik lan epistemik. Kosok baliné, ora kabèh kang dipercaya
+uga ora kabèh kang kuduné kelakon pancèn kelakon, mula
+$\Box !A \lif !A$ dudu bebener logis ing interpretasi doksastik utawa
+deontik.
+
+Kanggo nangani interpretasi operator modal kang béda-béda,
+semantiké diambakaké nganggo relasi antarané donya, yaiku
+apa kang diarani relasi aksesibilitas. Mula $\mSat{M}{\Box !A}[w]$ yèn lan mung yèn
+$\mSat{M}{!A}[v]$ kanggo kabèh donya~$v$ kang bisa diakses saka~$w$.
+Semantik kang diasilaké iku serbaguna banget lan kuwat, lan gagasan
+dhasaré bisa dienggo nyedhiyakaké interpretasi semantis kanggo logika kang adhedhasar
+operator intensional liyané. Salah siji logika kaya mangkono yaiku logika
+intuisionistik, logika konstruktif adhedhasar cabang matématika konstruktif
+anggitané L. E. J. Brouwer. Logika intuisionistik narik kawigatèn sacara filosofis
+amarga alesan iki---nduwèni peran wigati ing
+andharan konstruktif bab matématika---nanging uga diusulaké minangka logika
+kang luwih unggul tinimbang logika klasik déning filsuf Inggris kang gedhé pangaribawané
+Michael Dummett ing abad kaping-20. Panrapan liyané saka modèl
+relasional yaiku minangka semantik kanggo kondisional subjunktif, utawa
+kontrafaktual, sawijining pendekatan kang dirintis déning Robert Stalnaker lan David K.
+Lewis.
+
+Buku iki minangka pambuka ngenani sintaksis, semantik, lan teori
+bukti saka logika-logika intensional. Buku iki mung ngrembug logika proposisional,
+sanajan édhisi-édhisi ing tembé uga bakal ngrembug logika predikat.
+Materi iki kapérang dadi telung pérangan: Pérangan kapisan ngrembug logika modal
+normal. Iki logika mawa operator $\Box$
+lan~$\Diamond$. Kita ngrembug sintaksisé, modèl relasional lan
+konsèp semantis kang adhedhasar modèl iku (kayata validitas lan akibat) sarta
+sistem !!{derivation} (sistem aksiomatik lan uga tableau). Kita netepaké sawetara
+asil dhasar ngenani logika-logika iki, kayata kasahihan lan
+kelengkapan sistem !!{derivation} kang ditimbang, lan ngrembug sawetara
+konstruksi adhedhasar teori modèl kayata filtrasi. Pérangan kapindho
+ngrembug logika intuisionistik. Ing kéné kita ngrembug deduksi alami lan
+!!{derivation}s aksiomatik, semantik relasional lan topologis, sarta
+kasahihan lan kelengkapan sistem !!{derivation}. Pérangan katelu ngrembug
+semantik Lewis-Stalnaker kanggo kondisional kontrafaktual.
+Lampiran ngrembug sawetara gagasan lan asil saka teori himpunan lan
+teori relasi kang wigati banget tumrap semantik relasional, sarta
+nliti manèh sintaksis, semantik, lan teori !!{derivation} saka logika proposisional
+klasik.

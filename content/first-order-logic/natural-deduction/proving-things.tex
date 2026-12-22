@@ -13,21 +13,21 @@
 \olsection{Tuladha \usetoken{P}{derivation}}
 
 \begin{ex}
-Ayo menehi !!a{derivation} saka !!{sentence} $(!A \land !B) \lif !A$.
+Ayo mènèhi !!a{derivation} saka !!{sentence} $(!A \land !B) \lif !A$.
 
-Kita miwiti kanthi nulis kesimpulan kang dikarepake ing sisih ngisor
+Kita miwiti kanthi nulis kesimpulan kang dikarepaké ing sisih ngisor
 !!{derivation}.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$(!A\land !B) \lif !A$}
 \end{prooftree}
 
-Sabanjure, kita kudu nemtokake jinis inferensi apa kang bisa ngasilake
+Sabanjuré, kita kudu nemtokaké jinis inferènsi apa kang bisa ngasilaké
 !!a{sentence} kanthi wujud iki. !!{main operator} saka kesimpulan iku
 $\lif$, mula kita bakal nyoba nggayuh kesimpulan nganggo aturan
-\Intro{\lif}. Becik yen asumsi kang digunakake lan label aturan
-inferensi ditulis sairing lumakune pambuktèn, supaya ing pungkasan
-bukti gampang dipriksa apa kabeh asumsi wis !!{discharged}.
+\Intro{\lif}. Paling becik yèn asumsi kang digunakaké lan labèl aturan
+inferènsi ditulis sairing lumakuné pambuktèn, supaya ing pungkasan
+bukti gampang dipriksa apa kabèh asumsi wis !!{discharged}.
 \begin{prooftree}
 \AxiomC{$\Discharge{!A \land !B}{1}$}
 \DeduceC{$!A$}
@@ -37,7 +37,7 @@ bukti gampang dipriksa apa kabeh asumsi wis !!{discharged}.
 
 Saiki kita kudu ngisi langkah-langkah saka asumsi $!A \land !B$
 menyang $!A$. Amarga mung ana siji konektif kang kudu ditangani, yaiku
-$\land$, kita kudu nggunakake aturan eliminasi $\land$. Kanthi mangkono
+$\land$, kita kudu nggunakaké aturan eliminasi $\land$. Kanthi mangkono
 kita entuk bukti iki:
 \begin{prooftree}
 \AxiomC{$\Discharge{!A \land !B}{1}$}
@@ -46,43 +46,43 @@ kita entuk bukti iki:
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$(!A\land !B) \lif !A$}
 \end{prooftree}
-Saiki kita duwe !!{derivation} kang bener saka $(!A \land
+Saiki kita duwé !!{derivation} kang bener saka $(!A \land
 !B) \lif !A$.
 \end{ex}
 
 \begin{ex}
-Saiki ayo menehi !!a{derivation} saka $(\lnot !A \lor !B)
+Saiki ayo mènèhi !!a{derivation} saka $(\lnot !A \lor !B)
 \lif (!A \lif !B)$.
 
-Kita miwiti kanthi nulis kesimpulan kang dikarepake ing sisih ngisor
+Kita miwiti kanthi nulis kesimpulan kang dikarepaké ing sisih ngisor
 !!{derivation}.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-Kanggo nemokake aturan logis kang bisa menehi kesimpulan iki, kita
+Kanggo nemokaké aturan logis kang bisa mènèhi kesimpulan iki, kita
 ndeleng konektif logis ing kesimpulan: $\lnot$, $\lor$, lan $\lif$.
-Saiki kita mung nggatekake kedadeyan kapisan saka $\lif$, amarga iku
-!!{main operator} saka !!{sentence} ing sekuen pungkasan, dene $\lnot$, $\lor$,
-lan kedadeyan kapindho saka $\lif$ ana ing jangkauan konektif liyane,
+Saiki kita mung nggatèkaké kedadéyan kapisan saka $\lif$, amarga iku
+!!{main operator} saka !!{sentence} ing sekuen pungkasan, déné $\lnot$, $\lor$,
+lan kedadéyan kapindho saka $\lif$ ana ing cakupan konektif liyané,
 mula bakal ditangani mengko. Dadi, kita miwiti nganggo aturan
-\Intro{\lif}. Panrapan kang bener kudu awujud mangkene:
+\Intro{\lif}. Panrapan kang bener kudu awujud mangkéné:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \DeduceC{$!A \lif !B$}
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-Iki menehi rong pilihan kanggo nerusake. Kita bisa terus makarya saka
+Iki mènèhi rong pilihan kanggo nerusaké. Kita bisa terus makarya saka
 ngisor menyang ndhuwur lan nggolèki panrapan aturan \Intro{\lif}
-liyane, utawa makarya saka ndhuwur menyang ngisor lan ngetrapake
-aturan \Elim{\lor}. Ayo ngetrapake pilihan kapindho. Kita bakal
-nggunakake asumsi $\lnot !A \lor !B$ minangka premis paling kiwa saka
+liyané, utawa makarya saka ndhuwur menyang ngisor lan ngetrapaké
+aturan \Elim{\lor}. Ayo ngetrapaké pilihan kapindho. Kita bakal
+nggunakaké asumsi $\lnot !A \lor !B$ minangka premis paling kiwa saka
 \Elim{\lor}. Kanggo panrapan \Elim{\lor} kang bener, premis loro
-liyane kudu padha karo kesimpulan $!A \lif !B$, nanging saben premis
-bisa diderivasi siji-siji saka asumsi liyane, yaiku salah siji saka
+liyané kudu padha karo kesimpulan $!A \lif !B$, nanging saben premis
+bisa diderivasi siji-siji saka asumsi liyané, yaiku salah siji saka
 rong disjung ing $\lnot !A \lor !B$. Mula !!{derivation} kita bakal
-awujud mangkene:
+awujud mangkéné:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
@@ -96,7 +96,7 @@ awujud mangkene:
 \end{prooftree}
 
 Ing saben cabang saka rong cabang ing sisih tengen, kita arep !!{derive} $!A
-\lif !B$, kang paling becik ditindakake nganggo \Intro{\lif}.
+\lif !B$, kang paling becik ditindakaké nganggo \Intro{\lif}.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}, \Discharge{!A}{3}$}
@@ -113,7 +113,7 @@ Ing saben cabang saka rong cabang ing sisih tengen, kita arep !!{derive} $!A
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
 
-Kanggo rong bagean !!{derivation} kang isih kosong, kita mbutuhake
+Kanggo rong bagéyan !!{derivation} kang isih kosong, kita mbutuhaké
 !!{derivation}s saka $!B$ adhedhasar $\lnot !A$ lan $!A$ ing cabang
 tengah, lan adhedhasar $!A$ lan $!B$ ing cabang kiwa. Ayo luwih dhisik njupuk cabang tengah.
 $\lnot !A$ lan $!A$ iku rong premis saka \Elim{\lnot}:
@@ -124,8 +124,8 @@ $\lnot !A$ lan $!A$ iku rong premis saka \Elim{\lnot}:
 \BinaryInfC{$\lfalse$}
 \DeduceC{$!B$}
 \end{prooftree}
-Kanthi nggunakake \FalseInt, kita bisa ngasilake $!B$ minangka
-kesimpulan lan ngrampungake cabang iki.
+Kanthi nggunakaké \FalseInt, kita bisa ngasilaké $!B$ minangka
+kesimpulan lan ngrampungaké cabang iki.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
 \AxiomC{$\Discharge{\lnot !A}{2}$}
@@ -147,13 +147,13 @@ kesimpulan lan ngrampungake cabang iki.
 \end{prooftree}
 
 
-Saiki ayo ndeleng cabang paling tengen. Ing kene kudu dielingi yen
-definisi !!{derivation} \emph{ngidini asumsi dibubarake}, nanging
-\emph{ora meksa} asumsi kasebut dibubarake. Kanthi tembung liya, yen
+Saiki ayo ndeleng cabang paling tengen. Ing kéné kudu diélingi yèn
+definisi !!{derivation} \emph{ngidini asumsi dibubaraké}, nanging
+\emph{ora meksa} asumsi kasebut dibubaraké. Kanthi tembung liya, yèn
 $!B$ bisa diderivasi saka salah siji asumsi $!A$ lan $!B$ tanpa
-nggunakake liyane, iku ora dadi masalah. Lan kanggo !!{derive} $!B$
-saka~$!B$ iku gampang: $!B$ dhewe iku !!a{derivation} kaya
-mangkono, tanpa mbutuhake inferensi. Dadi, kita cukup mbusak
+nggunakaké liyané, iku ora dadi masalah. Lan kanggo !!{derive} $!B$
+saka~$!B$ iku gampang: $!B$ dhéwé iku !!a{derivation} kaya
+mangkono, tanpa mbutuhaké inferènsi. Dadi, kita cukup mbusak
 asumsi~$!A$.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lnot !A \lor !B}{1}$}
@@ -173,21 +173,21 @@ asumsi~$!A$.
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$(\lnot !A \lor !B) \lif (!A \lif !B)$}
 \end{prooftree}
-Gatekna yen ing !!{derivation} kang wis rampung, inferensi
-\Intro{\lif} paling tengen sejatine ora mbubarake asumsi apa wae.
+Gatèkna yèn ing !!{derivation} kang wis rampung, inferènsi
+\Intro{\lif} paling tengen sejatiné ora mbubaraké asumsi apa waé.
 \end{ex}
 
 \begin{ex}
-Nganti saiki kita durung mbutuhake aturan \FalseCl{}. Aturan iki
-mligi amarga ngidini kita mbubarake asumsi kang dudu
+Nganti saiki kita durung mbutuhaké aturan \FalseCl{}. Aturan iki
+mligi amarga ngidini kita mbubaraké asumsi kang dudu
 sub-!!{formula} saka kesimpulan aturan kasebut. Aturan iki raket
-sesambungane karo aturan \FalseInt{}. Sajatiné, aturan \FalseInt{}
+sesambungané karo aturan \FalseInt{}. Sejatiné, aturan \FalseInt{}
 iku kasus mligi saka aturan \FalseCl{}---ana logika kang diarani
 ``logika intuisionistik'' kang mung ngidinaké \FalseInt{}. Aturan
-\FalseCl{} iku upaya pungkasan nalika ora ana cara liyane kang bisa
-ditindakake. Tuladhane, upamana kita arep !!{derive} $!A \lor \lnot
-!A$. Strategi lumrahe yaiku nyoba !!{derive} $!A \lor \lnot !A$
-nganggo $\Intro{\lor}$. Nanging iki mbutuhake supaya kita !!{derive}
+\FalseCl{} iku upaya pungkasan nalika ora ana cara liyané kang bisa
+ditindakaké. Tuladhané, upamana kita arep !!{derive} $!A \lor \lnot
+!A$. Stratègi lumrahé yaiku nyoba !!{derive} $!A \lor \lnot !A$
+nganggo $\Intro{\lor}$. Nanging iki mbutuhaké supaya kita !!{derive}
 $!A$ utawa $\lnot !A$ tanpa asumsi, lan iki ora bisa ditindakaké.
 Ing kéné \FalseCl{} bisa nulungi kita!
 \begin{prooftree}
@@ -209,7 +209,7 @@ $\Elim{\lnot}$, kita bisa nyoba aturan kasebut:
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-Strategi kanggo nemokake !!a{derivation} saka~$\lnot !A$ mbutuhake
+Stratègi kanggo nemokaké !!a{derivation} saka~$\lnot !A$ mbutuhaké
 panrapan~$\Intro{\lnot}$:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}, \Discharge{!A}{2}$}
@@ -223,9 +223,9 @@ panrapan~$\Intro{\lnot}$:
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-Ing kene, kita bisa ngasilake $\lfalse$ kanthi gampang kanthi
-ngetrapake $\Elim{\lnot}$ marang asumsi $\lnot(!A \lor \lnot !A)$ lan
-$!A \lor \lnot !A$, kang ndherek saka asumsi anyar $!A$
+Ing kéné, kita bisa ngasilaké $\lfalse$ kanthi gampang kanthi
+ngetrapaké $\Elim{\lnot}$ marang asumsi $\lnot(!A \lor \lnot !A)$ lan
+$!A \lor \lnot !A$, kang ndhèrèk saka asumsi anyar $!A$
 liwat~$\Intro{\lor}$:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
@@ -243,9 +243,8 @@ liwat~$\Intro{\lor}$:
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-Ing sisih tengen kita nggunakake strategi kang padha, kajaba $!A$
-diasilake liwat~\FalseCl:
-\begingroup\JvWideProofSize
+Ing sisih tengen kita nggunakaké stratègi kang padha, kajaba $!A$
+diasilaké liwat~\FalseCl:
 \begin{prooftree}
   \AxiomC{$\Discharge{\lnot(!A \lor \lnot !A)}{1}$}
   \AxiomC{$\Discharge{!A}{2}$}
@@ -268,11 +267,10 @@ diasilake liwat~\FalseCl:
   \DischargeRule{\FalseCl}{1}
   \UnaryInfC{$!A \lor \lnot !A$}
 \end{prooftree}
-\endgroup
 \end{ex}
 
 \begin{prob}
-Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
+Wènèhana !!{derivation}s kang nuduhaké prakara-prakara iki:
 \begin{enumerate}
 \item $!A \land (!B \land !C) \Proves (!A \land !B) \land !C$.
 \item $!A \lor (!B \lor !C) \Proves (!A \lor !B) \lor !C$.
@@ -282,7 +280,7 @@ Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
 \end{prob}
 
 \begin{prob}
-Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
+Wènèhana !!{derivation}s kang nuduhaké prakara-prakara iki:
 \begin{enumerate}
 \item $(!A \lor !B) \lif !C \Proves !A \lif !C$.
 \item $(!A \lif !C) \land (!B \lif !C) \Proves (!A \lor !B) \lif !C$.
@@ -300,7 +298,7 @@ Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
 \end{prob}
 
 \begin{prob}
-Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
+Wènèhana !!{derivation}s kang nuduhaké prakara-prakara iki:
 \begin{enumerate}
 \item $\lnot(!A \lif !B) \Proves !A$.
 \item $\lnot(!A \land !B) \Proves \lnot !A \lor \lnot !B$.

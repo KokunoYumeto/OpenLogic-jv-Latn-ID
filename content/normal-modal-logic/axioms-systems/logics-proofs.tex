@@ -10,88 +10,87 @@
 
 \olsection{\usetoken{P}{derivation} lan Sistem Modal}
 
-Kaping pisan, kita ndéfinisikake apa iku !!a{derivation}
+Kaping pisan, kita ndefinisikaké apa iku !!a{derivation}
 kanggo logika modal normal. Sacara kasar, !!a{derivation} yaiku
-runtutan !!{formula}s kang saben !!{element} minangka salah siji
-instansi substitusi saka sawijining \emph{aksioma}, utawa ngetutake
-saka !!{element}s sadurunge miturut salah siji saka sawetara aturan
-inferensi. Kanggo logika modal normal, kabeh instansi tautologi
+rerangkèn !!{formula}s kang saben !!{element} minangka salah siji
+instansi substitusi saka sawijining \emph{aksioma}, utawa ngetutaké
+saka !!{element}s sadurungé miturut salah siji saka sawetara aturan
+inferènsi. Kanggo logika modal normal, kabèh instansi tautologi
 \iftag{prvDiamond}{, \Ax{K}, lan~\Dual{}}{ lan~\Ax{K}}
-dianggep aksioma. Iki ngasilake sistem modal~$\Log{K}$, yaiku logika
-modal normal paling cilik. Nanging, kita bisa nambah aksioma liyane
-kanggo ngasilake sistem liyane. Aturane tansah modus ponens~\MP{}
+dianggep aksioma. Iki ngasilaké sistem modal~$\Log{K}$, yaiku logika
+modal normal paling cilik. Nanging, kita bisa nambah aksioma liyané
+kanggo ngasilaké sistem liyané. Aturané tansah modus ponens~\MP{}
 lan nesesitasi~\Nec.
 
 \begin{defn}
   Kanggo sistem modal $\Log{K} !A_1 \dots !A_n$ lan !!a{formula}~$!B$,
   kita ngarani $!B$ \emph{!!{derivable}} ing $\Log{K} !A_1 \dots
-  !A_n$, katulis $\Log{K} !A_1 \dots !A_n \Proves !B$, yen lan mung
-  yen ana !!{formula}s $!C_1$, \dots, $!C_k$ saengga $!C_k = !B$
+  !A_n$, katulis $\Log{K} !A_1 \dots !A_n \Proves !B$, yèn lan mung
+  yèn ana !!{formula}s $!C_1$, \dots, $!C_k$ saéngga $!C_k = !B$
   lan saben $!C_i$ iku instansi tautologis, utawa instansi saka salah
   siji $\Ax{K}$,\iftag{prvDiamond}{ $\Dual$,}{} $!A_1$,
-  \dots, $!A_n$, utawa ngetutake saka !!{formula}s sadurunge
+  \dots, $!A_n$, utawa ngetutaké saka !!{formula}s sadurungé
   kanthi aturan \MP{} utawa~\Nec.
 \end{defn}
 
-Proposisi iki ngidinake kita nuduhake yen $!B \in \Sigma$
-kanthi menehi $\Sigma$-!!{derivation} kanggo~$!B$.
+Proposisi iki ngidinaké kita nuduhaké yèn $!B \in \Sigma$
+kanthi mènèhi $\Sigma$-!!{derivation} kanggo~$!B$.
 
 \begin{prop}
   $\Log{K} !A_1 \dots !A_n = \Setabs{!B}{\Log{K} !A_1 \dots !A_n \Proves !B}$.
 \end{prop}
 
 \begin{proof}
-  Kita nggunakake induksi marang dawa !!{derivation}s kanggo nuduhake
-  yen $\Setabs{!B}{\Log{K} !A_1 \dots !A_n \Proves !B} \subseteq
+  Kita nggunakaké induksi marang dawa !!{derivation}s kanggo nuduhaké
+  yèn $\Setabs{!B}{\Log{K} !A_1 \dots !A_n \Proves !B} \subseteq
   \Log{K} !A_1 \dots !A_n$.
 
-Yen !!{derivation} saka~$!B$ dawane~$1$, mung ngemot siji
-  !!{formula}. !!{formula} iku ora bisa ngetutake formula sadurunge
+Yèn !!{derivation} saka~$!B$ dawané~$1$, mung ngemot siji
+  !!{formula}. !!{formula} iku ora bisa ngetutaké formula sadurungé
   miturut \MP{} utawa \Nec, mula kudu dadi instansi tautologis,
   instansi \Ax{K},\iftag{prvDiamond}{ $\Dual$,}{} utawa instansi
   saka salah siji $!A_1$, \dots,~$!A_n$. Nanging
-  $\Log{K}!A_1\dots!A_n$ uga ngemot kabeh iku, mula
+  $\Log{K}!A_1\dots!A_n$ uga ngemot kabèh iku, mula
   $!B \in \Log{K}!A_1 \dots !A_n$.
 
-Yen !!{derivation} saka $!B$ dawane~$> 1$, $!B$ uga
-  bisa diasilake kanthi \MP{} utawa \Nec{} saka !!{formula}s kang
-  ora dadi baris pungkasan ing !!{derivation}. Yen $!B$ ngetutake
+Yèn !!{derivation} saka $!B$ dawané~$> 1$, $!B$ uga
+  bisa diasilaké kanthi \MP{} utawa \Nec{} saka !!{formula}s kang
+  ora dadi baris pungkasan ing !!{derivation}. Yèn $!B$ ngetutaké
   saka $!C$ lan $!C \lif !B$ (kanthi \MP), mula $!C$ lan
   $!C \lif !B \in \Log{K}!A_1 \dots !A_n$ miturut hipotesis induksi.
   Nanging saben logika modal ditutup marang modus ponens, mula
-  $!B \in \Log{K}!A_1 \dots !A_n$. Yen $!B \equiv \Box !C$ ngetutake
+  $!B \in \Log{K}!A_1 \dots !A_n$. Yèn $!B \equiv \Box !C$ ngetutaké
   saka $!C$ kanthi \Nec, mula $!C \in \Log{K}!A_1 \dots !A_n$
   miturut hipotesis induksi. Nanging saben logika modal normal
   ditutup marang $\Nec$, mula $!B \in \Log{K}!A_1\dots!A_n$.
 
-Inklusi kosok baline dituduhake kanthi mbuktekake yen
+Inklusi kosok baliné dituduhaké kanthi mbuktèkaké yèn
   $\Sigma = \Setabs{!B}{\Log{K} !A_1 \dots !A_n \Proves !B }$ iku
-  logika modal normal kang ngemot kabeh instansi saka $!A_1$,
-  \dots, $!A_n$; miturut definisi, $\Log{K} !A_1 \dots !A_n$
-  iku logika paling cilik kang nyukupi syarat kasebut.
+  logika modal normal kang ngemot kabèh instansi saka $!A_1$,
+  \dots, $!A_n$, lan saka pangamatan yèn $\Log{K} !A_1 \dots !A_n$ iku, miturut definisi, logika paling cilik kang kaya mangkono.
   \begin{enumerate}
     \item Saben tautologi~$!B$ iku instansi tautologis, mula
-      $\Log{K}!A_1\dots!A_n \Proves !B$, saengga $\Sigma$ ngemot kabeh
+      $\Log{K}!A_1\dots!A_n \Proves !B$, saéngga $\Sigma$ ngemot kabèh
       tautologi.
-    \item Yen $\Log{K}!A_1\dots!A_n \Proves !C$ lan
+    \item Yèn $\Log{K}!A_1\dots!A_n \Proves !C$ lan
       $\Log{K}!A_1\dots!A_n \Proves !C \lif !B$, mula
       $\Log{K}!A_1\dots!A_n \Proves !B$: Gabungna !!{derivation}
       saka $!C$ karo derivasi saka $!C \lif !B$, banjur tambahna
-      baris~$!B$. Baris pungkasan iku dibenerake dening \MP{}.
+      baris~$!B$. Baris pungkasan iku dibeneraké déning \MP{}.
       Dadi $\Sigma$ ditutup marang modus ponens.
-    \item Yen $!B$ nduweni !!a{derivation}, saben instansi substitusi
-      saka~$!B$ uga nduweni !!a{derivation}: terapna substitusi marang
-      saben !!{formula} ing !!{derivation}. (Gladhen: buktekna kanthi
-      induksi marang dawa !!{derivation}s yen asil kasebut uga
+    \item Yèn $!B$ nduwèni !!a{derivation}, saben instansi substitusi
+      saka~$!B$ uga nduwèni !!a{derivation}: trapna substitusi marang
+      saben !!{formula} ing !!{derivation}. (Gladhèn: buktèkna kanthi
+      induksi marang dawa !!{derivation}s yèn asil kasebut uga
       !!{derivation} kang bener.) Dadi $\Sigma$ ditutup marang
-      substitusi seragam. (Saiki kita wis netepake yen $\Sigma$
-      nyukupi kabeh syarat logika modal.)
-    \item Kita duwe $\Log{K}!A_1\dots!A_n \Proves \Ax{K}$, mula
+      substitusi seragam. (Saiki kita wis netepaké yèn $\Sigma$
+      nyukupi kabèh syarat logika modal.)
+    \item Kita duwé $\Log{K}!A_1\dots!A_n \Proves \Ax{K}$, mula
       $K \in \Sigma$.
-    \tagitem{prvDiamond}{Kita duwe
+    \tagitem{prvDiamond}{Kita duwé
       $\Log{K}!A_1\dots!A_n \Proves \Dual$, mula $\Dual \in \Sigma$.}{}
-    \item Yen $\Log{K}!A_1\dots!A_n \Proves !C$, baris tambahan
-      $\Box !C$ dibenerake dening~\Nec. Mula $\Sigma$ ditutup
+    \item Yèn $\Log{K}!A_1\dots!A_n \Proves !C$, baris tambahan
+      $\Box !C$ dibeneraké déning~\Nec. Mula $\Sigma$ ditutup
       marang~\Nec. Dadi $\Sigma$ normal.
   \end{enumerate}
 \end{proof}

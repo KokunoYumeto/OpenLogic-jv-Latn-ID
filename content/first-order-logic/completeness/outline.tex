@@ -10,170 +10,167 @@
       {\olfileid[jv]{fol}{com}{out}}
       {\olfileid[jv]{pl}{com}{out}}
 
-\olsection{Garis Gedhe Bukti}
+\olsection{Garis Gedhé Bukti}
 
 Bukti teorema kelengkapan rada rumit, lan nalika pisanan diwaca kita
-gampang kesasar. Mula, ayo kita gawe garis gedhe buktine. Langkah
+gampang kesasar. Mula, ayo kita gawé garis gedhé buktiné. Langkah
 kapisan yaiku ngowahi sudut pandang supaya dalan tumuju bukti katon.
-Nalika kelengkapan dirumusake minangka pratelan yen saben $\Gamma
-\Entails !A$ mesthi menehi $\Gamma \Proves !A$, bisa uga angel
-nemokake gagasan kanggo miwiti: kanggo nuduhake $\Gamma \Proves !A$,
-kita kudu nemokake !!a{derivation}, dene hipotesis $\Gamma \Entails
-!A$ katon ora maringi pitulungan kanggo nemokake iku. Ing sawetara
+Nalika kelengkapan dianggep minangka ``saben $\Gamma
+\Entails !A$, mula $\Gamma \Proves !A$,'' bisa uga angèl
+nemokaké gagasan kanggo miwiti: kanggo nuduhaké $\Gamma \Proves !A$,
+kita kudu nemokaké !!a{derivation}, déné hipotesis $\Gamma \Entails
+!A$ katon ora maringi pitulungan kanggo nemokaké iku. Ing sawetara
 sistem bukti, !!a{derivation} bisa dibangun langsung, nanging kita
-bakal nganggo ancangan kang rada beda. Owahing sudut pandang kang
-dibutuhake yaiku iki: kelengkapan uga bisa dirumusake mangkene: yen
-$\Gamma$ konsisten, mula himpunan iku bisa dicukupi. Mbokmenawa informasi
-ing~$\Gamma$ bebarengan karo hipotesis konsistensine bisa digunakake
+bakal nganggo ancangan kang rada béda. Owahing sudut pandang kang
+dibutuhaké yaiku iki: kelengkapan uga bisa dirumusaké mangkéné: ``yèn
+$\Gamma$ konsistèn, mula himpunan iku bisa dicukupi.'' Mbokmenawa informasi
+ing~$\Gamma$ bebarengan karo hipotesis konsistènsiné bisa digunakaké
 kanggo mbangun \iftag{FOL}{!!a{structure}}{!!a{valuation}} kang
 nyukupi saben \iftag{FOL}{!!{sentence}}{!!{formula}} ing~$\Gamma$.
 Kita wis ngerti jinis \iftag{FOL}{!!{structure}}{!!{valuation}} kang
-digoleki: sing cocog persis karo katerangane~$\Gamma$!{}
+digolèki: kang cocog persis karo katrangané~$\Gamma$!{}
 
-Yen $\Gamma$ mung ngemot \iftag{FOL}{!!{sentence}s
-  atomik}{!!{propositional variable}s}, modele gampang dibangun.
-\iftag{FOL}{Upamana kabeh !!{sentence}s atomik mau awujud
+Yèn $\Gamma$ mung ngemot \iftag{FOL}{!!{sentence}s
+  atomik}{!!{propositional variable}s}, modèlé gampang dibangun.
+\iftag{FOL}{Upamana kabèh !!{sentence}s atomik mau awujud
   $\Atom{P}{a_1,\dots,a_n}$, kanthi $a_i$ minangka !!{constant}s.}{}
-Kita mung perlu nemtokake
+Kita mung perlu nemtokaké
 \iftag{FOL}{%
-  !!a{domain}~$\Domain{M}$ lan pamasangan kanggo~$P$ saengga
-  $\Sat{M}{\Atom{P}{a_1,\ldots,a_n}}$. Iki ora angel: tetepna
+  !!a{domain}~$\Domain{M}$ lan pamasangan kanggo~$P$ saéngga
+  $\Sat{M}{\Atom{P}{a_1,\ldots,a_n}}$. Iki ora angèl: tetepna
   $\Domain{M} = \Nat$ lan $\Assign{\Obj c_i}{M} = i$.
   Kanggo saben
   $\Atom{P}{a_1,\ldots,a_n} \in \Gamma$, lebokna tupel $\tuple{k_1,
-    \dots, k_n}$ menyang $\Assign{P}{M}$, kanthi $k_i$ minangka indeks
+    \dots, k_n}$ menyang $\Assign{P}{M}$, kanthi $k_i$ minangka indèks
   simbol konstanta~$a_i$ (yaiku, $a_i \ident \Obj c_{k_i}$).}{%
-  !!a{valuation}~$\pAssign{v}$ saengga $\pSat{v}{p}$ kanggo saben
-  $p \in \Gamma$. Tetepna wae $\pAssign{v}(p) = \True$ yen lan mung
-  yen $p \in \Gamma$.}
+  !!a{valuation}~$\pAssign{v}$ saéngga $\pSat{v}{p}$ kanggo saben
+  $p \in \Gamma$. Tetepna waé $\pAssign{v}(p) = \True$ yèn lan mung
+  yèn $p \in \Gamma$.}
 
 Saiki upamana $\Gamma$ ngemot !!{formula}~$\lnot !B$, kanthi $!B$
-atomik. Bisa wae kita kuwatir yen konstruksi
+atomik. Bisa waé kita kuwatir yèn konstruksi
 $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ ngalangi $\lnot !B$ dadi
-bener. Nanging ing kene konsistensi~$\Gamma$ nduweni peran: yen
-$\lnot !B \in \Gamma$, mula $!B \notin \Gamma$; yen ora, $\Gamma$
-ora konsisten. Yen $!B \notin \Gamma$, miturut konstruksi
+bener. Nanging ing kéné konsistènsi~$\Gamma$ nduwèni peran: yèn
+$\lnot !B \in \Gamma$, mula $!B \notin \Gamma$; yèn ora, $\Gamma$
+ora konsistèn. Yèn $!B \notin \Gamma$, miturut konstruksi
 $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ kita,
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$, mula
-$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$. Nganti kene ora ana
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$. Nganti kéné ora ana
 masalah.
 
-Kepiye yen $\Gamma$ ngemot formula majemuk kang dudu atomik? Upamane,
+Kepriyé yèn $\Gamma$ ngemot formula majemuk kang dudu atomik? Upamané,
 himpunan iku ngemot $!A \land !B$. Supaya formula iku bener, kita kudu
-tumindak kaya-kaya $!A$ lan $!B$ kalorone ana ing~$\Gamma$. Yen
-$!A \lor !B \in \Gamma$, kita kudu ndadekake paling ora salah siji
-ing antarane kalorone bener, yaiku tumindak kaya-kaya salah sijine ana
+tumindak kaya-kaya $!A$ lan $!B$ kaloroné ana ing~$\Gamma$. Yèn
+$!A \lor !B \in \Gamma$, kita kudu ndadèkaké paling ora salah siji
+ing antarané kaloroné bener, yaiku tumindak kaya-kaya salah sijiné ana
 ing~$\Gamma$.
 
-Iki nuwuhake gagasan mangkene: kita nambah !!{formula}s liyane
-menyang~$\Gamma$ supaya (a)~himpunan asile tetep konsisten,
+Iki nuwuhaké gagasan mangkéné: kita nambah !!{formula}s liyané
+menyang~$\Gamma$ supaya (a)~himpunan asilé tetep konsistèn,
 (b)~kanggo saben !!{sentence} atomik~$!A$ kang bisa ana, $!A$ utawa
-$\lnot !A$ ana ing himpunan asil kasebut, lan (c)~yen $!A \land !B$
-ana ing himpunan, $!A$ lan $!B$ kalorone uga ana; yen $!A \lor !B$
+$\lnot !A$ ana ing himpunan asil kasebut, lan (c)~yèn $!A \land !B$
+ana ing himpunan, $!A$ lan $!B$ kaloroné uga ana; yèn $!A \lor !B$
 ana ing himpunan, paling ora salah siji saka $!A$ utawa $!B$ uga ana;
-lan sateruse. Proses iki bisa diterusaké tanpa wates.
+lan saterusé. Prosès iki bisa diterusaké tanpa wates.
 Himpunan kabèh !!{formula}s kang ditambahaké kanthi cara iki kita sebut~$\Gamma^*$.
 Banjur konstruksi ing ndhuwur bakal mènèhi
 \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
-kang bisa kita buktekaké kanthi induksi yèn nyukupi kabèh ukara
-ing~$\Gamma^*$, lan mula uga kabeh ukara ing~$\Gamma$,
+kang bisa kita buktèkaké kanthi induksi yèn nyukupi kabèh ukara
+ing~$\Gamma^*$, lan mula uga kabèh ukara ing~$\Gamma$,
 amarga $\Gamma \subseteq \Gamma^*$. Pranyata cukup njamin (a) lan~(b).
 Himpunan ukara kang nyukupi (b) diarani \emph{jangkep}. Dadi tugas kita
-yaiku nggedhèkaké himpunan konsisten~$\Gamma$ dadi himpunan~$\Gamma^*$
-kang konsisten lan jangkep.
+yaiku nggedhèkaké himpunan konsistèn~$\Gamma$ dadi himpunan~$\Gamma^*$
+kang konsistèn lan jangkep.
 
 \iftag{FOL}{%
-Ana siji alangan ing rancangan iki: yen $\lexists[x][!A(x)] \in
-\Gamma$, kita pengin bisa milih !!{constant}~$c$ lan nambah $!A(c)$
-ing proses kasebut. Nanging kepiye kita ngerti manawa iki tansah bisa
-dilakoni? Mbokmenawa basa kita mung duwe sawetara !!{constant}s, lan
+Ana siji alangan ing rancangan iki: yèn $\lexists[x][!A(x)] \in
+\Gamma$, kita péngin bisa milih !!{constant}~$c$ lan nambah $!A(c)$
+ing prosès kasebut. Nanging kepriyé kita ngerti manawa iki tansah bisa
+dilakoni? Mbokmenawa basa kita mung duwé sawetara !!{constant}s, lan
 kanggo saben konstanta mau $\lnot !A(c) \in \Gamma$. Kita ora bisa
-uga nambah $!A(c)$, amarga iku bakal ndadekake himpunan ora konsisten,
-lan kita ora bakal ngerti apa $\Struct{M}$ kudu ndadekake $!A(c)$
-utawa $\lnot !A(c)$ bener. Kajaba iku, bisa wae $\Gamma$ mung ngemot
-ukara ing basa kang ora duwe simbol konstanta babar pisan (umpamane
+uga nambah $!A(c)$, amarga iku bakal ndadèkaké himpunan ora konsistèn,
+lan kita ora bakal ngerti apa $\Struct{M}$ kudu ndadèkaké $!A(c)$
+utawa $\lnot !A(c)$ bener. Kajaba iku, bisa waé $\Gamma$ mung ngemot
+ukara ing basa kang ora duwé simbol konstanta babar pisan (upamané
 basa teori himpunan).
 
-Cara ngrampungake masalah iki yaiku nambah tanpa winates akeh konstanta ing
-wiwitan, bebarengan karo ukara-ukara kang nyambungake konstanta mau
-marang kuantor kanthi cara kang trep. (Mesthi wae, kita kudu
-mbuktekake yen iki ora bisa nuwuhake inkonsistensi.)
+Cara ngrampungaké masalah iki yaiku nambah tanpa winates akèh konstanta ing
+wiwitan, bebarengan karo ukara-ukara kang nyambungaké konstanta mau
+marang kuantor kanthi cara kang trep. (Mesthi waé, kita kudu
+mbuktèkaké yèn iki ora bisa nuwuhaké inkonsistènsi.)
 
-Konstruksi wiwitan kita lumaku kanthi becik yen ukara atomik mung
+Konstruksi wiwitan kita lumaku kanthi becik yèn ukara atomik mung
 ngemot !!{constant}s. Nanging basa bisa uga ngemot !!{function}s.
-Ing perkara iki, bisa angel nemokake fungsi ing~$\Nat$ kang trep
-kanggo dipasangake marang !!{function}s kasebut. Mula ana cara liya:
-tinimbang nganggo $i$ kanggo napsirake $\Obj c_i$, gunakna himpunan
-!!{constant}s dhewe minangka ranah. Banjur $\Struct M$ bisa
-masangake saben !!{constant} marang awake dhewe:
-$\Assign{\Obj c_i}{M} = \Obj c_i$. Malah, yagene ora diterusake
-sakabehe: tetepna $\Domain{M}$ minangka kabeh \emph{terma} ing basa
-kasebut. Kanthi mangkono, ana pamasangan fungsi kang cetha marang
-!!{function}s: fungsi kasebut njupuk terma minangka argumen lan
-ngasilake terma minangka nilai. Kita masangake marang
-!!{function}~$\Obj f^n_i$ fungsi kang, yen diwenehi $n$ terma
-$t_1$, \dots,~$t_n$ minangka masukan, ngasilake terma
+Ing perkara iki, bisa angèl nemokaké fungsi ing~$\Nat$ kang trep
+kanggo dipasangaké marang !!{function}s kasebut supaya kabèh bisa lumaku. Mula iki trik liyané:
+tinimbang nganggo $i$ kanggo nafsiraké $\Obj c_i$, gunakna himpunan
+!!{constant}s dhéwé minangka ranah. Banjur $\Struct M$ bisa
+masangaké saben !!{constant} marang awaké dhéwé:
+$\Assign{\Obj c_i}{M} = \Obj c_i$. Nanging yagéné ora diterusaké
+sakabèhé: tetepna $\Domain{M}$ minangka kabèh \emph{terma} ing basa kasebut!{} Kanthi mangkono, ana pamasangan fungsi (kang njupuk terma minangka argumèn lan ngasilaké terma minangka nilai) kang cetha marang !!{function}s: kita masangaké marang
+!!{function}~$\Obj f^n_i$ fungsi kang, yèn diwènèhi $n$ terma
+$t_1$, \dots,~$t_n$ minangka masukan, ngasilaké terma
 $\Obj f^n_i(t_1, \dots, t_n)$ minangka nilai.
 
-Perangan pungkasan yaiku carane nangani~$\eq$.
-!!{predicate}~$\eq$ duwe interpretasi tetep:
-$\Sat{M}{\eq[t][t']}$ yen lan mung yen $\Value{t}{M} =
-\Value{t'}{M}$. Yen konstruksi digawe supaya !!{value} terma~$t$
-yaiku $t$ dhewe, !!{structure} iki ora bakal ndadekake
+Pérangan pungkasan yaiku carané nangani~$\eq$.
+!!{predicate}~$\eq$ duwé interpretasi tetep:
+$\Sat{M}{\eq[t][t']}$ yèn lan mung yèn $\Value{t}{M} =
+\Value{t'}{M}$. Yèn konstruksi digawé supaya !!{value} terma~$t$
+yaiku $t$ dhéwé, !!{structure} iki ora bakal ndadèkaké
 \emph{samubarang} ukara awujud $\eq[t][t']$ bener kajaba $t$ lan
-$t'$ iku terma kang padha persis. Iki dadi masalah, amarga meh saben
-teori kang wigati ing basa kanthi !!{function}s duwe teorema awujud
-$\eq[t][t']$ nalika $t$ lan $t'$ dudu terma kang padha (umpamane ing
+$t'$ iku terma kang padha persis. Iki dadi masalah, amarga mèh saben
+teori kang wigati ing basa kanthi !!{function}s duwé teorema awujud
+$\eq[t][t']$ nalika $t$ lan $t'$ dudu terma kang padha (upamané ing
 teori aritmetika: $\eq[(\Obj 0+ \Obj 0)][\Obj 0]$). Kanggo
-ngrampungake masalah iki, ranah~$\Struct M$ diowahi: tinimbang
-nganggo terma minangka objek ing~$\Domain{M}$, kita nganggo himpunan
+ngrampungaké masalah iki, ranah~$\Struct M$ diowahi: tinimbang
+nganggo terma minangka objèk ing~$\Domain{M}$, kita nganggo himpunan
 terma. Saben himpunan ngemot kabèh terma kang miturut ukara-ukara
-ing~$\Gamma$ kudu padha. Umpamané, yèn
+ing~$\Gamma$ kudu padha. Upamané, yèn
 $\Gamma$ iku teori aritmetika, salah siji himpunan iki bakal ngemot
 $\Obj 0$, $(\Obj 0 + \Obj 0)$, $(\Obj 0 \times \Obj 0)$, lan
-sateruse. Himpunan iki bakal dipasangake marang $\Obj 0$, lan
-pranyata uga dadi nilai kabeh terma ing njero, kalebu
+saterusé. Himpunan iki bakal dipasangaké marang $\Obj 0$, lan
+pranyata uga dadi nilai kabèh terma ing njero, kalebu
 $(\Obj 0 + \Obj 0)$. Mula, ukara
 $\eq[(\Obj 0+ \Obj 0)][\Obj 0]$ bakal bener ing
 !!{structure} kang wis direvisi iki.}{}
 
-Dadi, iki rancangan buktine. Kaping pisan, kita nliti sipat-sipat
-himpunan konsisten kang !!{complete}; mligine, kita mbuktekake yen
-himpunan konsisten kang !!a{complete} ngemot $!A \land !B$ yen lan mung
-yen ngemot $!A$ lan~$!B$ kalorone, lan ngemot $!A \lor !B$ yen lan
-mung yen ngemot paling ora salah sijine, lan sateruse
-(\olref[ccs]{prop:ccs}).\iftag{FOL}{ Banjur kita nemtokake lan nliti
-  himpunan ukara kang jenuh. Himpunan jenuh ngemot implikasi kang
-  nyambungake saben !!{sentence} kang nganggo kuantor marang conto-conto
-  ukara kasebut (\olref[hen]{defn:henkin-exp}). Kita mbuktekake yen
-  saben himpunan konsisten~$\Gamma$ tansah bisa diambakake dadi
-  himpunan jenuh~$\Gamma'$ (\olref[hen]{lem:henkin}). Yen sawijining
-  himpunan iku konsisten, jenuh, lan !!{complete}, himpunan kasebut
-  uga nduweni sipat yen ngemot
-  \iftag{prvEx}{$\lexists[x][!A(x)]$ yen lan mung yen ngemot $!A(t)$
-    kanggo sawijine terma katutup~$t$}{}\iftag{defEx,defAll}{}{ lan
-  }\iftag{prvAll}{$\lforall[x][!A(x)]$ yen lan mung yen ngemot $!A(t)$
-    kanggo kabeh terma katutup~$t$}{}
+Dadi, iki kang bakal kita tindakaké. Kaping pisan, kita nliti sipat-sipat
+himpunan konsistèn kang !!{complete}; mliginé, kita mbuktèkaké yèn
+himpunan konsistèn kang !!a{complete} ngemot $!A \land !B$ yèn lan mung
+yèn ngemot $!A$ lan~$!B$ kaloroné, lan ngemot $!A \lor !B$ yèn lan
+mung yèn ngemot paling ora salah sijiné, lan saterusé
+(\olref[ccs]{prop:ccs}).\iftag{FOL}{ Banjur kita nemtokaké lan nliti
+  himpunan ukara kang ``jenuh''. Himpunan jenuh ngemot kondisional kang
+  nyambungaké saben !!{sentence} kang nganggo kuantor marang tuladha-tuladha
+  ukara kasebut (\olref[hen]{defn:henkin-exp}). Kita mbuktèkaké yèn
+  saben himpunan konsistèn~$\Gamma$ tansah bisa diambakaké dadi
+  himpunan jenuh~$\Gamma'$ (\olref[hen]{lem:henkin}). Yèn sawijining
+  himpunan iku konsistèn, jenuh, lan !!{complete}, himpunan kasebut
+  uga nduwèni sipat yèn ngemot
+  \iftag{prvEx}{$\lexists[x][!A(x)]$ yèn lan mung yèn ngemot $!A(t)$
+    kanggo sawijiné terma katutup~$t$}{}\iftag{defEx,defAll}{}{ lan
+  }\iftag{prvAll}{$\lforall[x][!A(x)]$ yèn lan mung yèn ngemot $!A(t)$
+    kanggo kabèh terma katutup~$t$}{}
   (\olref[hen]{prop:saturated-instances}).}{}
 Banjur kita njupuk himpunan\iftag{FOL}{ jenuh}{} kang
-konsisten~$\iftag{FOL}{\Gamma'}{\Gamma}$ lan mbuktekake yen himpunan
-iku bisa diambakake dadi himpunan kang
-\iftag{FOL}{jenuh, konsisten, lan}{konsisten lan} !!{complete}~$\Gamma^*$
-(\olref[lin]{lem:lindenbaum}). Himpunan~$\Gamma^*$ iki digunakake
-kanggo nemtokake \iftag{FOL}{model terma~$\Struct
+konsistèn~$\iftag{FOL}{\Gamma'}{\Gamma}$ lan mbuktèkaké yèn himpunan
+iku bisa diambakaké dadi himpunan kang
+\iftag{FOL}{jenuh, konsistèn, lan}{konsistèn lan} !!{complete}~$\Gamma^*$
+(\olref[lin]{lem:lindenbaum}). Himpunan~$\Gamma^*$ iki digunakaké
+kanggo nemtokaké \iftag{FOL}{modèl terma~$\Struct
   M(\Gamma^*)$}{!!{valuation}~$\pAssign v(\Gamma^*)$}.
-\iftag{FOL}{Model terma nduweni himpunan terma katutup minangka ranah,
-  lan interpretasi !!{predicate}s ditemtokake dening !!{sentence}s
-  atomik}{Valuasi ditemtokake dening !!{propositional variable}s}
-ing~$\Gamma^*$ (\olref[mod]{defn:termmodel}). Kita nggunakake
-sipat-sipat himpunan konsisten kang\iftag{FOL}{ jenuh,}{}
-jangkep kanggo mbuktekake yen
-$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ yen lan mung
-yen $!A \in \Gamma^*$ (\olref[mod]{lem:truth}), lan mligine,
+\iftag{FOL}{Modèl terma nduwèni himpunan terma katutup minangka ranah,
+  lan interpretasi !!{predicate}s ditemtokaké déning !!{sentence}s
+  atomik}{Valuasi ditemtokaké déning !!{propositional variable}s}
+ing~$\Gamma^*$ (\olref[mod]{defn:termmodel}). Kita nggunakaké
+sipat-sipat himpunan konsistèn kang\iftag{FOL}{ jenuh,}{}
+jangkep kanggo mbuktèkaké yèn
+$\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{!A}$ yèn lan mung
+yèn $!A \in \Gamma^*$ (\olref[mod]{lem:truth}), lan mliginé,
 $\iftag{FOL}{\Sat{M(\Gamma^*)}}{\pSat{v(\Gamma^*)}}{\Gamma}$.
-\iftag{FOL}{Pungkasan, kita bakal nliti carane nemtokake model terma
-  yen $\Gamma$ uga ngemot~$\eq$
-  (\olref[ide]{defn:term-model-factor}) lan mbuktekake yen model iku
+\iftag{FOL}{Pungkasan, kita bakal nliti carané nemtokaké modèl terma
+  yèn $\Gamma$ uga ngemot~$\eq$
+  (\olref[ide]{defn:term-model-factor}) lan mbuktèkaké yèn modèl iku
   nyukupi~$\Gamma^*$ (\olref[ide]{lem:truth}).}{}
 
 \end{document}

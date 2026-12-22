@@ -10,7 +10,7 @@
 
 \olsection{\usetoken{P}{tableau} mawa \usetoken{S}{identity}}
 
-!!^{tableau}s mawa !!{identity} mbutuhake aturan inferensi tambahan.
+!!^{tableau}s mawa !!{identity} mbutuhaké aturan inferènsi tambahan.
 Aturan kanggo $\eq$ yaiku ($t$, $t_1$, lan $t_2$ iku term-term
 katutup).
 
@@ -35,12 +35,12 @@ katutup).
 \DisplayProof
 \end{defish}
 Gatèkna yèn béda karo kabèh aturan liyané, $\TRule{\True}{\eq}$ lan
-$\TRule{\False}{\eq}$ mbutuhake \emph{rong} !!{formula}s mawa tandha
+$\TRule{\False}{\eq}$ mbutuhaké \emph{rong} !!{formula}s mawa tandha
 kang wis ana ing cabang iku, yaiku $\sFmla{\True}{\eq[t_1][t_2]}$
 lan $\sFmla{S}{!A(t_1)}$.
 
 \begin{ex}
-Yen $s$ lan $t$ iku term-term katutup, mula $\eq[s][t], !A(s)
+Yèn $s$ lan $t$ iku term-term katutup, mula $\eq[s][t], !A(s)
 \Proves !A(t)$:
 \begin{oltableau}
   [\sFmla{\False}{\formula{A}(t)}, just = \TAss
@@ -51,10 +51,10 @@ Yen $s$ lan $t$ iku term-term katutup, mula $\eq[s][t], !A(s)
     ]
   ]
 \end{oltableau}
-Iki bisa wae wis dikenal minangka prinsip substitutabilitas barang
+Iki bisa waé wis dikenal minangka prinsip substitutabilitas barang
 kang identik, utawa Hukum Leibniz.
 
-!!^{tableau}s mbuktekake yen $\eq$ iku simetris, yaiku
+!!^{tableau}s mbuktèkaké yèn $\eq$ iku simètris, yaiku
 $\eq[s_1][s_2] \Proves \eq[s_2][s_1]$:
 \begin{oltableau}
   [\sFmla{\False}{\eq[s_2][s_1]}, just = \TAss
@@ -65,14 +65,14 @@ $\eq[s_1][s_2] \Proves \eq[s_2][s_1]$:
     ]
   ]
 \end{oltableau}
-Ing kene, larik~$2$ iku !!{formula} prasyarat kapisan
+Ing kéné, larik~$2$ iku !!{formula} prasyarat kapisan
 $\sFmla{\True}{\eq[s_1][s_2]}$ saka $\TRule{\True}{\eq}$.
 Larik~$3$ iku prasyarat kapindho, awujud
-$\sFmla{\True}{!A(s_1)}$---anggepen $!A(x)$ minangka
+$\sFmla{\True}{!A(s_2)}$---anggepen $!A(x)$ minangka
 $\eq[x][s_1]$; mula $!A(s_1)$ yaiku $\eq[s_1][s_1]$ lan $!A(s_2)$
 yaiku $\eq[s_2][s_1]$.
 
-Tableau uga mbuktekaké yèn $\eq$ iku transitif, yaiku
+Tableau uga mbuktèkaké yèn $\eq$ iku transitif, yaiku
 $\eq[s_1][s_2], \eq[s_2][s_3] \Proves \eq[s_1][s_3]$:
 \begin{oltableau}
   [\sFmla{\False}{\eq[s_1][s_3]}, just = \TAss
@@ -87,14 +87,14 @@ Ing !!{tableau} iki, !!{formula} prasyarat kapisan saka
 $\TRule{\True}{\eq}$ yaiku larik~$3$,
 $\sFmla{\True}{\eq[s_2][s_3]}$ ($s_2$ makili~$t_1$, lan
 $s_3$ makili~$t_2$). Prasyarat kapindho, kang awujud
-$\sFmla{\True}{!A(s_2)}$, yaiku larik~$2$. Ing kene, anggepen
-$!A(x)$ minangka $\eq[s_1][x]$; iki nggawe $!A(s_2)$ dadi
-$\eq[s_1][s_2]$ (yaiku larik~$2$) lan $!A(s_3)$ dadi
+$\sFmla{\True}{!A(s_2)}$, yaiku larik~$2$. Ing kéné, anggepen
+$!A(x)$ minangka $\eq[s_1][x]$; iki nggawé $!A(s_2)$ dadi
+$\eq[t_1][t_2]$ (yaiku larik~$2$) lan $!A(s_3)$ dadi
 !!{formula}~$\eq[s_1][s_3]$ ing kesimpulan.
 \end{ex}
 
 \begin{prob}
-Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
+Wènèhana !!{tableau}s katutup kanggo perkara-perkara iki:
 \begin{enumerate}
 \item $\sFmla{\False}{\lforall[x][\lforall[y][((x = y \land !A(x))
       \lif !A(y))]]}$

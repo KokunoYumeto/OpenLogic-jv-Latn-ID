@@ -6,55 +6,55 @@
 
 \olfileid[jv]{nml}{syn}{tru}
 
-\olsection{Kabeneran ing Sawijining Model}
+\olsection{Kabeneran ing Sawijining Modèl}
 
-Kadhangkala kita kepengin ngerti !!{formula}s endi kang bener
-ing saben donya ing sawijining model tartamtu. Ayo ngenalake
+Kadhangkala kita kepéngin ngerti !!{formula}s endi kang bener
+ing saben donya ing sawijining modèl tartamtu. Ayo ngenalaké
 notasi kanggo iki.
 
 \begin{defn}
-  !!^a{formula}~$!A$ \emph{bener ing sawijining model} $M = \tuple{W, R,
-    V}$, ditulis $\mSat{M}{!A}$, yen lan mung yen $\mSat{M}{!A}[w]$
+  !!^a{formula}~$!A$ \emph{bener ing sawijining modèl} $M = \tuple{W, R,
+    V}$, ditulis $\mSat{M}{!A}$, yèn lan mung yèn $\mSat{M}{!A}[w]$
   kanggo saben $w \in W$.
 \end{defn}
 
 \begin{prop}\ollabel{prop:truthfacts}
   \begin{enumerate}
-  \item Yen $\mSat{M}{!A}$ mula $\mSat/{M}{\lnot !A}$, nanging \emph{ora}
-    kosok baline.
-  \item Yen $\mSat{M}{!A \lif !B}$ mula $\mSat{M}{!A}$ mung yen
-    $\mSat{M}{!B}$, nanging \emph{ora} kosok baline.
+  \item Yèn $\mSat{M}{!A}$ mula $\mSat/{M}{\lnot !A}$, nanging \emph{ora}
+    kosok baliné.
+  \item Yèn $\mSat{M}{!A \lif !B}$ mula $\mSat{M}{!A}$ mung yèn
+    $\mSat{M}{!B}$, nanging \emph{ora} kosok baliné.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-  \item Yen $\mSat{M}{!A}$ mula $!A$ bener ing kabeh donya ing $W$, lan
-    amarga $W \neq \emptyset$, ora mungkin $\mSat{M}{\lnot!A}$; yen
+  \item Yèn $\mSat{M}{!A}$ mula $!A$ bener ing kabèh donya ing $W$, lan
+    amarga $W \neq \emptyset$, ora mungkin $\mSat{M}{\lnot!A}$; yèn
     iya, $!A$ kudu bener lan salah bebarengan ing sawijining
     donya.
 
-Kosok baline, yen $\mSat/{M}{\lnot !A}$ mula $!A$ bener ing
-    sawenehing donya $w \in W$. Saka iki ora mesthi $\mSat{M}{!A}[w]$
-    kanggo \emph{saben}~$w \in W$. Upamane, ing model
+Kosok baliné, yèn $\mSat/{M}{\lnot !A}$ mula $!A$ bener ing
+    sawenèhing donya $w \in W$. Saka iki ora mesthi $\mSat{M}{!A}[w]$
+    kanggo \emph{saben}~$w \in W$. Upamané, ing modèl
     \olref[rel]{fig:simple}, $\mSat/{M}{\lnot p}$, lan uga $\mSat/{M}{p}$.
-  \item Upamane $\mSat{M}{!A \lif !B}$ lan $\mSat{M}{!A}$; kanggo mbuktekake
+  \item Upamané $\mSat{M}{!A \lif !B}$ lan $\mSat{M}{!A}$; kanggo mbuktèkaké
     $\mSat{M}{!B}$, pilih $w \in W$ sembarang. Banjur
     $\mSat{M}{!A \lif !B}[w]$ lan $\mSat{M}{!A}[w]$, mula
     $\mSat{M}{!B}[w]$, lan amarga $w$ dipilih sembarang,
     $\mSat{M}{!B}$.
 
-Kanggo nuduhake yen kosok baline ora lumaku, kita kudu nemokake model
-    $\mModel{M}$ kang nyukupi $\mSat{M}{!A}$ mung yen $\mSat{M}{!B}$, nanging
-    $\mSat/{M}{!A \lif !B}$. Delengen maneh model ing
+Kanggo nuduhaké yèn kosok baliné ora lumaku, kita kudu nemokaké modèl
+    $\mModel{M}$ kang nyukupi $\mSat{M}{!A}$ mung yèn $\mSat{M}{!B}$, nanging
+    $\mSat/{M}{!A \lif !B}$. Delengen manèh modèl ing
     \olref[rel]{fig:simple}: $\mSat/{M}{p}$ lan mula (kanthi vakua)
-    $\mSat{M}{p}$ mung yen $\mSat{M}{q}$. Nanging, $\mSat/{M}{p \lif
+    $\mSat{M}{p}$ mung yèn $\mSat{M}{q}$. Nanging, $\mSat/{M}{p \lif
       q}$, amarga $p$ bener nanging $q$ salah ing~$w_1$.
   \end{enumerate}
 \end{proof}
 
 \begin{prob}
-  Delengen model $\mModel{M}$ ing ngisor iki kanggo basa
+  Delengen modèl $\mModel{M}$ ing ngisor iki kanggo basa
   kang mung ngemot $p_1$, $p_2$, $p_3$ minangka !!{propositional variable}s:
   \begin{center}
     \begin{tikzpicture}[modal]
@@ -70,7 +70,7 @@ Kanggo nuduhake yen kosok baline ora lumaku, kita kudu nemokake model
       \draw[->] (w1) to (w3); 
     \end{tikzpicture}
   \end{center}
-  Apa !!{formula}s lan skema ing ngisor iki bener ing model $\mModel{M}$,
+  Apa !!{formula}s lan skema ing ngisor iki bener ing modèl $\mModel{M}$,
   yaiku bener ing saben donya ing $\mModel{M}$? Terangna.
   \begin{enumerate}
   \item $p\lif \Diamond p$ (kanggo $p$ atomik);

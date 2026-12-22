@@ -9,76 +9,76 @@
 \olfileid[jv]{lam}{syn}{unq}
 \olsection{Cara Maca Tunggal}
 
-Kita bisa takon apa saben suku mung nduweni
-siji cara kanggo mbentuk, lan jawabane ya.
-Saben suku lambda mung nduweni siji cara
-pambentukan lan siji cara panapsiran.
+Kita bisa takon apa saben terma mung nduwèni
+siji cara kanggo mbentuk, lan jawabané ya.
+Saben terma lambda mung nduwèni siji cara
+pambentukan lan siji cara panafsiran.
 Ing rembugan ing ngisor iki,
 \emph{pambentukan} iku tata cara mbangun
-suku kanthi ngetrapake paugeran pambentukan
+terma kanthi ngetrapaké aturan pambentukan
 (sepisan utawa luwih) saka
 \olref[trm]{defn:term}.
 
 \begin{lem}\ollabel{lem:term-start}
-Suku diwiwiti dening variabel utawa
+Terma diwiwiti déning variabèl utawa
 tandha kurung bukak.
 \end{lem}
 
 \begin{proof}
-Sawijining ekspresi diarani suku mung yen
+Sawijining èksprèsi diarani terma mung yèn
 dibangun miturut \olref[trm]{defn:term}.
-Yen ekspresi iku asil saka
+Yèn èksprèsi iku asil saka
 \olref[trm]{defn:term-var}, mesthi
-awujud variabel. Yen iku asil saka
+awujud variabèl. Yèn iku asil saka
 \olref[trm]{defn:term-abs} utawa
-\olref[trm]{defn:term-app}, ekspresi
-iku diwiwiti dening tandha kurung bukak.
+\olref[trm]{defn:term-app}, èksprèsi
+iku diwiwiti déning tandha kurung bukak.
 \end{proof}
 
 \begin{lem}\ollabel{lem:app-start}
-Asil aplikasi diwiwiti dening rong
-tandha kurung bukak utawa dening
-tandha kurung bukak banjur variabel.
+Asil aplikasi diwiwiti déning rong
+tandha kurung bukak utawa déning
+tandha kurung bukak banjur variabèl.
 \end{lem}
 
 \begin{proof}
-Yen $M$ iku asil aplikasi, wujude
-$(PQ)$, mula diwiwiti dening tandha
-kurung bukak. Amarga $P$ iku suku,
+Yèn $M$ iku asil aplikasi, wujudé
+$(PQ)$, mula diwiwiti déning tandha
+kurung bukak. Amarga $P$ iku terma,
 miturut \olref{lem:term-start},
-suku iku diwiwiti dening tandha kurung
-bukak utawa variabel.
+terma iku diwiwiti déning tandha kurung
+bukak utawa variabèl.
 \end{proof}
 
 \begin{lem}\ollabel{lem:initial}
-Ora ana perangan wiwitan sejati
-saka sawijining suku kang dhewe
-uga suku.
+Ora ana pérangan wiwitan sejati
+saka sawijining terma kang dhéwé
+uga terma.
 \end{lem}
 
 \begin{prob}
-Buktikna \olref[lam][syn][unq]{lem:initial}
-kanthi induksi ing dawa suku.
+Buktèkna \olref[lam][syn][unq]{lem:initial}
+kanthi induksi ing dawa terma.
 \end{prob}
 
 \begin{prop}[Cara Maca Tunggal] \ollabel{prop:unq}
-Saben suku nduweni pambentukan kang
-mung siji. Tegese, yen suku $M$
+Saben terma nduwèni pambentukan kang
+mung siji. Tegesé, yèn terma $M$
 dibentuk liwat sawijining pambentukan,
 mung pambentukan iku kang bisa
-mbentuk suku kasebut.
+mbentuk terma kasebut.
 \end{prop}
 
 \begin{proof}
-  Kita mbuktekake kanthi induksi ing
-  pambentukan suku.
+  Kita mbuktèkaké kanthi induksi ing
+  pambentukan terma.
   \begin{enumerate}
     \item $M$ awujud
       $x$, ing ngendi $x$ iku sawijining
-      variabel. Amarga asil abstraksi
+      variabèl. Amarga asil abstraksi
       lan aplikasi tansah diwiwiti
-      dening tandha kurung bukak, rong
-      paugeran iku ora bisa digunakake
+      déning tandha kurung bukak, rong
+      paugeran iku ora bisa digunakaké
       kanggo mbangun $M$. Mula
       pambentukan $M$ mesthi mung
       siji langkah saka
@@ -86,12 +86,12 @@ mbentuk suku kasebut.
       yaiku \olref[trm]{defn:term-var}.
     \item $M$ awujud
       $(\lambd[x][N])$, ing ngendi
-      $x$ iku sawijining variabel lan
-      $N$ iku suku. Suku iki ora bisa
+      $x$ iku sawijining variabèl lan
+      $N$ iku terma. Terma iki ora bisa
       dibangun miturut
       \olref[trm]{defn:term}
       \olref[trm]{defn:term-var},
-      amarga dudu variabel tunggal.
+      amarga dudu variabèl tunggal.
       Miturut \olref{lem:app-start},
       iku dudu asil aplikasi. Dadi
       $M$ mung bisa dadi asil abstraksi
@@ -99,25 +99,25 @@ mbentuk suku kasebut.
       induksi, pambentukan $N$ uga
       mung siji.
     \item $M$ awujud $(PQ)$, ing
-      ngendi $P$ lan $Q$ iku suku.
-      Amarga diwiwiti dening tandha
-      kurung bukak, suku iki ora bisa
+      ngendi $P$ lan $Q$ iku terma.
+      Amarga diwiwiti déning tandha
+      kurung bukak, terma iki ora bisa
       dibangun miturut
       \olref[trm]{defn:term}
       \olref[trm]{defn:term-var}.
       Miturut \olref{lem:term-start},
-      $P$ ora bisa diwiwiti dening
+      $P$ ora bisa diwiwiti déning
       $\lambd$, mula $(PQ)$ ora
       bisa dadi asil abstraksi.
-      Saiki upamana ana cara liyane
+      Saiki upamana ana cara liyané
       kanggo mbangun $M$ kanthi
-      aplikasi, umpamane uga awujud
-      $(P'Q')$. Yen pamisahan iki
-      beda, $P$ dadi perangan wiwitan
-      sejati saka $P'$ utawa kosokbaline;
+      aplikasi, upamané uga awujud
+      $(P'Q')$. Yèn pamisahan iki
+      béda, $P$ dadi pérangan wiwitan
+      sejati saka $P'$ utawa kosok baliné;
       iki ora mungkin miturut
       \olref{lem:initial}. Mula
-      $P$ lan $Q$ ditemtokake kanthi
+      $P$ lan $Q$ ditemtokaké kanthi
       unik, lan miturut hipotesis
       induksi, pambentukan $P$
       lan $Q$ uga mung siji.
@@ -126,23 +126,23 @@ mbentuk suku kasebut.
 
 Andharan kang luwih gampang diwaca
 saka proposisi ing ndhuwur kaya
-mangkene:
+mangkéné:
 \begin{prop}
-  Suku $M$ mung bisa awujud salah
+  Terma $M$ mung bisa awujud salah
   siji saka wujud iki:
   \begin{enumerate}
     \item $x$, ing ngendi $x$ iku
-      variabel kang ditemtokake kanthi
-      unik dening $M$.
+      variabèl kang ditemtokaké kanthi
+      unik déning $M$.
     \item $(\lambd[x][N])$, ing ngendi
-      $x$ iku variabel lan $N$ iku
-      suku liyane; loro-lorone
-      ditemtokake kanthi unik
-      dening $M$.
+      $x$ iku variabèl lan $N$ iku
+      terma liyané; loro-loroné
+      ditemtokaké kanthi unik
+      déning $M$.
     \item $(PQ)$, ing ngendi $P$ lan
-      $Q$ iku rong suku kang
-      ditemtokake kanthi unik
-      dening $M$.
+      $Q$ iku rong terma kang
+      ditemtokaké kanthi unik
+      déning $M$.
   \end{enumerate}
 \end{prop}
 

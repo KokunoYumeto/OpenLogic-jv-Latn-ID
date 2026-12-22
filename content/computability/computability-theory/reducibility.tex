@@ -10,98 +10,98 @@
 \olsection{Reduksibilitas}
 
 \begin{explain}
-Saiki kita ngerti yen ana saora-orane siji
+Saiki kita ngerti yèn ana saora-orané siji
 himpunan, $K_0$, kang bisa dienumerasi
-sacara komputabel nanging ora komputabel.
-Mesthine ana himpunan liyane. Cara reduksibilitas
-menehi sarana kang kuwat kanggo nuduhake
-yen himpunan liyane nduwé sipat kaya mangkono,
+sacara komputabèl nanging ora komputabèl.
+Mesthiné ana himpunan liyané. Cara reduksibilitas
+mènèhi sarana kang kuwat kanggo nuduhaké
+yèn himpunan liyané nduwé sipat kaya mangkono,
 tanpa kudu tansah bali menyang prinsip dhasar.
 
-Umume, ``reduksi'' himpunan $A$ menyang
+Umumé, ``reduksi'' himpunan $A$ menyang
 himpunan~$B$ yaiku cara ngowahi wangsulan
 apa !!{element}s kalebu~$B$ dadi wangsulan
 apa !!{element}s kalebu~$A$. Kita bakal
-nggatekake jinis kang diarani ``reduksibilitas
-akeh marang siji'', nanging isih ana
-akeh jinis reduksibilitas liyane kanthi
-sipat kang beda-beda. Pangerten reduksibilitas
-uga wigati ing kajian kompleksitas
-komputasional, kang kudu nggatekake
-efisiensi. Umpamane, sawijining himpunan
-diarani ``NP-komplet'' yen kalebu NP lan
+nggatèkaké jinis kang diarani ``reduksibilitas
+akèh marang siji'', nanging isih ana
+akèh jinis reduksibilitas liyané kanthi
+sipat kang béda-béda. Pangertèn reduksibilitas
+uga wigati ing kajian komplèksitas
+komputasional, kang kudu nggatèkaké
+éfisiènsi. Upamané, sawijining himpunan
+diarani ``NP-komplèt'' yèn kalebu NP lan
 saben masalah NP bisa direduksi menyang
 himpunan iku, nganggo jinis reduksi
-kang padha karo kang bakal dijlentrehake
+kang padha karo kang bakal dijlèntrèhaké
 ing ngisor iki, nanging kanthi syarat
-tambahan yen reduksine bisa diitung
+tambahan yèn reduksiné bisa diitung
 ing wektu polinomial.
 
-Kita sejatine wis nggunakake pangerten
+Kita sejatiné wis nggunakaké pangertèn
 reduksi kanthi ora langsung. Tetepna
 himpunan~$K$ minangka
 \[
 K = \Setabs{x}{\cfind{x}(x) \fdefined},
 \]
 yaiku $K = \Setabs{x}{x \in W_x}$.
-Bukti yen masalah mandheg ora bisa
-diputusake (\olref[hlt]{thm:halting-problem})
-kanthi paling langsung nuduhake yen
-$K$ ora komputabel. Elinga yen $K_0$
+Bukti yèn masalah mandheg ora bisa
+diputusaké (\olref[hlt]{thm:halting-problem})
+kanthi paling langsung nuduhaké yèn
+$K$ ora komputabèl. Élinga yèn $K_0$
 minangka himpunan
 \[
 K_0 = \Setabs{\tuple{e, x}}{\cfind{e}(x) \fdefined },
 \]
 %
-yaiku $K_0 = \Setabs{\tuple{e,x}}{x \in W_e}$. Kanggo $W_e$, pasangan kasebut ing urutan indeks lan input, kaya ing definisi $K_0$.
-Gampang ngembangake bukti yen~$K$
-ora komputabel dadi bukti yen~$K_0$
-ora komputabel: yen $K_0$ komputabel,
-kita bisa mutusake apa !!a{element}~$x$
+yaiku $K_0 = \Setabs{\tuple{x,e}}{x \in W_e}$.
+Gampang ngembangaké bukti yèn~$K$
+ora komputabèl dadi bukti yèn~$K_0$
+ora komputabèl: yèn $K_0$ komputabèl,
+kita bisa mutusaké apa !!a{element}~$x$
 kalebu $K$ mung kanthi takon apa
 pasangan $\tuple{x, x}$ kalebu $K_0$.
 Fungsi~$f$ kang ngirim $x$ menyang
-$\tuple{x, x}$ minangka conto
+$\tuple{x, x}$ minangka tuladha
 \emph{reduksi} saka $K$ menyang $K_0$.
 \end{explain}
 
 \begin{defn}
 Tetepna $A$ lan $B$ minangka himpunan
-wilangan asli. Fungsi komputabel
-~$f\colon \Nat \to \Nat$ diarani
-\emph{reduksi akeh marang siji} saka $A$
-menyang~$B$ yen lan mung yen, kanggo
+wilangan asli. Fungsi komputabèl
+$f\colon \Nat \to \Nat$ diarani
+\emph{reduksi akèh marang siji} saka $A$
+menyang~$B$ yèn lan mung yèn, kanggo
 saben wilangan asli~$x$,
 \[
-x \in A \quad \text{yen lan mung yen} \quad f(x) \in B.
+x \in A \quad \text{yèn lan mung yèn} \quad f(x) \in B.
 \]
-Yen ana reduksi $f$ kaya mangkono,
-kita nyebut $A$ \emph{bisa direduksi akeh
+Yèn ana reduksi $f$ kaya mangkono,
+kita nyebut $A$ \emph{bisa direduksi akèh
 marang siji} menyang~$B$, ditulis
-$A \leq_m B$. Yen $A$ bisa direduksi
-akeh marang siji menyang $B$ lan
-kosok baline, $A$ lan $B$ diarani
-\emph{setara miturut reduksi akeh marang siji},
+$A \leq_m B$. Yèn $A$ bisa direduksi
+akèh marang siji menyang $B$ lan
+kosok baliné, $A$ lan $B$ diarani
+\emph{setara miturut reduksi akèh marang siji},
 ditulis $A \equiv_m B$.
 \end{defn}
 
-Yen fungsi $f$ ing definisi ndhuwur
+Yèn fungsi $f$ ing definisi ndhuwur
 jebul injektif, $A$~diarani
 \emph{bisa direduksi siji marang siji}
-menyang~$B$. Umume reduksi kang
-bakal diterangake ing ngisor iki
+menyang~$B$. Umumé reduksi kang
+bakal diterangaké ing ngisor iki
 nyukupi syarat kang luwih kuwat iku,
-nanging kita ora bakal nggunakake
+nanging kita ora bakal nggunakaké
 kasunyatan kasebut.
 
 \begin{digress}
-Pancen bener, nanging ora cetha,
-yen reduksibilitas siji marang siji
+Pancèn bener, nanging ora cetha,
+yèn reduksibilitas siji marang siji
 iku syarat kang tenan luwih kuwat
-tinimbang reduksibilitas akeh marang siji.
+tinimbang reduksibilitas akèh marang siji.
 Kanthi tembung liya, ana himpunan
-tanpa wates $A$ lan~$B$ kang ndadekake
-$A$ bisa direduksi akeh marang siji
+tanpa wates $A$ lan~$B$ kang ndadèkaké
+$A$ bisa direduksi akèh marang siji
 menyang~$B$, nanging ora bisa direduksi
 siji marang siji menyang~$B$.
 \end{digress}

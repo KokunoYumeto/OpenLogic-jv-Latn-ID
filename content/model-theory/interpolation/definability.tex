@@ -10,37 +10,37 @@
 
 \olsection{Teorema Definabilitas}
 
-Salah siji panganggone teorema interpolasi kang wigati yaiku
-teorema definabilitas Beth. Kanggo netepake relasi
-$n$-papan~$R$, kita bisa menehi !!a{formula}~$!C$
-kanthi $n$ !!{variable}s bebas kang ora ngemot~$R$.
-Iki dadi definisi \emph{eksplisit} kanggo~$R$ adhedhasar~$!C$.
-Kita uga bisa kandha yen sawijining teori~$\Sigma(P)$
+Salah siji panganggoné teorema interpolasi kang wigati yaiku
+teorema definabilitas Beth. Kanggo netepaké relasi
+$n$-papan~$R$, kita bisa mènèhi !!a{formula}~$!C$
+kanthi $n$ !!{variable}s bébas kang ora ngemot~$R$.
+Iki dadi definisi \emph{èksplisit} kanggo~$R$ adhedhasar~$!C$.
+Kita uga bisa kandha yèn sawijining teori~$\Sigma(P)$
 ing !!{language} kang ngemot !!{predicate}
-$n$-papan~$P$ netepake~$P$ kanthi eksplisit yen teori iku
-ngemot (utawa paling ora nduweni akibat) definisi
-eksplisit kang diformalkan, yaiku
+$n$-papan~$P$ netepaké~$P$ kanthi èksplisit yèn teori iku
+ngemot (utawa paling ora nduwèni akibat) definisi
+èksplisit kang diformalkan, yaiku
 \[
 \Sigma(P) \Entails \lforall[x_1][\dots
   \lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1, \dots,
     x_n))]].
 \]
-Nanging definisi eksplisit mung siji cara kanggo
-netepake relasi kanthi tuntas. Sawijining teori
-uga bisa nemtokake interpretasi~$P$ kanthi tuntas
-lumantar interpretasi bagean !!{language} liyane
-ing saben model. Teorema definabilitas nyatakake:
-saben teori kang nemtokake interpretasi~$P$
-kanthi cara iki---yaiku \emph{netepake~$P$ kanthi implisit}---
-uga netepake kanthi eksplisit.
+Nanging definisi èksplisit mung siji cara kanggo
+netepaké relasi kanthi tuntas. Sawijining teori
+uga bisa nemtokaké interpretasi~$P$ kanthi tuntas
+lumantar interpretasi bagéyan !!{language} liyané
+ing saben modèl. Teorema definabilitas nyatakaké:
+saben teori kang nemtokaké interpretasi~$P$
+kanthi cara iki---yaiku \emph{netepaké~$P$ kanthi implisit}---
+uga netepaké kanthi èksplisit.
 
 \begin{defn}
-Upamane $\Lang{L}$ iku !!a{language} kang ora ngemot
+Upamané $\Lang{L}$ iku !!a{language} kang ora ngemot
 !!{predicate}~$P$. Himpunan $\Sigma(P)$ saka
 !!{sentence}s ing $\Lang{L} \cup \{P\}$
-\emph{netepake~$P$ kanthi eksplisit} yen lan mung yen
+\emph{netepaké~$P$ kanthi èksplisit} yèn lan mung yèn
 ana !!a{formula}~$!C(x_1, \dots, x_n)$ ing $\Lang{L}$
-saengga
+saéngga
 \[
 \Sigma(P) \Entails \lforall[x_1][\dots
   \lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1, \dots,
@@ -49,93 +49,93 @@ saengga
 \end{defn}
 
 \begin{defn}
-Upamane $\Lang{L}$ iku !!a{language} kang ora ngemot
+Upamané $\Lang{L}$ iku !!a{language} kang ora ngemot
 !!{predicate}s~$P$ lan~$P'$. Himpunan $\Sigma(P)$
 saka !!{sentence}s ing $\Lang{L} \cup \{P\}$
-\emph{netepake $P$ kanthi implisit} yen lan mung yen
+\emph{netepaké $P$ kanthi implisit} yèn lan mung yèn
 \[
 \Sigma(P) \cup \Sigma(P') \Entails \lforall[x_1][\dots
   \lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff \Atom{P'}{x_1,\dots,
       x_n})]],
 \]
-ing ngendi $\Sigma(P')$ dipikolehi saka panggantos
+ing ngendi $\Sigma(P')$ dipikolèhi saka panggantos
 seragam $P$ dadi $P'$ ing $\Sigma(P)$.
 \end{defn}
 
-Tegese, kanggo saben model $\Struct{M}$ lan $R, R' \subseteq
-\Domain{M}^n$, yen $\Expan{M}{R} \Entails \Sigma(P)$ lan
+Tegesé, kanggo saben modèl $\Struct{M}$ lan $R, R' \subseteq
+\Domain{M}^n$, yèn $\Expan{M}{R} \Entails \Sigma(P)$ lan
 $\Expan{M}{R'} \Entails \Sigma(P')$, mula $R=R'$.
-Ing kene $\Expan{M}{R}$ iku !!{structure}~$\Struct{M'}$
-kanggo ekspansi saka $\Lang{L}$ menyang
-$\Lang{L} \cup \{P\}$ kang nduweni
+Ing kéné $\Expan{M}{R}$ iku !!{structure}~$\Struct{M'}$
+kanggo èkspansi saka $\Lang{L}$ menyang
+$\Lang{L} \cup \{P\}$ kang nduwèni
 $\Assign{P}{M'} = R$; semono uga kanggo
-$\Expan{M}{R'}$ kanthi lambang predikat kang wis diganti.
+$\Expan{M}{R'}$.
 
 \begin{thm}[Teorema Definabilitas Beth]
 Himpunan $\Sigma(P)$ saka !!{formula}s ing $\Lang{L}
-  \cup\{P\}$ netepake $P$ kanthi implisit yen lan mung yen
-  $\Sigma(P)$ netepake $P$ kanthi eksplisit.
+  \cup\{P\}$ netepaké $P$ kanthi implisit yèn lan mung yèn
+  $\Sigma(P)$ netepaké $P$ kanthi èksplisit.
 \end{thm}
 
 \begin{proof}
-Yen $\Sigma(P)$ netepake $P$ kanthi eksplisit, mula
-loro pratelan iki bener:
+Yèn $\Sigma(P)$ netepaké $P$ kanthi èksplisit, mula
+loro pratélan iki bener:
 \begin{align*}
   \Sigma(P) & \Entails & \lforall[x_1][\dots \lforall[x_n]
     [(\Atom{P}{x_1,\dots, x_n} \liff !C(x_1,\dots,x_n))]]\\
   \Sigma(P') & \Entails & \lforall[x_1][\dots \lforall[x_n]
     [(\Atom{P'}{x_1,\dots, x_n} \liff !C(x_1,\dots,x_n))]]
 \end{align*}
-lan kesimpulane banjur langsung tumut.
-Kanggo arah kosok baline, upamane $\Sigma(P)$
-netepake $P$ kanthi implisit. Dhisik kita tambah
+lan kesimpulané banjur langsung tumut.
+Kanggo arah kosok baliné, upamané $\Sigma(P)$
+netepaké $P$ kanthi implisit. Dhisik kita tambah
 !!{constant}s $c_1$, \dots,~$c_n$ menyang $\Lang{L}$.
 Banjur
 \[
 \Sigma(P) \cup \Sigma(P') \Entails
 \Atom{P}{c_1, \dots, c_n} \to  \Atom{P'}{c_1, \dots, c_n}.
 \]
-Miturut kompaktitas, ana himpunan winates
+Miturut kekompakan, ana himpunan winates
 $\Delta_0 \subseteq \Sigma(P)$ lan
-$\Delta_1 \subseteq \Sigma(P')$ saengga
+$\Delta_1 \subseteq \Sigma(P')$ saéngga
 \[
 \Delta_0 \cup \Delta_1 \Entails
 \Atom{P}{c_1, \dots, c_n} \to \Atom{P'}{c_1, \dots, c_n}.
 \]
-Sebut $!D(P)$ konjungsi kabeh !!{sentence}s $!A(P)$
+Sebut $!D(P)$ konjungsi kabèh !!{sentence}s $!A(P)$
 kang $!A(P) \in \Delta_0$ utawa $!A(P') \in \Delta_1$;
-sebut $!D(P')$ konjungsi kabeh !!{sentence}s $!A(P')$
+sebut $!D(P')$ konjungsi kabèh !!{sentence}s $!A(P')$
 kang $!A(P) \in \Delta_0$ utawa $!A(P') \in \Delta_1$.
 Banjur $!D(P) \land
 !D(P') \Entails \Atom{P}{c_1, \dots, c_n} \to P'c_1\dots c_n$.
-Kita bisa nata maneh supaya saben !!{predicate} katon ing siji sisih saka $\Entails$:
+Kita bisa nata manèh supaya saben !!{predicate} katon ing siji sisih saka $\Entails$:
 \[
 !D(P) \land \Atom{P}{c_1, \dots, c_n} \Entails
 !D(P') \to \Atom{P'}{c_1, \dots, c_n}.
 \]
 Miturut Teorema Interpolasi Craig, ana !!a{sentence}
 $!C(c_1,\dots, c_n)$ kang ora ngemot $P$ utawa $P'$
-saengga:
+saéngga:
 \begin{align*}
   !D(P) \land \Atom{P}{c_1, \dots, c_n} & \Entails !C(c_1,\dots, c_n); \\
   !C(c_1,\dots, c_n) & \Entails !D(P') \to \Atom{P'}{c_1, \dots, c_n}.
 \end{align*}
-Saka akibat kang kapisan, kita oleh $!D(P) \Entails
+Saka akibat kang kapisan, kita olèh $!D(P) \Entails
 \Atom{P}{c_1,\dots, c_n} \lif !C(c_1,\dots, c_n)$.
-Saka akibat kang kapindho, amarga model
+Saka akibat kang kapindho, amarga modèl
 $\Lang{L} \cup \{P\}$ yaiku $\Expan{M}{R}
-\Entails !A(P)$ yen lan mung yen model
+\Entails !A(P)$ yèn lan mung yèn modèl
 $\Lang{L} \cup \{P'\}$ kang cocog,
-$\Expan{M}{R} \models !A(P')$, kita oleh
+$\Expan{M}{R} \models !A(P')$, kita olèh
 $!C(c_1,\dots, c_n) \Entails !D(P) \lif
 \Atom{P}{c_1,\dots, c_n}$, mula:
 \[
 !D(P) \Entails !C(c_1,\dots,c_n) \to \Atom{P}{c_1,\dots, c_n}.
 \]
-Yen loro asil iki digandhengake,
+Yèn loro asil iki digandhèngaké,
 $!D(P) \Entails \Atom{P}{c_1,\dots, c_n}
 \liff !C(c_1, \dots, c_n)$; miturut monotonisitas
-lan generalisasi, kita uga oleh
+lan generalisasi, kita uga olèh
 \[
 \Sigma(P) \Entails
 \lforall[x_1][\dots\lforall[x_n][(\Atom{P}{x_1,\dots, x_n} \liff

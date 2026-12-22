@@ -10,109 +10,109 @@
 
 \olsection{Relasi Nyukupi}
 
-Sawise ngerti apa iku !!{formula}s, kita wis bisa mlumpat menyang
-semantik logika sepisanan: ing kene, definisi dhasare yaiku definisi
+Sawisé ngerti apa iku !!{formula}s, kita wis bisa mlumpat menyang
+semantik logika tataran kapisan: ing kéné, definisi dhasaré yaiku definisi
 !!a{structure}. Kanggo basa prasaja kita, !!a{structure}~$\Struct M$
-mung nduweni telung komponèn: himpunan ora kosong $\Domain{M}$ kang
-diarani \emph{!!{domain}}, apa kang dituduhake $\Obj a$ ing~$\Struct
-M$, lan marang apa $\Obj P$ bener ing~$\Struct M$. Obyek kang
-dituduhake dening~$\Obj a$ dilambangake~$\Assign{\Obj a}{M}$, dene
-himpunan obyek kang ndadekake $\Obj P$ bener dilambangake~$\Assign{\Obj
-P}{M}$. !!^a{structure}~$\Struct{M}$ mung dumadi saka telung prekara
+mung nduwèni telung komponèn: himpunan ora kosong $\Domain{M}$ kang
+diarani \emph{!!{domain}}, apa kang dituduhaké $\Obj a$ ing~$\Struct
+M$, lan marang apa $\Obj P$ bener ing~$\Struct M$. Objèk kang
+dituduhaké déning~$\Obj a$ dilambangaké~$\Assign{\Obj a}{M}$, déné
+himpunan objèk kang ndadèkaké $\Obj P$ bener dilambangaké~$\Assign{\Obj
+P}{M}$. !!^a{structure}~$\Struct{M}$ mung dumadi saka telung prakara
 iki: $\Domain{M}$, $\Assign{\Obj a}{M} \in \Domain{M}$ lan
 $\Assign{\Obj P}{M} \subseteq \Domain{M}$. Kasus umum bakal luwih
-rumit, amarga bakal ana akeh !!{predicate}s lan !!{constant}s,
-!!{constant}s bisa nduweni luwih saka siji papan, lan uga bakal ana
+rumit, amarga bakal ana akèh !!{predicate}s lan !!{constant}s,
+!!{constant}s bisa nduwèni luwih saka siji papan, lan uga bakal ana
 !!{function}s.
 
-Iki wis cukup kanggo menehi definisi relasi nyukupi tumrap !!{formula}s
-kang ora ngemot !!{variable}s. Gagasane yaiku menehi definisi induktif
-kang nggambarake cara kita nemtokake !!{formula}s. Kita nemtokake kapan
-formula atom dicukupi ing~$\Struct{M}$, banjur nemtokake, tuladhane,
+Iki wis cukup kanggo mènèhi definisi relasi nyukupi tumrap !!{formula}s
+kang ora ngemot !!{variable}s. Gagasané yaiku mènèhi definisi induktif
+kang nggambaraké cara kita nemtokaké !!{formula}s. Kita nemtokaké kapan
+formula atom dicukupi ing~$\Struct{M}$, banjur nemtokaké, tuladhané,
 kapan $\lnot !A$ dicukupi ing~$\Struct{M}$ adhedhasar apa $!A$
-dicukupi utawa ora ing~$\Struct{M}$. Tuladhane, kita bisa menehi
+dicukupi utawa ora ing~$\Struct{M}$. Tuladhané, kita bisa mènèhi
 definisi:
 \begin{enumerate}
-  \item $\Atom{\Obj P}{\Obj a}$ dicukupi ing~$\Struct{M}$ yen lan mung yen
+  \item $\Atom{\Obj P}{\Obj a}$ dicukupi ing~$\Struct{M}$ yèn lan mung yèn
   $\Assign{\Obj a}{M} \in \Assign{\Obj P}{M}$.
-  \item $\lnot !A$ dicukupi ing~$\Struct{M}$ yen lan mung yen $!A$ ora
+  \item $\lnot !A$ dicukupi ing~$\Struct{M}$ yèn lan mung yèn $!A$ ora
   dicukupi ing~$\Struct{M}$.
-  \item $(!A \land !B)$ dicukupi ing~$\Struct{M}$ yen lan mung yen $!A$
+  \item $(!A \land !B)$ dicukupi ing~$\Struct{M}$ yèn lan mung yèn $!A$
   dicukupi ing~$\Struct{M}$, lan $!B$ uga dicukupi ing~$\Struct{M}$.
 \end{enumerate}
 Upamakna $\Domain{M} = \{0, 1, 2\}$, $\Assign{\Obj a}{M} = 1$,
 lan $\Assign{\Obj P}{M} = \{1, 2\}$. Definisi iki bakal ngandhani kita
-yen $\Atom{\Obj P}{\Obj a}$ dicukupi ing~$\Struct{M}$ (amarga
+yèn $\Atom{\Obj P}{\Obj a}$ dicukupi ing~$\Struct{M}$ (amarga
 $\Assign{\Obj a}{M} =  1 \in \{1,2\} = \Assign{\Obj P}{M}$). Definisi
-iki banjur ngandhani kita yen $\lnot \Atom{\Obj P}{\Obj a}$ ora
+iki banjur ngandhani kita yèn $\lnot \Atom{\Obj P}{\Obj a}$ ora
 dicukupi ing~$\Struct{M}$, mula $\lnot\lnot \Atom{\Obj P}{\Obj a}$
 dicukupi lan $(\lnot \Atom{\Obj P}{\Obj a} \land \Atom{\Obj P}{\Obj
-a})$ ora dicukupi, lan sabanjure.
+a})$ ora dicukupi, lan sabanjuré.
 
-Masalahe muncul nalika kita arep menehi definisi kanggo kuantor: kita
+Masalahé muncul nalika kita arep mènèhi definisi kanggo kuantor: kita
 arep kandha kurang luwih, ``$\lexists[\Obj v_0][\Atom{\Obj P}{\Obj
-v_0}]$ dicukupi yen lan mung yen $\Atom{\Obj P}{\Obj v_0}$ dicukupi.''
+v_0}]$ dicukupi yèn lan mung yèn $\Atom{\Obj P}{\Obj v_0}$ dicukupi.''
 Nanging, !!{structure}~$\Struct{M}$ ora ngandhani kita apa kang kudu
-ditindakake marang !!{variable}s. Kang saktemene arep kita kandhakake
-yaiku yen $\Atom{\Obj P}{\Obj v_0}$ dicukupi \emph{kanggo sawenehing
-nilai~$\Obj v_0$}. Supaya iki trep, kita mbutuhake cara kanggo menehi
+ditindakaké marang !!{variable}s. Kang satemené arep kita kandhakaké
+yaiku yèn $\Atom{\Obj P}{\Obj v_0}$ dicukupi \emph{kanggo sawenèhing
+nilai~$\Obj v_0$}. Supaya iki trep, kita mbutuhaké cara kanggo mènèhi
 !!{element}s saka~$\Domain{M}$ ora mung marang $\Obj a$, nanging uga
-marang~$\Obj v_0$. Mula, kita ngenalake \emph{pangaji} !!{variable}.
-Pangaji !!^a{variable} mung sawijining fungsi~$s$ kang menehi
+marang~$\Obj v_0$. Mula, kita ngenalaké \emph{pangaji} !!{variable}.
+Pangaji !!^a{variable} mung sawijining fungsi~$s$ kang mènèhi
 !!{variable}s nilai awujud !!{element}s saka~$\Domain{M}$ (ing tuladha kita,
 marang salah siji saka $1$, $2$, utawa~$3$). Amarga
-kita ora ngerti sadurunge !!{variable}s endi kang bisa muncul ing
-!!a{formula}, kita ora bisa matesi !!{variable}s endi kang diwenehi
-nilai dening~$s$. Cara prasajane yaiku mbutuhake supaya $s$ menehi nilai
-marang \emph{kabeh} !!{variable}s~$\Obj v_0$, $\Obj v_1$, \dots\@ Kita
-mung bakal nggunakake variabel kang dibutuhake.
+kita ora ngerti sadurungé !!{variable}s endi kang bisa muncul ing
+!!a{formula}, kita ora bisa matesi !!{variable}s endi kang diwènèhi
+nilai déning~$s$. Cara prasajané yaiku mbutuhaké supaya $s$ mènèhi nilai
+marang \emph{kabèh} !!{variable}s~$\Obj v_0$, $\Obj v_1$, \dots\@ Kita
+mung bakal nggunakaké variabèl kang dibutuhaké.
 
-Tinimbang nemtokake relasi nyukupi tumrap !!{formula}s mung relatif
-marang !!a{structure}, kita bakal nemtokake relasi kasebut relatif
+Tinimbang nemtokaké relasi nyukupi tumrap !!{formula}s mung relatif
+marang !!a{structure}, kita bakal nemtokaké relasi kasebut relatif
 marang !!a{structure}~$\Struct{M}$ \emph{lan} pangaji
-!!a{variable}~$s$, banjur kanggo cekake nulis $\Sat{M}{!A}[s]$.
+!!a{variable}~$s$, banjur kanggo cekaké nulis $\Sat{M}{!A}[s]$.
 Definisi kita saiki bakal ngemot klausa tambahan kanggo ngurusi
 !!{formula}s atom kang ngemot !!{variable}s:
 \begin{enumerate}
-  \item $\Sat{M}{\Atom{\Obj P}{\Obj a}}[s]$ yen lan mung yen
+  \item $\Sat{M}{\Atom{\Obj P}{\Obj a}}[s]$ yèn lan mung yèn
   $\Assign{\Obj a}{M} \in \Assign{\Obj P}{M}$.
-  \item $\Sat{M}{\Atom{\Obj P}{\Obj v_i}}[s]$ yen lan mung yen
+  \item $\Sat{M}{\Atom{\Obj P}{\Obj v_i}}[s]$ yèn lan mung yèn
   $s(\Obj v_i) \in \Assign{\Obj P}{M}$.
-  \item $\Sat{M}{\lnot !A}[s]$ yen lan mung yen ora $\Sat{M}{!A}[s]$.
-  \item $\Sat{M}{(!A \land !B)}[s]$ yen lan mung yen $\Sat{M}{!A}[s]$ lan $\Sat{M}{!B}[s]$.
+  \item $\Sat{M}{\lnot !A}[s]$ yèn lan mung yèn ora $\Sat{M}{!A}[s]$.
+  \item $\Sat{M}{(!A \land !B)}[s]$ yèn lan mung yèn $\Sat{M}{!A}[s]$ lan $\Sat{M}{!B}[s]$.
 \end{enumerate}
-Iki ngrampungake siji masalah: saiki kita bisa kandha kapan $\Struct{M}$
+Iki ngrampungaké siji masalah: saiki kita bisa kandha kapan $\Struct{M}$
 nyukupi $\Atom{\Obj P}{\Obj v_0}$ kanggo nilai~$s(\Obj v_0)$. Supaya
 definisi kanggo $\lexists[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]$ bener,
-kita kudu nindakake siji prekara maneh: kita pengin
-$\Sat{M}{\lexists[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]}[s]$ yen lan
-mung yen $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[s']$ kanggo \emph{sawenehing}
-cara $s'$ menehi nilai marang~$\Obj v_0$. Nanging, nilai kang diwenehake
-marang~$\Obj v_0$ ora kudu padha karo nilai kang dituduhake dening
-$s(\Obj v_0)$. Kita bakal ngenalake notasi kanggo iki: yen $m \in
+kita kudu nindakaké siji prakara manèh: kita péngin
+$\Sat{M}{\lexists[\Obj v_0][\Atom{\Obj P}{\Obj v_0}]}[s]$ yèn lan
+mung yèn $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[s']$ kanggo \emph{sawenèhing}
+cara $s'$ mènèhi nilai marang~$\Obj v_0$. Nanging, nilai kang diwènèhaké
+marang~$\Obj v_0$ ora kudu padha karo nilai kang dituduhaké déning
+$s(\Obj v_0)$. Kita bakal ngenalaké notasi kanggo iki: yèn $m \in
 \Domain{M}$, mula $\Subst{s}{m}{\Obj v_0}$ yaiku pangaji kang padha
-karo~$s$ (kanggo kabeh !!{variable}s saliyane~$\Obj v_0$), kajaba
-marang~$\Obj v_0$ pangaji iku menehi~$m$. Saiki definisine bisa dadi:
+karo~$s$ (kanggo kabèh !!{variable}s saliyané~$\Obj v_0$), kajaba
+marang~$\Obj v_0$ pangaji iku mènèhi~$m$. Saiki definisiné bisa dadi:
 \begin{enumerate}\setcounter{enumi}{4}
-  \item $\Sat{M}{\lexists[\Obj v_i][!A]}[s]$ yen lan mung yen
-  $\Sat{M}{!A}[\Subst{s}{m}{\Obj v_i}]$ kanggo sawenehing~$m \in \Domain{M}$.
+  \item $\Sat{M}{\lexists[\Obj v_i][!A]}[s]$ yèn lan mung yèn
+  $\Sat{M}{!A}[\Subst{s}{m}{\Obj v_i}]$ kanggo sawenèhing~$m \in \Domain{M}$.
 \end{enumerate}
-Apa iki lumaku? Upamakna kita netepake $s(\Obj v_i) = 0$ kanggo
-kabeh~$i \in \Nat$. $\Sat{M}{\lexists[\Obj v_0][\Atom{\Obj P}{\Obj
-v_0}]}[s]$ yen lan mung yen ana $m \in \Domain{M}$ kanthi
+Apa iki lumaku? Upamakna kita netepaké $s(\Obj v_i) = 0$ kanggo
+kabèh~$i \in \Nat$. $\Sat{M}{\lexists[\Obj v_0][\Atom{\Obj P}{\Obj
+v_0}]}[s]$ yèn lan mung yèn ana $m \in \Domain{M}$ kanthi
 $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[\Subst{s}{m}{\Obj v_0}]$. Lan
 nilai kaya mangkono ana: kita bisa milih $m = 1$ utawa $m = 2$.
-Gatekna yen iki bener sanajan nilai~$s(\Obj v_0)$ kang diwenehake
-marang~$\Obj v_0$ dening $s$ dhewe---ing kasus iki, $0$---ora bisa
-ndadekake formula atom kasebut dicukupi. Kita nduweni $\Sat{M}{\Atom{\Obj P}{\Obj
-v_0}}[\Subst{s}{1}{\Obj v_0}]$, nanging ora nduweni
+Gatèkna yèn iki bener sanajan nilai~$s(\Obj v_0)$ kang diwènèhaké
+marang~$\Obj v_0$ déning $s$ dhéwé---ing kasus iki, $0$---ora bisa
+ndadèkaké formula atom kasebut dicukupi. Kita nduwèni $\Sat{M}{\Atom{\Obj P}{\Obj
+v_0}}[\Subst{s}{1}{\Obj v_0}]$, nanging ora nduwèni
 $\Sat{M}{\Atom{\Obj P}{\Obj v_0}}[s]$.
 
-Yen iki katon mbingungake lan ruwet, ya pancen mangkono. Nanging,
-keruwetan tambahan iki dibutuhake kanggo menehi definisi relasi
-nyukupi kang trep lan induktif tumrap kabeh !!{formula}s, lan kita
-mbutuhake definisi kaya mangkene kanggo nemtokake gagasan-gagasan
-semantis kanthi trep. Ana cara liyane kanggo nindakake iki, nanging
-kabeh padha (ora) endah.
+Yèn iki katon mbingungaké lan ruwet, ya pancèn mangkono. Nanging,
+keruwetan tambahan iki dibutuhaké kanggo mènèhi definisi relasi
+nyukupi kang trep lan induktif tumrap kabèh !!{formula}s, lan kita
+mbutuhaké definisi kaya mangkéné kanggo nemtokaké gagasan-gagasan
+semantis kanthi trep. Ana cara liyané kanggo nindakaké iki, nanging
+kabèh padha (ora) éndah.
 
 \end{document}

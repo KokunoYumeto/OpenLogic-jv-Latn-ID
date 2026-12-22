@@ -7,104 +7,104 @@
 \begin{document}
 
 \olfileid[jv]{tur}{und}{uns} 
-\olsection{Masalah Putusan Ora Bisa Dirampungake}
+\olsection{Masalah Putusan Ora Bisa Dirampungaké}
 
 \begin{thm}
 \ollabel{thm:decision-prob}
-Masalah putusan ora bisa dirampungake: Ora ana mesin Turing~$D$
+Masalah putusan ora bisa dirampungaké: Ora ana mesin Turing~$D$
 kang, nalika diwiwiti ing pita kang ngemot
 !!a{sentence}~$!B$ saka logika tataran kapisan minangka masukan,
-pungkasane mandheg lan ngasilake~$1$ yen lan mung yen
-$!B$ sah, dene ngasilake $0$ yen ora.
+pungkasané mandheg lan ngasilaké~$1$ yèn lan mung yèn
+$!B$ valid, déné ngasilaké $0$ yèn ora.
 \end{thm}
 
 \begin{proof}
-Upamane masalah putusan bisa dirampungake, yaiku ana
-mesin Turing~$D$. Banjur kita bisa ngrampungake masalah
-mandheg kaya mangkene. Kita mbangun mesin Turing~$E$ kang,
-yen diwenehi masukan angka~$e$ saka mesin Turing~$M_e$
+Upamané masalah putusan bisa dirampungaké, yaiku ana
+mesin Turing~$D$. Banjur kita bisa ngrampungaké masalah
+mandheg kaya mangkéné. Kita mbangun mesin Turing~$E$ kang,
+yèn diwènèhi masukan angka~$e$ saka mesin Turing~$M_e$
 lan masukan~$w$, ngitung !!{sentence}~$!T(M_e, w) \lif !E(M_e, w)$
 kang cocog, banjur mandheg karo sirah kang maca kothak
-paling kiwa ing pita. Mula mesin $E \concat D$, yen diwenehi
+paling kiwa ing pita. Mula mesin $E \concat D$, yèn diwènèhi
 masukan $e$ lan $w$, mula-mula ngitung~$!T(M_e, w) \lif
-!E(M_e, w)$, banjur nglakokake mesin masalah putusan~$D$
+!E(M_e, w)$, banjur nglakokaké mesin masalah putusan~$D$
 nganggo asil iku minangka masukan. $D$ mandheg kanthi asil~$1$
-yen lan mung yen $!T(M_e, w) \lif !E(M_e, w)$ sah,
-dene ngasilake~$0$ yen ora. Miturut
+yèn lan mung yèn $!T(M_e, w) \lif !E(M_e, w)$ valid,
+déné ngasilaké~$0$ yèn ora. Miturut
 \olref[ver]{lem:halt-if-valid} lan
 \olref[ver]{lem:valid-if-halt}, $!T(M_e, w) \lif !E(M_e, w)$
-sah yen lan mung yen $M_e$ mandheg nganggo masukan~$w$.
-Dadi, $E\concat D$, yen diwenehi masukan $e$ lan $w$,
-mandheg kanthi asil~$1$ yen lan mung yen $M_e$
-mandheg nganggo masukan~$w$, dene mandheg kanthi
-asil~$0$ yen ora. Kanthi tembung liya,
-$E \concat D$ bakal ngrampungake masalah mandheg.
+valid yèn lan mung yèn $M_e$ mandheg nganggo masukan~$w$.
+Dadi, $E\concat D$, yèn diwènèhi masukan $e$ lan $w$,
+mandheg kanthi asil~$1$ yèn lan mung yèn $M_e$
+mandheg nganggo masukan~$w$, déné mandheg kanthi
+asil~$0$ yèn ora. Kanthi tembung liya,
+$E \concat D$ bakal ngrampungaké masalah mandheg.
 Nanging miturut \olref[hal]{thm:halting-problem},
-kita ngerti yen mesin Turing kaya mangkono ora mungkin ana.
+kita ngerti yèn mesin Turing kaya mangkono ora mungkin ana.
 \end{proof}
 
 \begin{cor}\ollabel{cor:undecidable-sat}%
-Ora bisa diputusake apa sembarang !!{sentence}
+Ora bisa diputusaké apa sembarang !!{sentence}
 saka logika tataran kapisan bisa dicukupi.
 \end{cor}
 
 \begin{proof}
-  Upamane apa sawijining ukara bisa dicukupi iku bisa diputusake
-  dening mesin Turing~$S$. Banjur kita bisa ngrampungake
-  masalah putusan kaya mangkene: Yen diwenehi
-  !!a{sentence}~$!B$ minangka masukan, geser $!B$
+  Upamané apa sawijining ukara bisa dicukupi iku bisa diputusaké
+  déning mesin Turing~$S$. Banjur kita bisa ngrampungaké
+  masalah putusan kaya mangkéné: Yèn diwènèhi
+  !!a{sentence}~$!B$ minangka masukan, gèsèr $!B$
   sakothak menyang tengen. Bali menyang kothak~$1$
   banjur tulis simbol~$\lnot$.
 
-  Saiki lakokna mesin Turing~$S$. Mesin iki pungkasane mandheg
-  kanthi asil $1$ (yen $\lnot !B$ bisa dicukupi) utawa~$0$
-  (yen $\lnot !B$ ora bisa dicukupi) ing pita. Yen ana
+  Saiki lakokna mesin Turing~$S$. Mesin iki pungkasané mandheg
+  kanthi asil $1$ (yèn $\lnot !B$ bisa dicukupi) utawa~$0$
+  (yèn $\lnot !B$ ora bisa dicukupi) ing pita. Yèn ana
   $\TMstroke$ ing kothak~$1$, busak tandha iku;
-  yen kothak~$1$ kosong, tulis $\TMstroke$, banjur mandheg.
+  yèn kothak~$1$ kosong, tulis $\TMstroke$, banjur mandheg.
 
-  Mesin Turing iki mesthi mandheg, lan asilé~$1$ yen lan
-  mung yen $\lnot !B$ ora bisa dicukupi, dene $0$~yen ora.
-  Amarga $!B$ sah yen lan mung yen $\lnot !B$~ora bisa
-  dicukupi, mesin iki ngasilake~$1$ yen lan mung yen
-  $!B$ sah, dene $0$~yen ora. Tegese, mesin iki bakal
-  ngrampungake masalah putusan.
+  Mesin Turing iki mesthi mandheg, lan asilé~$1$ yèn lan
+  mung yèn $\lnot !B$ ora bisa dicukupi, déné $0$~yèn ora.
+  Amarga $!B$ valid yèn lan mung yèn $\lnot !B$~ora bisa
+  dicukupi, mesin iki ngasilaké~$1$ yèn lan mung yèn
+  $!B$ valid, déné $0$~yèn ora. Tegesé, mesin iki bakal
+  ngrampungaké masalah putusan.
 \end{proof}
 
 \begin{explain}
-Dadi ora ana mesin Turing kang tansah menehi wangsulan
+Dadi ora ana mesin Turing kang tansah mènèhi wangsulan
 ``ya'' utawa ``ora'' kang bener kanggo pitakon
-``Apa $!B$ iku !!{sentence} logika tataran kapisan kang sah?''
-Nanging \emph{ana} mesin Turing kang tansah menehi
-wangsulan ``ya'' kang bener---mung wae mesin iku ora
-mandheg yen wangsulane ``ora''. Iki ndherek saka
-teorema kasahihan lan kajangkepan logika tataran kapisan,
-uga saka kasunyatan yen !!{derivation}s bisa
-dienumerasi kanthi efektif.
+``Apa $!B$ iku !!{sentence} logika tataran kapisan kang valid?''
+Nanging \emph{ana} mesin Turing kang tansah mènèhi
+wangsulan ``ya'' kang bener---mung waé mesin iku ora
+mandheg yèn wangsulané ``ora''. Iki ndhèrèk saka
+teorema kasahihan lan kelengkapan logika tataran kapisan,
+uga saka kasunyatan yèn !!{derivation}s bisa
+dienumerasi kanthi èfèktif.
 \end{explain}
 
 \begin{thm}
   \ollabel{thm:valid-ce}%
-  Kasahihan !!{sentence}s logika tataran kapisan semi-bisa
-  diputusake: Ana mesin Turing~$E$ kang, nalika diwiwiti
+  Validitas !!{sentence}s logika tataran kapisan semi-bisa
+  diputusaké: Ana mesin Turing~$E$ kang, nalika diwiwiti
   ing pita kang ngemot !!a{sentence}~$!B$ saka logika
-  tataran kapisan minangka masukan, pungkasane mandheg lan
-  ngasilake~$1$ yen lan mung yen $!B$ sah, nanging ora
-  mandheg yen ora.
+  tataran kapisan minangka masukan, pungkasané mandheg lan
+  ngasilaké~$1$ yèn lan mung yèn $!B$ valid, nanging ora
+  mandheg yèn ora.
 \end{thm}
 
 \begin{proof}
-  Kabeh !!{derivation}s logika tataran kapisan kang mungkin
-  bisa diasilake siji mbaka siji dening algoritma efektif.
-  Mesin~$E$ nindakake iki, lan nalika nemokake
-  !!a{derivation} kang nuduhake yen $\Proves
+  Kabèh !!{derivation}s logika tataran kapisan kang mungkin
+  bisa diasilaké siji mbaka siji déning algoritma èfèktif.
+  Mesin~$E$ nindakaké iki, lan nalika nemokaké
+  !!a{derivation} kang nuduhaké yèn $\Proves
   !B$, mesin iku mandheg kanthi asil~$1$.
-  Miturut teorema kasahihan, yen $E$ mandheg kanthi
-  asil~$1$, sebabe~$\Entails !B$. Miturut teorema
-  kajangkepan, yen $\Entails !B$, ana !!a{derivation}
-  kang nuduhake yen~$\Proves !B$. Amarga $E$
-  ngasilake kabeh !!{derivation}s kang mungkin
-  kanthi sistematis, pungkasane mesin iku bakal
-  nemokake kang nuduhake~$\Proves !B$,
+  Miturut teorema kasahihan, yèn $E$ mandheg kanthi
+  asil~$1$, sebabé~$\Entails !B$. Miturut teorema
+  kelengkapan, yèn $\Entails !B$, ana !!a{derivation}
+  kang nuduhaké yèn~$\Proves !B$. Amarga $E$
+  ngasilaké kabèh !!{derivation}s kang mungkin
+  kanthi sistematis, pungkasané mesin iku bakal
+  nemokaké kang nuduhaké~$\Proves !B$,
   banjur mandheg kanthi asil~$1$.
 \end{proof}
 

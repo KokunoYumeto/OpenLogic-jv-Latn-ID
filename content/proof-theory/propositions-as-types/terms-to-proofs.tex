@@ -10,19 +10,19 @@
 
 \olsection{Ngrakit Manèh \usetoken{P}{derivation} saka Terma Bukti}
 
-Saiki kita nimbang arah kosokbaliné: ngowahi terma bukti~$N$ dadi
-!!a{proof} maneh ing \Log{N2i}. Umume, iki mung bisa ditindakaké
-relatif marang konteks sing ngemot pasangan $x : !A$ kanggo saben
-variabel~$x$ sing kedadéan bébas ing terma bukti kasebut. Nanging,
-kita wiwiti saka conto tanpa variabel bébas, yaiku terma
+Saiki kita nimbang arah kosok baliné: ngowahi terma bukti~$N$ dadi
+!!a{proof} manèh ing \Log{N2i}. Umumé, iki mung bisa ditindakaké
+relatif marang kontèks kang ngemot pasangan $x : !A$ kanggo saben
+variabèl~$x$ kang kedadéyan bébas ing terma bukti kasebut. Nanging,
+kita wiwiti saka tuladha tanpa variabèl bébas, yaiku terma
 \[
 \lambd[\typeof{x}{!A \land
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]
 \]
 Terma iki awujud $\lambd[\typeof{x}{!A \land !B}][N_1]$. Amarga
-siji-sijine aturan \Log{tN2i} sing ngasilake terma kaya mangkono
-iku~\Intro{\lif}, kita ngerti yen !!{proof} sing dikode dening~$N$
-kudu dipungkasi kanthi~\Intro{\lif}, yaiku dipungkasi kaya mangkene
+siji-sijiné aturan \Log{tN2i} kang ngasilaké terma kaya mangkono
+iku~\Intro{\lif}, kita ngerti yèn !!{proof} kang dikode déning~$N$
+kudu dipungkasi kanthi~\Intro{\lif}, yaiku dipungkasi kaya mangkéné
   \[
   \Axiom$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
     !C$
@@ -31,16 +31,15 @@ kudu dipungkasi kanthi~\Intro{\lif}, yaiku dipungkasi kaya mangkene
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif !C$
   \DisplayProof
   \]
-Kita durung ngerti $!C$, nanging kita ngerti yen antesedhene iku
-$!A \land !B$, lan konteks premis kudu ngandhut $x:!A \land !B$.
-Rekonstruksi iki mbutuhaké terma proposisional sing bisa diwènèhi tipe ing konteks kasebut. Saka derivasi panetepan tipené, label terma bisa dibusak kanggo olèh bukti dedhuksi alami.
+Kita durung ngerti $!C$, nanging kita ngerti yèn antesèdené iku
+$!A \land !B$, lan kontèks premis kudu ngandhut $x:!A \land !B$.
 
-Saiki terma bukti sing digandhengake karo premis wis ditemtokake:
-$\pair{\proj{2}{x}}{\proj{1}{x}}$. !!{proof} sing \emph{dikode dening
+Saiki terma bukti kang digandhèngaké karo premis wis ditemtokaké:
+$\pair{\proj{2}{x}}{\proj{1}{x}}$. !!{proof} kang \emph{dikode déning
 terma iki} kudu dipungkasi kanthi \Intro{\land}. Kita isih durung
-ngerti $!C$, nanging amarga iku konklusi saka~\Intro{\land}, kita
-gerti yen kudu awujud konjungsi, yaiku $!C \ident (!C_1 \land !C_2)$.
-Kita nerusake pangrakitan maneh:
+ngerti $!C$, nanging amarga iku kesimpulan saka~\Intro{\land}, kita
+gerti yèn kudu awujud konjungsi, yaiku $!C \ident (!C_1 \land !C_2)$.
+Kita nerusaké pangrakitan manèh:
   \[
   \Axiom$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
   \Axiom$x : !A\land !B \fCenter \proj{1}{x} : !C_2$
@@ -52,10 +51,10 @@ Kita nerusake pangrakitan maneh:
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
   \]
-Terma bukti $\pi_2(x)$ nuduhake yen sekuen paling ndhuwur ing kiwa
-dipikolehi kanthi \Elim{\land}[2], yaiku premisé awujud
-$!D \land !C_1$. Ing tengen, kita bisa nemtokake yen inferensi sing
-ngasilake $!C_2$ kudu \Elim{\land}[1], lan premisé awujud
+Terma bukti $\pi_2(x)$ nuduhaké yèn sekuen paling ndhuwur ing kiwa
+dipikolèhi kanthi \Elim{\land}[2], yaiku premisé awujud
+$!D \land !C_1$. Ing tengen, kita bisa nemtokaké yèn inferènsi kang
+ngasilaké $!C_2$ kudu \Elim{\land}[1], lan premisé awujud
 $!C_2 \land !E$.
   \[
   \Axiom$x : !A\land !B \fCenter x: !D\land !C_1$
@@ -72,12 +71,12 @@ $!C_2 \land !E$.
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
   \]
-Amarga terma bukti saka sekuen paling ndhuwur saiki awujud variabel,
-kita ngerti yen sekuen kasebut kudu aksioma. Iki nemtokake $!C_1$,
+Amarga terma bukti saka sekuen paling ndhuwur saiki awujud variabèl,
+kita ngerti yèn sekuen kasebut kudu aksioma. Iki nemtokaké $!C_1$,
 $!C_2$, $!D$, lan $!E$: $!D \ident !A$ lan $!C_1 \ident !B$, amarga
-yen ora, sekuen kiwa dudu aksioma; lan $!C_2 \ident !A$ lan
-$!E \ident !B$, amarga yen ora, sekuen tengen dudu aksioma. Kita wis
-ngrakit maneh bukti kanthi jangkep:
+yèn ora, sekuen kiwa dudu aksioma; lan $!C_2 \ident !A$ lan
+$!E \ident !B$, amarga yèn ora, sekuen tengen dudu aksioma. Kita wis
+ngrakit manèh bukti kanthi jangkep:
   \[
   \Axiom$x : !A\land !B \fCenter x: !A\land !B$
   \RightLabel{\Elim\land[2]}

@@ -25,12 +25,12 @@
 \end{defish}
 
 Ing aturan kanggo~$\lforall$, $t$ iku terma katutup (terma kang ora
-ngemot variabel), lan $a$~iku !!a{constant} kang ora muncul ing
+ngemot variabèl), lan $a$~iku !!a{constant} kang ora muncul ing
 kesimpulan~$\lforall[x][!A(x)]$, utawa ing sembarang asumsi kang
-!!{undischarged} ing !!{derivation} kang pungkasane premis~$!A(a)$.
-Kita ngarani $a$ \emph{eigenvariabel} saka inferensi
-\Intro{\lforall}.\footnote{Kita nggunakake istilah ``eigenvariabel''
-senajan $a$ ing aturan ndhuwur iku konstanta. Iki amarga alesan
+!!{undischarged} ing !!{derivation} kang pungkasané premis~$!A(a)$.
+Kita ngarani $a$ \emph{eigenvariabèl} saka inferènsi
+\Intro{\lforall}.\footnote{Kita nggunakaké istilah ``eigenvariabèl''
+sanajan $a$ ing aturan ndhuwur iku konstanta. Iki amarga alesan
 sajarah.}
 
 \subsection{Aturan kanggo $\lexists$}
@@ -49,20 +49,20 @@ sajarah.}
 \DisplayProof
 \end{defish}
 
-Maneh, $t$ iku terma katutup, lan $a$ iku !!a{constant} kang ora
+Manèh, $t$ iku terma katutup, lan $a$ iku !!a{constant} kang ora
 muncul ing premis $\lexists[x][!A(x)]$, ing kesimpulan~$!C$, utawa ing
 sembarang asumsi kang !!{undischarged} ing !!{derivation}s kang
-pungkasane premis loro mau (kajaba asumsi $!A(a)$). Kita ngarani
-$a$ \emph{eigenvariabel} saka inferensi \Elim{\lexists}.
+pungkasané premis loro mau (kajaba asumsi $!A(a)$). Kita ngarani
+$a$ \emph{eigenvariabèl} saka inferènsi \Elim{\lexists}.
 
-Syarat yèn eigenvariabel ora muncul ing premis-premis utawa
+Syarat yèn eigenvariabèl ora muncul ing premis-premis utawa
 ing asumsi apa waé kang !!{undischarged} ing !!{derivation}s
-kang ngasilaké premis-premis kanggo inferensi \Intro{\lforall}
-utawa \Elim{\lexists} diarani \emph{syarat eigenvariabel}.
+kang ngasilaké premis-premis kanggo inferènsi \Intro{\lforall}
+utawa \Elim{\lexists} diarani \emph{syarat eigenvariabèl}.
 
 \begin{explain}
-Kanggo !!a{formula} $!A$ lan !!{variable}~$x$, notasi~$!A(x)$
-nuduhaké variabel kang dipilih kanggo substitusi. Ing konteks kang padha,
+Élinga konvensi yèn $!A$ iku !!a{formula} kanthi !!{variable}~$x$ bébas,
+kita nuduhaké iki kanthi nulis~$!A(x)$. Ing kontèks kang padha,
 $!A(t)$ banjur minangka cekakan saka~$\Subst{!A}{t}{x}$. Dadi, kita
 uga bisa nulis aturan $\Intro\lexists$ minangka:
 \begin{prooftree}
@@ -70,14 +70,14 @@ uga bisa nulis aturan $\Intro\lexists$ minangka:
 \RightLabel{\Intro{\lexists}}
 \UnaryInfC{$\lexists[x][!A]$}
 \end{prooftree}
-Gatekna yen $t$ bisa wae wis muncul ing~$!A$; tuladhane, $!A$~bisa
-awujud~$\Atom{\Obj P}{t,x}$. Mula, nginferensi
+Gatèkna yèn $t$ bisa waé wis muncul ing~$!A$; tuladhané, $!A$~bisa
+awujud~$\Atom{\Obj P}{t,x}$. Mula, nginferènsi
 $\lexists[x][\Atom{\Obj P}{t,x}]$ saka~$\Atom{\Obj P}{t,t}$ iku
-panrapan $\Intro\lexists$ kang bener. Kita bisa “ngganti” siji utawa
+panrapan $\Intro\lexists$ kang bener. Kita bisa ``ngganti'' siji utawa
 luwih munculan~$t$ ing premis, ora kudu kabèh, nganggo !!{variable}
-kaiket~$x$. Nanging, syarat eigenvariabel ing
-$\Intro\lforall$ lan~$\Elim\lexists$ mbutuhake supaya !!{constant}~$a$
-ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener nginferensi
+kaiket~$x$. Nanging, syarat eigenvariabèl ing
+$\Intro\lforall$ lan~$\Elim\lexists$ mbutuhaké supaya !!{constant}~$a$
+ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener nginferènsi
 $\lforall[x][\Atom{\Obj P}{a,x}]$ saka $\Atom{\Obj P}{a,a}$
 nganggo~$\Intro\lforall$.
 \end{explain}
@@ -85,13 +85,10 @@ nganggo~$\Intro\lforall$.
 \begin{explain}
 Ing \Intro{\lexists} lan \Elim{\lforall} ora ana watesan, lan
 terma~$t$ bisa apa waé, mula kita ora perlu kuwatir bab syarat
-apa waé. Kosok baliné,
-Ing \Elim{\lexists} lan \Intro{\lforall}, !!{constant}~$a$ kudu
-nyukupi syarat eigenvariabel kanggo kesimpulan, premis eksistensial,
-lan asumsi !!{undischarged} kang wis kasebut. Syarat iki perlu kanggo njamin yen sistem
-iku sah, yaiku sistem mung !!{derive}s !!{sentence}s saka asumsi kang
-!!{undischarged} nalika ukara kasebut pancen ndherek saka asumsi mau.
-Tanpa syarat iki, inferensi iki bakal diidinake:
+apa waé. Kosok baliné, ing aturan \Elim{\lexists} lan \Intro{\lforall}, syarat eigenvariabèl mbutuhaké supaya !!{constant}~$a$ ora ana ing endi waé ing kesimpulan utawa ing asumsi kang !!{undischarged}. Syarat iki perlu kanggo njamin yèn sistem
+iku sahih, yaiku sistem mung !!{derive}s !!{sentence}s saka asumsi kang
+!!{undischarged} nalika ukara kasebut pancèn ndhèrèk saka asumsi mau.
+Tanpa syarat iki, bab ing ngisor iki bakal diidinaké:
 \begin{prooftree}
   \AxiomC{$\lexists[x][!A(x)]$}
   \AxiomC{$\Discharge{!A(a)}{1}$}

@@ -25,10 +25,10 @@
 \end{defish}
 
 Ing \LeftR{\lforall}, $t$ iku terma katutup (yaiku terma tanpa
-variabel). Ing \RightR{\lforall}, $a$~iku !!a{constant} kang ora kena
-muncul ing perangan endi wae saka sekuen ngisor ing aturan
-\RightR{\lforall}. $a$ diarani \emph{eigenvariabel} ing inferensi
-\RightR{\forall}.\footnote{Kita nggunakake istilah “eigenvariabel”
+variabèl). Ing \RightR{\lforall}, $a$~iku !!a{constant} kang ora kena
+muncul ing pérangan endi waé saka sekuen ngisor ing aturan
+\RightR{\lforall}. $a$ diarani \emph{eigenvariabèl} ing inferènsi
+\RightR{\forall}.\footnote{Kita nggunakaké istilah ``eigenvariabèl''
 sanajan $a$ ing aturan ndhuwur iku !!a{constant}. Iki amarga alesan
 historis.}
 
@@ -46,33 +46,33 @@ historis.}
 \DisplayProof
 \end{defish}
 
-Maneh, $t$~iku terma katutup, lan $a$~iku !!a{constant} kang ora
+Manèh, $t$~iku terma katutup, lan $a$~iku !!a{constant} kang ora
 muncul ing sekuen ngisor ing aturan \LeftR{\lexists}. $a$ diarani
-\emph{eigenvariabel} ing inferensi \LeftR{\lexists}.
+\emph{eigenvariabèl} ing inferènsi \LeftR{\lexists}.
 
-Syarat manawa eigenvariabel ora muncul ing sekuen ngisor ing
-inferensi \RightR{\lforall} utawa \LeftR{\lexists} diarani
-\emph{syarat eigenvariabel}.
+Syarat manawa eigenvariabèl ora muncul ing sekuen ngisor ing
+inferènsi \RightR{\lforall} utawa \LeftR{\lexists} diarani
+\emph{syarat eigenvariabèl}.
 
 \begin{explain}
-Elinga konvensiné. Kanggo !!a{formula} $!A$ lan !!{variable}~$x$,
-kita nulis~$!A(x)$ kanggo nuduhaké variabel kang kena disubstitusi. Ing
-konteks kang padha, $!A(t)$ iku cekakan saka~$\Subst{!A}{t}{x}$. Mula
-kita uga bisa nulis aturan \RightR{\lexists} kaya mangkene:
+Élinga konvensi yèn $!A$ iku !!a{formula} kanthi !!{variable}~$x$ bébas,
+kita nuduhaké iki kanthi nulis~$!A(x)$. Ing
+kontèks kang padha, $!A(t)$ iku cekakan saka~$\Subst{!A}{t}{x}$. Mula
+kita uga bisa nulis aturan \RightR{\lexists} kaya mangkéné:
 \begin{prooftree}
   \Axiom$\Gamma \fCenter \Delta, \Subst{!A}{t}{x}$
   \RightLabel{\RightR{\lexists}}
   \UnaryInf$\Gamma \fCenter \Delta, \lexists[x][!A]$
 \end{prooftree}
-Gatekna yen $t$ bisa wae wis muncul ing~$!A$, upamane $!A$~bisa
-awujud~$\Atom{\Obj P}{t,x}$. Dadi, ngasilake $\Gamma \Sequent \Delta,
+Gatèkna yèn $t$ bisa waé wis muncul ing~$!A$, upamané $!A$~bisa
+awujud~$\Atom{\Obj P}{t,x}$. Dadi, ngasilaké $\Gamma \Sequent \Delta,
 \lexists[x][\Atom{\Obj P}{t,x}]$ saka~$\Gamma \Sequent \Delta,
 \Atom{\Obj P}{t,t}$ iku panrapan \RightR{\lexists} kang bener.
-Kita bisa “ngganti” siji utawa luwih munculan~$t$ ing premis, ora
+Kita bisa ``ngganti'' siji utawa luwih munculan~$t$ ing premis, ora
 kudu kabèh, nganggo !!{variable} kaiket~$x$. Nanging, syarat
-eigenvariabel ing \RightR{\lforall} lan~\LeftR{\lexists} nuntut supaya
+eigenvariabèl ing \RightR{\lforall} lan~\LeftR{\lexists} nuntut supaya
 !!{constant}~$a$ ora muncul ing~$!A$. Mula, kita ora bisa kanthi bener
-ngasilake $\Gamma \Sequent \Delta,
+ngasilaké $\Gamma \Sequent \Delta,
 \lforall[x][\Atom{\Obj P}{a,x}]$ saka $\Gamma \Sequent \Delta,
 \Atom{\Obj P}{a,a}$ nganggo~$\RightR{\lforall}$.
 \end{explain}
@@ -80,10 +80,10 @@ ngasilake $\Gamma \Sequent \Delta,
 \begin{explain}
 Ing \RightR{\lexists} lan \LeftR{\lforall} ora ana watesan tumrap
 terma~$t$. Kosok baliné, ing aturan \LeftR{\lexists} lan
-\RightR{\lforall}, syarat eigenvariabel nuntut supaya !!{constant}~$a$
+\RightR{\lforall}, syarat eigenvariabèl nuntut supaya !!{constant}~$a$
 ora muncul ing ngendi waé ing sanjabané~$!A(a)$ ing sekuen ndhuwur.
-Iki perlu kanggo njamin kesahihan sistem, yaiku supaya sistem mung
-!!{derive}s sekuen kang sah. Tanpa syarat iki, inferensi ing ngisor
+Iki perlu kanggo njamin kasahihan sistem, yaiku supaya sistem mung
+!!{derive}s sekuen kang valid. Tanpa syarat iki, inferènsi ing ngisor
 iki bakal diidini.
 \begin{prooftree}
   \Axiom$!A(a) \fCenter !A(a)$
@@ -99,7 +99,7 @@ iki bakal diidini.
   \RightLabel{\LeftR{\lexists}}
   \UnaryInf$\lexists[x][!A(x)] \fCenter \lforall[x][!A(x)]$
 \end{prooftree}
-Nanging, $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ ora sah.
+Nanging, $\lexists[x][!A(x)] \Sequent \lforall[x][!A(x)]$ ora valid.
 \end{explain}
 
 \end{document}

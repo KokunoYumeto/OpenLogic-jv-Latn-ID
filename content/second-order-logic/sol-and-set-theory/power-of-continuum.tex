@@ -8,64 +8,64 @@
 
 \olfileid[jv]{sol}{set}{pow}
 
-\olsection{Kardinalitas Kontinuum}
+\olsection{Kardinalitas Kontinum}
 
 \begin{explain}
-Ing logika tataran kapindho kita bisa nguwantifikasi
-subhimpunan !!{domain}, nanging ora bisa nguwantifikasi
-himpunan kang anggotane subhimpunan-subhimpunan !!{domain}.
-Kanggo nindakake iki kanthi langsung, kita mbutuhake
-logika \emph{tataran katelu}. Umpamane, yen arep nyatakake
-Teorema Cantor yen ora ana fungsi !!{injective} saka
+Ing logika tataran kapindho kita bisa nguantifikasi
+subhimpunan !!{domain}, nanging ora bisa nguantifikasi
+himpunan kang anggotané subhimpunan-subhimpunan !!{domain}.
+Kanggo nindakaké iki kanthi langsung, kita mbutuhaké
+logika \emph{tataran katelu}. Upamané, yèn arep nyatakaké
+Teorema Cantor yèn ora ana fungsi !!{injective} saka
 himpunan pangkat sawijining himpunan menyang himpunan iku
-dhewe, kita bisa nyoba ngrumusake mangkene:
+dhéwé, kita bisa nyoba ngrumusaké mangkéné:
 ``kanggo saben himpunan~$X$ lan saben himpunan~$P$,
-yen $P$ iku himpunan pangkat saka~$X$, mula
-ora $\cardle{P}{X}$''. Kanggo nyatakake yen $P$
-iku himpunan pangkat saka~$X$, kita kudu ngrumusake
-yen !!{element}s saka $P$ iku persis kabeh subhimpunan
+yèn $P$ iku himpunan pangkat saka~$X$, mula
+ora $\cardle{P}{X}$''. Kanggo nyatakaké yèn $P$
+iku himpunan pangkat saka~$X$, kita kudu ngrumusaké
+yèn !!{element}s saka $P$ iku persis kabèh subhimpunan
 saka~$X$, dadi kurang luwih
 $\lforall[Y][(P(Y) \liff Y \subseteq X)]$.
-Masalahe ana ing $P(Y)$: iki dudu !!a{formula}
-logika tataran kapindho, amarga mung suku kang bisa dadi
-argumen variabel relasi siji-papan kaya~$P$.
+Masalahé ana ing $P(Y)$: iki dudu !!a{formula}
+logika tataran kapindho, amarga mung terma kang bisa dadi
+argumèn variabèl relasi siji-papan kaya~$P$.
 
 Nanging kita bisa \emph{nyimulasi} kuantifikasi
-marang himpunan kang anggotane himpunan, yen
-domaine cukup gedhe. Gagasane nggunakake kasunyatan
-yen relasi rong-papan~$R$ nggayutake !!{element}s
+marang himpunan kang anggotané himpunan, yèn
+ranahé cukup gedhé. Gagasané nggunakaké kasunyatan
+yèn relasi rong-papan~$R$ nggayutaké !!{element}s
 !!{domain} karo !!{element}s !!{domain}.
-Yen ana~$R$ kaya mangkono, kita bisa nglumpukake
-kabeh !!{element}s kang gegayutan karo
+Yèn ana~$R$ kaya mangkono, kita bisa nglumpukaké
+kabèh !!{element}s kang gegayutan karo
 sawijining~$x$ miturut~$R$: $\Setabs{y \in
   \Domain{M}}{R(x,y)}$ iku himpunan kang
-``dikodhe'' dening~$x$. Kosok baline, yen
+``dikode'' déning~$x$. Kosok baliné, yèn
 $Z \subseteq \Pow{\Domain{M}}$ iku sawijining
 kulawarga subhimpunan saka~$\Domain{M}$,
 lan cacah !!{element}s ing~$\Domain{M}$
 paling ora padha karo cacah himpunan ing~$Z$,
 mula uga ana relasi~$R \subseteq \Domain{M}^2$
-saengga saben $Y \in Z$ dikodhe dening
+saéngga saben $Y \in Z$ dikode déning
 sawijining~$x$ nganggo~$R$.
 \end{explain}
 
 \begin{defn}
-Yen $R \subseteq \Domain{M}^2$, mula
-$x$ \emph{ngodhe miturut~$R$}
+Yèn $R \subseteq \Domain{M}^2$, mula
+$x$ \emph{ngode miturut~$R$}
 $\Setabs{y \in \Domain{M}}{R(x, y)}$.
 \end{defn}
 
-Yen !!a{element}~$x \in \Domain{M}$ ngodhe
+Yèn !!a{element}~$x \in \Domain{M}$ ngode
 miturut~$R$ sawijining himpunan
 $Z \subseteq \Domain{M}$, mula himpunan
-$Y \subseteq \Domain{M}$ ngodhe himpunan kang
-anggotane himpunan, yaiku himpunan-himpunan kang
-dikodhe dening !!{element}s saka~$Y$. Dadi
-himpunan $Y$ bisa ngodhe miturut~$R$
-$\Pow{X}$. Iki kedadeyan yen lan mung yen kanggo
+$Y \subseteq \Domain{M}$ ngode himpunan kang
+anggotané himpunan, yaiku himpunan-himpunan kang
+dikode déning !!{element}s saka~$Y$. Dadi
+himpunan $Y$ bisa ngode miturut~$R$
+$\Pow{X}$. Iki kedadéyan yèn lan mung yèn kanggo
 saben $Z \subseteq X$, ana $x \in Y$ kang
-ngodhe miturut~$R$ himpunan~$Z$, lan saben
-$x \in Y$ ngodhe miturut~$R$ sawijining~$Z \subseteq X$.
+ngode miturut~$R$ himpunan~$Z$, lan saben
+$x \in Y$ ngode miturut~$R$ sawijining~$Z \subseteq X$.
 
 \begin{prop}
 !!{formula}
@@ -73,7 +73,7 @@ $x \in Y$ ngodhe miturut~$R$ sawijining~$Z \subseteq X$.
   \fn{Codes}(x, R, Z) \ident \lforall[y][(Z(y) \liff
     R(x, y))]
   \]
-nyatakake yen $s(x)$ ngodhe miturut~$s(R)$
+nyatakaké yèn $s(x)$ ngode miturut~$s(R)$
 himpunan~$s(Z)$. !!{formula}
 \begin{multline*}
   \fn{Pow}(Y, R, X) \ident \\
@@ -81,20 +81,20 @@ himpunan~$s(Z)$. !!{formula}
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
   \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
 \end{multline*}
-nyatakake yen $s(Y)$ ngodhe miturut~$s(R)$
+nyatakaké yèn $s(Y)$ ngode miturut~$s(R)$
 himpunan pangkat saka~$s(X)$, yaiku
-unsur-unsur saka $s(Y)$ ngodhe miturut~$s(R)$ persis
-kabeh subhimpunan saka $s(X)$.
+unsur-unsur saka $s(Y)$ ngode miturut~$s(R)$ persis
+kabèh subhimpunan saka $s(X)$.
 \end{prop}
 
 \begin{explain}
-Kanthi cara iki kita bisa nyatakake pratelan ngenani
-himpunan pangkat kanthi nguwantifikasi kode
-subhimpunan, dudu subhimpunane dhewe. Umpamane,
-Teorema Cantor saiki bisa dinyatakake kanthi nyebut
-yen ora ana fungsi !!{injective} saka domain
-sembarang relasi kang ngodhe himpunan pangkat
-saka~$X$ menyang~$X$ dhewe.
+Kanthi cara iki kita bisa nyatakaké pratélan ngenani
+himpunan pangkat kanthi nguantifikasi kode
+subhimpunan, dudu subhimpunané dhéwé. Upamané,
+Teorema Cantor saiki bisa dinyatakaké kanthi nyebut
+yèn ora ana fungsi !!{injective} saka ranah
+sembarang relasi kang ngode himpunan pangkat
+saka~$X$ menyang~$X$ dhéwé.
 \end{explain}
 
 \begin{prop}
@@ -110,26 +110,26 @@ iku valid.
 
 \begin{explain}
 Himpunan pangkat saka himpunan kang !!a{denumerable}
-iku !!{nonenumerable}, mula kardinalitase luwih
-gedhe tinimbang kardinalitas sembarang himpunan kang
+iku !!{nonenumerable}, mula kardinalitasé luwih
+gedhé tinimbang kardinalitas sembarang himpunan kang
 !!{denumerable} (yaiku $\aleph_0$). Ukuran
-$\Pow{\Nat}$ diarani ``kardinalitas kontinuum'',
-amarga padha ukurane karo titik-titik ing garis
-wilangan nyata, yaiku~$\Real$. Yen !!{domain}
-cukup gedhe kanggo ngodhe himpunan pangkat
+$\Pow{\Nat}$ diarani ``kardinalitas kontinum'',
+amarga padha ukurané karo titik-titik ing garis
+wilangan nyata, yaiku~$\Real$. Yèn !!{domain}
+cukup gedhé kanggo ngode himpunan pangkat
 saka himpunan kang !!a{denumerable}, kita bisa
-nyatakake yen sawijining himpunan ukurane
-kontinuum kanthi nyebut yen himpunan iku
-padha cacahe karo sembarang himpunan~$Y$
-kang ngodhe himpunan pangkat saka himpunan~$X$
-kang ukurane~$\aleph_0$. (Yen domaine ora
-cukup gedhe, yaiku ora ngemot subhimpunan
-kang padha cacahe karo~$\Real$, mula uga
-ora ana relasi kang ngodhe~$\Pow{X}$.)
+nyatakaké yèn sawijining himpunan ukurané
+kontinum kanthi nyebut yèn himpunan iku
+padha cacahé karo sembarang himpunan~$Y$
+kang ngode himpunan pangkat saka himpunan~$X$
+kang ukurané~$\aleph_0$. (Yèn ranahé ora
+cukup gedhé, yaiku ora ngemot subhimpunan
+kang padha cacahé karo~$\Real$, mula uga
+ora ana relasi kang ngode~$\Pow{X}$.)
 \end{explain}
 
 \begin{prop}
-Yen $\cardle{\Real}{\Domain{M}}$, mula
+Yèn $\cardle{\Real}{\Domain{M}}$, mula
 !!{formula}
 \begin{multline*}
 \fn{Cont}(Y) \ident
@@ -138,25 +138,25 @@ Yen $\cardle{\Real}{\Domain{M}}$, mula
       \lforall[x][\lforall[y][((Y(x) \land {}
       Y(y) \land \lforall[z][(R(x,z) \liff R(y,z))]) \lif \eq[x][y])]])]]
 \end{multline*}
-nyatakake yen $\cardeq{s(Y)}{\Real}$.
+nyatakaké yèn $\cardeq{s(Y)}{\Real}$.
 \end{prop}
 
 \begin{proof}
-  $\fn{Pow}(Y, R, X)$ nyatakake yen $s(Y)$ ngodhe
+  $\fn{Pow}(Y, R, X)$ nyatakaké yèn $s(Y)$ ngode
   miturut~$s(R)$ himpunan pangkat
   saka~$s(X)$, kang miturut $\fn{Aleph}_0(X)$
-  bisa dietung. Dadi $s(Y)$ paling ora
-  padha gedhene karo kontinuum, sanadyan bisa
-  luwih gedhe yen sawetara unsur $s(Y)$ ngodhe
+  bisa diitung. Dadi $s(Y)$ paling ora
+  padha gedhéné karo kontinum, sanajan bisa
+  luwih gedhé yèn sawetara unsur $s(Y)$ ngode
   subhimpunan saka~$X$ kang padha.
-  Kahanan iki dicegah dening konjungsi pungkasan,
-  kang mbutuhake sesambungan antarane unsur
+  Kahanan iki dicegah déning konjungsi pungkasan,
+  kang mbutuhaké sesambungan antarané unsur
   $s(Y)$ lan subhimpunan saka $s(Z)$ lumantar
   $s(R)$ iku !!{injective}.
 \end{proof}
 
 \begin{prop}
- $\cardeq{\Domain{M}}{\Real}$ yen lan mung yen
+ $\cardeq{\Domain{M}}{\Real}$ yèn lan mung yèn
 \begin{multline*}
   \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
           \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
@@ -164,31 +164,31 @@ nyatakake yen $\cardeq{s(Y)}{\Real}$.
 \end{prop}
 
 \begin{explain}
-Hipotesis Kontinuum iku pratelan yen ukuran
-kontinuum minangka kardinalitas !!{nonenumerable}
-kapisan, yaiku yen $\Pow{\Nat}$
-ukurane~$\aleph_1$.
+Hipotesis Kontinum iku pratélan yèn ukuran
+kontinum minangka kardinalitas !!{nonenumerable}
+kapisan, yaiku yèn $\Pow{\Nat}$
+ukurané~$\aleph_1$.
 \end{explain}
 
 \begin{prop}
-Hipotesis Kontinuum bener yen lan mung yen
+Hipotesis Kontinum bener yèn lan mung yèn
 \[\fn{CH} \ident
 \lforall[X][(\fn{Aleph}_1(X) \liff \fn{Cont}(X))]\]
 valid.
 \end{prop}
 
-Gatekna yen ora bener yen $\lnot \fn{CH}$
-valid yen lan mung yen Hipotesis Kontinuum
-salah. Ing !!a{enumerable} domain, ora ana
-subhimpunan kang ukurane~$\aleph_1$ lan
-uga ora ana subhimpunan kang ukurane
-kontinuum, mula $\fn{CH}$ tansah bener
-ing !!a{enumerable} domain. Nanging kita
-bisa menehi ukara liya kang valid yen lan
-mung yen Hipotesis Kontinuum salah:
+Gatèkna yèn ora bener yèn $\lnot \fn{CH}$
+valid yèn lan mung yèn Hipotesis Kontinum
+salah. Ing !!a{enumerable} ranah, ora ana
+subhimpunan kang ukurané~$\aleph_1$ lan
+uga ora ana subhimpunan kang ukurané
+kontinum, mula $\fn{CH}$ tansah bener
+ing !!a{enumerable} ranah. Nanging kita
+bisa mènèhi ukara liya kang valid yèn lan
+mung yèn Hipotesis Kontinum salah:
 
 \begin{prop}
-Hipotesis Kontinuum salah yen lan mung yen
+Hipotesis Kontinum salah yèn lan mung yèn
 \[\fn{NCH} \ident
 \lforall[X][(\fn{Cont}(X) \lif \lexists[Y][(Y \subseteq X \land \lnot
     \fn{Count}(Y) \land \lnot \cardeq{X}{Y})])]\]

@@ -8,29 +8,29 @@
 
 \olfileid[jv]{lam}{cr}{pbe}
 
-\olsection{Reduksi-$\beta\eta$ paralel}
+\olsection{Reduksi-$\beta\eta$ paralèl}
 
-Ing bagean iki kita mbuktekake
+Ing bagéyan iki kita mbuktèkaké
 sipat Church--Rosser kanggo
-reduksi-$\beta\eta$ paralel,
-yaiku konsep reduksi paralel
+reduksi-$\beta\eta$ paralèl,
+yaiku konsèp reduksi paralèl
 kang cocog karo
 reduksi-$\beta\eta$.
 
-\begin{defn}[Reduksi-$\beta\eta$ paralel, $\beredpar$] \ollabel{defn:beredpar}
-  \emph{Reduksi-$\beta\eta$ paralel}
-  ($\beredpar$) ing suku
-  ditetepake kanthi induktif
-  kaya mangkene:
+\begin{defn}[Reduksi-$\beta\eta$ paralèl, $\beredpar$] \ollabel{defn:beredpar}
+  \emph{Reduksi-$\beta\eta$ paralèl}
+  ($\beredpar$) ing terma
+  ditetepaké kanthi induktif
+  kaya mangkéné:
   \begin{enumerate}
     \item \ollabel{defn:beredpar1} $x \beredpar x$.
-    \item \ollabel{defn:beredpar2} Yen $N \xrightarrow{\beta} N'$, mula $\lambd[x][N] \beredpar
+    \item \ollabel{defn:beredpar2} Yèn $N \xrightarrow{\beta} N'$, mula $\lambd[x][N] \beredpar
       \lambd[x][N']$.
-    \item \ollabel{defn:beredpar3} Yen $P \beredpar P'$ lan $Q \beredpar Q'$, mula $PQ \beredpar
+    \item \ollabel{defn:beredpar3} Yèn $P \beredpar P'$ lan $Q \beredpar Q'$, mula $PQ \beredpar
       P'Q'$.
-    \item \ollabel{defn:beredpar4} Yen $N \beredpar N'$ lan $Q \beredpar Q'$, mula
+    \item \ollabel{defn:beredpar4} Yèn $N \beredpar N'$ lan $Q \beredpar Q'$, mula
       $(\lambd[x][N])Q \beredpar \Subst{N'}{Q'}{x}$.
-    \item \ollabel{defn:beredpar5} Yen $N \beredpar N'$, mula $\lambd[x][Nx]
+    \item \ollabel{defn:beredpar5} Yèn $N \beredpar N'$, mula $\lambd[x][Nx]
       \beredpar N'$, kanthi syarat $x \notin FV(N)$.
   \end{enumerate}
 \end{defn}
@@ -40,64 +40,64 @@ reduksi-$\beta\eta$.
 \end{thm}
 
 \begin{proof}
-  Latihan.
+  Gladhèn.
 \end{proof}
 
 \begin{prob}
-  Buktekna \olref[lam][cr][pbe]{thm:refl}.
+  Buktèkna \olref[lam][cr][pbe]{thm:refl}.
 \end{prob}
 
 \begin{defn}[pangembangan lengkap-$\beta\eta$]\ollabel{defn:becd}
-  \emph{Pangembangan lengkap-$\beta\eta$}~$\becd{M}$ saka~$M$ ditetepake kaya mangkene:
+  \emph{Pangembangan lengkap-$\beta\eta$}~$\becd{M}$ saka~$M$ ditetepaké kaya mangkéné:
   \begin{align}
     \becd{x} &= x \ollabel{defn:becd1} \\
     \becd{(\lambd[x][N])} &= \lambd[x][\becd{N}] \ollabel{defn:becd2}\\
-    \becd{(PQ)} &= \becd{P}\becd{Q} && \text{yen $P$ dudu abstraksi-$\lambd$} \ollabel{defn:becd3} \\
+    \becd{(PQ)} &= \becd{P}\becd{Q} && \text{yèn $P$ dudu abstraksi-$\lambd$} \ollabel{defn:becd3} \\
     \becd{((\lambd[x][N])Q)} &= \Subst{\becd{N}}{\becd{Q}}{x} \ollabel{defn:becd4} \\
-  \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} & \text{yen $x \notin FV(N)$}
+  \becd{(\lambd[x][Nx])} &= \becd{N} \ollabel{defn:becd5} & \text{yèn $x \notin FV(N)$}
   \end{align}
 \end{defn}
 
 \begin{lem}\ollabel{lem:comp}
-  Yen $M \beredpar M'$
+  Yèn $M \beredpar M'$
   lan $R \beredpar R'$,
   mula $\Subst{M}{R}{y}
   \beredpar \Subst{M'}{R'}{y}$.
 \end{lem}
 
 \begin{proof}
-  Gunakake induksi ing !!{derivation}
+  Gunakaké induksi ing !!{derivation}
   saka $M \beredpar M'$.
 
   Patang kasus kapisan padha karo kasus ing \olref[pb]{lem:comp}.
-  Yen aturan pungkasan yaiku \olref{defn:beredpar5}, $M$ awujud
+  Yèn aturan pungkasan yaiku \olref{defn:beredpar5}, $M$ awujud
   $\lambd[x][Nx]$, $M'$ awujud $N'$ kanggo sawijining $x$ lan~$N'$
   kanthi $x \notin FV(N)$ lan $N \beredpar N'$.
-  Kita arep nuduhake yen
+  Kita arep nuduhaké yèn
   $\Subst{(\lambd[x][Nx])}{R}{y}\beredpar\Subst{N'}{R'}{y}$,
   yaiku $\lambd[x][\Subst{N}{R}{y}x]\beredpar\Subst{N'}{R'}{y}$.
-  Iki ndherek saka \olref{defn:beredpar}\olref{defn:beredpar5}
+  Iki ndhèrèk saka \olref{defn:beredpar}\olref{defn:beredpar5}
   lan hipotesis induksi.
 \end{proof}
 
 \begin{lem}\ollabel{lem:cont}
-  Yen $M \beredpar M'$,
+  Yèn $M \beredpar M'$,
   mula $M' \beredpar \becd{M}$.
 \end{lem}
 
 \begin{proof}
   Kanthi induksi marang !!{derivation} saka $M \beredpar M'$.
 
-  Patang kasus kapisan kaya ing \olref[pb]{lem:cont}. Yen aturan
+  Patang kasus kapisan kaya ing \olref[pb]{lem:cont}. Yèn aturan
   pungkasan yaiku \olref{defn:beredpar5}, $M$ awujud $\lambd[x][Nx]$
   lan $M'$ awujud $N'$ kanggo sawetara $x$, $N$, $N'$ kanthi
-  $x \notin FV(N)$ lan $N \beredpar N'$. Kita arep nuduhake yen
+  $x \notin FV(N)$ lan $N \beredpar N'$. Kita arep nuduhaké yèn
   $N' \beredpar \becd{(\lambd[x][Nx])}$, yaiku $N' \beredpar \becd{N}$.
   Iki langsung katut saka hipotesis induksi.
 \end{proof}
 
 \begin{thm}\ollabel{thm:cr}
-  $\beredpar$ nduweni
+  $\beredpar$ nduwèni
   sipat Church--Rosser.
 \end{thm}
 

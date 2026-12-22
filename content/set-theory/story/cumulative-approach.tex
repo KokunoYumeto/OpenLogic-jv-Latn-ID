@@ -6,38 +6,38 @@
 \olsection{Cara Kumulatif-Iteratif}
 
 Iki andharan kang luwih jangkep sethithik babagan cara kita
-merang himpunan dadi tataran:
+mérang himpunan dadi tataran:
 \begin{quote}
 	Himpunan kawangun ing \emph{tataran-tataran}. Kanggo saben
-	tataran $S$, ana tataran tartamtu kang \emph{sadurunge} $S$.
-	Ing tataran $S$, saben koleksi kang anggotane himpunan kang
-	kawangun ing tataran sadurunge $S$ diwangun dadi sawijining
-	himpunan. Ora ana himpunan liyane kajaba himpunan kang
+	tataran $S$, ana tataran tartamtu kang \emph{sadurungé} $S$.
+	Ing tataran $S$, saben koleksi kang anggotané himpunan kang
+	kawangun ing tataran sadurungé $S$ diwangun dadi sawijining
+	himpunan. Ora ana himpunan liyané kajaba himpunan kang
 	kawangun ing tataran-tataran. \citep[p.~323]{Shoenfield:AST}
 \end{quote}
-Iki gambaran cekak \emph{konsepsi kumulatif-iteratif
-tumrap himpunan}. Konsepsi iki bakal dadi dhasar teori himpunan
-formal kang kita aturake ing \olref[sth][][]{part}.
+Iki gambaran cekak \emph{konsèpsi kumulatif-iteratif
+tumrap himpunan}. Konsèpsi iki bakal dadi dhasar teori himpunan
+formal kang kita aturaké ing \olref[sth][][]{part}.
 
-Saiki ayo dideleng luwih rinci. Kaya andharane Shoenfield,
-ing saben tataran kita nggawe himpunan anyar saka himpunan
-kang wis kasedhiya saka tataran sadurunge. Dadi ing gambaran
-Shoenfield, tataran wiwitan, yaiku tataran $0$, ora nduweni
-tataran \emph{sadurunge}; mula \emph{luwih-luwih} ora ana
-himpunan saka tataran sadurunge kang kasedhiya.\footnote{Yagene
+Saiki ayo dideleng luwih rinci. Kaya andharané Shoenfield,
+ing saben tataran kita nggawé himpunan anyar saka himpunan
+kang wis kasedhiya saka tataran sadurungé. Dadi ing gambaran
+Shoenfield, tataran wiwitan, yaiku tataran $0$, ora nduwèni
+tataran \emph{sadurungé}; mula \emph{luwih-luwih} ora ana
+himpunan saka tataran sadurungé kang kasedhiya.\footnote{Yagéné
 kita kudu nganggep \emph{ana} tataran kapisan? Delengen
-cathetan ing \stagesord{} sajrone \olref[z][story]{sec}.}
-Mula kita mung nggawe siji himpunan: himpunan tanpa
+cathetan ing \stagesord{} sajroné \olref[z][story]{sec}.}
+Mula kita mung nggawé siji himpunan: himpunan tanpa
 !!{element}s, yaiku $\emptyset$. Ing tataran $1$, persis
-siji himpunan kasedhiya saka tataran sadurunge, mula mung
+siji himpunan kasedhiya saka tataran sadurungé, mula mung
 siji himpunan anyar, yaiku $\{\emptyset\}$. Ing tataran $2$,
-loro himpunan kasedhiya saka tataran sadurunge, lan kita
-nggawe rong himpunan anyar $\{\{\emptyset\}\}$ lan
+loro himpunan kasedhiya saka tataran sadurungé, lan kita
+nggawé rong himpunan anyar $\{\{\emptyset\}\}$ lan
 $\{\emptyset, \{\emptyset\}\}$. Ing tataran $3$, papat
-himpunan wis kasedhiya saka tataran sadurunge, mula kita
-nggawe rolas himpunan anyar\ldots. Dadi gambaran
+himpunan wis kasedhiya saka tataran sadurungé, mula kita
+nggawé rolas himpunan anyar\ldots. Dadi gambaran
 kumulatif-iteratif tumrap himpunan kaya ing ngisor iki
-(angka nuduhake tataran):
+(angka nuduhaké tataran):
 \begin{center}
 	\begin{tikzpicture}[scale=0.6]
 	\tikzset{cut_here/.style={densely dotted}}
@@ -59,37 +59,36 @@ kumulatif-iteratif tumrap himpunan kaya ing ngisor iki
 	\node[label] at (3, 6) {\small 6};
 	\end{tikzpicture}
 \end{center}
-Mula, yagene kita kudu nampa gambaran iki?
+Mula, yagéné kita kudu nampa gambaran iki?
 
 Alesan siji yaiku gambaran iki apik lan gampang digarap.
 Amarga gambaran kang paling cetha, yaiku Komprehensi Naif,
-wis gagal, kita mbutuhake gambaran kang apik.
+wis gagal, kita mbutuhaké gambaran kang apik.
 
-Nanging gambaran iki ora \emph{mung} apik. Kita nduweni
-alesan kang becik kanggo percaya yen teori himpunan kang
-adhedhasar gambaran iki bakal \emph{konsisten}. Iki alesane.
-Andharan iki nuduhake yen paradoks Russell ora tuwuh saka pambentukan tataran; dudu bukti formal konsistensi sistem aksioma.
+Nanging gambaran iki ora \emph{mung} apik. Kita nduwèni
+alesan kang becik kanggo percaya yèn teori himpunan kang
+adhedhasar gambaran iki bakal \emph{konsistèn}. Iki alesané.
 
-Miturut konsepsi kumulatif-iteratif, kita nggawe himpunan
-ing tataran-tataran, lan !!{element}s kang diduweni kudu objek kang
+Miturut konsèpsi kumulatif-iteratif, kita nggawé himpunan
+ing tataran-tataran, lan !!{element}s kang diduwèni kudu objèk kang
 \emph{wis} kasedhiya. Mula kanggo saben tataran~$S$,
-kita bisa nggawe himpunan
+kita bisa nggawé himpunan
 \[
-	R_S = \Setabs{x}{x \notin x \text{ lan $x$ wis kasedhiya sadurunge $S$}}
+	R_S = \Setabs{x}{x \notin x \text{ lan $x$ wis kasedhiya sadurungé $S$}}
 \]
-Penalaran kang digunakake kanggo mbuktekake Paradoks Russell
-saiki nuduhake yen $R_S$ dhewe durung kasedhiya sadurunge
-tataran $S$. Iki dudu kontradiksi. Kajaba iku, yen kita
-nampa konsepsi kumulatif-iteratif, kita kudune ora
-\emph{ngarepake} bisa nggawe himpunan Russell dhewe. Amarga
-himpunan iku bakal ngemot kabeh himpunan kang ora dadi
-anggota awake dhewe lan kang ``bakal tau kasedhiya''.
-Ringkese: miturut gambaran kumulatif-iteratif, kasunyatan
-yen kita (kanthi bukti) ora bisa nggawe himpunan Russell
-ora \emph{nggumunake}; iki pancen kang bakal kita
-\emph{prakirakake}.
+Panalaran kang digunakaké kanggo mbuktèkaké Paradoks Russell
+saiki nuduhaké yèn $R_S$ dhéwé durung kasedhiya sadurungé
+tataran $S$. Iki dudu kontradiksi. Kajaba iku, yèn kita
+nampa konsèpsi kumulatif-iteratif, kita kuduné ora
+\emph{ngarepaké} bisa nggawé himpunan Russell dhéwé. Amarga
+himpunan iku bakal ngemot kabèh himpunan kang ora dadi
+anggota awaké dhéwé lan kang ``bakal tau kasedhiya''.
+Ringkesé: miturut gambaran kumulatif-iteratif, kasunyatan
+yèn kita (kanthi bukti) ora bisa nggawé himpunan Russell
+ora \emph{nggumunaké}; iki pancèn kang bakal kita
+\emph{prakirakaké}.
 
-%Ing sawijine sisi, konsepsi kumulatif-iteratif tumrap himpunan menehi wangsulan marang Paradoks Russell kang rada padha karo wangsulane \emph{pendukung predikativitas}. Amarga pendukung predikativitas nganggep koleksi kabeh himpunan$_n$ kang ora dadi anggota awake dhewe minangka himpunan$_{n+1}$, lan himpunan$_{n+1}$ iki ora dadi anggota awake dhewe. (Malah akeh pendukung predikativitas nganggep pitakon apa sawijining himpunan dadi anggota awake dhewe minangka pitakon kang \emph{ora gramatikal}.)
+%Ing sawijine sisi, konsepsi kumulatif-iteratif tumrap himpunan menehi wangsulan marang Paradoks Russell kang rada padha karo wangsulane \emph{pendukung predikativitas}. Amarga pendukung predikativitas nganggep koleksi kabeh himpunan$_n$ kang ora dadi anggota awake dhewe minangka himpunan$_{n+1}$, lan himpunan$_n$ iki ora dadi anggota awake dhewe. (Malah akeh pendukung predikativitas nganggep pitakon apa sawijining himpunan dadi anggota awake dhewe minangka pitakon kang \emph{ora gramatikal}.)
 %
 %Nanging ana prabeda wigati antarane pendekatan kumulatif-iteratif lan pendekatan predikativis: pendekatan kumulatif-iteratif nganggep kabeh entitas \emph{sajinis}. Pendukung predikativitas mbokmenawa nduweni himpunan kosong$_0$ (yaiku himpunan$_0$ tanpa !!{element}s) lan himpunan kosong$_1$ (yaiku himpunan$_1$ tanpa !!{element}s), lan loro iki dadi \emph{entitas kang beda}. Nanging ing pendekatan kumulatif-iteratif mung ana siji himpunan kosong, $\emptyset$, kang kasedhiya ing saben tataran hierarki.
 

@@ -13,45 +13,45 @@
 \olsection{Lema Lindenbaum}
 
 \begin{explain}
-Saiki kita mbuktekake lema kang nuduhake yen sembarang himpunan
-konsisten saka !!{sentence}s kamot ing sawijine himpunan ukara kang
-ora mung konsisten, nanging uga !!{complete}. Bukti kasebut lumaku
+Saiki kita mbuktèkaké lema kang nuduhaké yèn sembarang himpunan
+konsistèn saka !!{sentence}s kamot ing sawijiné himpunan ukara kang
+ora mung konsistèn, nanging uga !!{complete}. Bukti kasebut lumaku
 kanthi nambah siji !!{sentence} saben langkah lan njamin ing saben
-langkah yen himpunane tetep konsisten. Iki ditindakake supaya kanggo
-saben $!A$, $!A$ utawa $\lnot !A$ ditambahake ing sawijine tahap.
-Gabungan kabeh tahap ing konstruksi kasebut banjur ngemot $!A$ utawa
-negasine~$\lnot !A$, lan mula jangkep. Gabungan iku uga konsisten
-amarga ing saben tahap kita mesthekake supaya ora ngenalake
-inkonsistensi.
+langkah yèn himpunané tetep konsistèn. Iki ditindakaké supaya kanggo
+saben $!A$, $!A$ utawa $\lnot !A$ ditambahaké ing sawijiné tahap.
+Gabungan kabèh tahap ing konstruksi kasebut banjur ngemot $!A$ utawa
+negasiné~$\lnot !A$, lan mula jangkep. Gabungan iku uga konsistèn
+amarga ing saben tahap kita mesthèkaké supaya ora ngenalaké
+inkonsistènsi.
 \end{explain}
 
 \begin{lem}[Lema Lindenbaum]
-\ollabel{lem:lindenbaum} Saben himpunan konsisten~$\Gamma$ ing
-basa~$\Lang{L}$ bisa diambakake dadi himpunan kang !!a{complete} lan
-konsisten~$\Gamma^*$.
+\ollabel{lem:lindenbaum} Saben himpunan konsistèn~$\Gamma$ ing
+basa~$\Lang{L}$ bisa diambakaké dadi himpunan kang !!a{complete} lan
+konsistèn~$\Gamma^*$.
 \end{lem}
 
 \begin{proof}
-Upamana $\Gamma$ konsisten. Upamana $!A_0$, $!A_1$, \dots{} minangka
-enumerasi kabeh !!{sentence}s saka~$\Lang L$. Tetepna $\Gamma_0 =
+Upamana $\Gamma$ konsistèn. Upamana $!A_0$, $!A_1$, \dots{} minangka
+enumerasi kabèh !!{sentence}s saka~$\Lang L$. Tetepna $\Gamma_0 =
 \Gamma$, lan
 \[
 \Gamma_{n+1} =
 \begin{cases}
-\Gamma_n \cup \{ !A_n \} & \textrm{yen $\Gamma_n \cup \{!A_n\}$
-  konsisten;} \\
-\Gamma_n \cup \{ \lnot !A_n \} & \textrm{yen ora.}
+\Gamma_n \cup \{ !A_n \} & \textrm{yèn $\Gamma_n \cup \{!A_n\}$
+  konsistèn;} \\
+\Gamma_n \cup \{ \lnot !A_n \} & \textrm{yèn ora.}
 \end{cases}
 \]
 Tetepna $\Gamma^* = \bigcup_{n \geq 0} \Gamma_n$.
 
-Saben $\Gamma_n$ konsisten: $\Gamma_0$ konsisten miturut definisi.
-Yen $\Gamma_{n+1} = \Gamma_n \cup \{!A_n\}$, iki amarga himpunan
-pungkasan kasebut konsisten. Yen ora, $\Gamma_{n+1} = \Gamma_n \cup
-\{\lnot !A_n\}$. Kita kudu mbuktekake yen $\Gamma_n \cup \{\lnot
-!A_n\}$ konsisten. Upamana ora konsisten. Banjur \emph{kalorone}
+Saben $\Gamma_n$ konsistèn: $\Gamma_0$ konsistèn miturut definisi.
+Yèn $\Gamma_{n+1} = \Gamma_n \cup \{!A_n\}$, iki amarga himpunan
+pungkasan kasebut konsistèn. Yèn ora, $\Gamma_{n+1} = \Gamma_n \cup
+\{\lnot !A_n\}$. Kita kudu mbuktèkaké yèn $\Gamma_n \cup \{\lnot
+!A_n\}$ konsistèn. Upamana ora konsistèn. Banjur \emph{kaloroné}
 $\Gamma_n \cup \{!A_n\}$ lan $\Gamma_n \cup \{\lnot !A_n\}$ ora
-konsisten. Iki ateges $\Gamma_n$ mesthi ora konsisten miturut
+konsistèn. Iki ateges $\Gamma_n$ mesthi ora konsistèn miturut
 \iftag{FOL}{%
   \tagrefs{prfAX/{fol:axd:prv:prop:provability-exhaustive},
     prfSC/{fol:seq:prv:prop:provability-exhaustive},
@@ -65,24 +65,24 @@ kang cengkah karo hipotesis induksi.
 
 Kanggo saben~$n$ lan saben $i < n$, $\Gamma_i \subseteq \Gamma_n$.
 Iki bisa didudut kanthi induksi prasaja marang~$n$. Kanggo $n=0$,
-ora ana $i < 0$, mula pratelan kasebut bener kanthi langsung. Kanggo
-langkah induksi, upamana pratelan kasebut bener kanggo~$n$. Kita
-nuduhake yen $i < n+1$ mula $\Gamma_i \subseteq \Gamma_{n+1}$. Miturut
-konstruksi, kita duwe $\Gamma_{n+1} = \Gamma_n \cup \{!A_n\}$ utawa
+ora ana $i < 0$, mula pratélan kasebut bener kanthi langsung. Kanggo
+langkah induksi, upamana pratélan kasebut bener kanggo~$n$. Kita
+nuduhaké yèn $i < n+1$ mula $\Gamma_i \subseteq \Gamma_{n+1}$. Miturut
+konstruksi, kita duwé $\Gamma_{n+1} = \Gamma_n \cup \{!A_n\}$ utawa
 $= \Gamma_n \cup \{\lnot !A_n\}$. Dadi $\Gamma_n \subseteq
-\Gamma_{n+1}$. Yen $i < n+1$, mula $\Gamma_i \subseteq \Gamma_n$
-miturut hipotesis induksi (yen $i < n$) utawa kasunyatan langsung yen
-$\Gamma_n \subseteq \Gamma_n$ (yen $i = n$). Kita entuk $\Gamma_i
+\Gamma_{n+1}$. Yèn $i < n+1$, mula $\Gamma_i \subseteq \Gamma_n$
+miturut hipotesis induksi (yèn $i < n$) utawa kasunyatan langsung yèn
+$\Gamma_n \subseteq \Gamma_n$ (yèn $i = n$). Kita entuk $\Gamma_i
 \subseteq \Gamma_{n+1}$ miturut transitivitas saka~$\subseteq$.
 
-Saka iki bisa didudut yen $\Gamma^*$ konsisten. Katrangane mangkene:
+Saka iki bisa didudut yèn $\Gamma^*$ konsistèn. Katrangané mangkéné:
 upamana $\Gamma' \subseteq \Gamma^*$ winates. Saben $!B \in \Gamma'$
 uga ana ing~$\Gamma_i$ kanggo sawijining~$i$. Upamana $n$ iku kang
-paling gedhé ing antarané indeks-indeks kasebut.
-Amarga $\Gamma_i \subseteq \Gamma_n$ yen $i
+paling gedhé ing antarané indèks-indèks kasebut.
+Amarga $\Gamma_i \subseteq \Gamma_n$ yèn $i
 \le n$, saben $!B \in \Gamma'$ uga $\in \Gamma_n$, yaiku, $\Gamma'
-\subseteq \Gamma_n$, lan $\Gamma_n$~konsisten. Dadi, saben subhimpunan
-winates $\Gamma' \subseteq \Gamma^*$ konsisten. Miturut
+\subseteq \Gamma_n$, lan $\Gamma_n$~konsistèn. Dadi, saben subhimpunan
+winates $\Gamma' \subseteq \Gamma^*$ konsistèn. Miturut
 \iftag{FOL}{%
   \tagrefs{prfAX/{fol:axd:ptn:prop:proves-compact},
     prfSC/{fol:seq:ptn:prop:proves-compact},
@@ -92,11 +92,11 @@ winates $\Gamma' \subseteq \Gamma^*$ konsisten. Miturut
     prfSC/{pl:seq:ptn:prop:proves-compact},
     prfND/{pl:ntd:ptn:prop:proves-compact},
     prfTab/{pl:tab:ptn:prop:proves-compact}}}, $\Gamma^*$ iku
-  konsisten.
+  konsistèn.
 
-Saben !!{sentence} saka $\Frm[L]$ muncul ing daftar kang digunakake
-kanggo nemtokake~$\Gamma^*$. Yen $!A_n \notin \Gamma^*$, iku amarga
-$\Gamma_n \cup \{!A_n\}$ ora konsisten. Nanging banjur $\lnot !A_n
+Saben !!{sentence} saka $\Frm[L]$ muncul ing dhaptar kang digunakaké
+kanggo nemtokaké~$\Gamma^*$. Yèn $!A_n \notin \Gamma^*$, iku amarga
+$\Gamma_n \cup \{!A_n\}$ ora konsistèn. Nanging banjur $\lnot !A_n
 \in \Gamma^*$, dadi $\Gamma^*$ iku !!{complete}.
 \end{proof}
 

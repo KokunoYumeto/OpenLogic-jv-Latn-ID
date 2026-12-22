@@ -13,51 +13,51 @@
 \begin{defn}[!!^{valuation}s]
 Tetepna $\{\True, \False\}$ minangka himpunan rong nilai kabeneran, ``bener'' lan
 ``salah''. \emph{!!{valuation}} kanggo $\Lang{L_0}$ yaiku
-fungsi~$\pAssign{v}$ kang menehi nilai $\True$ utawa $\False$ marang
+fungsi~$\pAssign{v}$ kang mènèhi nilai $\True$ utawa $\False$ marang
 !!{propositional variable}s ing basa kasebut, yaiku $\pAssign{v} \colon
 \PVar \to \{\True, \False \}$.
 \end{defn}
 
 \begin{defn}
-  Yen diwenehi !!a{valuation}~$\pAssign{v}$, temtokna fungsi evaluasi
+  Yèn diwènèhi !!a{valuation}~$\pAssign{v}$, temtokna fungsi évaluasi
   $\pValue{v} \colon \Frm[L_0] \to \{\True, \False \}$ kanthi induksi:
   \begin{align*}
     \iftag{prvFalse}{\pValue{v}(\lfalse) & = \False; \\}{}
     \iftag{prvTrue}{\pValue{v}(\ltrue) & = \True; \\}{}
     \pValue{v}(\Obj p_n) & = \pAssign{v}(\Obj p_n); \\
     \iftag{prvNot}{\pValue{v}(\lnot !A) & = \begin{cases}
-        \True & \text{yen } \pValue{v}(!A) = \False;\\
-        \False & \text{yen ora.}
+        \True & \text{yèn } \pValue{v}(!A) = \False;\\
+        \False & \text{yèn ora.}
       \end{cases} \\ }{}
     \iftag{prvAnd}{\pValue{v}(!A \land !B) & = \begin{cases}
         \True &
-        \text{yen $\pValue{v}(!A) = \True$ lan $\pValue{v}(!B) = \True$;}\\
+        \text{yèn $\pValue{v}(!A) = \True$ lan $\pValue{v}(!B) = \True$;}\\
         \False &
-        \text{yen $\pValue{v}(!A) = \False$ utawa $\pValue{v}(!B) = \False$}.
+        \text{yèn $\pValue{v}(!A) = \False$ utawa $\pValue{v}(!B) = \False$}.
       \end{cases}\\}{}
     \iftag{prvOr}{\pValue{v}(!A \lor !B) & = \begin{cases}
         \True &
-        \text{yen $\pValue{v}(!A) = \True$ utawa $\pValue{v}(!B) = \True$;}\\
+        \text{yèn $\pValue{v}(!A) = \True$ utawa $\pValue{v}(!B) = \True$;}\\
         \False &
-        \text{yen $\pValue{v}(!A) = \False$ lan $\pValue{v}(!B) = \False$}.
+        \text{yèn $\pValue{v}(!A) = \False$ lan $\pValue{v}(!B) = \False$}.
       \end{cases}\\}{}
     \iftag{prvIf}{\pValue{v}(!A \lif !B) & = \begin{cases}
         \True &
-        \text{yen $\pValue{v}(!A) = \False$ utawa $\pValue{v}(!B) = \True$;}\\
+        \text{yèn $\pValue{v}(!A) = \False$ utawa $\pValue{v}(!B) = \True$;}\\
         \False &
-        \text{yen $\pValue{v}(!A) = \True$ lan $\pValue{v}(!B) = \False$}.
+        \text{yèn $\pValue{v}(!A) = \True$ lan $\pValue{v}(!B) = \False$}.
       \end{cases}\\}{}
     \iftag{prvIff}{\pValue{v}(!A \liff !B) & = \begin{cases}
         \True &
-        \text{yen $\pValue{v}(!A) = \pValue{v}(!B)$;}\\
+        \text{yèn $\pValue{v}(!A) = \pValue{v}(!B)$;}\\
         \False &
-        \text{yen $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
+        \text{yèn $\pValue{v}(!A) \neq \pValue{v}(!B)$}.
       \end{cases}}{}
 \end{align*}
 \end{defn}
 
 \begin{explain}
-Klausa-klausa kasebut cocog karo tabel kabeneran iki:
+Klausa-klausa kasebut cocog karo tabèl kabeneran iki:
 \begin{center}
 \iftag{prvNot}{
   \begin{tabular}{|c||c|} \hline
@@ -117,27 +117,27 @@ Klausa-klausa kasebut cocog karo tabel kabeneran iki:
 \end{explain}
 
 \begin{prob}
-Upamakna ing $\Lang{L_0}$ ditambahake konektif ternèr
-$\diamondsuit$ kanthi evaluasi kaya mangkene:
+Upamakna ing $\Lang{L_0}$ ditambahaké konektif ternèr
+$\diamondsuit$ kanthi évaluasi kaya mangkéné:
 \begin{gather*}
   \pValue{v}(\diamondsuit( !A , !B , !C ) ) = \begin{cases}
     \pValue{v}( !B ) &
-    \text{yen $\pValue{v}(!A) = \True$;}\\
+    \text{yèn $\pValue{v}(!A) = \True$;}\\
     \pValue{v}( !C ) &
-    \text{yen $\pValue{v}(!A) = \False $}.
+    \text{yèn $\pValue{v}(!A) = \False $}.
   \end{cases}
 \end{gather*}
-Tulisen tabel kabeneran kanggo konektif iki.
+Tulisen tabèl kabeneran kanggo konektif iki.
 \end{prob}
 
 \begin{thm}[Penentuan Lokal]
 \ollabel{thm:LocalDetermination} Upamakna $\pAssign{v_1}$ lan
-$\pAssign{v_2}$ iku !!{valuation}s kang menehi nilai padha marang
+$\pAssign{v_2}$ iku !!{valuation}s kang mènèhi nilai padha marang
 !!{propositional
 variable}s kang muncul ing $!A$, yaiku
 $\pAssign{v_1}(\Obj p_n) = \pAssign{v_2}(\Obj p_n)$ kanggo saben $\Obj p_n$
-kang muncul ing !!{formula}~$!A$. Banjur $\pValue{v_1}$ lan
-$\pValue{v_2}$ uga menehi nilai padha marang~$!A$, yaiku
+kang muncul ing~$!A$. Banjur $\pValue{v_1}$ lan
+$\pValue{v_2}$ uga mènèhi nilai padha marang~$!A$, yaiku
 $\pValue{v_1}(!A) = \pValue{v_2}(!A)$.
 \end{thm}
 
@@ -146,10 +146,10 @@ Kanthi induksi ing $!A$.
 \end{proof}
 
 \begin{defn}[Relasi Nyukupi]
-\ollabel{defn:satisfaction} Kita bisa nemtokake kanthi induksi
-  \emph{relasi antarane !!a{formula}~$!A$ lan
+\ollabel{defn:satisfaction} Kita bisa nemtokaké kanthi induksi
+  \emph{relasi antarané !!a{formula}~$!A$ lan
   !!a{valuation}~$\pAssign{v}$ nalika valuasi kasebut nyukupi formula
-  kasebut}, $\pSat{v}{!A}$, kaya mangkene.
+  kasebut}, $\pSat{v}{!A}$, kaya mangkéné.
   (Kita nulis $\pSat/{v}{!A}$ kanggo negesi ``ora $\pSat{v}{!A}$.'' )
 \begin{enumerate}
 \tagitem{prvFalse}{%
@@ -159,35 +159,35 @@ Kanthi induksi ing $!A$.
   \indcase{!A}{\ltrue}{$\pSat{v}{\indfrm}$.}}{}
 
 \item \indcase{!A}{\Obj p_i}{$\pSat{v}{\indfrm}$
-  yen lan mung yen $\pAssign{v}(\Obj p_i) = \True$.}
+  yèn lan mung yèn $\pAssign{v}(\Obj p_i) = \True$.}
 
 \tagitem{prvNot}{%
-  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ yen lan mung yen
+  \indcase{!A}{\lnot !B}{$\pSat{v}{\indfrm}$ yèn lan mung yèn
     $\pSat/{v}{!B}$.}}{}
 
 \tagitem{prvAnd}{%
-  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ yen lan mung yen
+  \indcase{!A}{(!B \land !C)}{$\pSat{v}{\indfrm}$ yèn lan mung yèn
     $\pSat{v}{!B}$ lan $\pSat{v}{!C}$.}}{}
 
 \tagitem{prvOr}{%
-  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ yen lan mung yen
-    $\pSat{v}{!B}$ utawa $\pSat{v}{!C}$ (utawa kalorone).}}{}
+  \indcase{!A}{(!B \lor !C)}{$\pSat{v}{\indfrm}$ yèn lan mung yèn
+    $\pSat{v}{!B}$ utawa $\pSat{v}{!C}$ (utawa kaloroné).}}{}
 
 \tagitem{prvIf}{%
-  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ yen lan mung yen
-    $\pSat/{v}{!B}$ utawa $\pSat{v}{!C}$ (utawa kalorone).}}{}
+  \indcase{!A}{(!B \lif !C)}{$\pSat{v}{\indfrm}$ yèn lan mung yèn
+    $\pSat/{v}{!B}$ utawa $\pSat{v}{!C}$ (utawa kaloroné).}}{}
 
 \tagitem{prvIff}{%
-  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ yen lan mung yen
-    $\pSat{v}{!B}$ lan $\pSat{v}{!C}$ kalorone lumaku, utawa
+  \indcase{!A}{(!B \liff !C)}{$\pSat{v}{\indfrm}$ yèn lan mung yèn
+    $\pSat{v}{!B}$ lan $\pSat{v}{!C}$ kaloroné lumaku, utawa
 $\pSat{v}{!B}$ lan $\pSat{v}{!C}$ padha ora lumaku.}}{}
 \end{enumerate}
-Yen $\Gamma$ iku himpunan !!{formula}s, $\pSat{v}{\Gamma}$ yen lan mung
-yen $\pSat{v}{!A}$ kanggo saben~$!A \in \Gamma$.
+Yèn $\Gamma$ iku himpunan !!{formula}s, $\pSat{v}{\Gamma}$ yèn lan mung
+yèn $\pSat{v}{!A}$ kanggo saben~$!A \in \Gamma$.
 \end{defn}
 
 \begin{prop}\ollabel{prop:sat-value}
-  $\pSat{v}{!A}$ yen lan mung yen $\pValue{v}(!A) = \True$.
+  $\pSat{v}{!A}$ yèn lan mung yèn $\pValue{v}(!A) = \True$.
 \end{prop}
 
 \begin{proof}
@@ -195,7 +195,7 @@ yen $\pSat{v}{!A}$ kanggo saben~$!A \in \Gamma$.
 \end{proof}
 
 \begin{prob}
-  Buktekna \olref[pl][syn][val]{prop:sat-value}
+  Buktèkna \olref[pl][syn][val]{prop:sat-value}
 \end{prob}
 
 \end{document}

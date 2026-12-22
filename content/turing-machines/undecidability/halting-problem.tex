@@ -10,18 +10,18 @@
 \olsection{Masalah Mandheg}
 
 \begin{explain}
-Upamane kita wis netepake sawijining enumerasi
+Upamané kita wis netepaké sawijining enumerasi
 andharan mesin Turing. Mula saben mesin Turing
-nduwé \emph{indeks}: panggonane ing enumerasi
+nduwé \emph{indèks}: panggonané ing enumerasi
 andharan mesin Turing $M_1$, $M_2$, $M_3$, \dots{}.
 
-Kita ngerti yen mesthi ana fungsi kang ora bisa
-diitung dening mesin Turing: himpunan andharan
-wakil mesin Turing standar---lan kanthi mangkono kelas tumindak mesin
-Turing nganti panggantos jeneng---iku !!{enumerable}, nanging himpunan
-kabeh fungsi saka $\Nat$ menyang $\Nat$ ora.
-Nanging kita uga bisa nemokake tuladha fungsi
-tartamtu kang ora bisa diitung. Salah sijine
+Kita ngerti yèn mesthi ana fungsi kang ora bisa
+diitung déning mesin Turing: himpunan andharan
+mesin Turing---lan kanthi mangkono himpunan mesin
+Turing---iku !!{enumerable}, nanging himpunan
+kabèh fungsi saka $\Nat$ menyang $\Nat$ ora.
+Nanging kita uga bisa nemokaké tuladha fungsi
+tartamtu kang ora bisa diitung. Salah sijiné
 yaiku fungsi mandheg.
 \end{explain}
 
@@ -30,26 +30,26 @@ yaiku fungsi mandheg.
 \[
 h(e,n) =
 \begin{cases}
-  \text{0} & \text{yen mesin~$M_e$ ora mandheg kanggo masukan $n$} \\
-  \text{1} & \text{yen mesin~$M_e$ mandheg kanggo masukan $n$}
+  \text{0} & \text{yèn mesin~$M_e$ ora mandheg kanggo masukan $n$} \\
+  \text{1} & \text{yèn mesin~$M_e$ mandheg kanggo masukan $n$}
 \end{cases}
 \]
 \end{defn}
 
 \begin{defn}[Masalah mandheg]
-\emph{Masalah Mandheg} yaiku masalah nemtokake
+\emph{Masalah Mandheg} yaiku masalah nemtokaké
 (kanggo sembarang $e$, $n$) apa mesin Turing~$M_e$
 mandheg kanggo masukan kang dumadi saka~$n$ guratan.
 \end{defn}
 
 \begin{explain}
-Kita bakal nuduhake yen~$h$ ora bisa diitung
-dening mesin Turing kanthi nuduhake yen fungsi
+Kita bakal nuduhaké yèn~$h$ ora bisa diitung
+déning mesin Turing kanthi nuduhaké yèn fungsi
 kang gegayutan, yaiku~$s$, ora bisa diitung
-dening mesin Turing. Bukti iki gumantung marang
-kasunyatan yen apa wae kang bisa diitung dening
-mesin Turing uga bisa diitung dening mesin Turing
-tertib (\olref[mac][dis]{sec}), lan yen rong mesin
+déning mesin Turing. Bukti iki gumantung marang
+kasunyatan yèn apa waé kang bisa diitung déning
+mesin Turing uga bisa diitung déning mesin Turing
+tertib (\olref[mac][dis]{sec}), lan yèn rong mesin
 Turing bisa disambung dadi siji mesin
 (\olref[mac][cmb]{sec}).
 \end{explain}
@@ -58,133 +58,133 @@ Turing bisa disambung dadi siji mesin
 \[
 s(e) =
 \begin{cases}
-  \text{0} & \text{yen mesin~$M_e$ ora mandheg kanggo masukan $e$} \\
-  \text{1} & \text{yen mesin~$M_e$ mandheg kanggo masukan $e$}
+  \text{0} & \text{yèn mesin~$M_e$ ora mandheg kanggo masukan $e$} \\
+  \text{1} & \text{yèn mesin~$M_e$ mandheg kanggo masukan $e$}
 \end{cases}
 \]
 \end{defn}
 
 \begin{lem}
-Fungsi~$s$ ora bisa diitung dening mesin Turing.
+Fungsi~$s$ ora bisa diitung déning mesin Turing.
 \end{lem}
 
 \begin{proof}
-Kanggo nggayuh kontradiksi, upamane fungsi~$s$
-bisa diitung dening mesin Turing. Yen mangkono
+Kanggo nggayuh kontradiksi, upamané fungsi~$s$
+bisa diitung déning mesin Turing. Yèn mangkono
 ana mesin Turing~$S$ kang ngitung~$s$.
 %
-Tanpa nyuda umume, kita bisa nganggep yen nalika $S$ mandheg,
+Tanpa nyuda umumé, kita bisa nganggep yèn nalika $S$ mandheg,
 sirahé lagi maca kothak kapisan (yaiku, mesin iku tertib).
 Mesin iki bisa
-``disambung'' karo mesin liyane~$J$ kang
-mandheg yen diwiwiti nganggo masukan~$0$
-(yaiku yen maca $\TMblank$ ing kahanan
+``disambung'' karo mesin liyané~$J$ kang
+mandheg yèn diwiwiti nganggo masukan~$0$
+(yaiku yèn maca $\TMblank$ ing kahanan
 wiwitan nalika sirah ana ing kothak sisih
-tengen simbol pucuk pita), lan yen ora,
+tengen simbol pucuk pita), lan yèn ora,
 terus mlaku menyang tengen tanpa mandheg.
-$S \concat J$, mesin kang diasilake kanthi
+$S \concat J$, mesin kang diasilaké kanthi
 nyambung $S$ karo~$J$, iku mesin Turing;
 mula mesin iki $M_e$ kanggo sawijining~$e$
 (yaiku ana ing enumerasi). Miwitiana $M_e$
 nganggo masukan~$e$~$\TMstroke$. Ana rong
 prakara kang bisa kelakon: $M_e$ mandheg utawa ora mandheg.
 \begin{enumerate}
-\item Upamane $M_e$ mandheg kanggo masukan
+\item Upamané $M_e$ mandheg kanggo masukan
   $e$~$\TMstroke$. Mula $s(e) = 1$.
   Dadi $S$, nalika diwiwiti nganggo~$e$,
   mandheg kanthi asil siji $\TMstroke$
   ing pita. Banjur $J$ diwiwiti nalika ana
   $\TMstroke$ ing pita. Ing kahanan iki
   $J$ ora mandheg. Nanging $M_e$ iku mesin
-  $S \concat J$, mula tumindake kudu padha
-  karo $S$ kang diterusake dening $J$
+  $S \concat J$, mula tumindaké kudu padha
+  karo $S$ kang diterusaké déning $J$
   (yaiku ing kahanan iki terus mlaku
   menyang tengen tanpa mandheg). Mula
   $M_e$ ora mungkin mandheg kanggo masukan
   $e$~$\TMstroke$.
 
-\item Saiki upamane $M_e$ ora mandheg
+\item Saiki upamané $M_e$ ora mandheg
   kanggo masukan $e$~$\TMstroke$.
   Mula $s(e) = 0$, lan $S$, nalika
   diwiwiti nganggo masukan~$e$, mandheg
-  kanthi pita kosong. $J$,~yen diwiwiti
+  kanthi pita kosong. $J$,~yèn diwiwiti
   nganggo pita kosong, langsung mandheg.
-  Maneh, $M_e$ nindakake apa kang
-  ditindakake $S$ banjur~$J$, mula
+  Manèh, $M_e$ nindakaké apa kang
+  ditindakaké $S$ banjur~$J$, mula
   $M_e$ mesthi mandheg kanggo masukan
   $e$~$\TMstroke$.
 \end{enumerate}
 Ing saben kasus kita tekan kontradiksi karo
 panganggep kita. Mula mesin Turing~$S$
 ora mungkin ana: $s$~ora bisa diitung
-dening mesin Turing.
+déning mesin Turing.
 \end{proof}
 
 \begin{thm}[Masalah Mandheg Ora Kaputus]
 \ollabel{thm:halting-problem} Masalah mandheg ora bisa
-dirampungake, yaiku fungsi~$h$ ora bisa diitung
-dening mesin Turing.
+dirampungaké, yaiku fungsi~$h$ ora bisa diitung
+déning mesin Turing.
 \end{thm}
 
 \begin{proof}
-Upamane $h$ bisa diitung dening mesin Turing,
-umpamane dening mesin Turing~$H$. Kita bisa
-nggunakake $H$ kanggo mbangun mesin Turing
-kang ngitung~$s$: dhisik, gawe salinan masukan
-(dipisahake dening simbol~$\TMblank$). Banjur
+Upamané $h$ bisa diitung déning mesin Turing,
+upamané déning mesin Turing~$H$. Kita bisa
+nggunakaké $H$ kanggo mbangun mesin Turing
+kang ngitung~$s$: dhisik, gawé salinan masukan
+(dipisahaké déning simbol~$\TMblank$). Banjur
 balia menyang wiwitan lan lumakna~$H$.
-Kita mesthi bisa gawe mesin kang nindakake
+Kita mesthi bisa gawé mesin kang nindakaké
 langkah kapisan (delengen
-\zcref{tur:mac:dis:prob:copier}), lan yen $H$
+\zcref{tur:mac:dis:prob:copier}), lan yèn $H$
 ana, kita bisa ``nyambung'' mesin iku
-karo mesin panyalin mau kanggo ngasilake
-mesin anyar kang nemtokake apa $M_e$
+karo mesin panyalin mau kanggo ngasilaké
+mesin anyar kang nemtokaké apa $M_e$
 mandheg kanggo masukan~$e$, yaiku ngitung~$s$.
-Nanging kita wis nuduhake yen mesin kaya
+Nanging kita wis nuduhaké yèn mesin kaya
 mangkono ora mungkin ana. Mula $h$~uga
-ora bisa diitung dening mesin Turing.
+ora bisa diitung déning mesin Turing.
 \end{proof}
 
 \begin{prob}
 Masalah Mandheg Telu yaiku masalah
-menehi prosedur putusan kanggo nemtokake apa
+mènèhi prosedur putusan kanggo nemtokaké apa
 mesin Turing kang dipilih sembarang mandheg
-nalika diwenehi masukan telung~$\TMstroke$
-ing pita kang liyane kosong. Buktekna
-yen Masalah Mandheg Telu ora bisa dirampungake.
+nalika diwènèhi masukan telung~$\TMstroke$
+ing pita kang liyané kosong. Buktèkna
+yèn Masalah Mandheg Telu ora bisa dirampungaké.
 \end{prob}
 
 \begin{prob}
-Tuduhna yen masalah mandheg bisa dirampungake
+Tuduhna yèn masalah mandheg bisa dirampungaké
 kanggo pasangan mesin Turing lan masukan $M_e$
 lan~$n$ kang $e \neq n$, mula masalah iku
-uga bisa dirampungake kanggo kasus kang
+uga bisa dirampungaké kanggo kasus kang
 $e = n$.
 \end{prob}
 
 \begin{prob}
-Kita wis mbuktekake yen masalah mandheg
-ora bisa dirampungake yen masukané wilangan~$e$
-kang nemtokake mesin Turing~$M_e$ liwat
-enumerasi kabeh mesin Turing. Kepriye yen
+Kita wis mbuktèkaké yèn masalah mandheg
+ora bisa dirampungaké yèn masukané wilangan~$e$
+kang nemtokaké mesin Turing~$M_e$ liwat
+enumerasi kabèh mesin Turing. Kepriyé yèn
 andharan mesin Turing saka
-\olref[tur][und][enu]{sec} oleh langsung
-digunakake minangka masukan? Apa ana mesin
-Turing kang mutusake masalah mandheg nanging
+\olref[tur][und][enu]{sec} olèh langsung
+digunakaké minangka masukan? Apa ana mesin
+Turing kang mutusaké masalah mandheg nanging
 nampa andharan mesin Turing minangka masukan,
-dudu indeks? Jlentrehna apa sebabe bisa
+dudu indèks? Jlèntrèhna apa sebabé bisa
 utawa ora.
 \end{prob}
 
-\begin{prob} Tuduhna yen fungsi \emph{parsial}~$s'$ kang ditegesi minangka
+\begin{prob} Tuduhna yèn fungsi \emph{parsial}~$s'$ kang ditegesi minangka
   \[
   s'(e) =
   \begin{cases}
-    \text{1} & \text{yen mesin~$M_e$ mandheg kanggo masukan $e$}\\
-    \text{ora ditegesi} & \text{yen mesin~$M_e$ ora mandheg kanggo masukan $e$}
+    \text{1} & \text{yèn mesin~$M_e$ mandheg kanggo masukan $e$}\\
+    \text{ora ditegesi} & \text{yèn mesin~$M_e$ ora mandheg kanggo masukan $e$}
   \end{cases}
   \]
-  \emph{bisa} diitung dening mesin Turing.
+  \emph{bisa} diitung déning mesin Turing.
 \end{prob}
 
 \end{document}

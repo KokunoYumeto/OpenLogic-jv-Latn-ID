@@ -8,37 +8,37 @@
 
 \olfileid[jv]{int}{pty}{tpr}
 
-\olsection{Panglèstarèn Tipe}
+\olsection{Panglestarèn Tipe}
 
-Konversi reduksi lan permutasi sing wis dibahas uga bisa ditetepake
+Konversi reduksi lan permutasi kang wis dibahas uga bisa ditetepaké
 langsung kanggo sistem \Log{tN2i} lan \Log{tN3i}. Sistem \Log{tN3i}
-netepake tipe terma $\lambd$~$N$ relatif marang konteks~$\Gamma$
-minangka !!{formula}~$!A$ kanthi $\Gamma \Sequent N : !A$ nduweni
+netepaké tipe terma $\lambd$~$N$ relatif marang kontèks~$\Gamma$
+minangka !!{formula}~$!A$ kanthi $\Gamma \Sequent N : !A$ nduwèni
 !!a{proof} ing \Log{tN3i}. Amarga aturan reduksi $\beta$ kanggo terma
 $\lambd$ nggambaraké kanthi pas konversi reduksi lan permutasi
 !!{proof}s, ana akibat wigati: tipe terma $\lambd$ relatif marang
-konteks~$\Gamma$ tetep padha sawisé konversi $\beta$. Sipat iki
-diarani \emph{panglèstarèn tipe}.
+kontèks~$\Gamma$ tetep padha sawisé konversi $\beta$. Sipat iki
+diarani \emph{panglestarèn tipe}.
 
 \begin{prop}
-Yen $N$ nduweni tipe~$!A$ relatif marang $\Gamma$ lan $N \redone N'$,
-$N'$ nduweni tipe~$!A$ relatif marang~$\Gamma$.
+Yèn $N$ nduwèni tipe~$!A$ relatif marang $\Gamma$ lan $N \redone N'$,
+$N'$ nduwèni tipe~$!A$ relatif marang~$\Gamma$.
 \end{prop}
 
 \begin{proof}
-  Kanthi induksi marang~$N$ lan dhuwure !!{proof}s~$\delta$ saka $\Gamma
-\Sequent N : !A$, kita bisa kanthi gampang netepaké pratelan iki:
+  Kanthi induksi marang~$N$ lan dhuwuré !!{proof}s~$\delta$ saka $\Gamma
+\Sequent N : !A$, kita bisa kanthi gampang netepaké pratélan iki:
 yèn $M$ iku subterma saka~$N$, $\delta$ ngandhut sub-!!{proof}~$\delta_1$
-  sing dipungkasi ing $\Gamma' \Sequent M : !B$. Yen $M$ iku redex,
-  sawijining konversi bisa ditrapake marang~$\delta_1$. Kanthi
-  ngetrapaké reduksi marang $\delta_1$, kita ngasilake
+  kang dipungkasi ing $\Gamma' \Sequent M : !B$. Yèn $M$ iku redex,
+  sawijining konversi bisa ditrapaké marang~$\delta_1$. Kanthi
+  ngetrapaké reduksi marang $\delta_1$, kita ngasilaké
   !!a{proof}~$\delta_1'$ saka $\Gamma' \Sequent M' : !B$.
   Kanthi mriksa konversi \Log{tN3i}, $M'$ iku asil reduksi saka~$M$.
-  Ngganti $\delta_1$ ing~$\delta$ nganggo $\delta_1'$ ngasilake
+  Ngganti $\delta_1$ ing~$\delta$ nganggo $\delta_1'$ ngasilaké
   !!a{proof}~$\delta'$ saka $\Gamma \Sequent N' : !A$, kanthi $N'$
-  diasilake saka~$N$ kanthi ngganti subterma~$M$ nganggo~$M'$.
+  diasilaké saka~$N$ kanthi ngganti subterma~$M$ nganggo~$M'$.
 
-  Contone, gatekna konversi reduksi kanggo~\Intro{\land} sing
+  Tuladhané, gatèkna konversi reduksi kanggo~\Intro{\land} kang
   ditututi \Elim{\land}:
   \[
   \bottomAlignProof
@@ -57,13 +57,13 @@ yèn $M$ iku subterma saka~$N$, $\delta$ ngandhut sub-!!{proof}~$\delta_1$
   \Deduce$\Gamma \fCenter N_i : !B_i$
   \DisplayProof
   \]
-  Kita ndeleng yen terma bukti saka !!{proof} ing tengen, yaiku
-  $\delta_1'$, iku $N_i$. Iki persis asil ngetrapake konversi
+  Kita ndeleng yèn terma bukti saka !!{proof} ing tengen, yaiku
+  $\delta_1'$, iku $N_i$. Iki persis asil ngetrapaké konversi
   $\beta$ marang terma bukti $\proj{i}{\pair{N_1}{N_2}}$ saka
   !!{proof} ing kiwa~($\delta_1$).
 
-  Utawa gatekna \Intro{\lif} sing ditututi inferensi \Elim{\lif},
-  lan konversi reduksi sing ditrapake marang pasangan iku:
+  Utawa gatèkna \Intro{\lif} kang ditututi inferènsi \Elim{\lif},
+  lan konversi reduksi kang ditrapaké marang pasangan iku:
   \begin{multline*}
   \bottomAlignProof
   \AxiomC{$\delta_2$}
@@ -94,21 +94,21 @@ pancèn ngasilaké !!a{proof} $\Subst{\delta_2}{\delta_3}{x:!B_1}$
 saka $\Gamma \Sequent \Subst{N}{M}{x} : !B_2$.
 \end{proof}
 
-Korespondhensi raket antarane !!{proof}s lan terma $\lambd$ nduweni
-akibat liyane. Yen $N$ iku terma $\lambd$ mawa tipe $!A$ relatif
-marang konteks~$\Gamma$ lan ngandhut redex~$M$ (yaiku durung awujud
-normal), bukti \Log{tN3i}~$\delta$ sing cocog saka $\Gamma \Sequent N : !A$
-ngandhut sub-!!{proof} (sing dipungkasi ing $\Gamma' \Sequent M: !B$)
-sing bisa diwenehi konversi. Yen $N \redone N'$ kanthi ngganti $M$
-nganggo asil reduksiné, asil sing cocog saka ngetrapaké reduksi
+Korespondènsi raket antarané !!{proof}s lan terma $\lambd$ nduwèni
+akibat liyané. Yèn $N$ iku terma $\lambd$ mawa tipe $!A$ relatif
+marang kontèks~$\Gamma$ lan ngandhut redex~$M$ (yaiku durung awujud
+normal), bukti \Log{tN3i}~$\delta$ kang cocog saka $\Gamma \Sequent N : !A$
+ngandhut sub-!!{proof} (kang dipungkasi ing $\Gamma' \Sequent M: !B$)
+kang bisa diwènèhi konversi. Yèn $N \redone N'$ kanthi ngganti $M$
+nganggo asil reduksiné, asil kang cocog saka ngetrapaké reduksi
 marang~$\delta$ iku !!a{proof} saka $\Gamma \Sequent N' : !A$.
-Mula saben terma $\lambd$ sing durung awujud normal bisa
+Mula saben terma $\lambd$ kang durung awujud normal bisa
 direduksi kanthi reduksi $\beta$ dadi terma liyané.
 Sipat iki diarani \emph{kemajuan}.
 
-Kemajuan lan panglèstarèn tipe njamin yen reduksi $\beta$ kanggo terma $\lambd$
-ora tau ``mandheg tanpa langkah'': yen sawijining terma tipene bener
-lan durung awujud normal, terma iku direduksi dadi terma liyane sing
-tipene bener (lan nduweni tipe sing padha).
+Kemajuan lan panglestarèn tipe njamin yèn reduksi $\beta$ kanggo terma $\lambd$
+ora tau ``mandheg tanpa langkah'': yèn sawijining terma tipené bener
+lan durung awujud normal, terma iku direduksi dadi terma liyané kang
+tipené bener (lan nduwèni tipe kang padha).
 
 \end{document}

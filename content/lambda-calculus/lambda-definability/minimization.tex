@@ -9,17 +9,17 @@
 \olfileid[jv]{lam}{ldf}{min}
 \olsection{Minimisasi}
 
-Fungsi rekursif umum yaiku fungsi-fungsi kang bisa diolehake saka
+Fungsi rekursif umum yaiku fungsi-fungsi kang bisa diolèhaké saka
 fungsi dhasar $\Zero$, $\Succ$, $\Proj{n}{i}$ kanthi komposisi,
-rekursi primitif, lan minimisasi reguler. Kanggo nuduhake yen kabeh
-fungsi rekursif umum iku !!{lambda definable}, kita kudu nuduhake
-yen saben fungsi kang ditetepake kanthi minimisasi reguler saka
+rekursi primitif, lan minimisasi regulèr. Kanggo nuduhaké yèn kabèh
+fungsi rekursif umum iku !!{lambda definable}, kita kudu nuduhaké
+yèn saben fungsi kang ditetepaké kanthi minimisasi regulèr saka
 fungsi kang !!a{lambda
   definable} uga !!{lambda definable}.
 
 \begin{lem}
-  \ollabel{lem:min} Yen $f(x_1, \dots, x_k, y)$ reguler lan
-  !!{lambda definable}, mula $h$~kang ditetepake dening
+  \ollabel{lem:min} Yèn $f(x_1, \dots, x_k, y)$ regulèr lan
+  !!{lambda definable}, mula $h$~kang ditetepaké déning
   \[
   h(x_1, \dots, x_k) = \umin{y}{f(x_1,\dots,x_k, y) = 0}
   \]
@@ -27,9 +27,9 @@ fungsi kang !!a{lambda
 \end{lem}
 
 \begin{proof}
-  Upamakna suku~$F$ ing kalkulus $\lambda$ kang netepake
-  fungsi reguler $f(\vec x, y)$. Kanggo !!{lambda define}~$h$,
-  kita nggunakake fungsi panelusuran lan kombinator titik tetep:
+  Upamakna terma~$F$ ing kalkulus $\lambda$ kang netepaké
+  fungsi regulèr $f(\vec x, y)$. Kanggo !!{lambda define}~$h$,
+  kita nggunakaké fungsi panelusuran lan kombinator titik tetep:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
         \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f\, \vec{x} (\fn{Succ}\, y))]]\\
@@ -37,20 +37,20 @@ fungsi kang !!a{lambda
   \end{align*}
 kanthi $Y$ minangka sembarang kombinator titik tetep. Kanthi
 cara ora resmi, $\fn{Search}$ iku fungsi kang ngrujuk marang awaké dhéwé:
-wiwit saka~$y$, priksa apa $f\,\vec x\,y$ iku nol. Yen iya,
-balekake~$y$; yen ora, celuk awaké dhéwé nganggo $\fn{Succ}\,y$.
+wiwit saka~$y$, priksa apa $f\,\vec x\,y$ iku nol. Yèn iya,
+balèkaké~$y$; yèn ora, céluk awaké dhéwé nganggo $\fn{Succ}\,y$.
 Mula $(Y \, \fn{Search}) F
-  \num{n_1}\dots\num{n_k}\,\num{0}$ ngasilake $m$~paling cilik
+  \num{n_1}\dots\num{n_k}\,\num{0}$ ngasilaké $m$~paling cilik
   kang nyukupi $f(n_1, \dots, n_k, m) = 0$.
   
-  Kanthi luwih cetha, gatekna yen
+  Kanthi luwih cetha, gatèkna yèn
   \begin{align*}
     (Y \, \fn{Search}) F \num{n_1}
     \dots\num{n_k}\, \num{m} & \red \num{m}
-    \intertext{yen $f(n_1, \dots,
+    \intertext{yèn $f(n_1, \dots,
       n_k, m) = 0$, utawa}
     & \red (Y \, \fn{Search}) F\, \num{n_1} \dots\num{n_k}\, \num{m+1}
-    \intertext{yen ora. Amarga $f$ reguler, $f(n_1, \dots, n_k, y)
+    \intertext{yèn ora. Amarga $f$ regulèr, $f(n_1, \dots, n_k, y)
       = 0$ kanggo sawijining $y$, mula}
     (Y \, \fn{Search}) F \num{n_1} \dots\num{n_k}\,\num{0}
     & \red \num{h(n_1, \dots, n_k)}.
@@ -63,11 +63,11 @@ Mula $(Y \, \fn{Search}) F
 \end{prop}
 
 \begin{proof}
- Miturut \olref[prf]{lem:basic}, kabeh fungsi dhasar iku
+ Miturut \olref[prf]{lem:basic}, kabèh fungsi dhasar iku
  !!{lambda definable}, lan miturut \olref[prf]{lem:comp},
  \olref[prf]{lem:prim}, sarta \olref{lem:min}, kelas fungsi kang
  !!{lambda definable} katutup marang komposisi, rekursi primitif,
- lan minimisasi reguler.
+ lan minimisasi regulèr.
 \end{proof}
 
 \end{document}

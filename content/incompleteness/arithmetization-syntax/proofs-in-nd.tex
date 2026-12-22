@@ -12,26 +12,26 @@
 \begin{explain}
 Supaya bisa ngaritmetisasi !!{derivation}s, kita kudu makili
 !!{derivation}s minangka wilangan. Amarga !!{derivation}s iku wit
-saka !!{formula}s kang saben inferensine nggawa siji utawa loro
-label, cara kang paling cetha yaiku representasi rekursif: kita
-makili !!{derivation} minangka tupla kang komponene yaiku cacah
-sub-!!{derivation}s langsung kang tumuju marang premis inferensi
+saka !!{formula}s kang saben inferènsiné nggawa siji utawa loro
+labèl, cara kang paling cetha yaiku representasi rekursif: kita
+makili !!{derivation} minangka tupla kang komponèné yaiku cacah
+sub-!!{derivation}s langsung kang tumuju marang premis inferènsi
 pungkasan, representasi sub-!!{derivation}s mau, !!{formula}
-pungkasan, label pambebasan saka inferensi pungkasan, lan wilangan
-kang nuduhake jinis inferensi pungkasan.
+pungkasan, labèl pambubaran saka inferènsi pungkasan, lan wilangan
+kang nuduhaké jinis inferènsi pungkasan.
 \end{explain}
 
 \begin{defn}
-Yèn $\delta$ iku !!a{derivation} ing deduksi natural, mula $\Gn{\delta}$
+Yèn $\delta$ iku !!a{derivation} ing deduksi alami, mula $\Gn{\delta}$
 ditemtokaké kanthi induktif kaya mangkéné:
   \begin{enumerate}
   \item 
-    Yen $\delta$ mung dumadi saka asumsi~$!A$, $\Gn{\delta}$
+    Yèn $\delta$ mung dumadi saka asumsi~$!A$, $\Gn{\delta}$
     yaiku $\tuple{0, \Gn{!A}, n}$. Wilangan~$n$ yaiku~$0$
-    yen asumsi iku !!{undischarged}, lan dadi label wilangane
-    yen ora mangkono.
+    yèn asumsi iku !!{undischarged}, lan dadi labèl wilangané
+    yèn ora mangkono.
   \item 
-    Yen $\delta$ dipungkasi inferensi kanthi nol, siji, loro,
+    Yèn $\delta$ dipungkasi inferènsi kanthi nol, siji, loro,
     utawa telu premis, $\Gn{\delta}$ yaiku
     \begin{align*}
       & \tuple{0, \Gn{!A}, n, k}, \\
@@ -40,12 +40,12 @@ ditemtokaké kanthi induktif kaya mangkéné:
       & \tuple{3, \Gn{\delta_1}, \Gn{\delta_2}, \Gn{\delta_3}, \Gn{!A}, n,
         k},
     \end{align*}
-    miturut urutane. Ing kene $\delta_1$, $\delta_2$, $\delta_3$
-    iku sub-!!{derivation}s kang pungkasane premis inferensi
-    pungkasan ing $\delta$; $!A$ iku konklusi inferensi pungkasan
-    ing~$\delta$; $n$ iku label pambebasan inferensi pungkasan
-    ($0$ yen inferensi iku ora mbebasake asumsi); lan $k$~diwenehi
-    dening tabel iki miturut aturan kang digunakake ing inferensi
+    miturut urutané. Ing kéné $\delta_1$, $\delta_2$, $\delta_3$
+    iku sub-!!{derivation}s kang pungkasané premis inferènsi
+    pungkasan ing $\delta$; $!A$ iku kesimpulan inferènsi pungkasan
+    ing~$\delta$; $n$ iku labèl pambubaran inferènsi pungkasan
+    ($0$ yèn inferènsi iku ora mbubaraké asumsi); lan $k$~diwènèhi
+    déning tabèl iki miturut aturan kang digunakaké ing inferènsi
     pungkasan.
   
     \begin{tabular}{lccccccc}
@@ -62,7 +62,7 @@ ditemtokaké kanthi induktif kaya mangkéné:
 \end{defn}
 
 \begin{ex}
-  Gatekna !!{derivation} kang prasaja iki
+  Gatèkna !!{derivation} kang prasaja banget iki
   \begin{prooftree}
     \AxiomC{$\Discharge{!A \land !B}{1}$}
     \RightLabel{\Elim{\land}}
@@ -72,11 +72,11 @@ ditemtokaké kanthi induktif kaya mangkéné:
   \end{prooftree}
   Wilangan G\"odel saka asumsi iku $d_0 = \tuple{0,
     \Gn{!A \land !B}, 1}$. Wilangan G\"odel saka !!{derivation}
-  kang pungkasane konklusi~$\Elim{\land}$ iku $d_1 = \tuple{1,
-     d_0, \Gn{!A}, 0, 2}$ ($1$ amarga $\Elim{\land}$ nduweni siji
-  premis, banjur wilangan G\"odel saka konklusi~$!A$, $0$ amarga
-  ora ana asumsi kang dibebasake, lan $2$ iku wilangan kang ngodeake
-  $\Elim{\land}$). Mula wilangan G\"odel saka sakabehe
+  kang pungkasané kesimpulan~$\Elim{\land}$ iku $d_1 = \tuple{1,
+     d_0, \Gn{!A}, 0, 2}$ ($1$ amarga $\Elim{\land}$ nduwèni siji
+  premis, banjur wilangan G\"odel saka kesimpulan~$!A$, $0$ amarga
+  ora ana asumsi kang dibubaraké, lan $2$ iku wilangan kang ngodeaké
+  $\Elim{\land}$). Mula wilangan G\"odel saka sakabèhé
   !!{derivation} yaiku
   $\tuple{1, d_1, \Gn{((!A \land !B) \lif
       !A)}, 1, 5}$, yaiku
@@ -87,17 +87,17 @@ ditemtokaké kanthi induktif kaya mangkéné:
 \end{ex}
 
 \begin{explain}
-Sawise nemtokake representasi !!{derivation}s, kita uga kudu
-nuduhake yen wilangan G\"odel saka !!{derivation}s iki bisa
-diolah kanthi rekursif primitif, lan sifat sarta relasi pokoke
-bisa dinyatakake. Sawetara operasi prasaja: upamane, yen diwenehi
+Sawisé nemtokaké representasi !!{derivation}s, kita uga kudu
+nuduhaké yèn wilangan G\"odel saka !!{derivation}s iki bisa
+diolah kanthi rekursif primitif, lan sipat sarta relasi pokoké
+bisa dinyatakaké. Sawetara operasi prasaja: upamané, yèn diwènèhi
 wilangan G\"odel~$d$ saka !!a{derivation},
-$\fn{EndFmla}(d) = (d)_{(d)_0+1}$ menehi wilangan G\"odel saka
+$\fn{EndFmla}(d) = (d)_{(d)_0+1}$ mènèhi wilangan G\"odel saka
 !!{formula} pungkasan, $\fn{DischargeLabel}(d) = (d)_{(d)_0 + 2}$
-menehi label pambebasan, lan $\fn{LastRule}(d) = (d)_{(d)_0 + 3}$
-menehi wilangan kang nuduhake jinis inferensi pungkasan.
-Sawetara sifat liyane luwih angel. Kita bakal menehi sketsa carane.
-Tujuane yaiku nuduhake yen relasi ``$\delta$ iku !!a{derivation}
+mènèhi labèl pambubaran, lan $\fn{LastRule}(d) = (d)_{(d)_0 + 3}$
+mènèhi wilangan kang nuduhaké jinis inferènsi pungkasan.
+Sawetara liyané adoh luwih angèl. Saora-orané kita bakal mènèhi skètsa carané.
+Tujuané yaiku nuduhaké yèn relasi ``$\delta$ iku !!a{derivation}
 saka~$!A$ adhedhasar~$\Gamma$'' iku relasi rekursif primitif
 saka wilangan G\"odel $\delta$ lan~$!A$.
 \end{explain}
@@ -105,35 +105,35 @@ saka wilangan G\"odel $\delta$ lan~$!A$.
 \begin{prop}
   Relasi-relasi iki rekursif primitif:
   \begin{enumerate}
-  \item $!A$ ana minangka asumsi ing~$\delta$ kanthi label~$n$.
-  \item Kabeh asumsi ing $\delta$ kanthi label~$n$ awujud~$!A$
-    (yaiku, kita bisa !!{discharge} asumsi~$!A$ nganggo label~$n$
+  \item $!A$ ana minangka asumsi ing~$\delta$ kanthi labèl~$n$.
+  \item Kabèh asumsi ing $\delta$ kanthi labèl~$n$ awujud~$!A$
+    (yaiku, kita bisa !!{discharge} asumsi~$!A$ nganggo labèl~$n$
     ing~$\delta$).
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
-  Kita kudu nuduhake yen relasi kang cocog ing antarane wilangan
+  Kita kudu nuduhaké yèn relasi kang cocog ing antarané wilangan
   G\"odel saka !!{formula}s lan wilangan G\"odel saka
   !!{derivation}s iku rekursif primitif.
   \begin{enumerate}
-  \item Kita arep nuduhake yen $\fn{Assum}(x, d, n)$ iku rekursif
-    primitif. Relasi iki bener yen $x$ iku wilangan G\"odel saka
-    asumsi ing !!{derivation} kang wilangan G\"odele~$d$
-    kanthi label~$n$. Iki lumaku yen !!{derivation} kanthi wilangan
+  \item Kita arep nuduhaké yèn $\fn{Assum}(x, d, n)$ iku rekursif
+    primitif. Relasi iki bener yèn $x$ iku wilangan G\"odel saka
+    asumsi ing !!{derivation} kang wilangan G\"odelé~$d$
+    kanthi labèl~$n$. Iki lumaku yèn !!{derivation} kanthi wilangan
     G\"odel~$\tuple{0, x, n}$ iku sub-!!{derivation} saka~$d$.
-    Gatekna yen cara kita ngodeake !!{derivation}s iku kasus khusus
-    saka pangodean wit kang dikenalake ing
+    Gatèkna yèn cara kita ngodeaké !!{derivation}s iku kasus khusus
+    saka pangodean wit kang dikenalaké ing
     \olref[cmp][rec][tre]{sec}. Mula fungsi rekursif primitif
-    $\fn{SubtreeSeq}(d)$ menehi urutan wilangan G\"odel saka kabeh
+    $\fn{SubtreeSeq}(d)$ mènèhi rerangkèn wilangan G\"odel saka kabèh
 sub-!!{derivation}s saka~$d$ (kanthi dawa paling akèh $d$).
-    Dadi kita bisa netepake
+    Dadi kita bisa netepaké
     \[
     \fn{Assum}(x, d, n) \defiff \bexists{i<d}{(\fn{SubtreeSeq}(d))_i =
       \tuple{0, x, n}}.
     \]
-  \item Kita arep nuduhake yen $\fn{Discharge}(x, d, n)$, kang
-    bener yen kabeh asumsi kanthi label~$n$ ing !!{derivation}
+  \item Kita arep nuduhaké yèn $\fn{Discharge}(x, d, n)$, kang
+    bener yèn kabèh asumsi kanthi labèl~$n$ ing !!{derivation}
     kanthi wilangan G\"odel~$d$ iku !!{formula} kanthi wilangan
 G\"odel~$x$. Nanging relasi iki bener yèn lan mung yèn
     $\bforall{y<d}{(\fn{Assum}(y, d, n) \lif y
@@ -143,21 +143,21 @@ G\"odel~$x$. Nanging relasi iki bener yèn lan mung yèn
 
 \begin{prop}
   \ollabel{prop:followsby}
-  Sifat $\fn{Correct}(d)$, kang bener yen lan mung yen inferensi
+  Sipat $\fn{Correct}(d)$, kang bener yèn lan mung yèn inferènsi
   pungkasan ing !!{derivation}~$\delta$ kanthi wilangan G\"odel~$d$
   iku bener, yaiku rekursif primitif.
 \end{prop}
 
 \begin{proof}
-  Ing kene kita kudu nuduhake yen kanggo saben aturan inferensi~$R$,
+  Ing kéné kita kudu nuduhaké yèn kanggo saben aturan inferènsi~$R$,
   relasi $\fn{FollowsBy}_R(d)$ iku rekursif primitif.
-  $\fn{FollowsBy}_R(d)$ bener yen lan mung yen $d$ iku wilangan
-  G\"odel saka !!{derivation}~$\delta$, lan !!{formula} pungkasane
-  $\delta$ diduweni kanthi ngetrapake~$R$ kanthi bener marang
+  $\fn{FollowsBy}_R(d)$ bener yèn lan mung yèn $d$ iku wilangan
+  G\"odel saka !!{derivation}~$\delta$, lan !!{formula} pungkasané
+  $\delta$ diduwèni kanthi ngetrapaké~$R$ kanthi bener marang
   sub-!!{derivation}s langsung saka~$\delta$.
 
-  Kasus kang prasaja yaiku aturan \Intro{\land}. Yen $\delta$
-  dipungkasi inferensi $\Intro{\land}$ kang bener, wujude kaya iki:
+  Kasus kang prasaja yaiku aturan \Intro{\land}. Yèn $\delta$
+  dipungkasi inferènsi $\Intro{\land}$ kang bener, wujudé kaya iki:
   \begin{prooftree}
     \AxiomC{}
     \RightLabel{$\delta_1$}
@@ -174,7 +174,7 @@ G\"odel~$x$. Nanging relasi iki bener yèn lan mung yèn
   $\tuple{2, d_1, d_2, \Gn{(!A \land !B)}, 0, k}$,
   ing ngendi $\fn{EndFmla}(d_1) = \Gn{!A}$,
   $\fn{EndFmla}(d_2) = \Gn{!B}$, $n=0$, lan $k=1$.
-  Dadi $\fn{FollowsBy}_{\Intro\land}(d)$ bisa ditetepake minangka
+  Dadi $\fn{FollowsBy}_{\Intro\land}(d)$ bisa ditetepaké minangka
   \begin{multline*}
     (d)_0 = 2 \land \fn{DischargeLabel}(d) = 0 \land \fn{LastRule}(d) = 1 \land {}\\
     \fn{EndFmla}(d) = {}\\
@@ -182,11 +182,11 @@ G\"odel~$x$. Nanging relasi iki bener yèn lan mung yèn
     \concat \fn{EndFmla}((d)_2) \concat \Gn{)}.
   \end{multline*}
 
-  Tuladha prasaja liyane yaiku aturan $\Intro\eq$. Aturan iki
-  ora nduweni premis, mula $(d)_0 = 0$, kaya asumsi. Aturan iki
-  uga ora nduweni label pambebasan, yaiku $n=0$. Nanging $!A$
-  kudu awujud $\eq[t][t]$ kanggo suku katutup~$t$.
-  Ing kene definisi rekursif primitife yaiku
+  Tuladha prasaja liyané yaiku aturan $\Intro\eq$. Aturan iki
+  ora nduwèni premis, mula $(d)_0 = 0$, kaya asumsi. Aturan iki
+  uga ora nduwèni labèl pambubaran, yaiku $n=0$. Nanging $!A$
+  kudu awujud $\eq[t][t]$ kanggo terma katutup~$t$.
+  Ing kéné definisi rekursif primitifé yaiku
   \begin{multline*}
     (d)_0 = 0 \land \fn{DischargeLabel}(d) = 0 \land {}\\
     \bexists{t<d}{(\fn{ClTerm}(t) \land 
@@ -195,11 +195,11 @@ G\"odel~$x$. Nanging relasi iki bener yèn lan mung yèn
   \end{multline*}
 
   Kanggo tuladha kang luwih rumit,
-  $\fn{FollowsBy}_{\Intro{\lif}}(d)$ bener yen lan mung yen
-  !!{formula} pungkasane~$\delta$ awujud $(!A \lif !B)$,
-!!{formula} pungkasane $\delta_1$ yaiku~$!B$, lan saben asumsi
-ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
-  dinyatakake kanthi rekursif primitif dening
+  $\fn{FollowsBy}_{\Intro{\lif}}(d)$ bener yèn lan mung yèn
+  !!{formula} pungkasané~$\delta$ awujud $(!A \lif !B)$,
+!!{formula} pungkasané $\delta_1$ yaiku~$!B$, lan saben asumsi
+ing~$\delta$ kanthi labèl~$n$ awujud~$!A$. Iki bisa
+  dinyatakaké kanthi rekursif primitif déning
   \begin{multline*}
     (d)_0 = 1 \land {}\\
     \bexists{a<d}{(\fn{Discharge}(a, (d)_1, \fn{DischargeLabel}(d)) \land {}}\\
@@ -208,13 +208,13 @@ ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
   \end{multline*}
   (Anggepen $a$ minangka wilangan G\"odel saka~$!A$).
 
-  Kanggo tuladha liyane, gatekna \Intro{\lexists}. Ing kene
-  inferensi pungkasan ing~$\delta$ bener yen lan mung yen ana
-  !!a{formula}~$!A$, suku katutup~$t$, lan !!a{variable}~$x$
-  saengga $\Subst{!A}{t}{x}$ iku !!{formula} pungkasane
-  !!{derivation}~$\delta_1$ lan $\lexists[x][!A]$ iku konklusi
-  inferensi pungkasan. Mula
-  $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ bener yen lan mung yen
+  Kanggo tuladha liyané, gatèkna \Intro{\lexists}. Ing kéné
+  inferènsi pungkasan ing~$\delta$ bener yèn lan mung yèn ana
+  !!a{formula}~$!A$, terma katutup~$t$, lan !!a{variable}~$x$
+  saéngga $\Subst{!A}{t}{x}$ iku !!{formula} pungkasané
+  !!{derivation}~$\delta_1$ lan $\lexists[x][!A]$ iku kesimpulan
+  inferènsi pungkasan. Mula
+  $\fn{FollowsBy}_{\Intro{\lexists}}(d)$ bener yèn lan mung yèn
   \begin{multline*}
     (d)_0 = 1 \land \fn{DischargeLabel}(d) = 0 \land {} \\
     \bexists{a < d}{\bexists{x<d}{\bexists{t<d}{
@@ -223,7 +223,7 @@ ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
     \fn{EndFmla}(d) = (\Gn{\lexists} \concat x \concat a)).
   \end{multline*}
 
-  Sabanjure kita netepake $\fn{Correct}(d)$ minangka
+  Sabanjuré kita netepaké $\fn{Correct}(d)$ minangka
   \begin{multline*}
     \fn{Sent}(\fn{EndFmla}(d)) \land {}\\
     (\fn{LastRule}(d) = 1 \land
@@ -231,12 +231,12 @@ ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
     (\fn{LastRule}(d) = 16 \land \fn{FollowsBy}_{\Elim\eq}(d)) \lor {}\\
     \bexists{n<d}{\bexists{x<d}{(d = \tuple{0, x, n})}}.
   \end{multline*}
-  Baris kapisan mesthekake yen !!{formula} pungkasane~$d$ iku
+  Baris kapisan mesthèkaké yèn !!{formula} pungkasané~$d$ iku
   ukara. Baris pungkasan nyakup kasus nalika $d$ mung asumsi.
 \end{proof}
 
 \begin{prob}
-  Tetepna sifat-sifat iki kaya ing
+  Tetepna sipat-sipat iki kaya ing
   \olref[inc][art][pnd]{prop:followsby}:
   \begin{enumerate}
   \item $\fn{FollowsBy}_{\Elim{\lif}}(d)$,
@@ -244,27 +244,27 @@ ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
   \item $\fn{FollowsBy}_{\Elim{\lor}}(d)$,
   \item $\fn{FollowsBy}_{\Intro{\lforall}}(d)$.
   \end{enumerate}
-  Kanggo sifat pungkasan, kowé uga kudu nuduhake yen kanthi
-  rekursif primitif bisa dipriksa apa inferensi pungkasan saka
+  Kanggo sipat pungkasan, kowé uga kudu nuduhaké yèn kanthi
+  rekursif primitif bisa dipriksa apa inferènsi pungkasan saka
   !!{derivation} kanthi wilangan G\"odel~$d$ nyukupi syarat
-  eigenvariabel, yaiku eigenvariabel~$a$ saka inferensi
-  $\Intro{\lforall}$ ora ana ing !!{formula} pungkasane~$d$
+  eigenvariabèl, yaiku eigenvariabèl~$a$ saka inferènsi
+  $\Intro{\lforall}$ ora ana ing !!{formula} pungkasané~$d$
   utawa ing asumsi kabuka saka~$d$. Kanggo iki, kowé bisa
-  nggunakake predikat rekursif primitif $\fn{OpenAssum}$ saka
+  nggunakaké predikat rekursif primitif $\fn{OpenAssum}$ saka
   \olref[inc][art][pnd]{prop:openassum}.
 \end{prob}
 
 \begin{prop}
   \ollabel{prop:deriv}
-  Relasi $\fn{Deriv}(d)$, kang bener yen $d$ iku wilangan G\"odel
+  Relasi $\fn{Deriv}(d)$, kang bener yèn $d$ iku wilangan G\"odel
   saka !!{derivation}~$\delta$ kang bener, iku rekursif primitif.
 \end{prop}
 
 \begin{proof}
-  !!^a{derivation}~$\delta$ iku bener yen saben inferensine
-  ngetrapake aturan kanthi bener, yaiku yen saben
-  sub-!!{derivation}s-e dipungkasi inferensi kang bener.
-  Mula $\fn{Deriv}(d)$ bener yen lan mung yen
+  !!^a{derivation}~$\delta$ iku bener yèn saben inferènsiné
+  ngetrapaké aturan kanthi bener, yaiku yèn saben
+  sub-!!{derivation}s-é dipungkasi inferènsi kang bener.
+  Mula $\fn{Deriv}(d)$ bener yèn lan mung yèn
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(d)}}{\fn{Correct}((\fn{SubtreeSeq}(d))_i)}.
   \]
@@ -272,38 +272,38 @@ ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
 
 \begin{prop}
   \ollabel{prop:openassum} Relasi $\fn{OpenAssum}(z, d)$,
-  kang bener yen $z$ iku wilangan G\"odel saka asumsi~$!A$
+  kang bener yèn $z$ iku wilangan G\"odel saka asumsi~$!A$
   kang !!a{undischarged} ing !!{derivation}~$\delta$ kanthi
   wilangan G\"odel~$d$, iku rekursif primitif.
 \end{prop}
 
 \begin{proof}
-  Sawijining panggonan asumsi iku !!{discharged} yen ana kanthi
-  label~$n$ ing sub-!!{derivation} saka~$\delta$ kang dipungkasi
-  aturan kanthi label pambebasan~$n$. Mula $!A$ iku asumsi kang
-  !!a{undischarged} ing~$\delta$ yen paling ora ana siji
-  panggonane kang ora !!{discharged} ing~$\delta$. Kita kudu
+  Sawijining panggonan asumsi iku !!{discharged} yèn ana kanthi
+  labèl~$n$ ing sub-!!{derivation} saka~$\delta$ kang dipungkasi
+  aturan kanthi labèl pambubaran~$n$. Mula $!A$ iku asumsi kang
+  !!a{undischarged} ing~$\delta$ yèn paling ora ana siji
+  panggonané kang ora !!{discharged} ing~$\delta$. Kita kudu
   ngati-ati: $\delta$ bisa ngemot panggonan~$!A$ kang
   !!{discharged} lan kang !!{undischarged} bebarengan.
 
-  Gatekna urutan $\delta_0$, \dots, $\delta_k$ kanthi $\delta_0 =
+  Gatèkna rerangkèn $\delta_0$, \dots, $\delta_k$ kanthi $\delta_0 =
   \delta$, $\delta_k$ iku asumsi $\Discharge{!A}{n}$
   (kanggo sawijining~$n$), lan $\delta_{i+1}$ iku sub-!!{derivation}
-  langsung saka~$\delta_i$. Yen ana urutan kaya mangkono kang
-  ora ana $\delta_i$ dipungkasi inferensi kanthi label
-  pambebasan~$n$, mula $!A$ iku asumsi kang !!a{undischarged}
+  langsung saka~$\delta_i$. Yèn ana rerangkèn kaya mangkono kang
+  ora ana $\delta_i$ dipungkasi inferènsi kanthi labèl
+  pambubaran~$n$, mula $!A$ iku asumsi kang !!a{undischarged}
   ing~$\delta$.
 
-  Fungsi rekursif primitif $\fn{SubtreeSeq}(d)$ menehi urutan
-  wilangan G\"odel saka kabeh sub-!!{derivation}s saka~$\delta$.
-  Saben urutan wilangan G\"odel saka sub-!!{derivation}s
-  saka~$\delta$ iku suburutan saka urutan mau. Dadi suburutan iku
-  relasi rekursif primitif: $\fn{Subseq}(s, s')$ bener yen lan mung yen
+  Fungsi rekursif primitif $\fn{SubtreeSeq}(d)$ mènèhi rerangkèn
+  wilangan G\"odel saka kabèh sub-!!{derivation}s saka~$\delta$.
+  Saben rerangkèn wilangan G\"odel saka sub-!!{derivation}s
+  saka~$\delta$ iku suburutan saka rerangkèn mau. Dadi suburutan iku
+  relasi rekursif primitif: $\fn{Subseq}(s, s')$ bener yèn lan mung yèn
   $\bforall{i<\len{s}}{\lexists[j<\len{s'}][(s)_i = (s')_j]}$.
   Dadi sub-!!{derivation} langsung uga relasi kaya mangkono:
-  $\fn{Subderiv}(d, d')$ bener yen lan mung yen
+  $\fn{Subderiv}(d, d')$ bener yèn lan mung yèn
   $\bexists{j<(d')_0}{d = (d')_j}$. Mula
-  $\fn{OpenAssum}(z, d)$ bisa ditetepake dening
+  $\fn{OpenAssum}(z, d)$ bisa ditetepaké déning
   \begin{multline*}
     \bexists{s<\fn{SubtreeSeq}(d)}{(\fn{Subseq}(s, \fn{SubtreeSeq}(d))
       \land (s)_0 = d \land {}} \\
@@ -315,27 +315,27 @@ ing~$\delta$ kanthi label~$n$ awujud~$!A$. Iki bisa
 
 \begin{prop}
   \ollabel{prop:prf-prim-rec}
-  Upamane $\Gamma$ iku himpunan rekursif primitif saka
-  !!{sentence}s. Relasi $\Prf[\Gamma](x, y)$ kang nyatakake
+  Upamané $\Gamma$ iku himpunan rekursif primitif saka
+  !!{sentence}s. Relasi $\Prf[\Gamma](x, y)$ kang nyatakaké
   ``$x$ iku kode saka !!a{derivation}~$\delta$ kanggo $!A$
   adhedhasar asumsi kang !!{undischarged} ing~$\Gamma$ lan
   $y$ iku wilangan G\"odel saka~$!A$'' iku rekursif primitif.
 \end{prop}
 
 \begin{proof}
-  Upamane ``$y \in \Gamma$'' diwenehake dening predikat
-  rekursif primitif~$R_\Gamma(y)$. Kita kudu nuduhake yen
-  $\Prf[\Gamma](x, y)$, kang bener yen lan mung yen $y$ iku
+  Upamané ``$y \in \Gamma$'' diwènèhaké déning predikat
+  rekursif primitif~$R_\Gamma(y)$. Kita kudu nuduhaké yèn
+  $\Prf[\Gamma](x, y)$, kang bener yèn lan mung yèn $y$ iku
   wilangan G\"odel saka ukara~$!A$ lan $x$~iku kode saka
-  !!{derivation} deduksi natural kanthi !!{formula}
-  pungkasan~$!A$ lan kabeh asumsi kang !!{undischarged}
+  !!{derivation} deduksi alami kanthi !!{formula}
+  pungkasan~$!A$ lan kabèh asumsi kang !!{undischarged}
   ana ing~$\Gamma$, iku rekursif primitif.
 
-  Miturut \olref{prop:deriv}, sifat $\fn{Deriv}(x)$, kang bener
-  yen lan mung yen $x$ iku wilangan G\"odel saka
-  !!{derivation}~$\delta$ kang bener ing deduksi natural,
+  Miturut \olref{prop:deriv}, sipat $\fn{Deriv}(x)$, kang bener
+  yèn lan mung yèn $x$ iku wilangan G\"odel saka
+  !!{derivation}~$\delta$ kang bener ing deduksi alami,
   iku rekursif primitif. Mula $\Prf[\Gamma](x, y)$ bisa
-  ditetepake dening
+  ditetepaké déning
   \begin{align*}
     & \fn{Deriv}(x) \land \fn{EndFmla}(x) = y \land {} \\
     & \bforall{z < x}{(\fn{OpenAssum}(z, x) \lif R_\Gamma(z))}.

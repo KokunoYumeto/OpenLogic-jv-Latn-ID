@@ -8,47 +8,47 @@
 
 \olfileid[jv]{nml}{tab}{cou}
       
-\olsection{Kontramodel saka \usetoken{P}{tableau}}
+\olsection{Kontramodèl saka \usetoken{P}{tableau}}
 
 \begin{explain}
-  Bukti teorema kelengkapan ora mung nuduhake yen saka
-  $\Entails !A$ bisa dipikolehi $\Proves !A$, nanging uga maringi
-  cara kanggo mbangun kontramodel tumrap~$!A$ yen $\Entails/ !A$.
+  Bukti teorema kelengkapan ora mung nuduhaké yèn saka
+  $\Entails !A$ bisa dipikolèhi $\Proves !A$, nanging uga maringi
+  cara kanggo mbangun kontramodèl tumrap~$!A$ yèn $\Entails/ !A$.
   Kanggo~$\Log{K}$, cara iki minangka \emph{prosedur kaputusan}.
-  Upamane $\Entails/ !A$. Bukti
+  Upamané $\Entails/ !A$. Bukti
   \olref[cpl]{prop:complete-tableau} maringi cara mbangun
   !!{tableau} jangkep. Cara iki tansah rampung. Aturan proposisional
-  kanggo~$\Log{K}$ mung nambahake !!{formula}s mawa prefiks kang
-  kompleksitase luwih cendhek; tegese saben aturan proposisional
-  cukup ditrapake sapisan ing sawijine cabang tumrap saben rumus
-  mawa tandha $\sFmla{S}{!A}[\sigma]$. Prefiks anyar mung diasilake
-  dening aturan
+  kanggo~$\Log{K}$ mung nambahaké !!{formula}s mawa prefiks kang
+  komplèksitasé luwih cendhèk; tegesé saben aturan proposisional
+  cukup ditrapaké sepisan ing sawijiné cabang tumrap saben rumus
+  mawa tandha $\sFmla{S}{!A}[\sigma]$. Prefiks anyar mung diasilaké
+  déning aturan
   \iftag{prvBox}{$\TRule{\False}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     lan }\iftag{prvDiamond}{$\TRule{\True}{\Diamond}$}{}
   \iftag{notprvBox,notprvDiamond}{iki}{iki}, lan saben aturan mau uga
-  cukup ditrapake sapisan (ngasilake siji prefiks anyar).
+  cukup ditrapaké sepisan (ngasilaké siji prefiks anyar).
   \iftag{prvBox}{$\TRule{\True}{\Box}$}{}\iftag{notprvBox,notprvDiamond}{}{
     lan }\iftag{prvDiamond}{$\TRule{\False}{\Diamond}$}{}
-  \iftag{notprvBox,notprvDiamond}{kadhang}{kadhang} kudu ditrapake
-  kaping pirang-pirang, nanging mung sapisan kanggo saben prefiks;
-  prefiks anyar kang diasilake uga winates cacahe. Mula, sawisé
-  tataran kang winates, pambangunan iki ngasilake cabang katutup
+  \iftag{notprvBox,notprvDiamond}{kadhang}{kadhang} kudu ditrapaké
+  kaping pirang-pirang, nanging mung sepisan kanggo saben prefiks;
+  prefiks anyar kang diasilaké uga winates cacahé. Mula, sawisé
+  tataran kang winates, pambangunan iki ngasilaké cabang katutup
   utawa cabang jangkep.
 
-  Yen wis kabangun tableau kang nduweni cabang bukak lan jangkep,
-  bukti \olref[cpl]{thm:tableau-completeness} maringi model eksplisit
+  Yèn wis kabangun tableau kang nduwèni cabang bukak lan jangkep,
+  bukti \olref[cpl]{thm:tableau-completeness} maringi modèl èksplisit
   kang nyukupi himpunan !!{formula}s mawa prefiks wiwitan. Dadi,
-  kajaba kasunyatan yen $\Gamma \Entails !A$ njalari anane
-  !!{tableau} katutup lan $\Gamma \Proves !A$, nalika kita nggoleki
-!!{tableau} katutup kanthi cara kang trep lan pungkasane oleh
-!!{tableau} ``jangkep'', kita ora mung ngerti yen $\Gamma \Entails/ !A$,
-nanging uga bisa mbangun kontramodel.
+  ora mung yèn $\Gamma \Entails !A$ mula ana
+  !!{tableau} katutup lan $\Gamma \Proves !A$; yèn kita nggolèki
+!!{tableau} katutup kanthi cara kang trep lan pungkasané olèh
+!!{tableau} ``jangkep'', kita ora mung ngerti yèn $\Gamma \Entails/ !A$,
+nanging uga temenan bisa mbangun kontramodèl.
 \end{explain}
 
 \iftag{prvBox}{
 \begin{ex}
-  Kita ngerti yen $\Proves/ \Box(p \lor q) \lif (\Box p \lor \Box
-  q)$. Pambangunan tableau diwiwiti mangkene:
+  Kita ngerti yèn $\Proves/ \Box(p \lor q) \lif (\Box p \lor \Box
+  q)$. Pambangunan tableau diwiwiti mangkéné:
   \begin{oltableau}
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
       just = \TAss, checked
@@ -72,11 +72,11 @@ nanging uga bisa mbangun kontramodel.
       ]
     ]
   \end{oltableau}
-  !!{tableau} iki mesthi durung rampung. Ing langkah sabanjure,
-  kita gatekake siji-sijine larik kang durung diwenehi tandha centhang:
+  !!{tableau} iki mesthi durung rampung. Ing langkah sabanjuré,
+  kita gatèkaké siji-sijiné larik kang durung diwènèhi tandha cènthang:
   !!{formula} mawa prefiks $\sFmla{\True}{\Box(p \lor q)}[1]$
   ing larik~$2$. Kanggo mbangun tableau katutup, aturan
-  $\TRule{\True}{\Box}$ ditrapake kanggo saben prefiks kang wis
+  $\TRule{\True}{\Box}$ ditrapaké kanggo saben prefiks kang wis
   dienggo ing cabang iki, yaiku $1.1$ lan $1.2$:
   \begin{oltableau}
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
@@ -107,9 +107,9 @@ nanging uga bisa mbangun kontramodel.
       ]
     ]
   \end{oltableau}
-  Saiki larik 2, 8, lan 9 durung diwenehi tandha centhang. Nanging
-  ora ana prefiks anyar, mula kita trapake $\TRule{\True}{\lor}$
-  marang larik~8 lan~9 ing kabeh cabang asile kang durung katutup:
+  Saiki larik 2, 8, lan 9 durung diwènèhi tandha cènthang. Nanging
+  ora ana prefiks anyar, mula kita trapaké $\TRule{\True}{\lor}$
+  marang larik~8 lan~9 ing kabèh cabang asilé kang durung katutup:
   \begin{oltableau}
     [\pFmla{\False}{\Box(p \lor q) \lif (\Box p \lor \Box q)}{1},
       just = \TAss, checked
@@ -150,13 +150,13 @@ nanging uga bisa mbangun kontramodel.
     ]
   \end{oltableau}
   Kari siji cabang bukak, lan cabang iku jangkep. Saka cabang iki
-  kita netepake model kanthi himpunan donya $W = \{1, 1.1, 1.2\}$
+  kita netepaké modèl kanthi himpunan donya $W = \{1, 1.1, 1.2\}$
   (mung prefiks iki kang katon ing cabang bukak), relasi
   aksesibilitas $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$, lan
   panetepan $V(p) = \{1.2\}$ (amarga larik~11 ngemot
   $\sFmla{\True}{p}[1.2]$) sarta $V(q) = \{1.1\}$ (amarga larik~10
-  ngemot $\sFmla{\True}{q}[1.1]$). Model iki kagambar ing
-  \olref{fig:counter-Box}; bisa dipriksa yen iki kontramodel tumrap
+  ngemot $\sFmla{\True}{q}[1.1]$). Modèl iki kagambar ing
+  \olref{fig:counter-Box}; bisa dipriksa yèn iki kontramodèl tumrap
   $\Box(p \lor q) \lif (\Box p \lor \Box q)$.
   \begin{figure}
   \begin{center}
@@ -170,7 +170,7 @@ nanging uga bisa mbangun kontramodel.
       \draw[->] (w1) to (w3);
     \end{tikzpicture}
   \end{center}
-  \caption{Kontramodel tumrap $\Box(p \lor q) \lif (\Box p \lor \Box
+  \caption{Kontramodèl tumrap $\Box(p \lor q) \lif (\Box p \lor \Box
     q)$.}
   \ollabel{fig:counter-Box}
 \end{figure}
@@ -178,8 +178,8 @@ nanging uga bisa mbangun kontramodel.
 }
 {
 \begin{ex}
-  Kita ngerti yen $\Proves/ (\Diamond p \land \Diamond q) \lif \Diamond(p
-  \land q)$. Pambangunan tableau diwiwiti mangkene:
+  Kita ngerti yèn $\Proves/ (\Diamond p \land \Diamond q) \lif \Diamond(p
+  \land q)$. Pambangunan tableau diwiwiti mangkéné:
   \begin{oltableau}
     [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
@@ -203,11 +203,11 @@ nanging uga bisa mbangun kontramodel.
       ]
     ]
   \end{oltableau}
-  !!{tableau} iki mesthi durung rampung. Ing langkah sabanjure,
-  kita gatekake siji-sijine larik kang durung diwenehi tandha centhang:
+  !!{tableau} iki mesthi durung rampung. Ing langkah sabanjuré,
+  kita gatèkaké siji-sijiné larik kang durung diwènèhi tandha cènthang:
   !!{formula} mawa prefiks $\sFmla{\True}{\Diamond(p \land q)}[1]$
   ing larik~$3$. Kanggo mbangun tableau katutup, aturan
-  $\TRule{\True}{\Diamond}$ ditrapake kanggo saben prefiks kang wis
+  $\TRule{\True}{\Diamond}$ ditrapaké kanggo saben prefiks kang wis
   dienggo ing cabang iki, yaiku $1.1$ lan $1.2$:
   \begin{oltableau}
     [\pFmla{\False}{\Diamond(p \land q) \lif (\Diamond p \land \Diamond q)}{1},
@@ -238,9 +238,9 @@ nanging uga bisa mbangun kontramodel.
       ]
     ]
   \end{oltableau}
-  Saiki larik 3, 8, lan 9 durung diwenehi tandha centhang. Nanging
-  ora ana prefiks anyar, mula kita trapake $\TRule{\False}{\land}$
-  marang larik~8 lan~9 ing kabeh cabang asile kang durung katutup:
+  Saiki larik 3, 8, lan 9 durung diwènèhi tandha cènthang. Nanging
+  ora ana prefiks anyar, mula kita trapaké $\TRule{\False}{\land}$
+  marang larik~8 lan~9 ing kabèh cabang asilé kang durung katutup:
   \begin{oltableau}
     [\pFmla{\False}{(\Diamond p \land \Diamond q) \lif \Diamond(p \land q)}{1},
       just = \TAss, checked
@@ -281,13 +281,13 @@ nanging uga bisa mbangun kontramodel.
     ]
   \end{oltableau}
   Kari siji cabang bukak, lan cabang iku jangkep. Saka cabang iki
-  kita netepake model kanthi himpunan donya $W = \{1, 1.1, 1.2\}$
+  kita netepaké modèl kanthi himpunan donya $W = \{1, 1.1, 1.2\}$
   (mung prefiks iki kang katon ing cabang bukak), relasi
   aksesibilitas $R = \{\tuple{1, 1.1}, \tuple{1, 1.2}\}$, lan
   panetepan $V(p) = \{1.1\}$ (amarga larik~6 ngemot
   $\sFmla{\True}{p}[1.1]$) sarta $V(q) = \{1.2\}$ (amarga larik~7
-  ngemot $\sFmla{\True}{q}[1.1]$). Model iki kagambar ing
-  \olref{fig:counter-Diamond}; bisa dipriksa yen iki kontramodel tumrap
+  ngemot $\sFmla{\True}{q}[1.1]$). Modèl iki kagambar ing
+  \olref{fig:counter-Diamond}; bisa dipriksa yèn iki kontramodèl tumrap
   $(\Diamond p \land \Diamond q) \lif \Diamond (p \land q)$.
   \begin{figure}
   \begin{center}
@@ -301,7 +301,7 @@ nanging uga bisa mbangun kontramodel.
       \draw[->] (w1) to (w3);
     \end{tikzpicture}
   \end{center}
-  \caption{Kontramodel tumrap $(\Diamond p \land \Diamond q) \lif
+  \caption{Kontramodèl tumrap $(\Diamond p \land \Diamond q) \lif
     \Diamond (p \land q)$.}
   \ollabel{fig:counter-Diamond}
 \end{figure}

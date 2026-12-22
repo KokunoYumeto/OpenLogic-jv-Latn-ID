@@ -1,0 +1,145 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: g1-halting-problem
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{inc}{cpi}{hal}
+\olsection{Ora Jangkep lumantar Masalah Mandheg}
+
+\begin{thm}\ollabel{thm:undecidable}
+Yèn $\Th{T}$ iku teori $\omega$-konsistèn kang merepresentasikaké kabèh
+relasi rekursif primitif, mula $\Th{T}$~ora bisa diputusaké.
+\end{thm}
+
+\begin{proof}
+  Amarga $\Th{T}$ merepresentasikaké kabèh fungsi rekursif primitif, teori iku
+  mliginé merepresentasikaké predikat $T$ Kleene. Tegesé, ana
+  !!{formula}~$!T(e, x, s)$ saéngga:
+  \begin{enumerate}
+    \item\ollabel{case:def} yèn $\cfind{e}(n) \fdefined$, ana~$k \in \Nat$ saéngga
+    $\Th{T} \Proves !T(\num{e}, \num{n}, \num{k})$, lan
+    \item\ollabel{case:undef} yèn $\cfind{e}(n) \fundefined$, mula kanggo kabèh $k \in \Nat$,
+    $\Th{T} \Proves \lnot !T(\num{e}, \num{n}, \num{k})$.
+  \end{enumerate}
+  Kita bakal nuduhaké yèn manawa $\Th{T}$ iku $\omega$-konsistèn lan merepresentasikaké
+  kabèh relasi rekursif primitif, kita bakal bisa mutusaké
+  himpunan $K = \Setabs{e}{\cfind{e}(e) \fdefined}$, yaiku ``masalah mandheg
+  ing awaké dhéwé.''
+
+  Amarga $\Th{T}$ iku sawijining teori, teori iki katutup tumrap akibat. Mliginé,
+  yèn $\Th{T} \Proves !T(\num{e}, \num{e}, \num{k})$, mula
+  uga $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. Bebarengan
+  karo~\olref{case:def}, iki tegesé yèn $\cfind{e}(e) \fdefined$,
+  mula $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$. Ing sisih
+  liya, amarga $\Th{T}$ iku $\omega$-konsistèn, ora bisa loro-loroné lumaku,
+  yaiku $\Th{T} \Proves \lnot !T(\num{e}, \num{e}, \num{k})$ kanggo kabèh $k
+  \in \Nat$ lan uga $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e},
+  z)]$. Dadi, miturut \olref{case:undef}, yèn $\cfind{e}(e) \fundefined$, mula $\Th{T} \Proves/
+  \lexists[z][!T(\num{e}, \num{n}, z)]$. Yèn digabungaké, kita olèh yèn
+  $\cfind{e}(e) \fdefined$ yèn lan mung yèn $\Th{T} \Proves \lexists[z][!T(\num{e},
+  \num{n}, z)]$.
+
+  Yèn $\Th{T}$ bisa diputusaké, mula iki bakal ngidini kita mangsuli
+  apa $\cfind{e}(e)$ ditegesi, yaiku, apa $e \in K$, kanthi mutusaké
+  apa $\Th{T} \Proves \lexists[z][!T(\num{e}, \num{e}, z)]$.
+  Nanging, $K$ ora bisa diputusaké (\olref[cmp][thy][ncp]{thm:K}).
+\end{proof}
+
+\begin{thm}
+  \ollabel{thm:complete-decidable}
+  Yèn\/ $\Th{T}$ iku teori !!{c.e.} kang konsistèn lan !!a{complete}, mula
+  $\Th{T}$ bisa diputusaké.
+\end{thm}
+
+\begin{proof}
+  Sacara informal, kita bisa ndhaptar kanthi komputasi kabèh teorema saka teori !!a{c.e.}
+  Kanggo mutusaké apa $\Th{T} \Proves !A$ kanggo sawijining $!A$, cukup
+  telusurana enumerasi kabèh teorema iki nganti kita nemokaké
+  $!A$ utawa~$\lnot !A$. Amarga $\Th{T}$ iku !!{complete}, iki mesthi
+  pungkasané kelakon. Nalika $!A$ muncul ing enumerasi, kita
+  ngerti yèn $\Th{T} \Proves !A$. Konsistènsi njamin yèn mung salah siji saka $!A$ utawa
+  $\lnot !A$ kang dadi teorema. Mula, nalika $\lnot !A$ muncul ing enumerasi, kita
+  ngerti yèn $\Th{T} \Proves/ !A$.
+
+  Sacara luwih formal, amarga $\Th{T}$ jangkep, konsistèn, lan
+  didhaptar déning fungsi komputabèl~$f$,
+  komplemèn saka himpunan wilangan G\"odel teorema-teorema ing $\Th{T}$ yaiku
+  \[\Complement{\Gn{\Th{T}}} = \Setabs{n}{\lexists[k][(\lnot
+  \fn{Sent}(n) \lor (\Gn{\lnot} \concat f(k)) = n)]},\] ($\Gn{!A} \in
+  \Nat \setminus \Gn{\Th{T}}$ yèn lan mung yèn $!A$ babar pisan dudu ukara utawa
+  negasiné dadi teorema saka~$\Th{T}$. Miturut
+  \olref[cmp][thy][eqc]{thm:exists-char}, $\Complement{\Gn{\Th{T}}}$
+  iku !!{c.e.}, lan mula miturut \olref[cmp][thy][cmp]{thm:ce-comp}, $\Th{T}$
+  bisa diputusaké.
+\end{proof}
+
+\begin{cor}
+  Yèn\/ $\Th{T}$ iku $\omega$-konsistèn, !!{c.e.} lan merepresentasikaké kabèh
+  relasi rekursif primitif, teori iku ora jangkep.
+\end{cor}
+
+\begin{proof}
+  Upamakna $\Th{T}$ jangkep. Amarga teori $\omega$-konsistèn
+  iku konsistèn, $\Th{T}$ konsistèn lan bisa diputusaké miturut
+  \olref{thm:complete-decidable}. Iki cengkah karo
+  \olref{thm:undecidable}.
+\end{proof}
+
+Bukti teorema ora jangkep kapisan G\"odel iki ora mènèhi
+tuladha ukara kang ora bisa diputusaké kaya carané bukti lumantar lema
+diagonal (delengen \olref[inc][inp][1in]{sec}).
+
+\begin{thm}\ollabel{thm:g1} Upamakna $\Th{T}$ iku teori kang $\omega$-konsistèn,
+  !!{c.e.}, lan merepresentasikaké kabèh relasi rekursif primitif.
+  Mula ana !!a{sentence}~$G$ saéngga $\Th{T} \Proves/ G$ lan
+  $\Th{T} \Proves/ \lnot G$. $G$~bisa ditemtokaké kanthi èksplisit saka
+  enumerasi komputabèl saka\/~$\Th{T}$.
+\end{thm}
+
+\begin{proof}
+  Tetepna $f$ dadi enumerasi komputabèl saka~$\Th{T}$. Gatèkna
+  fungsi~$g(e)$ kang ngasilaké $0$ yèn panelusuran bukti kanggo
+  $\lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ migunakaké~$f$ kasil,
+  lan ora ditegesi yèn ora kasil. Tetepna $k$ dadi indèks saka~$g$, yaiku, $g
+  = \cfind{k}$. Mula $g(e) \fdefined$ yèn lan mung yèn $\Th{T} \Proves
+  \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$ miturut definisi~$g$.
+  Akibaté ana $m$ saéngga $T(k, e, m)$ yèn lan mung yèn $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{e}, \num{e}, z)]$. Kanthi njupuk $e = k$,
+  kita olèh yèn ana $m$ saéngga $T(k, k, m)$ yèn lan mung yèn $\Th{T}
+  \Proves \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  Upamakna $g(k) \fdefined$, yaiku, $\cfind{k}(k) \fdefined$, yaiku,
+  kanggo sawijining $m$, $T(k, k, m)$ lumaku. Miturut ekuivalènsi sadurungé, kita
+  olèh yèn $\Th{T} \Proves \lnot\lexists[z][!T(\num{k}, \num{k},
+  z)]$. Ing sisih liya, amarga $\Th{T}$ merepresentasikaké~$T$, kita olèh yèn
+  $\Th{T} \Proves !T(\num{k}, \num{k}, \num{m})$, lan mula uga $\Th{T}
+  \Proves \lexists[z][!T(\num{k}, \num{k}, z)]$. Iki cengkah karo
+  konsistènsi~$\Th{T}$. Kita bisa nyimpulaké yèn $g(k) \fundefined$,
+  yaiku, $\Th{T} \Proves/ \lnot\lexists[z][!T(\num{k}, \num{k}, z)]$.
+
+  Amarga $g(k) \fundefined$, $T(k, k, m)$ ora lumaku kanggo $m$ endi waé. Amarga
+  $\Th{T}$ merepresentasikaké~$T$, kita olèh yèn $\Th{T} \Proves \lnot
+  !T(\num{k}, \num{k}, \num{m})$ kanggo kabèh~$m$. Amarga $\Th{T}$ iku
+  $\omega$-konsistèn, $\Th{T} \Proves/ \lexists[z][!T(\num{k},
+  \num{k}, z)]$.
+
+  Kita wis nuduhaké yèn kita bisa netepaké ukara $G$ dadi
+  $\lnot\lexists[z][!T(\num{k}, \num{k}, z)]$. Yèn kita nduwèni katrangan èksplisit
+  ngenani~$g$, kita bisa nemtokaké indèks~$k$ saka~$g$. Bebarengan
+  karo katrangan èksplisit ngenani~$T$ lan bukti èfèktif bab
+  representabilitas~$T$ ing~$\Th{T}$ minangka !!a{formula}~$!T$, kita olèh
+  yèn $G$ bisa ditemokaké kanthi èfèktif saka enumerasi komputabèl
+  saka~$\Th{T}$.
+\end{proof}
+
+Élinga yèn $\lexists[z][!T(\num{e}, \num{k}, z)]$ ``ngandhakaké yèn''
+$\cfind{e}(k)\fdefined$. Akibaté, $\lexists[z][!T(\num{k},
+\num{k}, z)]$ ``ngandhakaké yèn'' $g(k) = \cfind{k}(k)\fdefined$, utawa yèn
+$g$ mandheg ing awaké dhéwé. Kanthi tembung liya, $g$ nelusuri bukti
+ing~$\Th{T}$ kanggo formula kang ngandhakaké ``$g$ ora mandheg ing awaké dhéwé'' lan
+mandheg yèn bukti kaya mangkono ana, nanging ora mandheg yèn ora ana.
+
+\end{document}

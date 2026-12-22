@@ -11,20 +11,20 @@
 \olsection{\usetoken{P}{tableau} kanthi Kuantor}
 
 \begin{ex}
-Nalika nangani kuantor, kita kudu mesthekake supaya ora nerak syarat
-eigenvariabel, lan kadhangkala iki mbutuhake kita nyoba-nyoba urutan
-panrapan inferensi tartamtu. Umume, luwih gampang yen aturan kang tundhuk
-marang syarat eigenvariabel ditangani luwih dhisik (aturan iku bakal ana ing
+Nalika nangani kuantor, kita kudu mesthèkaké supaya ora nerak syarat
+eigenvariabèl, lan kadhangkala iki mbutuhaké kita nyoba-nyoba urutan
+panrapan inferènsi tartamtu. Umumé, luwih gampang yèn aturan kang tundhuk
+marang syarat eigenvariabèl ditangani luwih dhisik (aturan iku bakal ana ing
 sisih luwih dhuwur ing !!{tableau} kang wis rampung).
 
-Ayo ndeleng carane menehi !!a{tableau} kanggo !!{sentence}
+Ayo ndeleng carané mènèhi !!a{tableau} kanggo !!{sentence}
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$.
-Kaya lumrahe, kita miwiti kanthi nyathet asumsi,
+Kaya lumrahé, kita miwiti kanthi nyathet asumsi,
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss]
 \end{oltableau}
-Amarga !!{main operator} iku $\lif$, kita ngetrapake
+Amarga !!{main operator} iku $\lif$, kita ngetrapaké
 $\TRule{\False}{\lif}$:
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
@@ -36,10 +36,10 @@ $\TRule{\False}{\lif}$:
   ]
 ]
 \end{oltableau}
-Larik sabanjure kang kudu ditangani yaiku~$2$. Kita nggunakake
-$\TRule{\True}{\lexists}$. Iki mbutuhake !!{constant} anyar; pilih
-$a$ kang ora muncul ing ngendi wae ing cabang kang nyata, kalebu
-ing~$!A(x)$.
+Larik sabanjuré kang kudu ditangani yaiku~$2$. Kita nggunakaké
+$\TRule{\True}{\lexists}$. Iki mbutuhaké !!{constant} anyar; amarga
+durung ana !!{constant}s kang muncul, kita bisa milih endi waé,
+upamané~$a$.
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -52,7 +52,7 @@ ing~$!A(x)$.
   ]
 ]
 \end{oltableau}
-Saiki kita ngetrapake $\TRule{\False}{\lnot}$ marang larik~$3$:
+Saiki kita ngetrapaké $\TRule{\False}{\lnot}$ marang larik~$3$:
 \begin{oltableau}
 [\sFmla{\False}{\lexists[x][\lnot \formula{A}(x)]\lif \lnot
     \lforall[x][\formula{A}(x)]}, just=\TAss, checked
@@ -69,7 +69,7 @@ Saiki kita ngetrapake $\TRule{\False}{\lnot}$ marang larik~$3$:
   ]
 ]
 \end{oltableau}
-Kita ngasilake !!{tableau} katutup kanthi ngetrapake
+Kita ngasilaké !!{tableau} katutup kanthi ngetrapaké
 $\TRule{\True}{\lnot}$ marang larik~$4$, banjur
 $\TRule{\True}{\lforall}$ marang larik~$5$.
 \begin{oltableau}
@@ -96,13 +96,13 @@ $\TRule{\True}{\lforall}$ marang larik~$5$.
 \end{ex}
 
 \begin{ex}
-Ayo ndeleng carane menehi !!a{tableau} kanggo himpunan
+Ayo ndeleng carané mènèhi !!a{tableau} kanggo himpunan
 \[
 \sFmla{\False}{\lexists[x][!C(x,b)]},
 \sFmla{\True}{\lexists[x][(!A(x) \land !B(x))]},
 \sFmla{\True}{\lforall[x][(!B(x) \lif !C(x,b))]}.
 \]
-Kaya lumrahe, kita miwiti nganggo asumsi:
+Kaya lumrahé, kita miwiti nganggo asumsi:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -112,10 +112,10 @@ Kaya lumrahe, kita miwiti nganggo asumsi:
     ]
   ]
 \end{oltableau}
-Ing conto iki, kita miwiti nganggo $\TRule{\True}{\lexists}$ ing larik~$2$.
-Iki maringi konstanta kang bisa dienggo kanggo instansi sabanjuré.
-Pilih $a$ kang absèn saka kabeh asumsi, kalebu !!{formula}s kang diwakili
-$!A$, $!B$, lan~$!C$; mligine, $a$ kudu beda karo~$b$.
+Kita kudu tansah luwih dhisik ngetrapaké aturan kang duwé syarat
+eigenvariabèl; ing kasus iki, iku $\TRule{\True}{\lexists}$ marang
+larik~$2$. Amarga asumsi-asumsi ngemot !!{constant}~$b$, kita kudu
+nggunakaké kang béda; ayo milih~$a$ manèh.
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -128,15 +128,15 @@ $!A$, $!B$, lan~$!C$; mligine, $a$ kudu beda karo~$b$.
     ]
   ]
 \end{oltableau}
-Yen saiki kita ngetrapake $\TRule{\False}{\lexists}$ marang larik~$1$
-utawa $\TRule{\True}{\lforall}$ marang larik~$3$, kita kudu nemtokake
-term~$t$ kang bakal disubstitusikake kanggo~$x$. Amarga aturan-aturan
-iki ora duwe syarat eigenvariabel, kita bisa milih sembarang term katutup. Ing
-sawetara kasus, aturan kasebut malah kudu ditrapake ping pirang-pirang
-nganggo $t$ kang beda. Nanging minangka pathokan umum, luwih migunani
-milih salah siji term katutup kang wis muncul ing cabang !!{tableau}---ing kasus iki,
-$a$ lan~$b$---lan ing kasus iki kita bisa ngira yen kamungkinane
-nggunakake $a$ kanggo ngasilake cabang katutup luwih gedhe.
+Yèn saiki kita ngetrapaké $\TRule{\False}{\lexists}$ marang larik~$1$
+utawa $\TRule{\True}{\lforall}$ marang larik~$3$, kita kudu nemtokaké
+term~$t$ kang bakal disubstitusikaké kanggo~$x$. Amarga aturan-aturan
+iki ora duwé syarat eigenvariabèl, kita bisa milih sembarang term. Ing
+sawetara kasus, aturan kasebut malah kudu ditrapaké ping pirang-pirang
+nganggo $t$ kang béda. Nanging minangka pathokan umum, luwih migunani
+milih salah siji term kang wis muncul ing cabang !!{tableau}---ing kasus iki,
+$a$ lan~$b$---lan ing kasus iki kita bisa ngira yèn kamungkinané
+nggunakaké $a$ kanggo ngasilaké cabang katutup luwih gedhé.
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
     [\sFmla{\True}{\lexists[x][(\formula{A}(x) \land \formula{B}(x))]},
@@ -153,8 +153,8 @@ nggunakake $a$ kanggo ngasilake cabang katutup luwih gedhe.
     ]
   ]
 \end{oltableau}
-Kita ora menehi tandha centhang marang !!{signed formula}s ing larik
-$1$ lan $3$, amarga bisa uga kudu digunakake maneh. Saiki terapna
+Kita ora mènèhi tandha cènthang marang !!{signed formula}s ing larik
+$1$ lan $3$, amarga bisa uga kudu digunakaké manèh. Saiki trapna
 $\TRule{\True}{\land}$ marang larik~$4$:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
@@ -177,7 +177,7 @@ $\TRule{\True}{\land}$ marang larik~$4$:
     ]
   ]
 \end{oltableau}
-Yen saiki kita ngetrapake $\TRule{\True}{\lif}$ marang larik~$6$,
+Yèn saiki kita ngetrapaké $\TRule{\True}{\lif}$ marang larik~$6$,
 !!{tableau} iku katutup:
 \begin{oltableau}
   [\sFmla{\False}{\lexists[x][\formula{C}(x,b)]}, just=\TAss
@@ -220,7 +220,7 @@ Kita mbangun !!a{tableau} kanggo himpunan
 \sFmla{\True}{\lforall[x][!A(x)]}, \sFmla{\True}{\lforall[x][!A(x)] 
   \lif \lexists[y][!B(y)]}, \sFmla{\True}{\lnot\lexists[y][!B(y)]}.
 \]
-Kaya lumrahe, kita nulis asumsi:
+Kaya lumrahé, kita nulis asumsi:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -231,9 +231,9 @@ Kaya lumrahe, kita nulis asumsi:
   ]
 \end{oltableau}
 Kita miwiti kanthi ngetrapaké aturan $\TRule{\True}{\lnot}$ marang
-larik~$3$. Ing conto iki, tundhaa panrapan aturan kuantor kanggo
-term katutup nganti dibutuhaké. Kanthi mangkono, konstanta anyar ing larik-larik ngisor bisa dienggo
-minangka term ing instansi kasebut.
+larik~$3$. Akibat saka aturan ``tansah trapna dhisik aturan
+kang duwé syarat eigenvariabèl'' yaiku ``tundhanen panrapan aturan kuantor tanpa
+syarat eigenvariabèl nganti dibutuhaké.'' Uga tundhanen aturan kang nuwuhaké cabang.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -244,9 +244,9 @@ minangka term ing instansi kasebut.
     ]
   ]
 \end{oltableau}
-Larik anyar~$4$ mbutuhake $\TRule{\False}{\lexists}$, yaiku aturan
-kuantor tanpa syarat eigenvariabel. Mula aturan iki ditundha lan kita
-milih nggunakake $\TRule{\True}{\lif}$ marang larik~$2$.
+Larik anyar~$4$ mbutuhaké $\TRule{\False}{\lexists}$, yaiku aturan
+kuantor tanpa syarat eigenvariabèl. Mula aturan iki ditundha lan kita
+milih nggunakaké $\TRule{\True}{\lif}$ marang larik~$2$.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -261,9 +261,8 @@ milih nggunakake $\TRule{\True}{\lif}$ marang larik~$2$.
     ]
   ]
 \end{oltableau}
-Rong !!{signed formula}s anyar mbutuhake aturan kang duwe syarat
-eigenvariabel. Pilih !!{constant}s $b$ lan $c$ kang ora muncul ing
-asumsi, banjur trapna aturan-aturan iki:
+Rong !!{signed formula}s anyar mbutuhaké aturan kang duwé syarat
+eigenvariabèl, mula aturan-aturan iku kudu ditrapaké sabanjuré:
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -282,11 +281,11 @@ asumsi, banjur trapna aturan-aturan iki:
     ]
   ]
 \end{oltableau}
-Kanggo nutup cabang-cabang iku, kita kudu nggunakake !!{signed formula}s
-ing larik~$1$ lan~$4$. Aturan kang cocog ($\TRule{\True}{\lforall}$ lan
-$\TRule{\False}{\lexists}$) ora duwe syarat eigenvariabel, mula kita
-bébas milih term katutup kang cocog. Ing kéné, term mau yaiku $b$ lan
-$c$, miturut urutané.
+Kanggo nutup cabang-cabang iku, kita kudu nggunakaké !!{signed formula}s
+ing larik~$1$ lan~$3$. Aturan kang cocog (\TRule{\True}{\lforall} lan
+\TRule{\False}{\lexists}) ora duwé syarat eigenvariabèl, mula kita
+bébas milih term endi waé kang cocog. Ing kéné, term mau yaiku $b$
+lan~$c$, miturut urutané.
 \begin{oltableau}
   [\sFmla{\True}{\lforall[x][\formula{A}(x)]}, just=\TAss
     [\sFmla{\True}{\lforall[x][\formula{A}(x)] \lif
@@ -320,7 +319,7 @@ $c$, miturut urutané.
 \end{ex}
 
 \begin{prob}
-Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
+Wènèhana !!{tableau}s katutup kanggo perkara-perkara iki:
 \begin{enumerate}
 \item $\sFmla{\False}{(\lforall[x][!A(x)] \land \lforall[y][!B(y)])
 \lif \lforall[z][(!A(z) \land !B(z))]}$.
@@ -338,7 +337,7 @@ Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
 \end{prob}
 
 \begin{prob}
-Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
+Wènèhana !!{tableau}s katutup kanggo perkara-perkara iki:
 \begin{enumerate}
 \item $\sFmla{\False}{\lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]}$.
 \item $\sFmla{\True}{(\lforall[x][!A(x)] \lif !B)}, \sFmla{\False}{\lexists[y][(!A(y) \lif !B)]}$.

@@ -7,16 +7,16 @@
 \begin{document}
 
 \olfileid[jv]{tur}{mac}{rep}
-\olsection{Nggambarake Mesin Turing}
+\olsection{Nggambaraké Mesin Turing}
 
 \begin{explain}
-Mesin Turing bisa digambarake sacara visual nganggo
+Mesin Turing bisa digambaraké sacara visual nganggo
 \emph{diagram kahanan}. Diagram iki dumadi saka
-kothak kahanan kang disambung nganggo panah. Mesthi wae,
-saben kothak kahanan nggambarake kahanan mesin.
-Saben panah nggambarake instruksi kang bisa ditindakake
+kothak kahanan kang disambung nganggo panah. Mesthi waé,
+saben kothak kahanan nggambaraké kahanan mesin.
+Saben panah nggambaraké instruksi kang bisa ditindakaké
 saka kahanan iku, kanthi rincian instruksi ditulis ing
-ndhuwur utawa ngisor panah kang cocog. Gatekna mesin
+ndhuwur utawa ngisor panah kang cocog. Gatèkna mesin
 ing ngisor iki, kang mung nduwé rong kahanan internal,
 $q_0$ lan $q_1$, lan siji instruksi:
 \[
@@ -30,21 +30,21 @@ $q_0$ lan $q_1$, lan siji instruksi:
   \path (A) edge  node {\TMtrans{\TMblank}{\TMstroke}{\TMright}} (B);
 \end{tikzpicture}
 \]
-Elinga yen mesin Turing nduwé sirah maca-nulis lan
+Élinga yèn mesin Turing nduwé sirah maca-nulis lan
 pita kang wis ditulisi masukan. Instruksi iku bisa
-diwaca minangka \emph{yen maca~$\TMblank$ ing
+diwaca minangka \emph{yèn maca~$\TMblank$ ing
 kahanan $q_0$, tulisen~$\TMstroke$, obaha menyang
 tengen, lan alihana menyang kahanan $q_1$}.
-Iki ekuivalen karo fungsi transisi kang ngirim
+Iki ekuivalèn karo fungsi transisi kang ngirim
 $\tuple{q_0, \TMblank}$ menyang $\tuple{q_1, \TMstroke,
 \TMright}$.
 \end{explain}
 
 \begin{ex}
 \emph{Mesin Genep}: Mesin Turing ing ngisor iki
-mandheg yen lan mung yen cacah $\TMstroke$ ing
-pita genep (kanthi anggepan kabeh $\TMstroke$
-ana sadurunge $\TMblank$ kapisan ing pita). Sirah diwiwiti ing kothak masukan kapisan ing sisih tengen panandha. Kanggo masukan kosong, sirah maca simbol kosong kapisan ing kahanan nol.
+mandheg yèn lan mung yèn cacah $\TMstroke$ ing
+pita genep (kanthi asumsi kabèh $\TMstroke$
+ana sadurungé $\TMblank$ kapisan ing pita).
 \[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
                     semithick]
@@ -69,41 +69,41 @@ ing ngisor iki:
 \end{ex}
 
 \begin{explain}
-Mesin ing ndhuwur mung mandheg yen masukané
-cacah guratan kang genep. Yen ora,
+Mesin ing ndhuwur mung mandheg yèn masukané
+cacah guratan kang genep. Yèn ora,
 mesin iku (miturut teori) terus lumaku
 tanpa wates. Kanggo mesin lan masukan
 sembarang, kita bisa nelusuri
-\emph{konfigurasi} mesin kanggo nemtokake
-asile. Kita bakal menehi definisi formal
-konfigurasi ing bagean sabanjure. Saiki,
+\emph{konfigurasi} mesin kanggo nemtokaké
+asilé. Kita bakal mènèhi definisi formal
+konfigurasi ing bagéyan sabanjuré. Saiki,
 konfigurasi bisa dianggep sacara intuisi
-minangka rerangken diagram kang nuduhake
+minangka rerangkèn diagram kang nuduhaké
 kahanan mesin ing saben wektu nalika lumaku.
-Konfigurasi nuduhake isi pita, kahanan mesin,
+Konfigurasi nuduhaké isi pita, kahanan mesin,
 lan panggonan sirah maca-nulis.
 
 Ayo kita telusuri konfigurasi mesin genep
-yen diwiwiti nganggo masukan patang
-$\TMstroke$. Ing kahanan iki, kita ngarepake
+yèn diwiwiti nganggo masukan patang
+$\TMstroke$. Ing kahanan iki, kita ngarepaké
 mesin bakal mandheg. Banjur kita bakal
-nglakokake mesin nganggo masukan telung
+nglakokaké mesin nganggo masukan telung
 $\TMstroke$, kang bakal njalari mesin
-lumaku tanpa entek.
+lumaku tanpa entèk.
 
 Mesin diwiwiti ing kahanan~$q_0$ lan maca
 $\TMstroke$ paling kiwa. Kita bisa
-nggambarake kahanan wiwitan mesin kaya mangkene:
+nggambaraké kahanan wiwitan mesin kaya mangkéné:
 \[
 \TMendtape \TMstroke_0 \TMstroke \TMstroke \TMstroke \TMblank \ldots
 \]
 %
-Konfigurasi ing ndhuwur gampang dimangerteni.
+Konfigurasi ing ndhuwur gampang dimangertèni.
  Kaya kang katon, mesin diwiwiti ing kahanan
 siji lan maca~$\TMstroke$ paling kiwa.
-Iki digambarake dening subskrip jeneng
+Iki digambaraké déning subskrip jeneng
 kahanan ing $\TMstroke$ kapisan.
-Instruksi kang ditrapake ing kene yaiku
+Instruksi kang ditrapaké ing kéné yaiku
 $\delta(q_0, \TMstroke) = \tuple{q_1, \TMstroke, \TMright}$,
 mula mesin obah menyang tengen ing pita lan
 ngalih menyang kahanan~$q_1$.
@@ -112,13 +112,13 @@ ngalih menyang kahanan~$q_1$.
 \]
 Amarga mesin saiki ana ing kahanan~$q_1$
 lan maca~$\TMstroke$, kita kudu
-``ngetutake'' instruksi $\delta(q_1, \TMstroke) = \tuple{q_0,
-  \TMstroke, \TMright}$. Iki ngasilake konfigurasi
+``ngetutaké'' instruksi $\delta(q_1, \TMstroke) = \tuple{q_0,
+  \TMstroke, \TMright}$. Iki ngasilaké konfigurasi
 \[
 \TMendtape \TMstroke \TMstroke \TMstroke_0 \TMstroke \TMblank \ldots
 \]
-Nalika mesin nerusake, aturan-aturan ditrapake
-maneh kanthi urutan kang padha, ngasilake
+Nalika mesin nerusaké, aturan-aturan ditrapaké
+manèh kanthi urutan kang padha, ngasilaké
 rong konfigurasi ing ngisor iki:
 \[
 \TMendtape \TMstroke \TMstroke \TMstroke \TMstroke_1 \TMblank \ldots
@@ -128,15 +128,15 @@ rong konfigurasi ing ngisor iki:
 \]
 Mesin saiki ana ing kahanan~$q_0$ lan maca
 $\TMblank$. Adhedhasar diagram transisi,
-gampang dideleng yen ora ana instruksi
-kang bisa ditindakake, mula mesin mandheg.
-Iki tegese masukan ditampa.
+gampang dideleng yèn ora ana instruksi
+kang bisa ditindakaké, mula mesin mandheg.
+Iki tegesé masukan ditampa.
 
-Saiki upamane mesin diwiwiti nganggo masukan
+Saiki upamané mesin diwiwiti nganggo masukan
 telung $\TMstroke$. Sawetara konfigurasi
-wiwitan padha karo sadurunge, amarga
-instruksi kang padha ditindakake, mung
-masukan ing pita kang rada beda:
+wiwitan padha karo sadurungé, amarga
+instruksi kang padha ditindakaké, mung
+masukan ing pita kang rada béda:
 \[
 \TMendtape \TMstroke_0 \TMstroke \TMstroke \TMblank \ldots
 \]
@@ -149,24 +149,24 @@ masukan ing pita kang rada beda:
 \[
 \TMendtape \TMstroke \TMstroke \TMstroke \TMblank_1 \ldots
 \]
-Saiki mesin wis ngliwati kabeh $\TMstroke$
+Saiki mesin wis ngliwati kabèh $\TMstroke$
 lan maca~$\TMblank$ ing kahanan~$q_1$.
 Kaya kang katon ing diagram, ana instruksi
 $\delta(q_1, \TMblank) =\tuple{q_1,
 \TMblank, \TMright}$. Amarga pita diisi
 $\TMblank$ tanpa wates menyang tengen,
-mesin bakal terus nglakokake instruksi iki
-\emph{salawase}, tetep ana ing kahanan~$q_1$
+mesin bakal terus nglakokaké instruksi iki
+\emph{salawasé}, tetep ana ing kahanan~$q_1$
 lan obah saya adoh menyang tengen. Mesin
 ora bakal mandheg lan ora nampa masukan iku.
 \end{explain}
 
 \begin{explain}
-Perlu digatekake yen ora kabeh mesin bakal
-mandheg. Yen mandheg tegese mesin ora
-nduwé instruksi maneh kang bisa ditindakake,
-kita bisa nggawe mesin kang ora bakal
-mandheg kanthi mesthekake ana panah metu
+Perlu digatèkaké yèn ora kabèh mesin bakal
+mandheg. Yèn mandheg tegesé mesin ora
+nduwé instruksi manèh kang bisa ditindakaké,
+kita bisa nggawé mesin kang ora bakal
+mandheg kanthi mesthèkaké ana panah metu
 kanggo saben simbol ing saben kahanan.
 Mesin genep bisa diowahi supaya lumaku
 tanpa wates kanthi nambah instruksi
@@ -192,26 +192,26 @@ kanggo maca $\TMblank$ ing~$q_0$.
 \end{ex}
 
 \begin{explain}
-Tabel mesin minangka cara liyane kanggo
-nggambarake mesin Turing. Tabel mesin
-nuduhake alfabet pita ing sumbu~$x$
+Tabèl mesin minangka cara liyané kanggo
+nggambaraké mesin Turing. Tabèl mesin
+nuduhaké alfabèt pita ing sumbu~$x$
 lan himpunan kahanan mesin ing sumbu~$y$.
-Ing tabel, ing pepanggihan saben kahanan
-lan simbol, ditulis bagean instruksi liyane
+Ing tabèl, ing pepanggihan saben kahanan
+lan simbol, ditulis bagéyan instruksi liyané
 ---kahanan anyar, simbol anyar, lan arah
-obah. Tabel mesin nggampangake nemtokake
+obah. Tabèl mesin nggampangaké nemtokaké
 ing kahanan lan simbol apa mesin bakal
-mandheg. Saben papan kosong ing tabel
+mandheg. Saben papan kosong ing tabèl
 minangka titik kang bisa njalari mesin
-mandheg. Beda karo diagram kahanan lan
+mandheg. Béda karo diagram kahanan lan
 dhaptar instruksi, kang titik-titik
-mandhege mesin ora mesthi langsung cetha,
-titik-titik mandheg ing tabel mesin bisa
-cepet ditemokake saka papan-papan kosong.
+mandhegé mesin ora mesthi langsung cetha,
+titik-titik mandheg ing tabèl mesin bisa
+cepet ditemokaké saka papan-papan kosong.
 \end{explain}
 
 \begin{ex}
-Tabel mesin kanggo mesin genep yaiku:
+Tabèl mesin kanggo mesin genep yaiku:
 \[
 \centering
 \begin{tabular}{lllll}
@@ -231,41 +231,41 @@ maca~$\TMblank$ ing kahanan~$q_0$.
 \end{ex}
 
 \begin{explain}
-Nganti saiki kita mung nggatekake mesin kang
+Nganti saiki kita mung nggatèkaké mesin kang
 maca lan nampa masukan. Nanging mesin Turing
-bisa maca lan nulis. Salah siji tuladhane
-(sanajan ana akeh banget) yaiku
+bisa maca lan nulis. Salah siji tuladhané
+(sanajan ana akèh banget) yaiku
 \emph{mesin pangganda}. Mesin pangganda
 kang diwiwiti nganggo blok~$n$
-$\TMstroke$ ing pita ngasilake blok~$2n$
+$\TMstroke$ ing pita ngasilaké blok~$2n$
 $\TMstroke$.
 \end{explain}
 
 \begin{ex}
-  \ollabel{ex:doubler} Sadurunge mbangun
-  mesin pangganda, kita kudu nemtokake
-  \emph{strategi} kanggo ngrampungake masalah.
+  \ollabel{ex:doubler} Sadurungé mbangun
+  mesin pangganda, kita kudu nemtokaké
+  \emph{stratègi} kanggo ngrampungaké masalah.
   Amarga mesin (miturut rumusan kita) ora
-  bisa ngelingi cacah $\TMstroke$ kang wis
-  diwaca, kita butuh cara kanggo ngetutake
-  kabeh $\TMstroke$ ing pita. Salah siji
-  carane yaiku misahake asil saka masukan
+  bisa ngélingi cacah $\TMstroke$ kang wis
+  diwaca, kita butuh cara kanggo ngetutaké
+  kabèh $\TMstroke$ ing pita. Salah siji
+  carané yaiku misahaké asil saka masukan
   nganggo~$\TMblank$. Mesin banjur bisa
   mbusak $\TMstroke$ kapisan saka masukan,
-  ngliwati masukan sisane, ninggalake
+  ngliwati masukan sisané, ninggalaké
   $\TMblank$, banjur nulis rong $\TMstroke$
-  anyar. Sabanjure mesin bali lan nemokake
+  anyar. Sabanjuré mesin bali lan nemokaké
   $\TMstroke$ kapindho ing masukan, banjur
-  nggandakake guratan iku uga. Kanggo saben
+  nggandakaké guratan iku uga. Kanggo saben
   siji $\TMstroke$ ing masukan, mesin nulis
   rong $\TMstroke$ ing asil. Kanthi
   mbusak masukan nalika mesin lumaku, kita
-  bisa mesthekake ora ana $\TMstroke$
-  kang kliwatan utawa digandakake kaping
-  pindho. Nalika kabeh masukan wis kabusak,
+  bisa mesthèkaké ora ana $\TMstroke$
+  kang kliwatan utawa digandakaké kaping
+  pindho. Nalika kabèh masukan wis kabusak,
   ing pita kari $2n$ $\TMstroke$.
-  Diagram kahanan mesin Turing kang diasilake
-  digambarake ing \olref{fig:doubler}.
+  Diagram kahanan mesin Turing kang diasilaké
+  digambaraké ing \olref{fig:doubler}.
   \begin{figure}
 \[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
@@ -303,50 +303,50 @@ mesin pangganda ing \olref[tur][mac][rep]{ex:doubler}.
 \end{prob}
 
 \begin{prob}
-Rancangna mesin Turing kanthi alfabet
+Rancangna mesin Turing kanthi alfabèt
 $\{\TMendtape,\TMblank, A, B\}$ kang nampa,
-yaiku mandheg nalika nampa, rerangken aksara
+yaiku mandheg nalika nampa, rerangkèn aksara
 $A$ lan $B$ sembarang kanthi cacah $A$
-padha karo cacah $B$ \emph{lan} kabeh $A$
-ana sadurunge kabeh $B$; lan kang nolak,
-yaiku ora mandheg nalika nampa, rerangken
+padha karo cacah $B$ \emph{lan} kabèh $A$
+ana sadurungé kabèh $B$; lan kang nolak,
+yaiku ora mandheg nalika nampa, rerangkèn
 aksara kang cacah $A$ ora padha karo cacah~$B$
-utawa ora kabeh $A$ ana sadurunge kabeh~$B$.
-(Tuladhane, mesin kudu nampa $AABB$ lan
+utawa ora kabèh $A$ ana sadurungé kabèh~$B$.
+(Tuladhané, mesin kudu nampa $AABB$ lan
 $AAABBB$, nanging nolak $AAB$ lan $AABBAABB$.)
 \end{prob}
 
 \begin{prob}
-Rancangna mesin Turing kanthi alfabet
+Rancangna mesin Turing kanthi alfabèt
 $\{\TMendtape,\TMblank, A, B\}$ kang nampa
-rerangken aksara $\alpha$ sembarang saka $A$
-lan $B$ minangka masukan lan nggandakake
-rerangken iku supaya ngasilake $\alpha\alpha$.
-(Tuladhane, masukan $ABBA$ kudu ngasilake
+rerangkèn aksara $\alpha$ sembarang saka $A$
+lan $B$ minangka masukan lan nggandakaké
+rerangkèn iku supaya ngasilaké $\alpha\alpha$.
+(Tuladhané, masukan $ABBA$ kudu ngasilaké
 asil $ABBAABBA$.)
 \end{prob}
 
 \begin{prob}
-\emph{Miturut urutan alfabet?:} Rancangna
-mesin Turing kanthi alfabet
+\emph{Miturut urutan alfabèt?:} Rancangna
+mesin Turing kanthi alfabèt
 $\{\TMendtape,\TMblank, A, B\}$ kang nalika
-diwenehi masukan rerangken winates saka $A$
-lan $B$ mriksa apa kabeh $A$ ana ing
-sisih kiwa kabeh $B$. Mesin kudu ninggalake
-rerangken masukan ing pita, lan mandheg yen
-rerangkene ``miturut urutan alfabet'',
-utawa lumaku ing daur tanpa wates yen ora.
+diwènèhi masukan rerangkèn winates saka $A$
+lan $B$ mriksa apa kabèh $A$ ana ing
+sisih kiwa kabèh $B$. Mesin kudu ninggalaké
+rerangkèn masukan ing pita, lan mandheg yèn
+rerangkèné ``miturut urutan alfabèt'',
+utawa lumaku ing daur tanpa wates yèn ora.
 \end{prob}
 
 \begin{prob}
-\emph{Pangurut alfabet:} Rancangna mesin
-Turing kanthi alfabet
+\emph{Pangurut alfabèt:} Rancangna mesin
+Turing kanthi alfabèt
 $\{\TMendtape,\TMblank, A, B\}$ kang nampa
-rerangken winates saka $A$ lan $B$ minangka
-masukan banjur nata maneh supaya kabeh $A$
-ana ing sisih kiwa kabeh~$B$. (Tuladhane,
-rerangken $BABAA$ kudu dadi rerangken $AAABB$,
-lan rerangken $ABBABB$ kudu dadi rerangken
+rerangkèn winates saka $A$ lan $B$ minangka
+masukan banjur nata manèh supaya kabèh $A$
+ana ing sisih kiwa kabèh~$B$. (Tuladhané,
+rerangkèn $BABAA$ kudu dadi rerangkèn $AAABB$,
+lan rerangkèn $ABBABB$ kudu dadi rerangkèn
 $AABBBB$.)
 \end{prob}
 

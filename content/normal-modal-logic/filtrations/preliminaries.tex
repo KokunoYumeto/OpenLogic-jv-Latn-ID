@@ -10,70 +10,70 @@
 
 \olsection{Prasyarat}
 
-Filtrasi ngidini kita netepake katerputusan sistem logika modal kanthi
-nuduhake yen sistem-sistem kasebut nduweni \emph{sipat model
+Filtrasi ngidini kita netepaké desidabilitas sistem logika modal kanthi
+nuduhaké yèn sistem-sistem kasebut nduwèni \emph{sipat modèl
   winates}, yaiku saben !!{formula} kang bener (salah) ing sawijining
-model uga bener (salah) ing sawijining model \emph{winates}. Filtrasi
-ditetepake relatif marang himpunan !!{formula}s kang katutup tumrap
+modèl uga bener (salah) ing sawijining modèl \emph{winates}. Filtrasi
+ditetepaké relatif marang himpunan !!{formula}s kang katutup tumrap
 subformula.
 
 \begin{defn}\ollabel{defn:modallyclosed}
   Himpunan $\Gamma$ saka !!{formula}s iku \emph{katutup tumrap
-  subformula} yen ngemot saben subformula saka !!a{formula} ing
-  $\Gamma$. Sabanjure, $\Gamma$ iku \emph{katutup modal} yen
-  katutup tumrap subformula lan, saliyane iku, $!A \in \Gamma$ njalari
+  subformula} yèn ngemot saben subformula saka !!a{formula} ing
+  $\Gamma$. Sabanjuré, $\Gamma$ iku \emph{katutup modal} yèn
+  katutup tumrap subformula lan, saliyané iku, $!A \in \Gamma$ njalari
   $\Box!A, \Diamond!A \in \Gamma$.
 \end{defn}
 
-Upamane, kanggo !!a{formula}~$!A$, himpunan kabeh
-sub-!!{formula}s-ne katutup tumrap sub-!!{formula}s. Nalika kita
-netepake filtrasi sawijining model liwat himpunan sub-!!{formula}s
-saka~$!A$, filtrasi iku bakal nduweni sipat kang dikarepake: filtrasi
-ndadekake $!A$ bener (salah) yen lan mung yen model asline mangkono.
+Upamané, kanggo !!a{formula}~$!A$, himpunan kabèh
+sub-!!{formula}s-né katutup tumrap sub-!!{formula}s. Nalika kita
+netepaké filtrasi sawijining modèl liwat himpunan sub-!!{formula}s
+saka~$!A$, filtrasi iku bakal nduwèni sipat kang dikarepaké: filtrasi
+ndadèkaké $!A$ bener (salah) yèn lan mung yèn modèl asliné mangkono.
 
-Himpunan donya saka filtrasi~$\mModel{M}$ liwat~$\Gamma$ ditetepake
-minangka himpunan kabeh kelas ekuivalensi saka relasi ekuivalensi ing
+Himpunan donya saka filtrasi~$\mModel{M}$ liwat~$\Gamma$ ditetepaké
+minangka himpunan kabèh kelas ekuivalènsi saka relasi ekuivalènsi ing
 ngisor iki.
 
 \begin{defn}
-Upamane $\mModel{M} =\tuple{W, R, V}$ lan $\Gamma$ katutup tumrap
-sub-!!{formula}s. Tetepna relasi $\equiv$ ing $W$ kang nggayutake
-rong donya yen !!{formula}s saka $\Gamma$ kang bener ing loro-lorone
+Upamané $\mModel{M} =\tuple{W, R, V}$ lan $\Gamma$ katutup tumrap
+sub-!!{formula}s. Tetepna relasi $\equiv$ ing $W$ kang nggayutaké
+rong donya yèn !!{formula}s saka $\Gamma$ kang bener ing loro-loroné
 padha, yaiku:
 \[
-u \equiv v \quad \text{yen lan mung yen } \quad
+u \equiv v \quad \text{yèn lan mung yèn } \quad
 \forall !A \in \Gamma : \mSat{M}{!A}[u] \Leftrightarrow \mSat{M}{!A}[v].
 \]
-Kelas ekuivalensi~$[w]_\equiv$ saka donya~$w$, utawa cekake $[w]$,
-yaiku himpunan kabeh donya kang $\equiv$-ekuivalen karo~$w$:
+Kelas ekuivalènsi~$[w]_\equiv$ saka donya~$w$, utawa cekaké $[w]$,
+yaiku himpunan kabèh donya kang $\equiv$-ekuivalèn karo~$w$:
 \[
 [w] = \Setabs{v}{v \equiv w}.
 \]
 \end{defn}
 
 \begin{prop}
-  Kanggo $\mModel{M}$ lan $\Gamma$, $\equiv$ kang ditetepake ing
-  ndhuwur iku relasi ekuivalensi, yaiku refleksif, simetris, lan
+  Kanggo $\mModel{M}$ lan $\Gamma$, $\equiv$ kang ditetepaké ing
+  ndhuwur iku relasi ekuivalènsi, yaiku refleksif, simètris, lan
   transitif.
 \end{prop}
 
 \begin{proof}
-  Relasi $\equiv$ iku refleksif, amarga $w$ ndadekake persis
-  !!{formula}s saka~$\Gamma$ kang padha bener kaya awake dhewe. Relasi
-  iki simetris, amarga yen $u$ ndadekake !!{formula}s saka~$\Gamma$
-  kang padha bener kaya $v$, kosok baline uga bener kanggo $v$ lan~$u$.
-  Relasi iki uga transitif, amarga yen $u$ ndadekake !!{formula}s
+  Relasi $\equiv$ iku refleksif, amarga $w$ ndadèkaké persis
+  !!{formula}s saka~$\Gamma$ kang padha bener kaya awaké dhéwé. Relasi
+  iki simètris, amarga yèn $u$ ndadèkaké !!{formula}s saka~$\Gamma$
+  kang padha bener kaya $v$, kosok baliné uga bener kanggo $v$ lan~$u$.
+  Relasi iki uga transitif, amarga yèn $u$ ndadèkaké !!{formula}s
   saka~$\Gamma$ kang padha bener kaya~$v$, lan $v$ kaya $w$, mula
-  $u$ ndadekake !!{formula}s saka~$\Gamma$ kang padha bener kaya~$w$.
+  $u$ ndadèkaké !!{formula}s saka~$\Gamma$ kang padha bener kaya~$w$.
 \end{proof}
 
-Relasi $\equiv$, kaya saben relasi ekuivalensi, mbagi~$W$ dadi
-\emph{kelas-kelas ekuivalensi}, yaiku blok-blok partisi~$W$ kang
-padha-padha ora tumpang tindih lan bebarengan nutupi kabeh~$W$.
-Saben $w \in W$ iku !!a{element} saka salah siji kelas iki,
-yaiku~$[w]$, amarga $w \equiv w$. Dadi kelas-kelas $[w]$ nutupi
-kabeh~$W$. Kelas-kelas iku padha-padha ora tumpang tindih, amarga yen
+Relasi $\equiv$, kaya saben relasi ekuivalènsi, mbagi~$W$ dadi
+\emph{kelas-kelas partisi}, yaiku subhimpunan saka~$W$ kang
+padha-padha ora tumpang tindhih lan bebarengan nutupi kabèh~$W$.
+Saben $w \in W$ iku !!a{element} saka salah siji kelas partisi,
+yaiku saka~$[w]$, amarga $w \equiv w$. Dadi kelas-kelas partisi $[w]$ nutupi
+kabèh~$W$. Kelas-kelas iku padha-padha ora tumpang tindhih, amarga yèn
 $u \in [w]$ lan $u \in [v]$, mula $u \equiv w$ lan $u \equiv v$;
-miturut simetri lan transitivitas, $w \equiv v$, mula $[w] = [v]$.
+miturut simètri lan transitivitas, $w \equiv v$, mula $[w] = [v]$.
 
 \end{document}

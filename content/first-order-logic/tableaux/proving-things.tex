@@ -13,7 +13,7 @@
 \olsection{Tuladha \usetoken{P}{tableau}}
 
 \begin{ex}
-Ayo nggoleki !!{tableau} katutup kanggo !!{sentence} $(!A \land !B) \lif !A$.
+Ayo nggolèki !!{tableau} katutup kanggo !!{sentence} $(!A \land !B) \lif !A$.
 
 Kita miwiti kanthi nulis asumsi kang cocog ing pucuk
 !!{tableau}.
@@ -36,17 +36,19 @@ ateges kita kudu ngetrapaké $\TRule{\False}{\lif}$.
     ]
   ]
 \end{oltableau}
-Kanggo nglacak panrapan aturan proposisional, wènèhana tandha
-centhang ing jejere !!a{signed formula} yèn aturan kang cocog wis
-ditrapaké ing saben cabang bukak kang ngemot formula iku. Panrapan
-aturan proposisional marang formula iku ora perlu dibalèni ing
-cabang kang padha. Ing conto iki mung ana siji cabang, mula cukup
-sapisan. (Tandha iki mung kanggo nggampangaké pambangunan tableau
-lan sacara resmi dudu péranganing sintaksis tableau.)
+Kanggo nglacak !!{signed formula}s endi kang wis dikenani aturan kang
+cocog, kita nulis tandha cènthang ing jèjèré ukara. Nanging, tulisen
+tandha cènthang \emph{mung} yèn aturan mau wis ditrapaké ing kabèh
+cabang bukak. Yèn aturan kang cocog karo !!a{signed formula} wis
+ditrapaké ing saben cabang bukak, kita ora perlu bali menyang formula
+iku lan ngetrapaké aturan mau manèh. Ing kasus iki mung ana siji
+cabang, mula aturan mung kudu ditrapaké sepisan. (Gatèkna yèn tandha
+cènthang iku mung kanggo nggampangaké pambangunan tableau lan sacara
+resmi dudu péranganing sintaksis tableau.)
 
 Ana siji !!{signed formula} anyar kang bisa dikenani aturan, yaiku
 $\sFmla{\True}{!A \land !B}$ ing larik~$2$. Panrapan aturan
-$\TRule{\True}{\land}$ ngasilake:
+$\TRule{\True}{\land}$ ngasilaké:
 \begin{oltableau}
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}},
     checked, just = \TAss
@@ -63,12 +65,12 @@ $\TRule{\True}{\land}$ ngasilake:
 \end{oltableau}
 Amarga cabang saiki ngemot $\sFmla{\True}{!A}$ (ing larik~$4$) lan
 $\sFmla{\False}{!A}$ (ing larik~$3$), cabang iku katutup. Amarga iki
-cabang siji-sijine, !!{tableau} iku katutup. Kita wis nemokake
+cabang siji-sijiné, !!{tableau} iku katutup. Kita wis nemokaké
 !!{tableau} katutup kanggo~$(!A \land !B) \lif !A$.
 \end{ex}
 
 \begin{ex}
-Saiki ayo nggoleki !!{tableau} katutup kanggo $(\lnot !A \lor !B) \lif (!A
+Saiki ayo nggolèki !!{tableau} katutup kanggo $(\lnot !A \lor !B) \lif (!A
 \lif !B)$.
 
 Kita miwiti nganggo asumsi kang cocog:
@@ -76,9 +78,9 @@ Kita miwiti nganggo asumsi kang cocog:
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss]
 \end{oltableau}
-Siji !!{signed formula} ing !!{tableau} iki nduweni !!{main operator}~$\lif$
-lan tandha~$\False$, mula kita ngetrapake aturan $\TRule{\False}{\lif}$
-kanggo ngasilake:
+Siji !!{signed formula} ing !!{tableau} iki nduwèni !!{main operator}~$\lif$
+lan tandha~$\False$, mula kita ngetrapaké aturan $\TRule{\False}{\lif}$
+kanggo ngasilaké:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B})
       \lif (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -90,12 +92,14 @@ kanggo ngasilake:
     ]
   ]
 \end{oltableau}
-Saiki kita bisa milih ngetrapake~$\TRule{\True}{\lor}$ marang
+Saiki kita bisa milih ngetrapaké~$\TRule{\True}{\lor}$ marang
 larik~$2$ utawa $\TRule{\False}{\lif}$ marang larik~$3$.
-Ing conto iki, kita bisa miwiti saka salah siji saka rong aturan iku. Kita pilih kang kapisan.
+Sejatiné urutan endi waé kang dipilih ora dadi prakara, anggeré saben
+!!{signed formula} dikenani aturan kang cocog ing saben cabang. Dadi
+ayo milih kang kapisan.
 Aturan $\TRule{\True}{\lor}$ ngidini !!{tableau} nyabang, lan rong
-kesimpulan aturan dadi !!{signed formula}s anyar kang ditambahake ing
-rong cabang anyar. Asile yaiku:
+kesimpulan aturan dadi !!{signed formula}s anyar kang ditambahaké ing
+rong cabang anyar. Asilé yaiku:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -109,14 +113,14 @@ rong cabang anyar. Asile yaiku:
     ]
   ]
 \end{oltableau}
-Kita durung ngetrapake aturan $\TRule{\False}{\lif}$ marang larik~$3$;
-saiki ayo ditindakake. Kanggo ngirit wektu, aturan iku ditrapake
-marang loro-lorone cabang. Elinga yen kita mung nulis tandha centhang ing jejere
-!!a{signed formula} yen aturan kang cocog wis ditrapake ing saben
-cabang bukak. Mula luwih becik ngetrapake aturan ing pungkasan saben
+Kita durung ngetrapaké aturan $\TRule{\False}{\lif}$ marang larik~$3$;
+saiki ayo ditindakaké. Kanggo ngirit wektu, aturan iku ditrapaké
+marang loro-loroné cabang. Élinga yèn kita mung nulis tandha cènthang ing jèjèré
+!!a{signed formula} yèn aturan kang cocog wis ditrapaké ing saben
+cabang bukak. Mula luwih becik ngetrapaké aturan ing pungkasan saben
 cabang kang ngemot !!{signed formula} kang dikenani aturan. Kanthi
 mangkono, kita ora kudu bali menyang !!{signed formula} iku ing sisih
-ngisor saka maneka cabang.
+ngisor saka manéka cabang.
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -139,8 +143,8 @@ ngisor saka maneka cabang.
   ]
 \end{oltableau}
 Cabang tengen saiki katutup. Ing cabang kiwa, aturan
-$\TRule{\True}{\lnot}$ isih bisa ditrapake marang larik~$4$. Iki
-ngasilake~$\sFmla{\False}{!A}$ lan nutup cabang kiwa:
+$\TRule{\True}{\lnot}$ isih bisa ditrapaké marang larik~$4$. Iki
+ngasilaké~$\sFmla{\False}{!A}$ lan nutup cabang kiwa:
 \begin{oltableau}
   [\sFmla{\False}{(\lnot \formula{A} \lor \formula{B}) \lif
       (\formula{A} \lif \formula{B})}, just=\TAss, checked
@@ -169,11 +173,12 @@ ngasilake~$\sFmla{\False}{!A}$ lan nutup cabang kiwa:
 \end{ex}
 
 \begin{ex}
-Kita bisa miwiti tableau nganggo dhaptar winates kang isiné saora-orané siji
-asumsi. Yèn aturan pamisah cabang ditrapaké bola-bali, tableau bisa
-nduwèni luwih saka rong cabang. Tuladhane, gatekna !!a{tableau} kanggo
+Kita bisa mènèhi !!{tableau}s kanggo !!{signed formula}s pira waé
+cacahé minangka asumsi. Kerep uga perlu ngetrapaké luwih saka siji
+aturan kang ngidini nyabang; lan umumé !!a{tableau} bisa nduwèni
+cabang pira waé cacahé. Tuladhané, gatèkna !!a{tableau} kanggo
 $\{\sFmla{\True}{!A \lor (!B \land !C)}, \sFmla{\False}{(!A \lor !B) \land (!A
-  \lor !C)}\}$. Kita miwiti kanthi ngetrapake $\TRule{\True}{\lor}$
+  \lor !C)}\}$. Kita miwiti kanthi ngetrapaké $\TRule{\True}{\lor}$
 marang asumsi kapisan:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
@@ -186,9 +191,9 @@ marang asumsi kapisan:
     ]
   ]
 \end{oltableau}
-Saiki kita bisa ngetrapake aturan $\TRule{\False}{\land}$ marang
-larik~$2$. Iki ditindakake bebarengan ing rong cabang, mula kita bisa
-menehi tandha centhang marang larik~$2$:
+Saiki kita bisa ngetrapaké aturan $\TRule{\False}{\land}$ marang
+larik~$2$. Iki ditindakaké bebarengan ing rong cabang, mula kita bisa
+mènèhi tandha cènthang marang larik~$2$:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
@@ -210,7 +215,7 @@ menehi tandha centhang marang larik~$2$:
     ]
   ]
 \end{oltableau}
-Saiki kita bisa ngetrapake $\TRule{\False}{\lor}$ marang kabeh cabang
+Saiki kita bisa ngetrapaké $\TRule{\False}{\lor}$ marang kabèh cabang
 kang ngemot $!A \lor !B$:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
@@ -243,7 +248,7 @@ kang ngemot $!A \lor !B$:
     ]
   ]
 \end{oltableau}
-Cabang paling kiwa saiki katutup. Saiki ayo ngetrapake
+Cabang paling kiwa saiki katutup. Saiki ayo ngetrapaké
 $\TRule{\False}{\lor}$ marang $!A \lor !C$:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
@@ -291,13 +296,13 @@ $\TRule{\False}{\lor}$ marang $!A \lor !C$:
     ]
   ]
 \end{oltableau}
-Gatekna yen asil panrapan $\TRule{\False}{\lor}$ kang kapindho
+Gatèkna yèn asil panrapan $\TRule{\False}{\lor}$ kang kapindho
 dipindhah menyang ngisor supaya luwih cetha. Ing kasus iki pamindhahan
-iku sejatine ora bakal perlu, amarga alesan kang dicathet bakal padha.
+iku sejatiné ora bakal perlu, amarga alesan kang dicathet bakal padha.
 
 Isih ana rong cabang bukak, lan $\sFmla{\True}{!B \land !C}$ ing
-larik~$3$ durung diwenehi tandha centhang. Kita ngetrapake
-$\TRule{\True}{\land}$ marang formula iku kanggo ngasilake
+larik~$3$ durung diwènèhi tandha cènthang. Kita ngetrapaké
+$\TRule{\True}{\land}$ marang formula iku kanggo ngasilaké
 !!{tableau} katutup:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
@@ -359,9 +364,9 @@ $\TRule{\True}{\land}$ marang formula iku kanggo ngasilake
   ]
 \end{oltableau}
 
-Kanggo mbandhingake, ing ngisor iki !!{tableau} katutup kanggo
-himpunan asumsi kang padha, nanging aturan ditrapake kanthi urutan
-kang beda:
+Kanggo mbandhingaké, ing ngisor iki !!{tableau} katutup kanggo
+himpunan asumsi kang padha, nanging aturan ditrapaké kanthi urutan
+kang béda:
 \begin{oltableau}
   [\sFmla{\True}{\formula{A} \lor (\formula{B} \land \formula{C})},
     just=\TAss, checked
@@ -415,7 +420,7 @@ kang beda:
 \end{ex}
 
 \begin{prob}
-Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
+Wènèhana !!{tableau}s katutup kanggo perkara-perkara iki:
 \begin{enumerate}
 \item $\sFmla{\True}{!A \land (!B \land !C)}, \sFmla{\False}{(!A \land !B) \land !C}$.
 \item $\sFmla{\True}{!A \lor (!B \lor !C)}, \sFmla{\False}{(!A \lor !B) \lor !C}$.
@@ -425,7 +430,7 @@ Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
 \end{prob}
 
 \begin{prob}
-Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
+Wènèhana !!{tableau}s katutup kanggo perkara-perkara iki:
 \begin{enumerate}
 \item $\sFmla{\True}{(!A \lor !B) \lif !C}, \sFmla{\False}{!A \lif !C}$.
 \item $\sFmla{\True}{(!A \lif !C) \land (!B \lif !C)}, \sFmla{\False}{(!A \lor !B) \lif !C}$.
@@ -443,7 +448,7 @@ Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
 \end{prob}
 
 \begin{prob}
-Wenehana !!{tableau}s katutup kanggo perkara-perkara iki:
+Wènèhana !!{tableau}s katutup kanggo perkara-perkara iki:
 \begin{enumerate}
 \item $\sFmla{\True}{\lnot(!A \lif !B)}, \sFmla{\False}{!A}$.
 \item $\sFmla{\True}{\lnot(!A \land !B)}, \sFmla{\False}{\lnot !A \lor \lnot !B}$.

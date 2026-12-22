@@ -1,0 +1,417 @@
+
+\chapter{Derivasi ing Teori-Teori Aritmetika}
+
+Nalika kita nuduhaké yèn kabèh fungsi rekursif umum bisa direpresentasikaké
+ing~$\Th{Q}$, lan ing bukti-bukti teorema ora jangkep, kita
+nyatakaké yèn manéka bab bisa dibuktèkaké ing $\Th{Q}$ lan~$\Th{PA}$. Nanging
+bukti-bukti kanggo pratélan iki mung mènèhi argumèn sacara informal
+tanpa nuduhaké !!{derivation}s kang nyata ing deduksi alami. Kita nyedhiyakaké
+sawetara !!{derivation}s kasebut ing bab iki.
+
+Upamané, ing \olref[inc][req][bre]{lem:q-proves-add} kita mbuktèkaké
+yèn, kanggo kabèh $n$ lan $m \in \Nat$, $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$. Kita nindakaké iki nganggo induksi tumrap $m$.
+
+\begin{proof}[Bukti saka {\olref[inc][req][bre]{lem:q-proves-add}}]
+Kasus dhasar: $m = 0$. Mula kang kudu dibuktèkaké yaiku, kanggo kabèh $n$,
+$\Th{Q} \Proves \num{n} + \num{0} = \num{n+0}$. Amarga $\num{0}$ iku
+mung $\Obj 0$ lan $\num{n+0}$ iku $\num{n}$, iki padha karo nuduhaké
+yèn $\Th{Q} \Proves (\num{n} + \Obj 0) = \num{n}$. Déné !!{derivation}
+\begin{prooftree}
+  \AxiomC{$\lforall[x][(x + \Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n} + \Obj 0) = \num{n}$}
+\end{prooftree}
+iku !!{derivation} deduksi alami kanggo $(\num{n} + \Obj 0) = \num{n}$
+mawa siji asumsi kang durung dibubaraké, lan asumsi kang durung dibubaraké iku
+minangka aksioma saka~$\Th{Q}$.
+
+Langkah induktif: Upamakna, kanggo sembarang $n$, $\Th{Q} \Proves (\num{n} +
+\num{m}) = \num{n+m}$ (upamané, lumantar !!a{derivation} $\delta_{n,m}$). Kita kudu
+nuduhaké yèn uga $\Th{Q} \Proves (\num{n} + \num{m+1}) =
+\num{n+m+1}$. Gatèkna yèn $\num{m+1} \ident \num{m}'$, lan
+$\num{n+m+1} \ident \num{n+m}'$. Dadi kita nggolèki !!a{derivation} kanggo
+$(\num{n} + \num{m}') = \num{n+m}'$ saka aksioma-aksioma~$\Th{Q}$. Ing
+!!{derivation} iki, kita bisa migunakaké !!{derivation} $\delta_{n,m}$ kang ana miturut hipotesis
+induksi.
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\delta_{n,m}$}
+  \DeduceC{$(\num{n} + \num{m}) = \num{n+m}$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(\num{n}+y') = (\num{n}+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(\num{n}+\num{m}') = (\num{n}+\num{m})'$}
+    \RightLabel{\Elim=}
+    \BinaryInfC{$(\num{n}+\num{m}') = \num{n+m}'$}
+\end{prooftree}
+Ing inferènsi $\Elim=$ kang pungkasan, kita ngganti subsuku $\num{n} +
+\num{m}$ ing sisih tengen $(\num{n} + \num{m})'$ saka premis tengen
+nganggo terma $\num{n+m}$.
+\end{proof}
+
+Ing \olref[inc][req][min]{lem:less-zero}, kita nuduhaké yèn $\Th{Q} \Proves
+\lforall[x][\lnot x < \Obj 0]$. Kaya apa rupané !!{derivation} kang nyata?
+
+\begin{proof}[Bukti saka {\olref[inc][req][min]{lem:less-zero}}]
+Kanggo mbuktèkaké pratélan universal kaya iki, kita migunakaké $\Intro\lforall$, kang
+mbutuhaké !!a{derivation} kanggo $\lnot a < \Obj 0$. Yèn ndeleng aksioma $!Q_8$,
+iki tegesé mbuktèkaké $\lnot \exists z (z' + a) = \Obj 0$. Mliginé,
+yèn kita nduwèni bukti kanggo kang pungkasan iku, $!Q_8$ bakal ngidini kita mbuktèkaké
+kang kapisan (élinga yèn $A \liff B$ iku cekakan kanggo $(A \lif B) \land (B \lif
+A)$.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\lforall[x][\lforall[y][(x < y \liff \lexists[z][(z' + x) = y])]]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(a < y \liff \lexists[z][(z' + a) = y])]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$a < \Obj 0 \liff \lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\land}
+  \UnaryInfC{$a < \Obj 0 \lif \lexists[z][(z' + a) = \Obj 0]$}
+  \AxiomC{$\Discharge{a < \Obj 0}{1}$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{\Elim\lnot}
+  \insertBetweenHyps{\hskip -3em}
+  \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{1}
+  \UnaryInfC{$\lnot a<\Obj 0$}
+\end{prooftree}
+Iki !!a{derivation} kanggo $\lnot a<\Obj 0$ saka $\lnot\lexists[z][(z' +
+a) = \Obj 0]$ (lan~$!Q_8$); ayo diarani~$\delta_1$.
+
+Saiki kepriyé carané kita mbuktèkaké $\lnot\lexists[z][(z' + a) = \Obj 0]$ saka
+aksioma-aksioma~$\Th{Q}$? Kanggo mbuktèkaké pratélan kang dinegasi kaya iki, kita mbutuhaké
+!!a{derivation} kang awujud
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+Kanggo olèh kontradiksi saka pratélan èksistènsial, kita ngenalaké
+konstanta~$b$ kanggo variabèl~$z$ kang dikuantifikasi sacara èksistènsial lan migunakaké
+\Elim\lexists:
+\begin{prooftree}
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\Discharge{(b'+a) = \Obj 0}{3}$}
+  \RightLabel{$\delta_2$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \end{prooftree}
+Saiki tugasé yaiku ngisi $\delta_2$, yaiku, mbuktèkaké $\lfalse$ saka
+$(b'+a) = \Obj 0$ lan aksioma-aksioma~$\Th{Q}$. $Q_2$ ngandhakaké yèn $\Obj 0$
+ora bisa dadi panerus sawijining wilangan, mula salah siji cara nindakaké iku
+yaiku nuduhaké yèn $(b' + a)$ padha karo panerus sawijining wilangan.
+Amarga ungkapan iku dhéwé awujud jumlah, aksioma-aksioma kanggo panambahan kudu
+dienggo. Yèn $\eq[a][\Obj 0]$, $Q_5$ bakal mènèhi ngerti yèn $\eq[(b'
++ a)][b']$, yaiku, $b' + a$ iku panerus sawijining wilangan, yaiku
+saka~$b$. Ing sisih liya, yèn $\eq[a][c']$ kanggo sawijining $c$, mula
+$\eq[(b'+a)][(b'+c')]$ miturut \Elim\eq, lan $\eq[(b'+c')][(b'+c)']$
+miturut~$Q_6$. Dadi manèh, $b'+a$ iku panerus sawijining wilangan---ing kasus
+iki, $b'+c$. Mula stratèginé yaiku mérang tugas dadi rong
+kasus iki. Kita uga kudu mriksa yèn $\Th{Q}$ mbuktèkaké yèn salah siji saka
+kasus iki lumaku, yaiku, $\Th{Q} \Proves a = 0 \lor \lexists[y][(a = y')]$,
+nanging iki langsung dadi akibat saka $Q_3$ miturut \Elim\lforall. Iki
+rong kasus kasebut:
+
+Kasus 1: Buktèkna $\lfalse$ saka $\eq[a][\Obj 0]$ lan $\eq[(b'+a)][\Obj
+  0]$ (lan aksioma $Q_2$, $Q_5$):
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = b'$}
+  \AxiomC{$\lforall[x][(x+\Obj 0) = x]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + \Obj 0) = b'$}
+  \AxiomC{$a = \Obj 0$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$(b' + \Obj 0) = \Obj 0$}
+  \doubleLine
+  \UnaryInfC{$\Obj 0 = (b' + \Obj 0)$}
+      \insertBetweenHyps{\hskip -.5em}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\Obj 0 = b'$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+Arani !!{derivation} iki~$\delta_3$. (Kita wis nyingkat !!{derivation} saka
+$\Obj 0 = (b' + \Obj 0)$ saka $(b' + \Obj 0) = \Obj 0$ nganggo garis inferènsi
+rangkep.)
+
+Kasus 2: Buktèkna $\lfalse$ saka $\lexists[y][a = y']$ lan
+$\eq[(b'+a)][\Obj 0]$ (lan aksioma $Q_2$, $Q_6$). Luwih dhisik kita nuduhaké carané
+nderivasi $\lfalse$ saka $\eq[a][c']$ lan $\eq[(b'+a)][\Obj 0]$.
+\begin{prooftree}\footnotesize
+  \AxiomC{$\lforall[x][\lnot \Obj 0 = x']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lnot \Obj 0 = (b'+c)'$}
+  \AxiomC{$a = c'$}
+  \AxiomC{$(b'+a) = \Obj 0$}
+  \RightLabel{\Elim=}
+          \insertBetweenHyps{\hskip -.3em}
+  \BinaryInfC{$\Obj (b'+c') = \Obj 0$}
+  \AxiomC{$\lforall[x][\lforall[y][(x+y') = (x+y)']]$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\lforall[y][(b'+y') = (b'+y)']$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$(b' + c') = (b'+c)'$}
+  \RightLabel{\Elim=}
+        \insertBetweenHyps{\hskip .5em}
+  \BinaryInfC{$\Obj 0 = (b' + c)'$}
+  \RightLabel{\Elim\lnot}
+          \insertBetweenHyps{\hskip -.5em}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+Arani iki $\delta_4$. Kita olèh !!{derivation} $\delta_5$ kang dibutuhaké kanthi
+ngetrapaké $\Elim\lexists$ lan mbubaraké asumsi $\eq[a][c']$:
+\begin{prooftree}
+  \AxiomC{$\lexists[y][a=y']$}
+  \AxiomC{$\Discharge{a = c'}{6} \quad \eq[(b'+a)][\Obj 0]$}
+  \RightLabel{$\delta_4$}
+  \DeduceC{$\lfalse$}
+  \DischargeRule{\Elim\exists}{6}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+
+  
+Kanthi nggabungaké kabèh, bukti jangkepé katon kaya mangkéné:
+\begin{prooftree}\footnotesize
+  \AxiomC{$\Discharge{\lexists[z][(z' + a) = \Obj 0]}{2}$}
+  \AxiomC{$\begin{gathered}
+  \lforall[x][(x = 0 \lor {}]\\
+  \lexists[y][(a = y')])
+  \end{gathered}$}
+  \RightLabel{\Elim\lforall}
+  \UnaryInfC{$\begin{gathered}a = 0 \lor {}\\
+  \lexists[y][(a = y')]
+  \end{gathered}$}
+  \AxiomC{$\begin{gathered}[b]
+      \Discharge{a = \Obj 0}{7} \\
+      \Discharge{(b'+a) = \Obj 0}{3}
+      \end{gathered}$}
+    \RightLabel{$\delta_3$}
+    \DeduceC{$\lfalse$}
+    \AxiomC{$\begin{gathered}[b]
+        \Discharge{\lexists[y][a=y']}{7} \\
+        \Discharge{(b'+a) = \Obj 0}{3}
+        \end{gathered}$\quad}
+    \RightLabel{$\delta_5$}
+    \DeduceC{$\lfalse$}
+    \DischargeRule{\Elim\lor}{7}
+    \insertBetweenHyps{\hskip -.5em}
+    \TrinaryInfC{$\lfalse$}
+    \RightSubproofLabel{$\delta_2$}
+    \DischargeRule{\Elim\exists}{3}
+    \BinaryInfC{$\lfalse$}
+  \DischargeRule{\Intro\lnot}{2}
+  \UnaryInfC{$\lnot\lexists[z][(z' + a) = \Obj 0]$}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\lnot a<\Obj 0$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[x][\lnot x < \Obj 0]$}
+\end{prooftree}
+\end{proof}
+
+Ing bukti \olref[inc][inp][ros]{thm:rosser}, kita netepaké
+$\ORProv(y)$ minangka \[\lexists[x][(\OPrf(x, y) \land \lforall[z][(z < x
+    \lif \lnot \ORefut(z, y))])].\] $\OPrf(x,y)$ iku formula
+kang merepresentasikaké relasi bukti saka~$\Th{T}$ (ekstensi kang konsistèn
+lan bisa diaksiomatisasi saka~$\Th{Q}$) ing $\Th{Q}$, lan $\ORefut(z, y)$
+iku formula kang merepresentasikaké relasi bantahan. Iki tegesé
+yèn manawa $n$ iku wilangan G\"odel saka bukti kanggo~$!A$, mula $\Th{Q} \Proves
+\OPrf(\num{n}, \gn{!A})$, lan yèn ora, $\Th{Q} \Proves
+\lnot\OPrf(\num{n}, \gn{!A})$. Mangkono uga, yèn $n$ iku wilangan G\"odel
+saka bukti kanggo $\lnot !A$, mula $\Th{Q} \Proves \ORefut(\num{n},
+\gn{!A})$, lan yèn ora, $\Th{Q} \Proves \lnot\ORefut(\num{n},
+\gn{!A})$. Kita migunakaké Lema Diagonal kanggo nemokaké ukara $!R$ saéngga
+$\Th{Q} \Proves !R \liff \lnot \ORProv(\gn{!R})$. Teorema Rosser
+nyatakaké yèn $\Th{T} \Proves/ !R$ lan $\Th{T} \Proves/ \lnot !R$. Kaloro
+pratélan iku dibuktèkaké sacara ora langsung: kita nuduhaké yèn manawa $\Th{T} \Proves !R$,
+$\Th{T}$ ora konsistèn, yaiku, $\Th{T} \Proves \lfalse$, lan mangkono uga
+yèn $\Th{T} \Proves \lnot !R$.
+
+\begin{proof}[Bukti saka {\olref[inc][inp][ros]{thm:rosser}}]
+Kapisan kita mbuktèkaké sawetara bab ngenani~$<$. Miturut
+\olref[inc][req][min]{lem:less-nsucc}, kita ngerti yèn $\Th{Q} \Proves
+\lforall[x][(x < \num {n+1} \lif (\eq[x][\Obj 0] \lor \dots \lor
+  \eq[x][\num n]))]$ kanggo saben~$n$. Mula mesthi waé uga (yèn $n>1$),
+$\Th{Q} \Proves \lforall[x][(x < \num {n} \lif (\eq[x][\Obj 0] \lor
+  \dots \lor \eq[x][\num{n-1}]))]$. Kita bisa migunakaké iki kanggo nderivasi
+$\eq[a][\Obj 0] \lor \dots \lor \eq[a][\num{n-1}]$ saka $a < \num{n}$:
+\begin{prooftree}
+  \AxiomC{$a < \num{n}$}
+  \AxiomC{}
+  \DeduceC{$\lforall[x][(x < \num{n} \lif (x = \num{0} \lor 
+      \dots \lor x = \num{n-1}))]$}
+  \RightLabel{\Elim\forall}
+  \UnaryInfC{$a < \num{n} \lif (a = \num{0} \lor 
+      \dots \lor a = \num{n-1})$}
+  \RightLabel{\Elim\lif}
+  \BinaryInfC{$a = \num{0} \lor \dots \lor a = \num{n-1}$}
+\end{prooftree}
+Ayo diarani !!{derivation} iki $\lambda_1$.
+
+Saiki, kanggo nuduhaké yèn $\Th{T} \Proves/ !R$, kita ngupamakaké yèn $\Th{T}
+\Proves !R$ (kanthi !!a{derivation}~$\delta$) lan nuduhaké yèn $\Th{T}$ banjur
+bakal ora konsistèn. Tetepna $n$ dadi wilangan G\"odel
+saka~$\delta$. Amarga $\OPrf$ merepresentasikaké relasi bukti ing~$\Th{Q}$,
+ana !!a{derivation}~$\delta_1$ kanggo $\OPrf(\num{n},
+\gn{!R})$. Sabanjuré, ora ana $k < n$ kang dadi wilangan G\"odel saka
+bantahan tumrap~$!R$ amarga $\Th{T}$ diupamakaké konsistèn, mula kanggo
+saben $k < n$, $\Th{Q} \Proves \lnot \ORefut(\num{k}, \gn{!R})$; tetepna
+$\rho_k$ dadi !!{derivation} kang cocog. Kita olèh !!a{derivation} kanggo
+$\ORProv(\gn{!R})$:
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\delta_1$}
+  \DeduceC{$\OPrf(\num{n}, \gn{!R})$}
+
+  \AxiomC{$\Discharge{a < \num{n}}{1}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]
+      a= \num{0} \lor \dots {} \\
+      {} \lor a = \num{n-1}
+      \end{gathered}$}
+  \AxiomC{$\dots$}
+
+  \AxiomC{$\Discharge{a=\num{k}}{2}$}
+  \AxiomC{}
+  \RightLabel{$\rho_k$}
+  \DeduceC{$\lnot \ORefut(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \AxiomC{$\dots$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \doubleLine
+  \insertBetweenHyps{\hskip -1pt}
+  \QuaternaryInfC{$\lnot \ORefut(a, \gn{!R})$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$a < \num{n} \lif \lnot \ORefut(a, \gn{!R})$}
+  \RightLabel{\Intro\lforall}
+  \UnaryInfC{$\lforall[z][(z < \num{n} \lif \lnot \ORefut(z, \gn{!R}))]$}
+
+    \insertBetweenHyps{\hskip -5pt}
+  \RightLabel{\Intro\land}
+  \BinaryInfC{$\OPrf(\num{n}, \gn{!R}) \land \lforall[z][(z < \num{n} \lif \lnot \ORefut(\num{z}, \gn{!R}))]$}
+  \RightLabel{\Intro\lexists}
+  \UnaryInfC{$\lexists[x][(\OPrf(x, \gn{!R}) \land \lforall[z][(z < x \lif \lnot \ORefut(z, \gn{!R}))])]$}
+\end{prooftree}
+(Kita nyingkat panrapan bola-bali saka $\Elim\lor$ dadi $\Elim\lor^*$
+ing dhuwur.) Kita wis nuduhaké yèn manawa $\Th{T} \Proves !R$, bakal ana
+!!a{derivation} kanggo~$\ORProv(\gn{!R})$. Banjur, amarga $\Th{T} \Proves R \liff
+\lnot \ORProv(\gn{!R})$, uga $\Th{T} \Proves \ORProv(\gn{!R}) \lif
+\lnot R$, kita bakal olèh $\Th{T} \Proves \lnot !R$ lan $\Th{T}$ bakal
+ora konsistèn.
+
+Saiki ayo kita tuduhaké yèn $\Th{T} \Proves/ \lnot !R$. Manèh, upamakna iku
+kelakon. Mula ana !!a{derivation} $\rho$ kanggo $\lnot !R$ mawa wilangan G\"odel
+$m$---bantahan tumrap~$!R$---lan mula $\Th{Q} \Proves
+\ORefut(\num{m}, \gn{!R})$ lumantar !!a{derivation}~$\rho_1$. Amarga kita ngupamakaké
+$\Th{T}$ konsistèn, $\Th{T} \Proves/ !R$. Mula kanggo kabèh $k$, $k$ iku
+dudu wilangan G\"odel saka !!a{derivation} kanggo~$!R$, lan akibaté $\Th{Q} \Proves \lnot
+\OPrf(\num{k}, \gn{!R})$ lumantar !!a{derivation}~$\pi_k$. Dadi kita olèh:
+  
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_2$}
+  \DeduceC{$\begin{gathered}[b] a = \num{0} \lor \dots \lor\\
+      a = \num{m} \lor \num{m} < a\end{gathered}$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\begin{gathered}\Discharge{\OPrf(a, \gn{!R})}{1}\\
+    \Discharge{a = \num{k}}{2}\end{gathered}$}
+  \RightLabel{$\pi_k'$}
+  \DeduceC{$\lfalse$}
+  \RightLabel{$\lfalse_I$}
+  \UnaryInfC{$\num{m}<a$}
+  \AxiomC{$\dots$}
+  \AxiomC{$\Discharge{\num{m} < a}{2}$}
+  \DischargeRule{$\Elim\lor^*$}{2}
+  \insertBetweenHyps{\hspace{-.1em}}
+  \doubleLine
+  \QuinaryInfC{$\num{m} < a$}
+  \AxiomC{}
+  \RightLabel{$\rho_1$}
+  \DeduceC{$\ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\land}
+    \insertBetweenHyps{\hspace{-.1em}}
+  \BinaryInfC{$\num{m}
+    < a \land \ORefut(\num{m}, \gn{!R})$}
+  \RightLabel{\Intro\exists}
+  \UnaryInfC{$\exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \DischargeRule{\Intro\lif}{1}
+  \UnaryInfC{$\OPrf(a, \gn{!R}) \lif \exists z(z
+    < a \land \ORefut(z, \gn{!R}))$}
+  \RightLabel{\Intro\forall}
+  \UnaryInfC{$\forall x(\OPrf(x, \gn{!R}) \lif \exists z(z
+    < x \land \ORefut(z, \gn{!R})))$}
+  \DeduceC{$\lnot\exists x(\OPrf(x, \gn{!R}) \land \forall z(z
+    < x \lif \lnot \ORefut(z, \gn{!R})))$}
+\end{prooftree}
+ing ngendi $\pi_k'$ iku !!{derivation}
+\begin{prooftree}
+  \AxiomC{}
+  \RightLabel{$\pi_k$}
+  \DeduceC{$\lnot \OPrf(\num{k}, \gn{!R})$}
+  \AxiomC{$a = \num{k}$}
+  \AxiomC{$\OPrf(a, \gn{!R})$}
+  \RightLabel{\Elim=}
+  \BinaryInfC{$\OPrf(\num{k}, \gn{!R})$}
+  \RightLabel{\Elim\lnot}
+  \BinaryInfC{$\lfalse$}
+\end{prooftree}
+lan $\lambda_2$ yaiku
+\begin{prooftree}\footnotesize
+  \AxiomC{}
+  \RightLabel{$\lambda_3$}
+  \DeduceC{$\begin{gathered}[b](a < \num{m} \lor {}\\a = \num{m}) \lor {}\\ \num{m} < a\end{gathered}$}
+
+  \AxiomC{$\Discharge{a < \num{m}}{3}$}
+  \RightLabel{$\lambda_1$}
+  \DeduceC{$\begin{gathered}[b]a = \num{0} \lor \dots \lor {}\\
+  a = \num{m-1}\end{gathered}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  \AxiomC{$\Discharge{a = \num{m}}{3}$}
+  %\RightLabel{\Intro\lor}
+  \doubleLine
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+  
+  \AxiomC{$\Discharge{\num{m} < a}{3}$}
+  \doubleLine
+  \RightLabel{$\Intro\lor^*$}
+  \UnaryInfC{$\begin{gathered}[b]
+      a = \num{0} \lor \dots \lor \\
+      a = \num{m} \lor \num{m} < a
+    \end{gathered}$}
+
+  %\insertBetweenHyps{\hskip 5pt}
+  \doubleLine
+  \DischargeRule{$\Elim\lor^2$}{3}
+  \QuaternaryInfC{$a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$}
+\end{prooftree}
+(Ana !!{derivation} $\lambda_3$ miturut
+\olref[inc][req][min]{lem:trichotomy}. Kita nyingkat panggunaan bola-bali saka
+$\Intro\lor$ dadi $\Intro\lor^*$ lan panggunaan rangkep saka $\Elim\lor$ kanggo
+nderivasi $a = \num{0} \lor \dots \lor a = \num{m} \lor \num{m} < a$ saka
+$(a < \num{m} \lor a = \num{m}) \lor \num{m} < a$ minangka $\Elim\lor^2$.)
+\end{proof}
+
+\OLEndChapterHook
+
+

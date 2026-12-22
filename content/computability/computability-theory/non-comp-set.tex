@@ -7,74 +7,74 @@
 \begin{document}
 
 \olfileid[jv]{cmp}{thy}{ncp}
-\olsection{Ana Himpunan kang Ora Komputabel}
+\olsection{Ana Himpunan kang Ora Komputabèl}
 
 
-Ing ndhuwur wis kita deleng yen saben himpunan
-komputabel bisa dienumerasi sacara komputabel.
-Apa kosok baline uga bener? Ing ngisor iki
-dituduhake yen sacara umum ora bener.
+Ing ndhuwur wis kita deleng yèn saben himpunan
+komputabèl bisa dienumerasi sacara komputabèl.
+Apa kosok baliné uga bener? Ing ngisor iki
+dituduhaké yèn sacara umum ora bener.
 
 \begin{thm}\ollabel{thm:K-0}
 Tetepna $K_0$ minangka himpunan
 $\Setabs{\tuple{e, x}}{\cfind{e}(x) \fdefined}$.
-Mula $K_0$ bisa dienumerasi sacara komputabel
-nanging ora komputabel.
+Mula $K_0$ bisa dienumerasi sacara komputabèl
+nanging ora komputabèl.
 \end{thm}
 
 \begin{proof}
-Kanggo ndeleng yen $K_0$ bisa dienumerasi
-sacara komputabel, gatekna yen himpunan iku
-domain fungsi~$f$ kang ditegesi minangka
+Kanggo ndeleng yèn $K_0$ bisa dienumerasi
+sacara komputabèl, gatèkna yèn himpunan iku
+ranah fungsi~$f$ kang ditegesi minangka
 \[
 f(z) = \umin{y}{(\len{z} = 2 \land T((z)_0, (z)_1, y))}.
 \]
-Sebab, yen $\cfind{e}(x)$ ditegesi,
-$f(\tuple{e, x})$ nemokake rerangken
-komputasi kang mandheg; yen
+Sebab, yèn $\cfind{e}(x)$ ditegesi,
+$f(\tuple{e, x})$ nemokaké rerangkèn
+komputasi kang mandheg; yèn
 $\cfind{e}(x)$ ora ditegesi, semono uga
-$f(\tuple{e, x})$; lan yen $z$ malah ora
+$f(\tuple{e, x})$; lan yèn $z$ malah ora
 ngode pasangan, $f(z)$ uga ora ditegesi.
 
-Kasunyatan yen $K_0$ ora komputabel yaiku
-ora bisane masalah mandheg diputusake,
+Kasunyatan yèn $K_0$ ora komputabèl yaiku
+ora bisané masalah mandheg diputusaké,
 \olref[hlt]{thm:halting-problem}.
 \end{proof}
 
 Himpunan $K_0$ yaiku himpunan pasangan
-$\tuple{e,x}$ kang ndadekake
+$\tuple{e,x}$ kang ndadèkaké
 $\cfind{e}(x) \fdefined$, yaiku
-$\tuple{e,x} \in K_0$ yen lan mung yen
+$\tuple{e,x} \in K_0$ yèn lan mung yèn
 $\cfind{e}$ ditegesi (mandheg) ing
-input~$x$. Mula himpunan iki uga diarani
+masukan~$x$. Mula himpunan iki uga diarani
 ``himpunan mandheg''. Himpunan
 $K = \Setabs{e}{\cfind{e}(e) \fdefined}$
-yaiku ``himpunan mandheg ing indekse dhewe''.
-Himpunan iki kerep digunakake minangka
-conto baku himpunan kang ora bisa diputusake.
+yaiku ``himpunan mandheg ing indèksé dhéwé''.
+Himpunan iki kerep digunakaké minangka
+tuladha baku himpunan kang ora bisa diputusaké.
 
 \begin{thm}\ollabel{thm:K}
-Himpunan mandheg ing indekse dhewe
+Himpunan mandheg ing indèksé dhéwé
 $K = \Setabs{e}{\cfind{e}(e) \fdefined}$
-iku !!{c.e.} nanging ora bisa diputusake.
+iku !!{c.e.} nanging ora bisa diputusaké.
 \end{thm}
 
 \begin{proof}
-  Upamane $K$ bisa diputusake, yaiku fungsi
-  karakteristike $\Char{K}$ komputabel. Tetepna
+  Upamané $K$ bisa diputusaké, yaiku fungsi
+  karakteristiké $\Char{K}$ komputabèl. Tetepna
   \[d(e) = \begin{cases}
-  1 & \text{yen\/ $\Char{K}(e) = 0$}\\
-  \fundefined & \text{yen ora.}
+  1 & \text{yèn\/ $\Char{K}(e) = 0$}\\
+  \fundefined & \text{yèn ora.}
   \end{cases}
   \] 
-  Tetepna $k$ minangka indeks~$d$, yaiku
+  Tetepna $k$ minangka indèks~$d$, yaiku
   $d \simeq \cfind{k}$. Mula $d(k)
   \simeq \cfind{k}(k)$. Iki nalisir
-  kasunyatan yen $d(k) \fdefined$ yen lan
-  mung yen $\cfind{k}(k) \fundefined$,
+  kasunyatan yèn $d(k) \fdefined$ yèn lan
+  mung yèn $\cfind{k}(k) \fundefined$,
   kang manut saka definisi~$d$.
 
-  $K$ minangka domain $f(x) = \umin{y}{T(x,x,y)}$
+  $K$ minangka ranah $f(x) = \umin{y}{T(x,x,y)}$
   mula uga !!{c.e.}
 \end{proof}
 

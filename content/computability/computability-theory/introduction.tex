@@ -11,77 +11,77 @@
 
 Cabang logika kang diarani \emph{teori komputabilitas}
 nyinaoni perkara komputabilitas, utawa komputabilitas
-relatif, saka fungsi lan himpunan. Pangaribawane
-Kleene katon saka kasunyatan yen bidang iki biyen
-diarani \emph{teori rekursi}, lan saiki jeneng loro-lorone
-lumrah digunakake.
+relatif, saka fungsi lan himpunan. Pangaribawané
+Kleene katon saka kasunyatan yèn bidang iki biyèn
+diarani \emph{teori rekursi}, lan saiki jeneng loro-loroné
+lumrah digunakaké.
 
 Fungsi~$f\colon \Nat \pto \Nat$ kita arani
-\emph{komputabel parsial} yen bisa diitung ing
-sawenehing model komputasi. Ing bab iki model kang dimaksud yaiku model komputasi klasik efektif standar, kaya mesin Turing lan fungsi rekursif parsial, kang ngitung golongan fungsi padha. Yen $f$ total, kita
-cukup nyebut $f$~\emph{komputabel}. Relasi~$R$
-kang fungsi karakteristike~$\Char{R}$ komputabel
-uga diarani komputabel. Yen $f$ lan~$g$ fungsi
+\emph{komputabèl parsial} yèn bisa diitung ing
+sawenèhing modèl komputasi. Yèn $f$ total, kita
+cukup nyebut $f$~\emph{komputabèl}. Relasi~$R$
+kang fungsi karakteristiké~$\Char{R}$ komputabèl
+uga diarani komputabèl. Yèn $f$ lan~$g$ fungsi
 parsial, kita nulis $f(x) \fdefined$ kanggo
-nyatakake yen $f$ ditegesi ing~$x$, yaiku
-$x$~kalebu domain~$f$; lan $f(x) \fundefined$
-kanggo nyatakake kosok baline, yaiku $f$
-ora ditegesi ing~$x$. Kita nggunakake
-$f(x) \simeq g(x)$ kanggo nyatakake yen
-$f(x)$ lan $g(x)$ kalorone ora ditegesi,
-utawa kalorone ditegesi lan padha.
+nyatakaké yèn $f$ ditegesi ing~$x$, yaiku
+$x$~kalebu ranah~$f$; lan $f(x) \fundefined$
+kanggo nyatakaké kosok baliné, yaiku $f$
+ora ditegesi ing~$x$. Kita nggunakaké
+$f(x) \simeq g(x)$ kanggo nyatakaké yèn
+$f(x)$ lan $g(x)$ kaloroné ora ditegesi,
+utawa kaloroné ditegesi lan padha.
 
 Teori komputabilitas bisa ditliti tanpa kudu
-ngrujuk marang model komputasi tartamtu.
-Kanggo iki, dibuktekake yen ana fungsi
-komputabel parsial universal~$\fn{Un}(k, x)$.
-Iki ndadekake fungsi komputabel parsial bisa
-dienumerasi. Kita nggunakake notasi~$\cfind{k}$
-kanggo fungsi komputabel parsial unèr kang
+ngrujuk marang modèl komputasi tartamtu.
+Kanggo iki, dibuktèkaké yèn ana fungsi
+komputabèl parsial universal~$\fn{Un}(k, x)$.
+Iki ndadèkaké fungsi komputabèl parsial bisa
+dienumerasi. Kita nggunakaké notasi~$\cfind{k}$
+kanggo fungsi komputabèl parsial unèr kang
 kaparingi urutan kaping~$k$, kang ditegesi
-dening $\cfind{k}(x) \simeq \fn{Un}(k, x)$.
-(Kleene nggunakake $\{ k \}$ kanggo tujuan
+déning $\cfind{k}(x) \simeq \fn{Un}(k, x)$.
+(Kleene nggunakaké $\{ k \}$ kanggo tujuan
 iki, nanging notasi kasebut saiki luwih
-arang digunakake.) Kanthi rada luwih umum,
+arang digunakaké.) Kanthi rada luwih umum,
 kita bisa ngenumerasi kanthi seragam fungsi
-komputabel parsial kanthi aritas sembarang,
-lan nggunakake $\cfind{k}[n]$ kanggo fungsi
+komputabèl parsial kanthi aritas sembarang,
+lan nggunakaké $\cfind{k}[n]$ kanggo fungsi
 rekursif parsial kaping~$k$ kanthi aritas~$n$.
 
-Yen $f(\vec x, y)$ fungsi total utawa parsial,
+Yèn $f(\vec x, y)$ fungsi total utawa parsial,
 mula $\umin{y}{f
 (\vec x, y)}$ iku fungsi saka~$\vec x$ kang
-ngasilake~$y$ paling cilik kang ndadekake
-$f(\vec x, y) = 0$, kanthi syarat kabeh
+ngasilaké~$y$ paling cilik kang ndadèkaké
+$f(\vec x, y) = 0$, kanthi syarat kabèh
 $f(\vec x, 0)$, \dots, $f(\vec x, y-1)$
-ditegesi; yen ora ana $y$ kaya mangkono,
+ditegesi; yèn ora ana $y$ kaya mangkono,
 $\umin{y}{f (\vec x, y)}$ ora ditegesi.
-Yen $R(\vec x, y)$ relasi, $\umin{y}{R(\vec x, y)}$
+Yèn $R(\vec x, y)$ relasi, $\umin{y}{R(\vec x, y)}$
 ditegesi minangka~$y$ paling cilik kang
-ndadekake $R(\vec x, y)$ bener; kanthi
+ndadèkaké $R(\vec x, y)$ bener; kanthi
 tembung liya, $y$ paling cilik kang
-ndadekake $1 \tsub \Char{R}(\vec x, y) = 0$.
+ndadèkaké $1 \tsub \Char{R}(\vec x, y) = 0$.
 
-Kanggo nuduhake yen fungsi iku komputabel,
+Kanggo nuduhaké yèn fungsi iku komputabèl,
 ana rong cara kang bisa ditempuh:
 \begin{enumerate}
-\item Kanthi tliti: jlentrehna mesin Turing
-  utawa fungsi rekursif parsial kanthi eksplisit,
-  banjur tuduhna yen piranti iku ngitung fungsi
+\item Kanthi tliti: jlèntrèhna mesin Turing
+  utawa fungsi rekursif parsial kanthi èksplisit,
+  banjur tuduhna yèn piranti iku ngitung fungsi
   kang dimaksud;
-\item Kanthi informal: jlentrehna algoritma kang
-  ngitung fungsi iku, banjur gunakna tesis Church.
+\item Kanthi informal: jlèntrèhna algoritma kang
+  ngitung fungsi iku, banjur gunakna tèsis Church.
 \end{enumerate}
-Ora ana wates kang cetha antarane rong cara iki;
-jlentrehan algoritma kang rinci kudune menehi
-katrangan cukup supaya lumayan cetha carane,
-saora-orane sacara prinsip, ngrancang mesin
-Turing utawa rerangken definisi rekursif parsial
+Ora ana wates kang cetha antarané rong cara iki;
+jlèntrèhan algoritma kang rinci kuduné mènèhi
+katrangan cukup supaya lumayan cetha carané,
+saora-orané sacara prinsip, ngrancang mesin
+Turing utawa rerangkèn definisi rekursif parsial
 kang trep. Definisi kang tliti kanthi lengkap
-biasane ora akeh menehi pangerten, mula kita bakal
-ngupaya nemokake imbangan antarane rong cara
-iki; cekake, kita bakal ngupaya bukti kang
+biasané ora akèh mènèhi pangertèn, mula kita bakal
+ngupaya nemokaké imbangan antarané rong cara
+iki; cekaké, kita bakal ngupaya bukti kang
 intuitif nanging tetep tliti,
-kang nuduhake yen definisi kang presisi bisa disusun.
+kang nuduhaké yèn definisi kang presisi bisa disusun.
 
 \end{document}

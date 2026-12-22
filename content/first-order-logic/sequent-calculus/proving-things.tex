@@ -13,69 +13,69 @@
 \olsection{Tuladha \usetoken{P}{derivation}}
 
 \begin{ex}
-Wenehana $\Log{LK}$-!!{derivation} kanggo sekuen $!A \land !B \Sequent !A$.
+Wènèhana $\Log{LK}$-!!{derivation} kanggo sekuen $!A \land !B \Sequent !A$.
 
-Kita miwiti kanthi nulis sekuen-pungkasan kang dikarepake ing sisih
+Kita miwiti kanthi nulis sekuen-pungkasan kang dikarepaké ing sisih
 paling ngisor !!{derivation}.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$!A\land !B \fCenter !A$
 \end{prooftree}
-Sabanjure, kita kudu nemtokake jinis inferensi kang bisa nduweni
-sekuen ngisor kanthi wujud iki. Iki bisa wae aturan struktural, nanging
-becike kita miwiti kanthi nggoleki aturan logis. Konektif logis
-siji-sijine kang muncul ing sekuen ngisor yaiku $\land$, mula kita
-nggoleki aturan $\land$, lan amarga simbol $\land$ muncul ing
-anteseden, kita nggatekake aturan \LeftR{\land}.
+Sabanjuré, kita kudu nemtokaké jinis inferènsi kang bisa nduwèni
+sekuen ngisor kanthi wujud iki. Iki bisa waé aturan struktural, nanging
+beciké kita miwiti kanthi nggolèki aturan logis. Konektif logis
+siji-sijiné kang muncul ing sekuen ngisor yaiku $\land$, mula kita
+nggolèki aturan $\land$, lan amarga simbol $\land$ muncul ing
+antesèden, kita nggatèkaké aturan \LeftR{\land}.
 \begin{prooftree}
 \AxiomC{}
 \RightLabel{\LeftR{\land}}
 \UnaryInf$!A\land !B \fCenter !A$
 \end{prooftree}
-Ana rong pilihan kanggo sekuen ndhuwur ing inferensi
+Ana rong pilihan kanggo sekuen ndhuwur ing inferènsi
 \LeftR{\land}: sekuen ndhuwur iku bisa $!A \Sequent !A$, utawa $!B
 \Sequent !A$. Temenan, $!A \Sequent !A$ iku sekuen wiwitan (iki
-apik), dene $!B \Sequent !A$ ora mesthi bisa diderivasi. Kita ngisi
+apik), déné $!B \Sequent !A$ ora mesthi bisa diderivasi. Kita ngisi
 sekuen ndhuwur:
 \begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\land}}
 \UnaryInf$!A\land !B \fCenter !A$
 \end{prooftree}
-Saiki kita duwe $\Log{LK}$-!!{derivation} kang bener kanggo sekuen $!A
+Saiki kita duwé $\Log{LK}$-!!{derivation} kang bener kanggo sekuen $!A
 \land !B \Sequent !A$.
 \end{ex}
 
 \begin{ex}
-Wenehana $\Log{LK}$-!!{derivation} kanggo sekuen $\lnot !A \lor !B
+Wènèhana $\Log{LK}$-!!{derivation} kanggo sekuen $\lnot !A \lor !B
 \Sequent !A \lif !B$.
 
-Miwitia kanthi nulis sekuen-pungkasan kang dikarepake ing sisih paling
+Miwitia kanthi nulis sekuen-pungkasan kang dikarepaké ing sisih paling
 ngisor !!{derivation}.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$\lnot !A \lor !B \fCenter !A \lif !B$
 \end{prooftree}
-Kanggo nemokake aturan logis kang bisa ngasilake sekuen-pungkasan iki,
-kita ndeleng konektif logis ing jerone: $\lnot$, $\lor$, lan $\lif$.
-Saiki kita mung nggatekake $\lor$ lan $\lif$ amarga kalorone iku
-!!{main operator}s saka !!{sentence}s ing sekuen-pungkasan, dene
-$\lnot$ ana ing jangkauan konektif liyane, mula bakal ditangani
-mengko. Dadi, pilihan aturan logis kanggo inferensi pungkasan yaiku
-aturan \LeftR{\lor} lan aturan \RightR{\lif}. Sejatine kita bisa milih
-salah siji, nanging ayo milih aturan \RightR{\lif} (saora-orane amarga
+Kanggo nemokaké aturan logis kang bisa ngasilaké sekuen-pungkasan iki,
+kita ndeleng konektif logis ing jeroné: $\lnot$, $\lor$, lan $\lif$.
+Saiki kita mung nggatèkaké $\lor$ lan $\lif$ amarga kaloroné iku
+!!{main operator}s saka !!{sentence}s ing sekuen-pungkasan, déné
+$\lnot$ ana ing cakupan konektif liyané, mula bakal ditangani
+mengko. Dadi, pilihan aturan logis kanggo inferènsi pungkasan yaiku
+aturan \LeftR{\lor} lan aturan \RightR{\lif}. Sejatiné kita bisa milih
+salah siji, nanging ayo milih aturan \RightR{\lif} (saora-orané amarga
 aturan iki ngidini kita nundha mecah dadi rong cabang). Miturut wujud
-inferensi \RightR{\lif} kang bisa ngasilake sekuen ngisor iki,
-wujude kudu kaya mangkene:
+inferènsi \RightR{\lif} kang bisa ngasilaké sekuen ngisor iki,
+wujudé kudu kaya mangkéné:
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}} \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
 
-Yen $\lnot !A \lor !B$ dipindhah menyang pucuk kiwa anteseden, kita
-bisa ngetrapake aturan \LeftR{\lor}. Miturut skemane, inferensi iki
-kudu pecah dadi rong sekuen ndhuwur kaya mangkene:
+Yèn $\lnot !A \lor !B$ dipindhah menyang pucuk kiwa antesèden, kita
+bisa ngetrapaké aturan \LeftR{\lor}. Miturut skemané, inferènsi iki
+kudu pecah dadi rong sekuen ndhuwur kaya mangkéné:
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$\lnot !A, !A \fCenter !B$
@@ -88,8 +88,8 @@ kudu pecah dadi rong sekuen ndhuwur kaya mangkene:
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
-Elinga yen kita ngupaya nglacak munggah nganti tekan sekuen wiwitan;
-kayane kita wis cedhak!{} Cabang tengen mung kurang siji pelemahan lan
+Élinga yèn kita ngupaya nglacak munggah nganti tekan sekuen wiwitan;
+kayané kita wis cedhak!{} Cabang tengen mung kurang siji pelemahan lan
 siji pertukaran saka sekuen wiwitan, banjur cabang iku rampung:
 \begin{prooftree}
 \AxiomC{}
@@ -107,9 +107,9 @@ siji pertukaran saka sekuen wiwitan, banjur cabang iku rampung:
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
 
-Saiki delengen cabang kiwa. Konektif logis siji-sijine ing sembarang
-!!{sentence} yaiku simbol $\lnot$ ing !!{sentence}s anteseden, mula
-kita nggatekake salah siji panrapan aturan \LeftR{\lnot}.
+Saiki delengen cabang kiwa. Konektif logis siji-sijiné ing sembarang
+!!{sentence} yaiku simbol $\lnot$ ing !!{sentence}s antesèden, mula
+kita nggatèkaké salah siji panrapan aturan \LeftR{\lnot}.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ !A \fCenter !B, !A$
@@ -127,8 +127,8 @@ kita nggatekake salah siji panrapan aturan \LeftR{\lnot}.
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
 \end{prooftree}
-Kaya nalika ngrampungake cabang tengen, kita mung kurang siji
-pelemahan lan siji pertukaran kanggo ngrampungake cabang kiwa iki.
+Kaya nalika ngrampungaké cabang tengen, kita mung kurang siji
+pelemahan lan siji pertukaran kanggo ngrampungaké cabang kiwa iki.
 \begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\RightR{\Weakening}}
@@ -152,18 +152,18 @@ pelemahan lan siji pertukaran kanggo ngrampungake cabang kiwa iki.
 \end{ex}
 
 \begin{ex}
-Wenehana $\Log{LK}$-!!{derivation} kanggo sekuen $\lnot !A \lor \lnot !B
+Wènèhana $\Log{LK}$-!!{derivation} kanggo sekuen $\lnot !A \lor \lnot !B
 \Sequent \lnot (!A \land !B)$
 
-Kanthi teknik ing ndhuwur, kita miwiti kanthi nulis sekuen-pungkasan
-kang dikarepake ing sisih paling ngisor.
+Kanthi tèknik ing ndhuwur, kita miwiti kanthi nulis sekuen-pungkasan
+kang dikarepaké ing sisih paling ngisor.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ \lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B) $
 \end{prooftree}
 Konektif utama saka !!{sentence}s ing sekuen-pungkasan yaiku simbol
-$\lor$ lan simbol $\lnot$. Ing kene aturan \LeftR{\lor} utawa aturan
-\RightR{\lnot} bisa ditrapake, nanging kita miwiti nganggo aturan
+$\lor$ lan simbol $\lnot$. Ing kéné aturan \LeftR{\lor} utawa aturan
+\RightR{\lnot} bisa ditrapaké, nanging kita miwiti nganggo aturan
 \RightR{\lnot} amarga sauntara ora perlu mecah dadi rong cabang:
 \begin{prooftree}
 \AxiomC{}
@@ -172,10 +172,10 @@ $\lor$ lan simbol $\lnot$. Ing kene aturan \LeftR{\lor} utawa aturan
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
 Saiki kita bisa milih aturan \LeftR{\land} utawa \LeftR{\lor}. Ayo
-deleng apa kang kelakon yen aturan \LeftR{\land} ditrapake: kita bisa
+deleng apa kang kelakon yèn aturan \LeftR{\land} ditrapaké: kita bisa
 miwiti saka sekuen $!A, \lnot !A \lor !B \Sequent \quad$ utawa
 sekuen $!B, \lnot !A \lor !B \Sequent \quad$. Amarga
-!!{derivation} iku simetris tumrap $!A$ lan $!B$, ayo milih kang
+!!{derivation} iku simètris tumrap $!A$ lan $!B$, ayo milih kang
 kapisan.
 \begin{prooftree}
 \AxiomC{}
@@ -185,7 +185,7 @@ kapisan.
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
-Nalika terus ngisi !!{derivation}, kita weruh yen ana masalah:
+Nalika terus ngisi !!{derivation}, kita weruh yèn ana masalah:
 \begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\LeftR{\lnot}}
@@ -205,10 +205,10 @@ Nalika terus ngisi !!{derivation}, kita weruh yen ana masalah:
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
 Pucuk cabang tengen ora bisa direduksi manèh lan ora bisa digawa
-menyang sekuen wiwitan nganggo inferensi struktural. Dadi dalan iki
+menyang sekuen wiwitan nganggo inferènsi struktural. Dadi dalan iki
 ora trep. Cetha yèn klèru ngetrapaké aturan \LeftR{\land} mau.
-Yen kita bali menyang langkah sadurunge lan ngetrapake aturan
-\LeftR{\lor} minangka gantiné, asile
+Yèn kita bali menyang langkah sadurungé lan ngetrapaké aturan
+\LeftR{\lor} minangka gantiné, asilé
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$\lnot !A, !A \land !B \fCenter $
@@ -223,7 +223,7 @@ Yen kita bali menyang langkah sadurunge lan ngetrapake aturan
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
-Kanthi ngrampungake saben cabang kaya sadurunge, kita entuk
+Kanthi ngrampungaké saben cabang kaya sadurungé, kita entuk
 \begin{prooftree}
 \Axiom$ !A \fCenter!A$
 \RightLabel{\LeftR{\land}}
@@ -244,15 +244,15 @@ Kanthi ngrampungake saben cabang kaya sadurunge, kita entuk
 \RightLabel{\RightR{\lnot}}
 \UnaryInf$\lnot !A \lor \lnot !B \fCenter \lnot (!A \land !B)$
 \end{prooftree}
-(Ing langkah iki, aturan $\land$ bisa ditrapake luwih ngisor tinimbang
-aturan $\lnot$ lan kita tetep ngasilake !!{derivation} kang bener).
+(Ing langkah iki, aturan $\land$ bisa ditrapaké luwih ngisor tinimbang
+aturan $\lnot$ lan kita tetep ngasilaké !!{derivation} kang bener).
 \end{ex}
 
 \begin{ex}
-Tuladha iki nggunakake aturan kontraksi kanggo njaga salinan
-formula nalika nggoleki bukti.
-Upamana kita arep mbuktekake $\quad \Sequent !A \lor \lnot !A$.
-Ngetrapake $\RightR{\lor}$ kanthi mbalikke bakal menehi salah siji saka
+Tuladha iki nggunakaké aturan kontraksi kanggo njaga salinan
+formula nalika nggolèki bukti.
+Upamana kita arep mbuktèkaké $\quad \Sequent !A \lor \lnot !A$.
+Ngetrapaké $\RightR{\lor}$ kanthi mbalikaké bakal mènèhi salah siji saka
 rong !!{derivation}s iki:
 \begin{prooftree}
 \AxiomC{}
@@ -267,11 +267,11 @@ rong !!{derivation}s iki:
 \RightLabel{\RightR{\lor}}
 \UnaryInf$ \fCenter !A \lor \lnot !A$
 \end{prooftree}
-Wit loro mau durung tekan sekuen wiwitan ing pucuké. Kuncine yaiku mangerteni yen aturan kontraksi ngidini kita
-nggabungake rong salinan saka !!a{sentence} dadi siji---lan nalika
-nggoleki bukti, yaiku lumaku
+Wit loro mau durung tekan sekuen wiwitan ing pucuké. Kunciné yaiku mangertèni yèn aturan kontraksi ngidini kita
+nggabungaké rong salinan saka !!a{sentence} dadi siji---lan nalika
+nggolèki bukti, yaiku lumaku
 saka ngisor menyang ndhuwur, kita bisa nyimpen salinan $!A \lor \lnot
-!A$ ing premis, upamane,
+!A$ ing premis, upamané,
 \begin{prooftree}
 \AxiomC{}
 \UnaryInf$ \fCenter !A \lor \lnot !A, !A$
@@ -280,8 +280,8 @@ saka ngisor menyang ndhuwur, kita bisa nyimpen salinan $!A \lor \lnot
 \RightLabel{\RightR{\Contraction}}
 \UnaryInf$ \fCenter !A \lor \lnot !A$
 \end{prooftree}
-Saiki kita bisa ngetrapake $\RightR{\lor}$ kaping pindho lan uga
-entuk~$\lnot !A$, kang ngasilake !!{derivation} jangkep.
+Saiki kita bisa ngetrapaké $\RightR{\lor}$ kaping pindho lan uga
+entuk~$\lnot !A$, kang ngasilaké !!{derivation} jangkep.
 \begin{prooftree}
 \Axiom$!A \fCenter !A$
 \RightLabel{\RightR{\lnot}}
@@ -298,7 +298,7 @@ entuk~$\lnot !A$, kang ngasilake !!{derivation} jangkep.
 \end{ex}
 
 \begin{prob}
-Wenehana !!{derivation}s kanggo sekuen-sekuen iki:
+Wènèhana !!{derivation}s kanggo sekuen-sekuen iki:
 \begin{enumerate}
 \item $!A \land (!B \land !C) \Sequent (!A \land !B) \land !C$.
 \item $!A \lor (!B \lor !C) \Sequent (!A \lor !B) \lor !C$.
@@ -308,7 +308,7 @@ Wenehana !!{derivation}s kanggo sekuen-sekuen iki:
 \end{prob}
 
 \begin{prob}
-Wenehana !!{derivation}s kanggo sekuen-sekuen iki:
+Wènèhana !!{derivation}s kanggo sekuen-sekuen iki:
 \begin{enumerate}
 \item $(!A \lor !B) \lif !C \Sequent !A \lif !C$.
 \item $(!A \lif !C) \land (!B \lif !C) \Sequent (!A \lor !B) \lif !C$.
@@ -326,7 +326,7 @@ Wenehana !!{derivation}s kanggo sekuen-sekuen iki:
 \end{prob}
 
 \begin{prob}
-Wenehana !!{derivation}s kanggo sekuen-sekuen iki:
+Wènèhana !!{derivation}s kanggo sekuen-sekuen iki:
 \begin{enumerate}
 \item $\lnot(!A \lif !B) \Sequent !A$.
 \item $\lnot(!A \land !B) \Sequent \lnot !A \lor \lnot !B$.

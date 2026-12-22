@@ -10,9 +10,9 @@
 
 \olsection{Aturan lan \usetoken{P}{proof}}
 
-Kita miwiti kanthi menehi sawetara definisi lan netepake tetembungan.
+Kita miwiti kanthi mènèhi sawetara definisi lan netepaké tetembungan.
 
-Contone, gatekna loro aturan ing \Log{G3c} kang ngidini !!{proving}
+Tuladhané, gatèkna loro aturan ing \Log{G3c} kang ngidini !!{proving}
 sekuen kang ngemot $!A \land !B$ saka sekuen kang ngemot $!A$
 lan~$!B$:
 \[
@@ -29,16 +29,13 @@ lan~$!B$:
 \]
 Sekuen ing ndhuwur garis diarani \emph{premis}, lan sekuen ing
 ngisor garis diarani \emph{kesimpulan}. !!{formula}s ing
-$\Gamma$ lan $\Delta$ ing saben aturan diarani \emph{konteks} utawa
+$\Gamma$ lan $\Delta$ ing saben aturan diarani \emph{kontèks} utawa
 \emph{!!{formula}s sisih}. !!{formula} ing kesimpulan kang
-dudu bagean saka konteks diarani !!{formula} \emph{utama},
-lan !!{formula}s ing premis kang dudu bagean saka konteks diarani
+dudu bagéyan saka kontèks diarani !!{formula} \emph{utama},
+lan !!{formula}s ing premis kang dudu bagéyan saka kontèks diarani
 !!{formula}s \emph{aktif} (utawa \emph{pambiyantu}).
-Ing aturan kuantor kang nahan formula utama ing premis,
-salinan formula kuantor mau dibédakaké saka formula instansiasi
-kang aktif.
 
-Aturan kuantor rada luwih rumit. Contone, aturan ing
+Aturan kuantor rada luwih rumit. Tuladhané, aturan ing
 \Log{G1c} kanggo $\lforall$ yaiku:
 \[\Axiom$ !A(t), \Gamma \fCenter \Delta$
 \RightLabel{\LeftR{\lforall}}
@@ -51,38 +48,38 @@ Aturan kuantor rada luwih rumit. Contone, aturan ing
 \DisplayProof
 \]
 Ing aturan \LeftR{\lforall}, !!{formula} aktif yaiku~$!A(t)$,
-kanthi $t$~minangka terma katutup, yaiku terma tanpa variabel.
-Inferensi kaya mangkono bener---tegese cocog karo aturan skematis
-\LeftR{\lforall}---yen ana !!{formula}~$!A$,
-variabel~$x$, lan terma katutup~$t$ kang ndadèkaké
+kanthi $t$~minangka terma katutup, yaiku terma tanpa variabèl.
+Inferènsi kaya mangkono bener---tegesé cocog karo aturan skematis
+\LeftR{\lforall}---yèn ana !!{formula}~$!A$,
+variabèl~$x$, lan terma katutup~$t$ kang ndadèkaké
 !!{formula} utama ing kesimpulan minangka $\lforall[x][!A]$ lan
 !!{formula} aktif ing premis minangka~$\Subst{!A}{t}{x}$.
 Aturan \RightR{\lforall} lumaku kanthi cara kang padha, nanging
-!!{formula} aktif ing premis ora nggunakake sembarang term~$t$;
+!!{formula} aktif ing premis ora nggunakaké sembarang term~$t$;
 formula kasebut kudu awujud~$\Subst{!A}{a}{x}$,
 kanthi $a$ minangka !!a{constant}. Konstanta iki
-diarani \emph{eigenvariabel} saka inferensi \RightR{\lforall}.
-Inferensi kasebut mung bener yen sekuen ing ngisor ora ngemot~$a$,
-yaiku yen $a$ ora ana ing $\Gamma$, $\Delta$, utawa~$!A$.
-Iki diarani \emph{syarat eigenvariabel}.
+diarani \emph{eigenvariabèl} saka inferènsi \RightR{\lforall}.
+Inferènsi kasebut mung bener yèn sekuen ing ngisor ora ngemot~$a$,
+yaiku yèn $a$ ora ana ing $\Gamma$, $\Delta$, utawa~$!A$.
+Iki diarani \emph{syarat eigenvariabèl}.
 
 Sistem sekuen kayata \Log{G1c} lan \Log{G3c} dumadi saka kumpulan
-aturan kang ditemtokake kanthi skematis kaya mangkono, bebarengan karo
-sawetara sekuen kang dianggep aksioma lan uga ditemtokake kanthi skematis.
+aturan kang ditemtokaké kanthi skematis kaya mangkono, bebarengan karo
+sawetara sekuen kang dianggep aksioma lan uga ditemtokaké kanthi skematis.
 !!^{proof}s ing sistem kasebut minangka wit sekuen winates kang
-dibangun kanthi induktif saka aksioma nganggo aturan inferensi.
-Saben godhong minangka aksioma, lan saben sekuen liyane asale saka
-sekuen kang ana langsung ing ndhuwure kanthi salah siji aturan inferensi
+dibangun kanthi induktif saka aksioma nganggo aturan inferènsi.
+Saben godhong minangka aksioma, lan saben sekuen liyané asalé saka
+sekuen kang ana langsung ing ndhuwuré kanthi salah siji aturan inferènsi
 ing sistem kasebut.
 
 \begin{defn}\ollabel{defn:proof}
 \emph{!!^{proof}s} ing sistem sekuen minangka wit sekuen winates
-kang dibangun kanthi induktif kaya mangkene:
+kang dibangun kanthi induktif kaya mangkéné:
 \begin{enumerate}
   \item\ollabel{defn:prf:axiom} Saben aksioma minangka !!a{proof}.
-  \item\ollabel{defn:prf:one-prem} Yen $\pi_1$ minangka !!a{proof}
-  kang dipungkasi dening sekuen~$S_1$, lan $S$ minangka sekuen
-  kang asale saka~$S_1$ nganggo aturan~$R$ kanthi siji premis, mula
+  \item\ollabel{defn:prf:one-prem} Yèn $\pi_1$ minangka !!a{proof}
+  kang dipungkasi déning sekuen~$S_1$, lan $S$ minangka sekuen
+  kang asalé saka~$S_1$ nganggo aturan~$R$ kanthi siji premis, mula
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -92,9 +89,9 @@ kang dibangun kanthi induktif kaya mangkene:
   \DisplayProof
   \]
   minangka !!a{proof}.
-  \item\ollabel{defn:prf:two-prem} Yen $\pi_1$ lan $\pi_2$ minangka
-  !!{proof}s kang dipungkasi dening sekuen~$S_1$ lan~$S_2$, lan
-  $S$ minangka sekuen kang asale saka~$S_1$ lan $S_2$ nganggo
+  \item\ollabel{defn:prf:two-prem} Yèn $\pi_1$ lan $\pi_2$ minangka
+  !!{proof}s kang dipungkasi déning sekuen~$S_1$ lan~$S_2$, lan
+  $S$ minangka sekuen kang asalé saka~$S_1$ lan $S_2$ nganggo
   aturan~$R$ kanthi loro premis, mula
   \[
   \AxiomC{}
@@ -111,63 +108,63 @@ kang dibangun kanthi induktif kaya mangkene:
 \end{enumerate}
 \end{defn}
 
-\Olref{defn:proof} nemtokake !!{proof}s minangka wit sekuen.
+\Olref{defn:proof} nemtokaké !!{proof}s minangka wit sekuen.
 Kita nganggep wit kasebut tuwuh ``munggah.'' Simpul paling ndhuwur
 (godhong) ing wit iki minangka aksioma lan diarani \emph{sekuen wiwitan}.
-Sekuen paling ngisor diarani \emph{sekuen pungkasan}. Yen $\pi$
+Sekuen paling ngisor diarani \emph{sekuen pungkasan}. Yèn $\pi$
 minangka !!a{proof} kanthi sekuen pungkasan~$S$, kita uga nulis
-$\pi \Proves S$. Yen ana !!a{proof} kanggo sekuen~$S$, kita nulis
-$\Proves S$. Sistem kang ngemot bukti kasebut bisa dituduhake ing
-sisih kiwa tandha $\Proves$, contone,
+$\pi \Proves S$. Yèn ana !!a{proof} kanggo sekuen~$S$, kita nulis
+$\Proves S$. Sistem kang ngemot bukti kasebut bisa dituduhaké ing
+sisih kiwa tandha $\Proves$, tuladhané,
 $\Log{G1c} \Proves !A, !B \Sequent !A \land !B$.
 Saben sekuen ing !!a{proof}, kajaba sekuen wiwitan, minangka
-\emph{kesimpulan} saka inferensi nganggo sawijining aturan~$R$.
+\emph{kesimpulan} saka inferènsi nganggo sawijining aturan~$R$.
 Siji utawa loro sekuen kang ana langsung ing ndhuwur sawijining sekuen
-ing !!a{proof} (yaiku simpul ing sadhuwuré langsung) diarani \emph{premis}
-saka inferensi kasebut.
+ing !!a{proof} (yaiku simpul ing sandhuwuré langsung) diarani \emph{premis}
+saka inferènsi kasebut.
 
-!!{proof}s kang digunakake ing pambangunan induktif sawijining
-!!a{proof} diarani \emph{!!{proof}s bagean} saka bukti kasebut.
-!!{proof}s bagean kang dipungkasi ing premis sawijining inferensi
-diarani \emph{!!{proof}s bagean langsung} saka inferensi kasebut.
+!!{proof}s kang digunakaké ing pambangunan induktif sawijining
+!!a{proof} diarani \emph{!!{proof}s bagéyan} saka bukti kasebut.
+!!{proof}s bagéyan kang dipungkasi ing premis sawijining inferènsi
+diarani \emph{!!{proof}s bagéyan langsung} saka inferènsi kasebut.
 
 Asring perlu ngukur kerumitan !!{proof}s nganggo wilangan asli.
-Kita bisa mung ngetung cacah sekuen ing !!a{proof}, nanging ukuran
+Kita bisa mung ngitung cacah sekuen ing !!a{proof}, nanging ukuran
 kang luwih migunani asring yaiku !!{height} saka !!a{proof}:
-yaiku cacah sekuen paling gedhe ing antarane sekuen pungkasan
-lan sekuen wiwitan. Kita uga bisa menehi
+yaiku cacah sekuen paling gedhé ing antarané sekuen pungkasan
+lan sekuen wiwitan. Kita uga bisa mènèhi
 definisi induktif.
 
 \begin{defn}
 \emph{!!{height}}~$\pheight{\pi}$ saka !!a{proof}~$\pi$
-ditemtokake kanthi induktif kaya mangkene.
+ditemtokaké kanthi induktif kaya mangkéné.
 \begin{enumerate}
-  \item Yen $\pi$ mung dumadi saka siji aksioma, $\pheight{\pi} = 0$.
-  \item Yen $\pi$ dipungkasi dening inferensi kanthi siji premis lan
-  !!{proof} bagean langsung~$\pi_1$, mula
+  \item Yèn $\pi$ mung dumadi saka siji aksioma, $\pheight{\pi} = 0$.
+  \item Yèn $\pi$ dipungkasi déning inferènsi kanthi siji premis lan
+  !!{proof} bagéyan langsung~$\pi_1$, mula
   $\pheight{\pi} = \pheight{\pi_1} + 1$.
-  \item Yen $\pi$ dipungkasi dening inferensi kanthi loro premis lan
-  !!{proof}s bagean langsung~$\pi_1$ lan~$\pi_2$, mula
+  \item Yèn $\pi$ dipungkasi déning inferènsi kanthi loro premis lan
+  !!{proof}s bagéyan langsung~$\pi_1$ lan~$\pi_2$, mula
   $\pheight{\pi} = \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1$.
 \end{enumerate}
-Yen sekuen~$S$ nduweni !!a{proof} kanthi dhuwur $\le n$,
+Yèn sekuen~$S$ nduwèni !!a{proof} kanthi dhuwur $\le n$,
 kita nulis $\Proves[n] S$.
 \end{defn}
 
 \begin{ex}
 Ing \Log{G3c}, saben sekuen awujud $!C, \Gamma \Sequent \Delta, !C$
-minangka aksioma, kanthi $!C$ kudu atomik. Upamane $!D$ lan $!E$
+minangka aksioma, kanthi $!C$ kudu atomik. Upamané $!D$ lan $!E$
 minangka ukara atomik. Mula $!D, !E \Sequent !D$ lan
-$!D, !E \Sequent !E$ minangka instans saka aksioma
-$!C, \Gamma \Sequent \Delta, !C$. Contone, yen kita milih
+$!D, !E \Sequent !E$ minangka instansi saka aksioma
+$!C, \Gamma \Sequent \Delta, !C$. Tuladhané, yèn kita milih
 $!C \ident !E$, $\Gamma = \{!D\}$ lan $\Delta = \emptyset$ ing
-$!C, \Gamma \Sequent \Delta, !C$, kita oleh sekuen
-$!D, !E \Sequent !E$ kanthi pas. (Elinga yen kita nggunakake
+$!C, \Gamma \Sequent \Delta, !C$, kita olèh sekuen
+$!D, !E \Sequent !E$ kanthi pas. (Élinga yèn kita nggunakaké
 multi\emph{set}, mula $!D, !E \Sequent !E$ lan
 $!E, !D \Sequent !D$ minangka sekuen kang padha.)
 
-Amarga $!D, !E \Sequent !D$ minangka instans saka aksioma
-ing~\Log{G3c}, sekuen kasebut dhewe dianggep !!a{proof}
+Amarga $!D, !E \Sequent !D$ minangka instansi saka aksioma
+ing~\Log{G3c}, sekuen kasebut dhéwé dianggep !!a{proof}
 ing~\Log{G3c}. Semono uga $!D, !E \Sequent !E$, miturut
 \olref{defn:proof}\olref{defn:prf:axiom}. Ayo diarani
 $\pi_1$ lan~$\pi_2$. Miturut \olref{defn:prf:two-prem}, kita bisa
@@ -180,7 +177,7 @@ nganggo aturan~$\RightR{\land}$ kanthi loro premis:
 \BinaryInf$!D, !E  \fCenter !D \land !E $
 \DisplayProof
 \]
-Saka $\pi_3$, sabanjure kita oleh !!{proof}~$\pi_4$
+Saka $\pi_3$, sabanjuré kita olèh !!{proof}~$\pi_4$
 \[
 \Axiom$!D, !E \fCenter !D$
 \Axiom$!D, !E \fCenter !E$
@@ -193,15 +190,15 @@ Saka $\pi_3$, sabanjure kita oleh !!{proof}~$\pi_4$
 \RightSubproofLabel{$\pi_4$}
 \DisplayProof
 \]
-nganggo aturan~$\LeftR{\land}$ kanthi siji premis (nggunakake
+nganggo aturan~$\LeftR{\land}$ kanthi siji premis (nggunakaké
 \olref{defn:proof}\olref{defn:prf:one-prem}).
-!!{proof} bagean langsung saka inferensi pungkasan ing~$\pi_4$
-yaiku~$\pi_3$. !!{proof}s bagean langsung saka inferensi
+!!{proof} bagéyan langsung saka inferènsi pungkasan ing~$\pi_4$
+yaiku~$\pi_3$. !!{proof}s bagéyan langsung saka inferènsi
 $\RightR{\land}$ yaiku $\pi_1$ lan~$\pi_2$.
-!!{proof}s bagean saka $\pi_4$ yaiku kabeh $\pi_1$, $\pi_2$,
-$\pi_3$, lan $\pi_4$ dhewe. Kita nduweni $\pheight{\pi_1} =
+!!{proof}s bagéyan saka $\pi_4$ yaiku kabèh $\pi_1$, $\pi_2$,
+$\pi_3$, lan $\pi_4$ dhéwé. Kita nduwèni $\pheight{\pi_1} =
 \pheight{\pi_2} = 0$, $\pheight{\pi_3} = 1$ lan $\pheight{\pi_4} = 2$.
-Kita wis nuduhake yen $\Log{G3c} \Proves[4] !D \land !E  \fCenter !D
+Kita wis nuduhaké yèn $\Log{G3c} \Proves[4] !D \land !E  \fCenter !D
 \land !E$ kanggo sembarang $!D$ lan~$!E$ atomik.
 \end{ex}
 

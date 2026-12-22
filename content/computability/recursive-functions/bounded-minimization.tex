@@ -10,18 +10,18 @@
 \olsection{Minimisasi Mawa Wates}
 
 \begin{explain}
-Kadhangkala migunani yen kita netepake fungsi minangka wilangan
-paling cilik kang nyukupi sipat utawa relasi~$P$. Yen $P$
-bisa diputusake, kita bisa ngitung fungsi iki kanthi nyoba
-kabeh wilangan kang mungkin, $0$, $1$, $2$, \dots, nganti
-nemokake wilangan paling cilik kang nyukupi~$P$.
-Panggolekan tanpa wates kaya mangkene nggawa kita metu
-saka golongan fungsi rekursif primitif. Nanging yen kita
-mung nggoleki wilangan paling cilik kang \emph{kurang saka
-wates kang diwenehake kanthi mandiri}, kita tetep ana ing golongan
+Kadhangkala migunani yèn kita netepaké fungsi minangka wilangan
+paling cilik kang nyukupi sipat utawa relasi~$P$. Yèn $P$
+bisa diputusaké, kita bisa ngitung fungsi iki kanthi nyoba
+kabèh wilangan kang mungkin, $0$, $1$, $2$, \dots, nganti
+nemokaké wilangan paling cilik kang nyukupi~$P$.
+Panggolèkan tanpa wates kaya mangkéné nggawa kita metu
+saka golongan fungsi rekursif primitif. Nanging yèn kita
+mung nggolèki wilangan paling cilik kang \emph{kurang saka
+wates kang diwènèhaké kanthi mandhiri}, kita tetep ana ing golongan
 rekursif primitif. Kanthi tembung liya, lan rada luwih umum,
-upamana kita nduweni relasi rekursif primitif~$R(x,z)$.
-Gatekna fungsi kang nggandhengake $x$ lan~$y$ karo
+upamana kita nduwèni relasi rekursif primitif~$R(x,z)$.
+Gatèkna fungsi kang nggandhèngaké $x$ lan~$y$ karo
 wilangan $z < y$ paling cilik kang nyukupi $R(x, z)$.
 Fungsi iki uga bisa diitung kanthi mriksa apa $R(x, 0)$,
 $R(x, 1)$, \dots, $R(x, y-1)$ bener. Nanging ngapa
@@ -29,10 +29,10 @@ fungsi iki rekursif primitif?
 \end{explain}
 
 \begin{prop}
-Yen $R(\vec x, z)$ rekursif primitif, fungsi
-$m_R(\vec{x}, y)$ kang ngasilake~$z$ paling cilik
+Yèn $R(\vec x, z)$ rekursif primitif, fungsi
+$m_R(\vec{x}, y)$ kang ngasilaké~$z$ paling cilik
 kang kurang saka~$y$ lan nyukupi $R(\vec x, z)$,
-yen ana, utawa ngasilake $y$ yen ora ana, uga rekursif
+yèn ana, utawa ngasilaké $y$ yèn ora ana, uga rekursif
 primitif. Kita bakal nulis fungsi~$m_R$ minangka
 \[
 \bmin{z < y}{R(\vec{x}, z)},
@@ -41,9 +41,9 @@ primitif. Kita bakal nulis fungsi~$m_R$ minangka
 
 \begin{proof}
 Ora ana~$z < 0$ kang nyukupi $R(\vec{x}, z)$ amarga
-pancen ora ana $z < 0$. Mula $m_R(\vec x, 0) = 0$.
+pancèn ora ana $z < 0$. Mula $m_R(\vec x, 0) = 0$.
 
-Yen watese awujud $y + 1$, ana telung kasus:
+Yèn watesé awujud $y + 1$, ana telung kasus:
 \begin{enumerate}
 \item Ana $z < y$ kang nyukupi $R(\vec{x}, z)$;
 mula $m_R(\vec{x}, y+1) = m_R(\vec{x}, y)$.
@@ -54,27 +54,27 @@ bener; mula $m_R(\vec{x}, y+1) = y$.
 \item Ora ana $z < y+1$ kang nyukupi $R(\vec{x}, z)$;
 mula $m_R(\vec{z}, y+1) = y+1$.
 \end{enumerate}
-Mula kita bisa netepake $m_R(\vec x, 0)$ kanthi rekursi
-primitif kaya mangkene:
+Mula kita bisa netepaké $m_R(\vec x, 0)$ kanthi rekursi
+primitif kaya mangkéné:
 \begin{align*}
 m_R(\vec{x}, 0) & = 0\\
 m_R(\vec{x}, y+1) & =
 \begin{cases}
-m_R(\vec{x}, y) & \text{yen $m_R(\vec x, y) \neq y$}\\
-y & \text{yen $m_R(\vec x, y) = y$ lan $R(\vec{x}, y)$}\\
-y+1 & \text{yen ora.}
+m_R(\vec{x}, y) & \text{yèn $m_R(\vec x, y) \neq y$}\\
+y & \text{yèn $m_R(\vec x, y) = y$ lan $R(\vec{x}, y)$}\\
+y+1 & \text{yèn ora.}
 \end{cases}
 \end{align*}
-Gatekna yen ana $z<y$ kang nyukupi $R(\vec x, z)$
-yen lan mung yen $m_R(\vec x,
+Gatèkna yèn ana $z<y$ kang nyukupi $R(\vec x, z)$
+yèn lan mung yèn $m_R(\vec x,
 y) \neq y$.
 \end{proof}
 
 \begin{prob}
 Upamana $R(\vec x, z)$ rekursif primitif. Netepna fungsi
-$m'_R(\vec{x}, y)$ kang ngasilake~$z$ paling cilik kang
-kurang saka~$y$ lan nyukupi $R(\vec{x}, z)$ yen ana,
-utawa ngasilake $0$ yen ora ana, kanthi rekursi
+$m'_R(\vec{x}, y)$ kang ngasilaké~$z$ paling cilik kang
+kurang saka~$y$ lan nyukupi $R(\vec{x}, z)$ yèn ana,
+utawa ngasilaké $0$ yèn ora ana, kanthi rekursi
 primitif saka~$\Char{R}$.
 \end{prob}
 

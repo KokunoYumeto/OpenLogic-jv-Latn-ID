@@ -11,44 +11,44 @@
 \olsection{Logika-logika G\"odel}
 
 \begin{editorial}
-Iki mung rancangan cekak saka perangan ngenani logika G\"odel kang nduwèni nilai kabeneran tanpa wates cacahé.
+Iki ``rancangan'' cekak saka pérangan ngenani logika G\"odel kang nduwèni nilai kabeneran tanpa wates cacahé.
 \end{editorial}
 
 \begin{defn}\ollabel{def:goedel} Logika G\"odel mawa nilai tanpa wates
-~$\LogGod[\infty]$ ditetepake nganggo matriks iki:
+$\LogGod[\infty]$ ditetepaké nganggo matriks iki:
 \begin{enumerate}
   \item Basa proposisional baku $\Lang L_0$ kang ngemot
   $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
   \item Himpunan nilai kabeneran $V_\infty$.
-  \item $1$ mung siji-sijine nilai pinilih, yaiku $V^+ = \{1\}$.
-  \item Fungsi kabeneran diwenehake ing ngisor iki:
+  \item $1$ mung siji-sijiné nilai pinilih, yaiku $V^+ = \{1\}$.
+  \item Fungsi kabeneran diwènèhaké ing ngisor iki:
   \begin{align*}
     \tf{\lfalse} & = 0\\
     \tf{\lnot}[\LogGod](x) & = \begin{cases}
-      1 & \text{yen } x =0\\
-      0 & \text{yen ora}
+      1 & \text{yèn } x =0\\
+      0 & \text{yèn ora}
     \end{cases}\\
     \tf{\land}[\LogGod](x,y) & = \min(x,y)\\
     \tf{\lor}[\LogGod](x,y) & = \max(x,y)\\
     \tf{\lif}[\LogGod](x,y) & = \begin{cases}
-      1 & \text{yen } x \le y\\
-      y & \text{yen ora.}
+      1 & \text{yèn } x \le y\\
+      y & \text{yèn ora.}
     \end{cases}
     \end{align*}
 \end{enumerate}
-Logika G\"odel $m$ nilai ditetepake kanthi cara padha, nanging $V = V_m$.
+Logika G\"odel $m$ nilai ditetepaké kanthi cara padha, nanging $V = V_m$.
 \end{defn}
 
 \begin{prop}
-  Logika $\LogGod[3]$ kang ditetepake ing
+  Logika $\LogGod[3]$ kang ditetepaké ing
   \olref[thr][god]{defn:goedel} padha karo $\LogGod[3]$
-  kang ditetepake ing \olref{def:goedel}.
+  kang ditetepaké ing \olref{def:goedel}.
 \end{prop}
 
 \begin{proof}
-  Iki katon kanthi mbandhingake tabel kabeneran konektif ing
-  \olref[thr][god]{defn:goedel} karo tabel kang ditemtokake
-  dening persamaan ing \olref{def:goedel}:
+  Iki katon kanthi mbandhingaké tabèl kabeneran konektif ing
+  \olref[thr][god]{defn:goedel} karo tabèl kang ditemtokaké
+  déning persamaan ing \olref{def:goedel}:
   \begin{center}
     \begin{tabular}{c|c} 
       $\tf{\lnot}[\LogGod[3]]$ & \\ 
@@ -85,44 +85,44 @@ Logika G\"odel $m$ nilai ditetepake kanthi cara padha, nanging $V = V_m$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:god-infty-m}
-  Yen $\Gamma \Entails[\LogGod[\infty]] !B$, mula $\Gamma
-  \Entails[\LogGod[m]] !B$ kanggo kabeh~$m \ge 2$.
+  Yèn $\Gamma \Entails[\LogGod[\infty]] !B$, mula $\Gamma
+  \Entails[\LogGod[m]] !B$ kanggo kabèh~$m \ge 2$.
 \end{prop}
 
 \begin{proof}
-  Latihan.
+  Gladhèn.
 \end{proof}
 
 \begin{prob}
   Buktèkna \olref[mvl][inf][god]{prop:god-infty-m}.
 \end{prob}
 
-Satemene arah kosok baline uga bener.
+Satemené arah kosok baliné uga bener.
 
-Kaya $\LogGod[3]$, $\LogGod[\infty]$ nduweni kabeh
-!!{formula}s kang sah ing logika intuisionistik minangka tautologi.
-Conto-conto kang padha kang dudu tautologi uga tetep dudu tautologi
+Kaya $\LogGod[3]$, $\LogGod[\infty]$ nduwèni kabèh
+!!{formula}s kang valid ing logika intuisionistik minangka tautologi.
+Tuladha-tuladha kang padha kang dudu tautologi uga tetep dudu tautologi
 ing~$\LogGod[\infty]$:
 \begin{align*}
   & p \lor \lnot p && (p \lif q) \lif (\lnot p \lor q) \\
   & \lnot\lnot p \lif p && \lnot(\lnot p \land \lnot q) \lif (p \lor q) \\
   & ((p \lif q) \lif p) \lif p && \lnot(p \lif q) \lif (p \land \lnot q)
 \end{align*}
-Conto !!{formula} kang ora sah ing logika intuisionistik nanging
+Tuladha !!{formula} kang ora valid ing logika intuisionistik nanging
 tautologi ing~$\LogGod[3]$, yaiku $(p \lif q) \lor (q \lif
 p)$, uga tautologi ing~$\LogGod[\infty]$. Malah,
-$\LogGod[\infty]$ bisa dicireni minangka logika intuisionistik
+$\LogGod[\infty]$ bisa dicirèni minangka logika intuisionistik
 kang ditambahi skema $(!A \lif !B) \lor (!B \lif !A)$.
-Iki dibuktekake dening Michael Dummett, mula $\LogGod[\infty]$
+Iki dibuktèkaké déning Michael Dummett, mula $\LogGod[\infty]$
 asring diarani logika G\"odel--Dummett~$\Log{LC}$.
 
 \begin{prob}
-  Tuduhna yen $(p \lif q) \lor (q \lif p)$ iku tautologi
+  Tuduhna yèn $(p \lif q) \lor (q \lif p)$ iku tautologi
   ing~$\LogGod[\infty]$.
 \end{prob}
 
 \begin{prob}
-  Tuduhna yen $(p \lif q) \lor (q \lif r) \lor (r \lif s)$,
+  Tuduhna yèn $(p \lif q) \lor (q \lif r) \lor (r \lif s)$,
   kang dadi tautologi ing $\LogGod[3]$, dudu tautologi
   ing~$\LogGod[\infty]$.
 \end{prob}

@@ -11,15 +11,15 @@
 \olsection{Substitusi Simultan}
 
 Sawijining \emph{instansi} saka !!a{formula}~$!A$ iku asil
-ngganti kabeh kedadeyan !!a{propositional variable} ing~$!A$
-nganggo !!{formula} liyane. Kita kerep ngrujuk marang instansi
+ngganti kabèh kedadéyan !!a{propositional variable} ing~$!A$
+nganggo !!{formula} liyané. Kita kerep ngrujuk marang instansi
 saka !!{formula}s, nalika ngrembug validitas lan nalika ngrembug
 !!{derivability}. Mula, gagasan iki perlu ditegesi kanthi cetha.
 
 \begin{defn}\ollabel{def:subst-inst}
-  Yen $!A$ iku !!{formula} modal kang kabeh !!{propositional
-    variable}s ana ing antarane $p_1$, \dots, $p_n$, lan $!D_1$, \dots,
-  $!D_n$ uga !!{formula}s modal, kita netepake
+  Yèn $!A$ iku !!{formula} modal kang kabèh !!{propositional
+    variable}s ana ing antarané $p_1$, \dots, $p_n$, lan $!D_1$, \dots,
+  $!D_n$ uga !!{formula}s modal, kita netepaké
   $\SSubst{!A}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}}$ minangka asil nyubstitusi saben $!D_i$ ngganti $p_i$
   ing~$!A$ kanthi bebarengan. Sacara formal, iki definisi kanthi induksi marang~$!A$:
   \begin{enumerate}
@@ -30,7 +30,7 @@ saka !!{formula}s, nalika ngrembug validitas lan nalika ngrembug
         $\SSubst{\indfrm}{\subst{!D_1}{p_1}, \dots,
           \subst{!D_n}{p_n}}$ iku $\ltrue$.}}{}
     \item \indcase{!A}{q}{$\SSubst{\indfrm}{\subst{!D_1}{p_1}, \dots,
-        \subst{!D_n}{p_n}}$ iku $q$, yen $q \not\ident p_i$ kanggo $i
+        \subst{!D_n}{p_n}}$ iku $q$, yèn $q \not\ident p_i$ kanggo $i
       = 1$, \dots,~$n$.}
     \item \indcase{!A}{p_i}{$\SSubst{\indfrm}{\subst{!D_1}{p_1},
         \dots, \subst{!D_n}{p_n}}$ iku $!D_i$.}
@@ -72,19 +72,19 @@ saka !!{formula}s, nalika ngrembug validitas lan nalika ngrembug
 \end{defn}
 
 \begin{ex}
-  Upamane $!A$ iku $p_1 \lif \Box(p_1 \land p_2)$, $!D_1$ iku
+  Upamané $!A$ iku $p_1 \lif \Box(p_1 \land p_2)$, $!D_1$ iku
   $\Diamond(p_2 \lif p_3)$ lan $!D_2$ iku $\lnot\Box p_1$. Banjur
   $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ yaiku
   \begin{align*}
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2 \lif p_3) \land \lnot\Box p_1)
-    \intertext{dene $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ yaiku}
+    \intertext{déné $\SSubst{!A}{\subst{!D_2}{p_1}, \subst{!D_1}{p_2}}$ yaiku}
     \lnot\Box p_1 &
     \lif \Box(\lnot\Box p_1 \land \Diamond(p_2 \lif p_3))
-    \intertext{Elinga yen substitusi simultan umume ora padha
-      karo substitusi kang ditindakake siji-siji; upamane bandhingna
+    \intertext{Élinga yèn substitusi simultan umumé ora padha
+      karo substitusi kang ditindakaké siji-siji; upamané bandhingna
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ ing ndhuwur karo
-      $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$, kang asile:}
+      $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$, kang asilé:}
     \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ yaiku,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1

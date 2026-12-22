@@ -14,28 +14,26 @@
 \olsection{\usetoken{S}{derivability} lan Kuantor}
 
 \begin{explain}
-  Teorema kelengkapan uga mbutuhake supaya deduksi aksiomatik
-  ngasilake kasunyatan ngenani~$\Proves$ kang ditetepake ing bagean
+  Teorema kelengkapan uga mbutuhaké supaya deduksi aksiomatik
+  ngasilaké kasunyatan ngenani~$\Proves$ kang ditetepaké ing bagéyan
   iki.
 \end{explain}
 
 \begin{thm}
-\ollabel{thm:strong-generalization} Yen $c$ iku !!a{constant} kang ora
+\ollabel{thm:strong-generalization} Yèn $c$ iku !!a{constant} kang ora
 muncul ing $\Gamma$ utawa $!A(x)$ lan $\Gamma \Proves !A(c)$, mula
 $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{thm}
 
 \begin{proof}
 Miturut teorema deduksi, $\Gamma \Proves \ltrue \lif !A(c)$.
-Amarga $c$ ora muncul ing $\Gamma$ utawa~$\ltrue$, kita olèh
-$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$. Amarga
-$\Proves \ltrue$ miturut \olref[prp]{ax:ltrue},
-\olref[ded]{prop:mp} mènèhi $\Gamma\Proves\lforall[x][!A(x)]$.
+Amarga $c$ ora muncul ing $\Gamma$ utawa~$\top$, kita olèh
+$\Gamma \Proves \ltrue \lif \lforall[x][!A(x)]$. Miturut
+teorema deduksi manèh, $\Gamma \Proves \lforall[x][!A(x)]$.
 \end{proof}
 
 \begin{prop}
 \ollabel{prop:provability-quantifiers}
-Kanggo saben term katutup $t$, perkara-perkara iki lumaku.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$!A(t) \Proves \lexists[x][!A(x)]$.}{}
 
@@ -45,8 +43,8 @@ Kanggo saben term katutup $t$, perkara-perkara iki lumaku.
 
 \begin{proof}
 \begin{tagenumerate}{prvEx,prvAll}
-\tagitem{prvEx}{Miturut \olref[qua]{ax:q2} lan modus ponens saka premis kang ditulis ing proposisi.}{}
-\tagitem{prvAll}{Miturut \olref[qua]{ax:q1} lan modus ponens saka premis kang ditulis ing proposisi.}{}
+\tagitem{prvEx}{Miturut \olref[qua]{ax:q2} lan teorema deduksi.}{}
+\tagitem{prvAll}{Miturut \olref[qua]{ax:q1} lan teorema deduksi.}{}
 \end{tagenumerate}
 \end{proof}
 

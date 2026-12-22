@@ -11,27 +11,27 @@
 \olsection{Pambuka}
 
 Kalkulus sekuen kanggo logika klasik iku sistem !!{derivation}
-kang efisien lan prasaja. Yen logika mawa akeh nilai ditetepake
-nganggo matriks kang nilai kabenerane winates, yaiku $V$ winates,
-kita bisa menehi kalkulus sekuen kanggo logika kasebut. Gagasan
-carane teka saka teges sekuen lan wujud aturan inferensi ing
+kang éfisièn lan prasaja. Yèn logika mawa akèh nilai ditetepaké
+nganggo matriks kang nilai kabenerané winates, yaiku $V$ winates,
+kita bisa mènèhi kalkulus sekuen kanggo logika kasebut. Gagasan
+carané teka saka teges sekuen lan wujud aturan inferènsi ing
 kasus klasik.
 
-Elinga yen sawijining sekuen
+Élinga yèn sawijining sekuen
 \begin{align*}
     !A_1, \dots, !A_n & \Sequent !B_1, \dots, !B_n
-\intertext{bisa ditafsirake minangka !!{formula}}
+\intertext{bisa ditafsiraké minangka !!{formula}}
     (!A_1 \land \cdots \land !A_m) & \lif (!B_1 \lor \cdots \lor
 !B_n)
 \end{align*}
 Kanthi tembung liya, !!^a{valuation}~$\pAssign{v}$ \emph{nyukupi}
-sekuen $\Gamma \Sequent \Delta$ yen lan mung yen $\pValue{v}(!A) = \False$
-kanggo saweneh $!A \in \Gamma$, utawa $\pValue{v}(!A) = \True$
-kanggo saweneh $!A \in \Delta$. Miturut tafsir iki, sekuen wiwitan
+sekuen $\Gamma \Sequent \Delta$ yèn lan mung yèn $\pValue{v}(!A) = \False$
+kanggo sawenèh $!A \in \Gamma$, utawa $\pValue{v}(!A) = \True$
+kanggo sawenèh $!A \in \Delta$. Miturut tafsir iki, sekuen wiwitan
 $!A \Sequent !A$ tansah kacukupan, amarga $\pValue v(!A) = \True$
 utawa $\pValue(!A) = \False$.
 
-Iki aturan inferensi kanggo kondisional ing~$\Log{LK}$,
+Iki aturan inferènsi kanggo kondisional ing~$\Log{LK}$,
 tanpa nulis formula sisih $\Gamma$ lan $\Delta$:
 
 \begin{defish}
@@ -47,16 +47,16 @@ tanpa nulis formula sisih $\Gamma$ lan $\Delta$:
     \DisplayProof
 \end{defish}
 
-Yen kita gunakake tafsir semantik sekuen ing ndhuwur,
-aturan $\LeftR{\lif}$ bisa diwaca mangkene: yen
+Yèn kita gunakaké tafsir semantik sekuen ing ndhuwur,
+aturan $\LeftR{\lif}$ bisa diwaca mangkéné: yèn
 $\pValue v(!A) = \True$ lan $\pValue v(!B) = \False$,
 mula $\pValue v(!A \lif !B) = \False$. Semono uga,
-aturan $\RightR{\lif}$ mratelakake yen $\pValue v(!A)
+aturan $\RightR{\lif}$ mratélakaké yèn $\pValue v(!A)
 = \False$ utawa $\pValue v(!B) = \True$, mula
-$\pValue v(!A \lif !B) = \True$. Satemene, pratelan
-kondisional iki loro-lorone bikondisional. Kanggo aturan
-$\LeftR{\land}$ lan $\RightR{\lor}$ ing wujud bakune,
-pratelan kondisional kang cocog ora dadi bikondisional.
+$\pValue v(!A \lif !B) = \True$. Satemené, pratélan
+kondisional iki loro-loroné bikondisional. Kanggo aturan
+$\LeftR{\land}$ lan $\RightR{\lor}$ ing wujud bakuné,
+pratélan kondisional kang cocog ora dadi bikondisional.
 Nanging ana wujud alternatif aturan iki kang dadi bikondisional:
 
 \begin{defish}
@@ -71,16 +71,16 @@ Nanging ana wujud alternatif aturan iki kang dadi bikondisional:
     \DisplayProof
 \end{defish}
 
-Gagasan dhasar iki, yen ditrapake ing logika $n$ nilai,
-ngasilake kalkulus sekuen kang nduweni $n$ panggonan tinimbang
+Gagasan dhasar iki, yèn ditrapaké ing logika $n$ nilai,
+ngasilaké kalkulus sekuen kang nduwèni $n$ panggonan tinimbang
 loro panggonan, siji kanggo saben nilai kabeneran. Kanggo logika
 telung nilai kanthi $V = \{\False, \Undef, \True\}$, sekuen
-iku ekspresi $\Gamma \mid \Pi \mid \Delta$. Sekuen iki kacukupan
-ing !!a{valuation}~$\pAssign v$ yen lan mung yen
-$\pValue{v}(!A) = \False$ kanggo saweneh $!A \in \Gamma$,
-utawa $\pValue{v}(!A) = \True$ kanggo saweneh
+iku èksprèsi $\Gamma \mid \Pi \mid \Delta$. Sekuen iki kacukupan
+ing !!a{valuation}~$\pAssign v$ yèn lan mung yèn
+$\pValue{v}(!A) = \False$ kanggo sawenèh $!A \in \Gamma$,
+utawa $\pValue{v}(!A) = \True$ kanggo sawenèh
 $!A \in \Delta$, utawa $\pValue{v}(!A) = \Undef$ kanggo
-saweneh $!A \in \Pi$. Mula, sekuen wiwitan
+sawenèh $!A \in \Pi$. Mula, sekuen wiwitan
 $!A \mid !A \mid !A$ tansah kacukupan.
 
 \end{document}

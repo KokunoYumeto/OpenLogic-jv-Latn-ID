@@ -13,78 +13,61 @@
 \olsection{Gagasan Teoretis-Bukti}
 
 \begin{explain}
-Kaya nalika kita nemtokake sawetara gagasan semantis wigati
+Kaya nalika kita nemtokaké sawetara gagasan semantis wigati
 (\iftag{FOL}{validitas}{tautologi}, akibat, lan bisa dicukupi), saiki
-kita nemtokake \emph{gagasan teoretis-bukti} kang cocog. Gagasan iki
-ora ditemtokake kanthi nggunakake panyukupan !!{formula}s \iftag{FOL}{ing struktur kanthi pangaji variabel}{ing valuasi}, nanging kanthi nggunakake !!{derivability} utawa
+kita nemtokaké \emph{gagasan teoretis-bukti} kang cocog. Gagasan iki
+ora ditemtokaké kanthi nggunakaké panyukupan !!{sentence}s ing !!{structure}s, nanging kanthi nggunakaké !!{derivability} utawa
 !!{nonderivability} formula-formula tartamtu. Panemuan wigati yaiku
-manawa gagasan kasebut cocog siji lan sijine. Kecocogan kasebut dadi isi
+manawa gagasan kasebut cocog siji lan sijiné. Kacocogan kasebut dadi isi
 \emph{teorema kasahihan} lan \emph{teorema kelengkapan}.
 \end{explain}
 
 \begin{defn}[!!^{derivability}]
 !!^a{formula}~$!A$ iku \emph{!!{derivable}} saka $\Gamma$, ditulis
-$\Gamma \Proves !A$, yen ana !!a{derivation} saka~$\Gamma$ kang
-formula pungkasane~$!A$.
-\iftag{FOL}{Kanggo himpunan premis sembarang, $\Gamma \Proves !A$
-tegesé ana !!{derivation} kaya mangkono saka subhimpunan winates
-$\Gamma_0 \subseteq \Gamma$. Konstanta anyar bisa dipilih ing ekspansi
-winates basa, lan syarat anyar ing aturan kuantor nuding marang himpunan
-premis winates kang dipilih iki.}{}
+$\Gamma \Proves !A$, yèn ana !!a{derivation} saka~$\Gamma$ kang
+formula pungkasané~$!A$.
 \end{defn}
 
 \begin{defn}[Teorema]
-!!^a{formula}~$!A$ iku \emph{teorema} yen $!A$ dadi formula pungkasan
-ing !!a{derivation} saka himpunan kosong. Kita nulis $\Proves !A$ yen $!A$
-iku teorema, lan $\Proves/ !A$ yen dudu teorema.
+!!^a{formula}~$!A$ iku \emph{teorema} yèn $!A$ dadi formula pungkasan
+ing !!a{derivation} saka himpunan kosong. Kita nulis $\Proves !A$ yèn $!A$
+iku teorema, lan $\Proves/ !A$ yèn dudu teorema.
 \end{defn}
 
-\begin{defn}[Konsistensi]
-Himpunan !!{formula}s $\Gamma$ iku \emph{konsisten} yen lan mung yen
-$\Gamma\Proves/ \lfalse$; yen ora, himpunan iku \emph{ora konsisten}.
+\begin{defn}[Konsistènsi]
+Himpunan !!{formula}s $\Gamma$ iku \emph{konsistèn} yèn lan mung yèn
+$\Gamma\Proves/ \lfalse$; yèn ora, himpunan iku \emph{ora konsistèn}.
 \end{defn}
 
 \begin{prop}[Refleksivitas]
 \ollabel{prop:reflexivity}
-Yen $!A \in \Gamma$, mula $\Gamma \Proves !A$.
+Yèn $!A \in \Gamma$, mula $\Gamma \Proves !A$.
 \end{prop}
 
 \begin{proof}
-  !!{formula}~$!A$ dhewe yaiku !!a{derivation} kang formula pungkasane
+  !!{formula}~$!A$ dhéwé yaiku !!a{derivation} kang formula pungkasané
   $!A$ lan kang dijupuk saka~$\Gamma$.
 \end{proof}
 
 \begin{prop}[Monotonisitas]
 \ollabel{prop:monotonicity}
-Yen $\Gamma \subseteq \Delta$ lan $\Gamma \Proves !A$, mula $\Delta
+Yèn $\Gamma \subseteq \Delta$ lan $\Gamma \Proves !A$, mula $\Delta
 \Proves !A$.
 \end{prop}
 
 \begin{proof}
-\iftag{FOL}{Subhimpunan winates $\Gamma_0 \subseteq \Gamma$ kang dadi saksi
-$\Gamma \Proves !A$ uga subhimpunan winates saka~$\Delta$.
-Mula !!{derivation} kang padha saka~$\Gamma_0$ dadi saksi
-$\Delta \Proves !A$.}{Saben !!{derivation} saka $\Gamma$ kang
-pungkasané $!A$ uga dadi !!{derivation} saka $\Delta$ kang
-pungkasané $!A$.}
+Saben !!{derivation} saka $\Gamma$ kang
+pungkasané $!A$ uga dadi !!a{derivation} saka~$\Delta$ kang
+pungkasané $!A$.
 \end{proof}
 
 \begin{prop}[Transitivitas]
 \ollabel{prop:transitivity}
-Yen $\Gamma \Proves !A$ lan $\{!A\} \cup \Delta \Proves
+Yèn $\Gamma \Proves !A$ lan $\{!A\} \cup \Delta \Proves
 !B$, mula $\Gamma \cup \Delta \Proves !B$.
 \end{prop}
 
 \begin{proof}
-  \iftag{FOL}{Pilih dhisik himpunan premis winates kanggo loro derivasi.
-  Sadurungé nggabungaké derivasi mau, pesthèkna yèn saben eigenkonstanta
-  ing aturan kuantor seger tumrap gabungan loro himpunan kasebut.
-  Salinen subderivasi kang tumuju marang premis aturan mau lan gantinen
-  eigenkonstantané nganggo konstanta anyar ing saindenging salinan.
-  Kesimpulan aturan lan premis-premis wiwitan ora ngemot eigenkonstanta
-  kasebut, mula kabèh iki ora owah. Kanthi mbalèni cara iki kanggo
-  saben panganggoné aturan mau, kang cacahé winates, loro derivasi
-  tetep sah ing gabungan himpunan premis mau.}{}
   Upamana $\{!A\}\cup\Delta\Proves !B$. Mula ana !!a{derivation}
   $!B_1$, \dots, $!B_l = !B$ saka~$\{!A\} \cup \Delta$.
   Sawetara langkah ing !!{derivation} iku bener amarga aturan kang
@@ -92,60 +75,60 @@ Yen $\Gamma \Proves !A$ lan $\{!A\} \cup \Delta \Proves
   !!a{derivation} saka~$\Gamma$ kang pungkasané $!A$, yaiku
   !!a{derivation}~$!A_1$, \dots, $!A_k = !A$ kang saben $!A_i$ iku
   aksioma, !!a{element} saka~$\Gamma$, utawa bener miturut aturan
-  inferensi. Saiki gatekna rerangken iki
+  inferènsi. Saiki gatèkna rerangkèn iki
   \[
   !A_1, \dots, !A_k = !A, !B_1, \dots, !B_l = !B.
   \]
   Iki !!{derivation} kang bener saka $\Gamma \cup \Delta$ kang
-  pungkasané $!B$, amarga saben $!B_i = !A$ saiki dibeneraké kanthi
-  cara kang padha kanggo mbeneraké~$!A_k = !A$.
+  pungkasané $!B$, amarga saben $B_i = !A$ saiki dibeneraké déning
+  aturan kang padha karo aturan kang mbeneraké~$!A_k = !A$.
 \end{proof}
 
-Gatekna yen iki mligine ateges: yen $\Gamma \Proves !A$ lan $!A
-\Proves !B$, mula $\Gamma \Proves !B$. Uga ndherek yen $!A_1,
+Gatèkna yèn iki mliginé ateges: yèn $\Gamma \Proves !A$ lan $!A
+\Proves !B$, mula $\Gamma \Proves !B$. Uga ndhèrèk yèn $!A_1,
 \dots, !A_n \Proves !B$ lan $\Gamma \Proves !A_i$ kanggo saben~$i$,
 mula $\Gamma \Proves !B$.
 
 \begin{prop}
 \ollabel{prop:incons}
-$\Gamma$ ora konsisten yen lan mung yen $\Gamma \Proves !A$ kanggo
+$\Gamma$ ora konsistèn yèn lan mung yèn $\Gamma \Proves !A$ kanggo
 saben~$!A$.
 \end{prop}
 
 \begin{proof}
-Gladhen.
+Gladhèn.
 \end{proof}
 
 \tagprob{FOL}
 \begin{prob}
-Buktekna \olref[fol][axd][ptn]{prop:incons}.
+Buktèkna \olref[fol][axd][ptn]{prop:incons}.
 \end{prob}
 \tagendprob
 
 \tagprob{notFOL}
 \begin{prob}
-Buktekna \olref[pl][axd][ptn]{prop:incons}.
+Buktèkna \olref[pl][axd][ptn]{prop:incons}.
 \end{prob}
 \tagendprob
 
 \begin{prop}[Kekompakan]
   \ollabel{prop:proves-compact}
   \begin{enumerate}
-  \item Yen $\Gamma \Proves !A$, mula ana subhimpunan winates
-    $\Gamma_0 \subseteq \Gamma$ saengga $\Gamma_0 \Proves !A$.
-  \item Yen saben subhimpunan winates saka~$\Gamma$ iku konsisten,
-    mula $\Gamma$ konsisten.
+  \item Yèn $\Gamma \Proves !A$, mula ana subhimpunan winates
+    $\Gamma_0 \subseteq \Gamma$ saéngga $\Gamma_0 \Proves !A$.
+  \item Yèn saben subhimpunan winates saka~$\Gamma$ iku konsistèn,
+    mula $\Gamma$ konsistèn.
   \end{enumerate}
 \end{prop}
 
 \begin{proof}
   \begin{enumerate}
-    \item Yen $\Gamma \Proves !A$, mula ana rerangken winates
-      !!{formula}s $!A_1$, \dots,~$!A_n$ saengga $!A \ident !A_n$
+    \item Yèn $\Gamma \Proves !A$, mula ana rerangkèn winates
+      !!{formula}s $!A_1$, \dots,~$!A_n$ saéngga $!A \ident !A_n$
       lan saben $!A_i$ iku aksioma logis, !!a{element} saka~$\Gamma$,
-      utawa ndherek saka !!{formula}s sadurunge miturut salah siji
-      aturan inferensi kang diidini. Tetepna $\Gamma_0$ minangka
-      himpunan !!{formula}s kang dianggo minangka langkah premis. Banjur
+      utawa ndhèrèk saka !!{formula}s sadurungé miturut modus ponens.
+      Tetepna $\Gamma_0$ minangka
+      himpunan kabèh $!A_i$ kang kalebu ing~$\Gamma$. Banjur
       !!{derivation} kasebut uga dadi !!a{derivation} saka~$\Gamma_0$,
       mula $\Gamma_0
       \Proves !A$.

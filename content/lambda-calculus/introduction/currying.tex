@@ -1,5 +1,5 @@
 % Part: lambda-calculus
-% Chapter: introduction
+% Chapter: representability
 % Section: currying
 
 \documentclass[../../../include/open-logic-section]{subfiles}
@@ -10,67 +10,67 @@
 \olsection{Currying}
 
 Abstraksi-$\lambd$~$\lambd[x][M]$ makili fungsi
-siji argumen. Iki dadi watesan nalika kita arep
-netepake fungsi kang nampa luwih saka siji argumen.
-Salah siji cara yaiku nggedhekake kalkulus-$\lambd$
-supaya bisa mbentuk pasangan, tripel, lan sateruse;
-yen mangkono, umpamane, fungsi telung argumen
+siji argumèn. Iki dadi watesan nalika kita arep
+netepaké fungsi kang nampa luwih saka siji argumèn.
+Salah siji cara yaiku nggedhèkaké kalkulus-$\lambd$
+supaya bisa mbentuk pasangan, tripel, lan saterusé;
+yèn mangkono, upamané, fungsi telung argumèn
 $\lambd[x][M]$ bakal nampa sawijining tripel
-minangka argumene. Nanging luwih praktis yen
-kita nggunakake \emph{Currying}.
+minangka argumèné. Nanging luwih praktis yèn
+kita nggunakaké \emph{Currying}.
 
-Gatekna sawijining tuladha. Sedhela wae, upamakna
+Gatèkna sawijining tuladha. Sedhéla waé, upamakna
 ana operasi~$+$ ing kalkulus-$\lambd$.
-Fungsi tambah iku fungsi $2$ argumen, yaiku
-nampa rong argumen. Nanging abstraksi-$\lambd$
-mung ngasilake fungsi siji argumen: sintaksise
-ora ngidini ekspresi kaya
-$\lambd[(x,y)][(x+y)]$. Senadyan mangkono,
-kita bisa nimbang fungsi siji argumen~$f_x(y)$
-kang diwenehake dening $\lambd[y][(x+y)]$,
-yaiku nambahake $x$ marang argumen tunggale~$y$.
-Satemene iki dudu siji fungsi, nanging kulawarga
-fungsi kang beda-beda, ``tambah~$x$'',
+Fungsi tambah iku fungsi $2$ argumèn, yaiku
+nampa rong argumèn. Nanging abstraksi-$\lambd$
+mung ngasilaké fungsi siji argumèn: sintaksisé
+ora ngidini èksprèsi kaya
+$\lambd[(x,y)][(x+y)]$. Sanajan mangkono,
+kita bisa nimbang fungsi siji argumèn~$f_x(y)$
+kang diwènèhaké déning $\lambd[y][(x+y)]$,
+yaiku nambahaké $x$ marang argumèn tunggalé~$y$.
+Satemené iki dudu siji fungsi, nanging kulawarga
+fungsi kang béda-béda, ``tambah~$x$'',
 siji kanggo saben wilangan~$x$. Saiki kita bisa
-netepake fungsi siji argumen liyane~$g$ minangka
-$\lambd[x][f_x]$. Yen diaplikasikake marang
-argumen $x$, $g(x)$ ngasilake fungsi~$f_x$;
-dadi nilai-nilaine uga fungsi. Saiki yen
-kita ngaplikasikake $g$ marang $x$, banjur
-ngaplikasikake asile marang~$y$, kita oleh
+netepaké fungsi siji argumèn liyané~$g$ minangka
+$\lambd[x][f_x]$. Yèn diaplikasikaké marang
+argumèn $x$, $g(x)$ ngasilaké fungsi~$f_x$;
+dadi nilai-nilainé uga fungsi. Saiki yèn
+kita ngaplikasikaké $g$ marang $x$, banjur
+ngaplikasikaké asilé marang~$y$, kita olèh
 $(g(x))y = f_x(y) = x+y$. Kanthi cara iki,
-fungsi siji argumen~$g$ bisa nindakake pakaryan
-kang padha karo fungsi tambah rong argumen.
+fungsi siji argumèn~$g$ bisa nindakaké pakaryan
+kang padha karo fungsi tambah rong argumèn.
 ``Currying'' mung jeneng kanggo cara
-ngowahi fungsi rong argumen dadi fungsi siji
-argumen kang nilai-nilaine fungsi siji argumen.
+ngowahi fungsi rong argumèn dadi fungsi siji
+argumèn kang nilai-nilainé fungsi siji argumèn.
 
 Ing ngisor iki tuladha kang trep ing sintaksis
-kalkulus-$\lambd$. Kepiye carane makili
-fungsi $f(x,y) = x$? Yen kita arep netepake
-fungsi kang nampa rong argumen lan ngasilake
-argumen kapisan, kita bisa nulis
+kalkulus-$\lambd$. Kepriyé carané makili
+fungsi $f(x,y) = x$? Yèn kita arep netepaké
+fungsi kang nampa rong argumèn lan ngasilaké
+argumèn kapisan, kita bisa nulis
 $\lambd[x][\lambd[y][x]]$, kang teges
-harfiahe fungsi kang nampa argumen~$x$
-lan ngasilake fungsi~$\lambd[y][x]$.
-Fungsi $\lambd[y][x]$ nampa argumen
-liyane~$y$, nanging ora migunakake argumen
-iku lan tansah ngasilake~$x$.
-Gatekna apa kang kedadeyan nalika
+harfiahé fungsi kang nampa argumèn~$x$
+lan ngasilaké fungsi~$\lambd[y][x]$.
+Fungsi $\lambd[y][x]$ nampa argumèn
+liyané~$y$, nanging ora migunakaké argumèn
+iku lan tansah ngasilaké~$x$.
+Gatèkna apa kang kedadéyan nalika
 $\lambd[x][\lambd[y][x]]$
-diaplikasikake marang rong argumen:
+diaplikasikaké marang rong argumèn:
 \begin{align*}
   (\lambd[x][\lambd[y][x]])MN
   \bredone & (\lambd[y][M])N \\
   \bredone & M
 \end{align*}
 
-Umume, kanggo nulis fungsi kanthi parameter
-$x_1$, \dots,~$x_n$ kang ditetepake
-dening sawijining suku~$N$, kita bisa nulis
+Umumé, kanggo nulis fungsi kanthi paramèter
+$x_1$, \dots,~$x_n$ kang ditetepaké
+déning sawijining terma~$N$, kita bisa nulis
 $\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]$.
-Yen kita ngaplikasikake $n$ argumen
-marang fungsi iki, kita oleh:
+Yèn kita ngaplikasikaké $n$ argumèn
+marang fungsi iki, kita olèh:
 \begin{multline*}
   (\lambd[x_1][\lambd[x_2][\ldots\lambd[x_n][N]]]) M_1 \dots M_n \\
   \begin{aligned}
@@ -82,9 +82,9 @@ marang fungsi iki, kita oleh:
   \bredone {} &\Subst{\Subst{P}{M_1}{x_1}\ldots}{M_n}{x_n}
   \end{aligned}
 \end{multline*}
-Larik pungkasan teges harfiahe nyelehake
+Larik pungkasan teges harfiahé nyèlèhaké
 $M_i$ minangka pangganti $x_i$ ing awak
-definisi fungsi, persis kaya kang dikarepake
-nalika fungsi diaplikasikake marang luwih saka
-siji argumen.
+definisi fungsi, persis kaya kang dikarepaké
+nalika fungsi diaplikasikaké marang luwih saka
+siji argumèn.
 \end{document}

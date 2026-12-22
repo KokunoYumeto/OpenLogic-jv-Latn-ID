@@ -1,0 +1,134 @@
+% Part: incompleteness
+% Chapter: computability-incompleteness
+% Section: introduction
+
+\documentclass[../../../include/open-logic-section]{subfiles}
+
+\begin{document}
+
+\olfileid[jv]{inc}{cpi}{int}
+\olsection{Bisa Didhaptar Kanthi Komputasi lan Teori kang Bisa Diaksiomatisasi}
+
+Ana gegayutan kang raket antarané teorema-teorema ora jangkep lan
+komputabilitas. Iki mesthiné cetha saka kasunyatan yèn supaya bisa
+olèh vèrsi teoretis-bukti saka teorema ora jangkep kapisan lan
+kapindho, kita kudu luwih dhisik ngrembakakaké cukup akèh
+teori fungsi komputabèl. Kita kudu netepaké fungsi rekursif
+primitif, nuduhaké yèn kita bisa ngaritmetisasi provabilitas nganggo fungsi
+rekursif primitif, lan nuduhaké yèn $\Th{Q}$ merepresentasikaké kabèh fungsi
+lan relasi rekursif primitif, mliginé relasi
+bukti~$\Prf[\Th{T}]$ saka sembarang teori~$\Th{T}$ kang bisa diaksiomatisasi. Loro saka
+asumsi teorema ora jangkep iku sejatiné asumsi
+ngenani komputabilitas. Asumsi yèn $\Th{T}$ bisa diaksiomatisasi
+tegesé $\Th{T}$ diaksiomatisasi déning himpunan aksioma kang \emph{bisa diputusaké}.
+Asumsi yèn $\Th{T}$ ngembangaké $\Th{Q}$ dibutuhaké kanggo
+njamin yèn $\Th{T}$ merepresentasikaké kabèh fungsi
+lan relasi rekursif primitif.
+
+Malah, kita bisa nggeneralisasi teorema-teorema ora jangkep kanthi migunakaké
+gagasan saka teori komputabilitas. Iki mung mbutuhaké supaya modèl
+komputasi kita bisa nangani !!{formula}s lan bukti. Aritmetisasi
+provabilitas nuduhaké yèn modèl komputasi kang sacara langsung mung lumaku
+kanggo wilangan bisa nindakaké iki---lumantar panomeran G\"odel. Modèl
+komputabilitas liyané bisa uga ora mbutuhaké pakaryan saakèh iku, lan bisa nyingkiri kabèh
+kangèlan ngode rerangkèn, !!{formula}s, lan !!{derivation}s kang kita lakoni
+kanggo nuduhaké yèn $\Prf[\Th{T}]$ iku rekursif primitif. Upamané,
+pangertèn mesin Turing kang cukup umum bakal ngidini kita merepresentasikaké
+!!{formula}s lan bukti sacara langsung minangka rerangkèn simbol kanthi nglebokaké
+simbol kanggo konektif logis lan kuantor, !!{variable}s,
+!!{predicate}s, lsp., minangka simbol kang diidini ana ing pita.
+\emph{Sawetara} pangodean isih bakal dibutuhaké, amarga mesin Turing mung
+ngidini simbol kang cacahé winates ing alfabèté, déné cacahé
+!!{variable}s, !!{constant}s, lsp. iku tanpa wates. Satemené, kanggo mriksa
+kabèh rincian kang dibutuhaké kanggo nuduhaké yèn ana mesin Turing
+kang mutusaké relasi bukti bakal adoh luwih ruwet tinimbang
+nuduhaké yèn relasi iku (dimangertèni minangka relasi wilangan G\"odel)
+rekursif primitif.
+
+Asumsi yèn $\Th{T}$ bisa diaksiomatisasi bisa digeneralisasi dadi
+asumsi yèn himpunan teorema saka~$\Th{T}$ iku !!{computably
+enumerable}. Yèn modèl komputabilitas kita mbutuhaké panomeran G\"odel
+(upamané, fungsi rekursif parsial), mula iki padha karo ngandhakaké
+yèn
+\[
+  \Gn{\Th{T}} = \Setabs{\Gn{!A}}{\Th{T} \Proves !A}
+\]
+iku !!{c.e.} Iki akibat saka asumsi yèn $\Th{T}$ iku
+bisa diaksiomatisasi.
+
+\begin{prop}\ollabel{prop:ax-theory-ce} Upamakna $\Th{T}$
+diaksiomatisasi déning himpunan aksioma~$\Gamma$ kang bisa diputusaké. Mula $\Th{T}$ iku
+!!{c.e.}
+\end{prop}
+
+\begin{proof}
+  Sacara informal, kita bisa ndhaptar kanthi komputasi kabèh teorema saka~$\Th{T}$ kanthi
+  nelusuri kabèh bukti kang bisa ana ing basa
+  saka~$\Th{T}$ nganggo sistem bukti endi waé kang kita pilih. Sistem bukti
+  kang bisa ditampa nduwèni sipat yèn bisa diputusaké apa sawijining tatanan
+  simbol lan !!{formula}s iku bukti kang bener, upamané, nguji apa
+  sawijining bab kang dianggep panrapan aturan inferènsi ing deduksi alami iku
+  pancèn bener iku bisa diputusaké. Asumsi yèn $\Gamma$ bisa diputusaké
+  ngidini kita mriksa apa !!{derivation} kang bener iku !!a{derivation}
+  \emph{saka}~$\Gamma$. Upamané, kita bisa mriksa, kanggo saben asumsi kabuka
+  ing !!{derivation} deduksi alami, yèn asumsi iku aksioma ing~$\Gamma$.
+  Yèn !!a{derivation} lulus pamriksan iki, kita ngetokaké !!{formula} pungkasané; iku
+  minangka teorema saka~$\Th{T}$.
+
+  Sacara luwih formal, kita bisa nindakaké mangkéné. Yèn $\Gn{\Gamma}$ iku
+  rekursif primitif, \tagrefs{prfAX/{inc:art:pax:prop:prf-prim-rec},
+  prfSC/{inc:art:plk:prop:prf-prim-rec},
+  prfND/{inc:art:pnd:prop:prf-prim-rec}} nuduhaké
+  yèn predikat bukti $\Prf[\Gamma]$ iku rekursif primitif. Ora
+  mbutuhaké upaya gedhé kanggo mriksa yèn bukti kang padha nuduhaké yèn manawa
+  $\Gn{\Gamma}$ komputabèl, mula $\Prf[\Gamma]$ komputabèl. Tetepna
+  $f(y) = \umin{x}{\Prf[\Gamma](x,y)}$. Cetha yèn $f(y)\fdefined$ yèn lan mung yèn
+  $y$ iku wilangan G\"odel saka sawijining teorema ing~$\Th{T}$. Dadi,
+  $\Gn{\Th{T}}$ iku ranah saka fungsi komputabèl parsial lan mula
+  !!{c.e.} miturut \olref[cmp][thy][eqc]{thm:ce-equiv}.
+\end{proof}
+
+Mbokmenawa nggumunaké yèn kosok baliné saka
+\olref{prop:ax-theory-ce} uga bener: saben teori !!{c.e.} iku
+bisa diaksiomatisasi. Iki dibuktèkaké nganggo kang diarani ``trik Craig.''
+
+\begin{prop}\ollabel{prop:ce-ax}
+Yèn\/ $\Th{T}$ iku teori !!a{c.e.}, mula $\Th{T}$ bisa diaksiomatisasi déning
+himpunan aksioma kang bisa diputusaké (malah, rekursif primitif).
+\end{prop}
+
+\begin{proof}
+  Amarga $\Th{T}$ iku !!{c.e.}, ana enumerasi komputabèl~$f$ kanggo
+  teori iku. Kita bisa nganggep yèn enumerasi iku rekursif primitif miturut
+  \olref[cmp][thy][eqc]{thm:ce-equiv},
+  kasus~\olref[cmp][thy][eqc]{case:ran-prim}. Tetepna $!A_n$ dadi anggota kaping-$n$
+  ing enumerasi iki. Gatèkna
+  himpunan
+  \[
+  \Gamma = \{!A_0, !A_1 \land !A_1, !A_2 \land (!A_2 \land !A_2), \dots\}
+  \]
+  $\Gamma$ cetha ngaksiomatisasi~$\Th{T}$, amarga saben teorema
+  saka~$\Th{T}$ muncul minangka sawijining $!A_n$ ing enumerasi, lan dadi akibat
+  saka $!A_n \land \dots \land !A_n$ ($n+1$ salinan saka $!A_n$), kang
+  minangka anggota kaping-$(n+1)$ saka $\Gamma$. $\Gamma$ uga bisa diputusaké: kanggo
+  nguji apa $!A \in \Gamma$, temtokna apa wujudé $!B \land
+  (!B \land \dots \land !B)\dots)$, lan yèn iya, pira cacahé konjung
+  saka~$!B$ kang kaemot ing kono. Tetepna $n$ dadi wilangan iku. Yèn $!A$ dudu
+  konjungsi saka konjung-konjung kang identik, tetepna $n=0$ lan $!B \ident !A$.
+  Mula $!A \in \Gamma$ yèn lan mung yèn $!B \ident !A_{n}$
+
+  Sacara luwih formal, kita bisa nindakaké mangkéné. Tetepna $f(n) = \Gn{!A_n}$ dadi
+  enumerasi rekursif primitif saka~$\Th{T}$. Priksanen yèn
+  fungsi~$i$ lan $b$ saéngga $i(\Gn{A}) = n$ lan $b(\Gn{A}) =
+  \Gn{B}$ iku rekursif primitif. $!A \in \Gamma$ yèn lan mung yèn $b(\Gn{A}) =
+  f(i(\Gn{A}))$. Ungkapan kang pungkasan iku netepaké predikat rekursif
+  primitif.
+\end{proof}
+
+\begin{prob}
+  Upamakna $f$ iku enumerasi rekursif primitif saka sawijining himpunan
+  wilangan G\"odel saka !!{formula}s~$\Gamma$. Priksanen yèn fungsi $b$
+  lan~$i$ ing bukti \olref{prop:ce-ax} iku rekursif primitif.
+\end{prob}
+
+\end{document}

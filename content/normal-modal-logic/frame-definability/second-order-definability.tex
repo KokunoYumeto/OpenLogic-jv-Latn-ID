@@ -10,22 +10,22 @@
 
 \olsection{Definabilitas Orde Kapindho}
 
-Ora saben sipat bingkai kang bisa didéfinisikake dening formula
-modal bisa didéfinisikake kanthi orde kapisan. Nanging, yen kita
-ngidinake kuantifikasi tumrap predikat siji panggonan (yaiku
-kuantifikasi orde kapindho monadik), kita bisa ndéfinisikake kabeh
-sipat bingkai kang bisa didéfinisikake kanthi modal. Carane yaiku
-nggunakake hubungan kang sistematis antarane kondisi kang ndadekake
-!!{formula} modal bener ing sawijining donya lan !!{formula}s orde
+Ora saben sipat bingkai kang bisa didefinisikaké déning formula
+modal bisa didefinisikaké kanthi tataran kapisan. Nanging, yèn kita
+ngidinaké kuantifikasi tumrap predikat siji panggonan (yaiku
+kuantifikasi tataran kapindho monadik), kita bisa ndefinisikaké kabèh
+sipat bingkai kang bisa didefinisikaké kanthi modal. Carané yaiku
+nggunakaké hubungan kang sistematis antarané kondisi kang ndadèkaké
+!!{formula} modal bener ing sawijining donya lan !!{formula}s tataran
 kapisan. Iki diarani translasi standar saka formula modal menyang
-formula orde kapisan ing basa kang ora mung ngemot !!{predicate} rong
+formula tataran kapisan ing basa kang ora mung ngemot !!{predicate} rong
 panggonan~$Q$ kanggo relasi aksesibilitas, nanging uga !!{predicate}
 siji panggonan~$P_i$ kanggo !!{propositional variable}s~$\Obj p_i$
 kang katon ing~$!A$.
 
 \begin{defn}
-  \emph{Translasi standar}~$\ST_x(!A)$ didéfinisikake kanthi
-  induksi kaya mangkene:
+  \emph{Translasi standar}~$\ST_x(!A)$ didefinisikaké kanthi
+  induksi kaya mangkéné:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
   \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
@@ -46,25 +46,25 @@ kang katon ing~$!A$.
   \end{enumerate}
 \end{defn}
 
-Upamane, $\ST_x(\Box p \lif p)$ yaiku $\lforall[y][(\Atom{Q}{x,y}
+Upamané, $\ST_x(\Box p \lif p)$ yaiku $\lforall[y][(\Atom{Q}{x,y}
   \lif \Atom{P}{y})] \lif \Atom{P}{x}$. Saben !!{structure} kanggo
-basa~$\ST_x(!A)$ mbutuhake domain, relasi rong panggonan kang
-ditetepake kanggo~$Q$, lan subhimpunan domain kang ditetepake kanggo
-!!{predicate}s siji panggonan~$P_i$. Kanthi tembung liya, komponen
-sawijining !!a{structure} kaya mangkono persis komponen model kanggo~$!A$:
-domain iku himpunan donya, relasi rong panggonan kang ditetepake
-kanggo~$Q$ iku relasi aksesibilitas, lan subhimpunan kang ditetepake
-kanggo~$P_i$ iku penetapan~$V(\Obj p_i)$. Mula ora nggumunake yen
-panyukupan $!A$ ing model modal lan panyukupan $\ST_x(!A)$ ing
+basa~$\ST_x(!A)$ mbutuhaké ranah, relasi rong panggonan kang
+ditetepaké kanggo~$Q$, lan subhimpunan ranah kang ditetepaké kanggo
+!!{predicate}s siji panggonan~$P_i$. Kanthi tembung liya, komponèn
+sawijining !!a{structure} kaya mangkono persis komponèn modèl kanggo~$!A$:
+ranah iku himpunan donya, relasi rong panggonan kang ditetepaké
+kanggo~$Q$ iku relasi aksesibilitas, lan subhimpunan kang ditetepaké
+kanggo~$P_i$ iku panetepan~$V(\Obj p_i)$. Mula ora nggumunaké yèn
+panyukupan $!A$ ing modèl modal lan panyukupan $\ST_x(!A)$ ing
 !!{structure} kang cocog iku padha:
 
 \begin{prop}\ollabel{prop:st}
-  Upamane $\mModel{M} = \tuple{W, R, V}$, lan $\Struct{M'}$
-  sawijining !!{structure} orde kapisan kanthi $\Domain{M'} = W$,
+  Upamané $\mModel{M} = \tuple{W, R, V}$, lan $\Struct{M'}$
+  sawijining !!{structure} tataran kapisan kanthi $\Domain{M'} = W$,
   $\Assign{Q}{M'} = R$, lan $\Assign{P_i}{M'} = V(\Obj p_i)$,
   sarta $s(x) = w$. Mula
   \[
-  \mSat{M}{!A}[w] \text{ yen lan mung yen } \Sat{M'}{\ST_x(!A)}[s]
+  \mSat{M}{!A}[w] \text{ yèn lan mung yèn } \Sat{M'}{\ST_x(!A)}[s]
   \]
 \end{prop}
 
@@ -73,92 +73,92 @@ panyukupan $!A$ ing model modal lan panyukupan $\ST_x(!A)$ ing
 \end{proof}
 
 \begin{prop}
-  Upamane $!A$ iku !!{formula} modal lan $\mModel{F} = \tuple{W, R}$
-  sawijining bingkai. Upamane $\Struct{F'}$ sawijining !!{structure}
-  orde kapisan kanthi $\Domain{F'} = W$ lan $\Assign{Q}{F'} = R$,
-  lan $!A'$ formula orde kapindho iki:
+  Upamané $!A$ iku !!{formula} modal lan $\mModel{F} = \tuple{W, R}$
+  sawijining bingkai. Upamané $\Struct{F'}$ sawijining !!{structure}
+  tataran kapisan kanthi $\Domain{F'} = W$ lan $\Assign{Q}{F'} = R$,
+  lan $!A'$ formula tataran kapindho iki:
   \[
   \lforall[X_1][\dots\lforall[X_n][\lforall[x][
         \SSubst{\ST_x(!A)}{\subst{X_1}{P_1}, \dots,
           \subst{X_n}{P_n}}]]],
   \]
-  ing ngendi $P_1$, \dots, $P_n$ kabeh !!{predicate}s siji panggonan
+  ing ngendi $P_1$, \dots, $P_n$ kabèh !!{predicate}s siji panggonan
   ing~$\ST_x(!A)$. Mula
   \[
-  \mModel{F} \Entails !A \text{ yen lan mung yen } \Sat{F'}{!A'}
+  \mModel{F} \Entails !A \text{ yèn lan mung yèn } \Sat{F'}{!A'}
   \]
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ yen lan mung yen kanggo saben !!{structure}~$\mModel{M'}$
+  $\Sat{F'}{!A'}$ yèn lan mung yèn kanggo saben !!{structure}~$\mModel{M'}$
   kang $\Assign{P_i}{M'} \subseteq W$ kanggo $i = 1$, \dots,~$n$,
   lan kanggo saben $s$ kang $s(x) \in W$,
-  $\Sat{M'}{\ST_x(!A)}[s]$. Miturut \olref{prop:st}, iki bener yen
-  lan mung yen kanggo kabeh model~$\mModel{M}$ kang
+  $\Sat{M'}{\ST_x(!A)}[s]$. Miturut \olref{prop:st}, iki bener yèn
+  lan mung yèn kanggo kabèh modèl~$\mModel{M}$ kang
   adhedhasar~$\mModel{F}$ lan saben donya~$w \in W$,
   $\mSat{M}{!A}[w]$, yaiku $\mModel{F} \Entails !A$.
 \end{proof}
 
 \begin{defn}
-  Kelas bingkai~$\mClass{F}$ \emph{bisa didéfinisikake kanthi orde
-    kapindho} yen ana !!a{sentence}~$!A$ ing basa orde kapindho kang
-  mung nduweni siji !!{predicate} rong panggonan~$P$ lan kuantor
-  mung tumrap variabel himpunan monadik, saengga $\mModel{F} =
-  \tuple{W, R} \in \mClass{F}$ yen lan mung yen $\Sat{M}{!A}$ ing
+  Kelas bingkai~$\mClass{F}$ \emph{bisa didefinisikaké kanthi tataran
+    kapindho} yèn ana !!a{sentence}~$!A$ ing basa tataran kapindho kang
+  mung nduwèni siji !!{predicate} rong panggonan~$P$ lan kuantor
+  mung tumrap variabèl himpunan monadik, saéngga $\mModel{F} =
+  \tuple{W, R} \in \mClass{F}$ yèn lan mung yèn $\Sat{M}{!A}$ ing
   !!{structure}~$\Struct{M}$ kanthi $\Domain{M} = W$ lan
   $\Assign{P}{M} = R$.
 \end{defn}
 
 \begin{cor}
-  Yen kelas bingkai bisa didéfinisikake dening !!a{formula}~$!A$,
-  kelas relasi aksesibilitas kang cocog bisa didéfinisikake dening
-  ukara orde kapindho monadik.
+  Yèn kelas bingkai bisa didefinisikaké déning !!a{formula}~$!A$,
+  kelas relasi aksesibilitas kang cocog bisa didefinisikaké déning
+  ukara tataran kapindho monadik.
 \end{cor}
 
 \begin{proof}
-  Ukara orde kapindho monadik~$!A'$ saka bukti sadurunge nduweni
-  sipat kang dibutuhake.
+  Ukara tataran kapindho monadik~$!A'$ saka bukti sadurungé nduwèni
+  sipat kang dibutuhaké.
 \end{proof}
 
-Minangka tuladha, delengen maneh !!{formula}~$\Box p \lif p$.
-Formula iki ndéfinisikake refleksivitas. Refleksivitas mesthi bisa
-didéfinisikake kanthi orde kapisan dening !!{sentence}~$\lforall[x][\Atom{Q}{x,x}]$.
-Nanging sipat iku uga bisa didéfinisikake dening !!{sentence} orde
+Minangka tuladha, delengen manèh !!{formula}~$\Box p \lif p$.
+Formula iki ndefinisikaké refleksivitas. Refleksivitas mesthi bisa
+didefinisikaké kanthi tataran kapisan déning !!{sentence}~$\lforall[x][\Atom{Q}{x,x}]$.
+Nanging sipat iku uga bisa didefinisikaké déning !!{sentence} tataran
 kapindho monadik
 \[
 \lforall[X][\lforall[x][(\lforall[y][(\Atom{Q}{x,y} \lif \Atom{X}{y})]
     \lif \Atom{X}{x})]].
 \]
-Iki mesthi ateges yen loro ukara kasebut ekuivalen. Mangkene carane
-ndeleng kanthi langsung: Kaping pisan, upamane ukara orde kapindho
+Iki mesthi ateges yèn loro ukara kasebut ekuivalèn. Mangkéné carané
+ndeleng kanthi langsung: Kaping pisan, upamané ukara tataran kapindho
 iku bener ing !!a{structure}~$\Struct{M}$. Amarga $x$ lan $X$
-dikuwantifikasi universal, bagean kang isih ana kudu bener kanggo
-sembarang $x \in W$ lan himpunan~$X \subseteq W$, upamane himpunan
+dikuantifikasi universal, bagéyan kang isih ana kudu bener kanggo
+sembarang $x \in W$ lan himpunan~$X \subseteq W$, upamané himpunan
 $\Setabs{z}{Rxz}$ kang $R = \Assign{Q}{M}$. Dadi, kanggo saben~$s$
-kang $s(x) \in W$ lan $s(X) = \Setabs{z}{Rxz}$, kita duwe
+kang $s(x) \in W$ lan $s(X) = \Setabs{z}{Rxz}$, kita duwé
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{X}{y})] \lif \Atom{X}{x}}$. Nanging amarga pilihan
 $s(X)$, iki ateges $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$, kang ekuivalen karo
-$\Atom{Q}{x,x}$ amarga antesedene valid. Amarga $s(x)$ dipilih
-sebarang, kita duwe $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$.
+    \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$, kang ekuivalèn karo
+$\Atom{Q}{x,x}$ amarga antesèdené valid. Amarga $s(x)$ dipilih
+sembarang, kita duwé $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$.
 
-Saiki upamane $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$, lan
-nuduhna yen
+Saiki upamané $\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$, lan
+nuduhna yèn
 $\Sat{M}{\lforall[X][\lforall[x][(\lforall[y][(\Atom{Q}{x,y} \lif
         \Atom{X}{y})] \lif \Atom{X}{x})]]}$. Pilih sembarang
-penetapan~$s$, lan upamane $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
+panetepan~$s$, lan upamané $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{X}{y})]}[s]$. Pilih $s'$ minangka varian-$y$ saka~$s$
-kanthi $s'(y) = s(x)$; kita duwe
+kanthi $s'(y) = s(x)$; kita duwé
 $\Sat{M}{\Atom{Q}{x,y} \lif \Atom{X}{y}}[s']$, yaiku
 $\Sat{M}{\Atom{Q}{x,x} \lif \Atom{X}{x}}[s]$. Amarga
-$\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$, antesedene bener, mula
-$\Sat{M}{\Atom{X}{x}}[s]$, kaya kang kudu dituduhake.
+$\Sat{M}{\lforall[x][\Atom{Q}{x,x}]}$, antesèdené bener, mula
+$\Sat{M}{\Atom{X}{x}}[s]$, kaya kang kudu dituduhaké.
 
-Amarga saweneh kelas bingkai kang bisa didéfinisikake
-ora bisa didéfinisikake kanthi orde kapisan, ora saben
-!!{sentence} orde kapindho monadik kang wujude~$!A'$ ekuivalen
-karo !!{sentence} orde kapisan. Ora ana cara efektif kanggo mutusake
-endi kang ekuivalen.
+Amarga sawenèh kelas bingkai kang bisa didefinisikaké
+ora bisa didefinisikaké kanthi tataran kapisan, ora saben
+!!{sentence} tataran kapindho monadik kang wujudé~$!A'$ ekuivalèn
+karo !!{sentence} tataran kapisan. Ora ana cara èfèktif kanggo mutusaké
+endi kang ekuivalèn.
 
 \end{document}

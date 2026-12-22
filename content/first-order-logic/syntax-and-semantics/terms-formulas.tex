@@ -10,231 +10,231 @@
 
 \olsection{Terma lan \printtoken{P}{formula}}
 
-Sawise sawijining basa logika tataran kapisan~$\Lang L$ diwenehi, kita bisa
-nemtokake ungkapan kang kawangun saka kosakata dhasar~$\Lang L$.
-Ungkapan kasebut mligine kalebu \emph{terma} lan \emph{!!{formula}s}.
+Sawisé sawijining basa logika tataran kapisan~$\Lang L$ diwènèhi, kita bisa
+nemtokaké ungkapan kang kawangun saka kosakata dhasar~$\Lang L$.
+Ungkapan kasebut mliginé kalebu \emph{terma} lan \emph{!!{formula}s}.
 
 \begin{defn}[Terma]
 \ollabel{defn:terms}
 Himpunan \emph{terma}~$\Trm[L]$ saka~$\Lang L$
-ditemtokake kanthi induktif kaya mangkene:
+ditemtokaké kanthi induktif kaya mangkéné:
 \begin{enumerate}
 \item Saben !!{variable} iku terma.
 \item Saben !!{constant} saka~$\Lang L$ iku terma.
-\item Yen $f$ iku !!{function} $n$-panggonan lan $t_1$, \dots, $t_n$
+\item Yèn $f$ iku !!{function} $n$-panggonan lan $t_1$, \dots, $t_n$
   iku terma, mula $\Atom{f}{t_1, \ldots, t_n}$ iku terma.
 \tagitem{limitClause}{
-  Ora ana liyane kang kalebu terma.}{}
+  Ora ana liyané kang kalebu terma.}{}
 \end{enumerate}
 Terma kang ora ngemot !!{variable}s diarani \emph{terma katutup}.
 \end{defn}
 
 \begin{explain}
-!!{constant}s katon minangka golongan simbol dhewe ing spesifikasi
-basa lan terma kita, nanging bisa uga dilebokake minangka !!{function}s
-nol panggonan. Yen mangkono, kita ora mbutuhake klausa kapindho ing
-definisi terma. Kita mung kudu mangerteni $\Atom{f}{t_1, \ldots, t_n}$
-minangka $f$ dhewe yen $n =
+!!{constant}s katon minangka golongan simbol dhéwé ing spesifikasi
+basa lan terma kita, nanging bisa uga dilebokaké minangka !!{function}s
+nol panggonan. Yèn mangkono, kita ora mbutuhaké klausa kapindho ing
+definisi terma. Kita mung kudu mangertèni $\Atom{f}{t_1, \ldots, t_n}$
+minangka $f$ dhéwé yèn $n =
 0$.
 \end{explain}
 
 \begin{defn}[Formula]
 \ollabel{defn:formulas}
 Himpunan \emph{!!{formula}s}~$\Frm[L]$ saka basa~$\Lang L$
-ditemtokake kanthi induktif kaya mangkene:
+ditemtokaké kanthi induktif kaya mangkéné:
 \begin{enumerate}
 \tagitem{prvFalse}{$\lfalse$ iku !!{formula} atomik.}{}
 
 \tagitem{prvTrue}{$\ltrue$ iku !!{formula} atomik.}{}
 
-\item Yen $R$ iku !!{predicate} $n$-panggonan saka~$\Lang L$ lan $t_1$, \dots,
+\item Yèn $R$ iku !!{predicate} $n$-panggonan saka~$\Lang L$ lan $t_1$, \dots,
   $t_n$ iku terma saka~$\Lang L$, mula $\Atom{R}{t_1,\ldots, t_n}$ iku
   !!{formula} atomik.
 
-\item Yen $t_1$ lan $t_2$ iku terma saka~$\Lang L$, mula $\Atom{\eq}{t_1, t_2}$
+\item Yèn $t_1$ lan $t_2$ iku terma saka~$\Lang L$, mula $\Atom{\eq}{t_1, t_2}$
   iku !!{formula} atomik.
 
-\tagitem{prvNot}{Yen $!A$ iku !!a{formula}, mula $\lnot !A$ iku
+\tagitem{prvNot}{Yèn $!A$ iku !!a{formula}, mula $\lnot !A$ iku
   !!a{formula}.}{}
 
-\tagitem{prvAnd}{Yen $!A$ lan $!B$ iku !!{formula}s, mula $(!A \land
+\tagitem{prvAnd}{Yèn $!A$ lan $!B$ iku !!{formula}s, mula $(!A \land
   !B)$ iku !!a{formula}.}{}
 
-\tagitem{prvOr}{Yen $!A$ lan $!B$ iku !!{formula}s, mula $(!A \lor !B)$
+\tagitem{prvOr}{Yèn $!A$ lan $!B$ iku !!{formula}s, mula $(!A \lor !B)$
   iku !!a{formula}.}{}
 
-\tagitem{prvIf}{Yen $!A$ lan $!B$ iku !!{formula}s, mula $(!A \lif !B)$
+\tagitem{prvIf}{Yèn $!A$ lan $!B$ iku !!{formula}s, mula $(!A \lif !B)$
   iku !!a{formula}.}{}
 
-\tagitem{prvIff}{Yen $!A$ lan $!B$ iku !!{formula}s, mula $(!A \liff !B)$
+\tagitem{prvIff}{Yèn $!A$ lan $!B$ iku !!{formula}s, mula $(!A \liff !B)$
   iku !!a{formula}.}{}
 
-\tagitem{prvAll}{Yen $!A$ iku !!a{formula} lan $x$ iku !!a{variable},
+\tagitem{prvAll}{Yèn $!A$ iku !!a{formula} lan $x$ iku !!a{variable},
   mula $\lforall[x][!A]$ iku !!a{formula}.}{}
 
-\tagitem{prvEx}{Yen $!A$ iku !!a{formula} lan $x$ iku !!a{variable},
+\tagitem{prvEx}{Yèn $!A$ iku !!a{formula} lan $x$ iku !!a{variable},
   mula $\lexists[x][!A]$ iku !!a{formula}.}{}
 
-\tagitem{limitClause}{Ora ana liyane kang kalebu !!a{formula}.}{}
+\tagitem{limitClause}{Ora ana liyané kang kalebu !!a{formula}.}{}
 \end{enumerate}
 \end{defn}
 
 \begin{explain}
 Definisi himpunan terma lan himpunan !!{formula}s iku
-\emph{definisi induktif}. Ing dhasare, kita mbangun himpunan
-!!{formula}s lumantar tahap-tahap kang cacahe tanpa wates. Ing tahap
-wiwitan, kita netepake yen kabeh formula atomik iku formula; iki
+\emph{definisi induktif}. Ing dhasaré, kita mbangun himpunan
+!!{formula}s lumantar tahap-tahap kang cacahé tanpa wates. Ing tahap
+wiwitan, kita netepaké yèn kabèh formula atomik iku formula; iki
 cocog karo sawetara kasus wiwitan ing definisi, yaiku kasus kanggo
 \iftag{prvTrue}{$\ltrue$, }{}%
 \iftag{prvFalse}{$\lfalse$, }{}%
 $\Atom{R}{t_1,\dots,t_n}$ lan $\Atom{\eq}{t_1,t_2}$. Dadi, ``!!{formula}
 atomik'' ateges saben !!{formula} kang awujud mangkono.
 
-Kasus liyane ing definisi menehi aturan kanggo mbangun !!{formula}s
+Kasus liyané ing definisi mènèhi aturan kanggo mbangun !!{formula}s
 anyar saka !!{formula}s kang wis kawangun. Ing tahap kapindho, kita
-bisa nggunakake aturan kasebut kanggo mbangun !!{formula}s saka
+bisa nggunakaké aturan kasebut kanggo mbangun !!{formula}s saka
 !!{formula}s atomik. Ing tahap katelu, kita mbangun formula anyar
 saka formula atomik lan formula kang kawangun ing tahap kapindho, banjur
-sateruse. !!{formula} yaiku apa wae kang pungkasane kawangun ing
-sawijining tahap kaya mangkono, lan ora ana liyane.
+saterusé. !!{formula} yaiku apa waé kang pungkasané kawangun ing
+sawijining tahap kaya mangkono, lan ora ana liyané.
 \end{explain}
 
-Miturut konvensi, kita nulis $\eq$ ing antarane argumene lan
-ngilangake kurunge: $\eq[t_1][t_2]$ iku cekakan kanggo
+Miturut konvensi, kita nulis $\eq$ ing antarané argumèné lan
+ngilangaké kurungé: $\eq[t_1][t_2]$ iku cekakan kanggo
 $\Atom{\eq}{t_1,t_2}$. Kajaba iku, $\lnot \Atom{\eq}{t_1,t_2}$
 disingkat dadi $\eq/[t_1][t_2]$. Nalika nulis formula $(!B \ast !C)$
 kang kawangun saka $!B$, $!C$ nganggo konektif rong panggonan~$\ast$,
-kita kerep ngilangake pasangan kurung paling njaba lan mung nulis
+kita kerep ngilangaké pasangan kurung paling njaba lan mung nulis
 $!B \ast !C$.
 
 \begin{intro}
-Sawetara buku teks logika mbutuhake supaya !!{variable}~$x$ kudu
+Sawetara buku tèks logika mbutuhaké supaya !!{variable}~$x$ kudu
 muncul ing~$!A$ supaya
 \iftag{prvEx}{$\lexists[x][!A]$ }{}%
 \iftag{notprvEx,notprvAll}{}{lan }%
 \iftag{prvAll}{$\lforall[x][!A]$ }{}%
 dianggep minangka
 \iftag{notprvEx,notprvAll}{!!a{formula}}{!!{formula}s}.
-Yen syarat iki ora ditrapake, ora ana akibat ala, lan prekara dadi
+Yèn syarat iki ora ditrapaké, ora ana akibat ala, lan prakara dadi
 luwih gampang.
 \end{intro}
 
 \begin{tagblock}{defNot,defOr,defAnd,defIf,defIff,defTrue,defFalse,defEx,defAll}
 \begin{defn}
-Formula kang kawangun nganggo operator kang ditetepake kudu dimangerteni
-kaya mangkene:
+Formula kang kawangun nganggo operator kang ditetepaké kudu dimangertèni
+kaya mangkéné:
 
 \begin{tagenumerate}{defTrue,defFalse,defNot,defOr,defAnd,defIf,defIff,defEx,defAll}
 
-\tagitem{defTrue}{$\ltrue$ nyekakake
+\tagitem{defTrue}{$\ltrue$ nyekakaké
   \iftag{prvFalse}{$\lnot\lfalse$}{$(!A \lor \lnot !A)$ kanggo sawijining
     !!{formula} atomik~$!A$ kang tetep}.}{}
 
-\tagitem{defFalse}{$\lfalse$ nyekakake
+\tagitem{defFalse}{$\lfalse$ nyekakaké
   \iftag{prvTrue}{$\lnot\ltrue$}{$(!A \land \lnot !A)$ kanggo sawijining
     !!{formula} atomik~$!A$ kang tetep}.}{}
 
-\tagitem{defNot}{$\lnot !A$ nyekakake $!A \lif \lfalse$.}{}
+\tagitem{defNot}{$\lnot !A$ nyekakaké $!A \lif \lfalse$.}{}
 
-\tagitem{defOr}{$!A \lor !B$ nyekakake
+\tagitem{defOr}{$!A \lor !B$ nyekakaké
   \iftag{prvAnd}{$\lnot(\lnot !A \land \lnot !B)$}{$\lnot !A \lif
     !B$}.}{}
 
-\tagitem{defAnd}{$!A \land !B$ nyekakake
+\tagitem{defAnd}{$!A \land !B$ nyekakaké
   \iftag{prvOr}{$\lnot(\lnot !A \lor \lnot !B)$}{$\lnot (!A \lif
     \lnot !B)$}.}{}
 
-\tagitem{defIf}{$!A \lif !B$ nyekakake
+\tagitem{defIf}{$!A \lif !B$ nyekakaké
   \iftag{prvOr}{$(\lnot !A \lor !B)$}{$\lnot (!A \land \lnot !B)$}.
 }{}
 
-\tagitem{defIff}{$!A \liff !B$ nyekakake $(!A \lif !B) \land (!B
+\tagitem{defIff}{$!A \liff !B$ nyekakaké $(!A \lif !B) \land (!B
   \lif !A)$.}{}
 
-\tagitem{defAll}{$\lforall[x][!A]$ nyekakake $\lnot\lexists[x][\lnot !A]$.}{}
+\tagitem{defAll}{$\lforall[x][!A]$ nyekakaké $\lnot\lexists[x][\lnot !A]$.}{}
 
-\tagitem{defEx}{$\lexists[x][!A]$ nyekakake $\lnot\lforall[x][\lnot !A]$.}{}
+\tagitem{defEx}{$\lexists[x][!A]$ nyekakaké $\lnot\lforall[x][\lnot !A]$.}{}
 \end{tagenumerate}
 \end{defn}
 \end{tagblock}
 
-Yen kita makarya ing basa kanggo panganggone tartamtu, kita kerep
-nulis !!{predicate}s lan !!{function}s rong panggonan ing antarane
-terma-terma argumene, umpamane $t_1 < t_2$ lan $(t_1 + t_2)$ ing basa
+Yèn kita makarya ing basa kanggo panganggoné tartamtu, kita kerep
+nulis !!{predicate}s lan !!{function}s rong panggonan ing antarané
+terma-terma argumèné, upamané $t_1 < t_2$ lan $(t_1 + t_2)$ ing basa
 aritmetika sarta $t_1 \in t_2$ ing basa teori himpunan. Fungsi
-panerus ing basa aritmetika malah miturut konvensi ditulis \emph{sawise}
-argumene:~$t'$. Nanging, sacara resmi, iki mung cekakan konvensional
+panerus ing basa aritmetika malah miturut konvensi ditulis \emph{sawisé}
+argumèné:~$t'$. Nanging, sacara resmi, iki mung cekakan konvensional
 kanggo $\Atom{\Obj A^2_0}{t_1, t_2}$,
 $\Obj f^2_0(t_1, t_2)$, $\Atom{\Obj A^2_0}{t_1, t_2}$ lan $f^1_0(t)$,
-miturut urutane.
+miturut urutané.
 
 \begin{defn}[Identitas sintaktis]
-Simbol $\ident$ mratelakake identitas sintaktis antarane rerangken
-simbol, yaiku $!A \ident !B$ yen lan mung yen $!A$ lan $!B$ iku
-rerangken simbol kang dawane padha lan ngemot simbol kang padha ing
+Simbol $\ident$ mratélakaké identitas sintaktis antarané rerangkèn
+simbol, yaiku $!A \ident !B$ yèn lan mung yèn $!A$ lan $!B$ iku
+rerangkèn simbol kang dawané padha lan ngemot simbol kang padha ing
 saben papan.
 \end{defn}
 
-Simbol $\ident$ bisa diapit dening rerangken kang kawangun kanthi
-nyambungake rerangken utawa simbol siji sawise sijine. Tuladhane,
-$!A \ident (!B \lor !C)$ ateges: rerangken simbol~$!A$ padha karo
-rerangken kang kawangun kanthi nyambungake, miturut urutan iki,
-tandha kurung buka, rerangken $!B$, simbol $\lor$, rerangken~$!C$,
-lan tandha kurung tutup. Yen mangkono, kita ngerti yen simbol kapisan
-$!A$ iku tandha kurung buka, $!A$ ngemot $!B$ minangka subrerangken
-(wiwit saka simbol kapindho), sawise subrerangken kasebut ana $\lor$,
-lan sateruse.
+Simbol $\ident$ bisa diapit déning rerangkèn kang kawangun kanthi
+nyambungaké rerangkèn utawa simbol siji sawisé sijiné. Tuladhané,
+$!A \ident (!B \lor !C)$ ateges: rerangkèn simbol~$!A$ padha karo
+rerangkèn kang kawangun kanthi nyambungaké, miturut urutan iki,
+tandha kurung buka, rerangkèn $!B$, simbol $\lor$, rerangkèn~$!C$,
+lan tandha kurung tutup. Yèn mangkono, kita ngerti yèn simbol kapisan
+$!A$ iku tandha kurung buka, $!A$ ngemot $!B$ minangka subrerangkèn
+(wiwit saka simbol kapindho), sawisé subrerangkèn kasebut ana $\lor$,
+lan saterusé.
 
 Amarga terma lan !!{formula}s kawangun saka unsur dhasar liwat definisi
-induktif, kita bisa nggunakake prinsip-prinsip induksi iki kanggo
-mbuktekake sipat-sipate.
+induktif, kita bisa nggunakaké prinsip-prinsip induksi iki kanggo
+mbuktèkaké sipat-sipaté.
 
 \begin{lem}[\emph{Prinsip induksi tumrap terma}]
     \ollabel{lem:trmind}
     Upamana $\Lang L$ iku basa logika tataran kapisan.
-    Yen sawijining sipat~$P$ nyukupi syarat iki:
+    Yèn sawijining sipat~$P$ nyukupi syarat iki:
     %
     \begin{enumerate}
         \item sipat iku lumaku kanggo saben !!{variable}~$v$,
         %
         \item sipat iku lumaku kanggo saben !!{constant}~$a$ saka~$\Lang L$, lan
         %
-        \item sipat iku lumaku kanggo $f(t_1,\dotsc,t_n)$ yen sipat iku
+        \item sipat iku lumaku kanggo $f(t_1,\dotsc,t_n)$ yèn sipat iku
         lumaku kanggo $t_1$,~\dots, $t_n$ lan $f$~iku !!{function}
             $n$-panggonan saka~$\Lang L$
     \end{enumerate}
-    (kanthi anggepan $t_1$,~\dots, $t_n$ iku terma saka~$\Lang{L}$),
+    (kanthi asumsi $t_1$,~\dots, $t_n$ iku terma saka~$\Lang{L}$),
     mula $P$ lumaku kanggo saben terma ing~$\Trm[L]$.
 \end{lem}
 
 \begin{prob}
-    Wenehana bukti kanggo \olref[fol][syn][frm]{lem:trmind}.
+    Wènèhana bukti kanggo \olref[fol][syn][frm]{lem:trmind}.
 \end{prob}
 
 \begin{lem}[\emph{Prinsip induksi tumrap !!{formula}s}]
     \ollabel{thm:frmind}
     Upamana $\Lang L$ iku basa logika tataran kapisan.
-    Yen sawijining sipat~$P$ lumaku kanggo kabeh !!{formula}s atomik
+    Yèn sawijining sipat~$P$ lumaku kanggo kabèh !!{formula}s atomik
     lan nyukupi syarat iki:
     %
     \begin{enumerate}
-        \tagitem{prvNot}{sipat iku lumaku kanggo $\lnot !A$ yen
+        \tagitem{prvNot}{sipat iku lumaku kanggo $\lnot !A$ yèn
             lumaku kanggo~$!A$;}{}
         \tagitem{prvAnd}{sipat iku lumaku kanggo $(!A \land !B)$
-            yen lumaku kanggo $!A$ lan~$!B$;}{}
+            yèn lumaku kanggo $!A$ lan~$!B$;}{}
         \tagitem{prvOr}{sipat iku lumaku kanggo $(!A \lor !B)$
-            yen lumaku kanggo $!A$ lan~$!B$;}{}
+            yèn lumaku kanggo $!A$ lan~$!B$;}{}
         \tagitem{prvIf}{sipat iku lumaku kanggo $(!A \lif !B)$
-            yen lumaku kanggo $!A$ lan~$!B$;}{}
+            yèn lumaku kanggo $!A$ lan~$!B$;}{}
         \tagitem{prvIff}{sipat iku lumaku kanggo $(!A \liff !B)$
-            yen lumaku kanggo $!A$ lan~$!B$;}{}
+            yèn lumaku kanggo $!A$ lan~$!B$;}{}
         \tagitem{prvEx}{sipat iku lumaku kanggo $\lexists[x][!A]$
-            yen lumaku kanggo~$!A$;}{}
+            yèn lumaku kanggo~$!A$;}{}
         \tagitem{prvAll}{sipat iku lumaku kanggo $\lforall[x][!A]$
-            yen lumaku kanggo~$!A$;}{}
+            yèn lumaku kanggo~$!A$;}{}
   \end{enumerate}
-  (kanthi anggepan $!A$ lan $!B$ iku !!{formula}s saka~$\Lang{L}$),
-  mula $P$ lumaku kanggo kabeh formula ing~$\Frm[L]$.
+  (kanthi asumsi $!A$ lan $!B$ iku !!{formula}s saka~$\Lang{L}$),
+  mula $P$ lumaku kanggo kabèh formula ing~$\Frm[L]$.
 \end{lem}
 
 \end{document}

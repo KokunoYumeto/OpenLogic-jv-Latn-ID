@@ -1,18 +1,37 @@
-\ollatinformulas
-\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
-\DeclareDocumentCommand\Struct{m}{\applytofirst{\mathbi}{#1}}
-\DeclareDocumentMacro\TMblank{\sqcup}
-\DeclareDocumentMacro\TMstroke{I}
+% Configuration file for Sets, Logic, Computation textbook
 
-\settexttoken{enumerable}{bisa dietung}{bisa dietung}[Bisa dietung][Bisa dietung]
-\settexttoken{nonenumerable}{ora bisa dietung}{ora bisa dietung}[Ora bisa dietung][Ora bisa dietung]
-\settexttoken{denumerable}{tanpa wates kang bisa dietung}{tanpa wates kang bisa dietung}[Tanpa wates kang bisa dietung][Tanpa wates kang bisa dietung]
-\forcsvlist{\JvEmptyArticle}{enumerable,nonenumerable,denumerable}
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
+
+\ollatinformulas
+
+% ... and use bold italic instead of Fraktur for structures
+
+\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
+\DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
+
+% - `\TMblank` - symbol for a blank
+\DeclareDocumentMacro \TMblank {\sqcup}
+
+% - `\TMstroke` - single stroke symbol on tape
+\DeclareDocumentMacro \TMstroke {I}
+
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{bisa diétung}{bisa diétung}[Bisa diétung][Bisa diétung]\definetoken{a}{enumerable}{}\definetoken{A}{enumerable}{}
+
+\settexttoken{nonenumerable}{ora bisa diétung}{ora bisa diétung}[Ora bisa diétung][Ora bisa diétung]\definetoken{a}{nonenumerable}{}\definetoken{A}{nonenumerable}{}
+
+\settexttoken{denumerable}{tanpa wates kang bisa diétung}{tanpa wates kang bisa diétung}[Tanpa wates kang bisa diétung][Tanpa wates kang bisa diétung]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{}
+
+% Biconditional, verum are defined symbols
 
 \tagtrue{defIff,defTrue}
 \tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier as exercises
+
 \tagtrue{probAnd,probIf,probAll}
+
 \tagtrue{prfND,prfSC}
 \tagfalse{prfAX,prfTab}
-
-\renewcommand{\JvWideProofSize}{\footnotesize}

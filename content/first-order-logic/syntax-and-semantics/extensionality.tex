@@ -12,17 +12,17 @@
 
 \begin{explain}
 Ekstensionalitas, kang kadhang diarani relevansi, sacara
-ora resmi bisa diandharake mangkene: siji-sijine faktor
+ora resmi bisa diandharaké mangkéné: siji-sijiné faktor
 kang mengaruhi apa !!{formula}~$!A$ dicukupi ing
 !!a{structure}~$\Struct M$ relatif marang pangaji
 !!a{variable}~$s$ yaiku gedhéné !!{domain} lan
-nilai kang diwenehake~$\Struct M$ lan~$s$ marang
-unsur-unsur basa kang pancen katon ing~$!A$.
+nilai kang diwènèhaké~$\Struct M$ lan~$s$ marang
+unsur-unsur basa kang pancèn katon ing~$!A$.
 
 Salah siji akibat langsung saka ekstensionalitas yaiku:
-yen rong !!{structure}s~$\Struct M$ lan~$\Struct M'$
-padha ing kabeh unsur basa kang katon ing ukara~$!A$
-lan nduweni ranah kang padha,~$\Struct M$ lan~$\Struct M'$
+yèn rong !!{structure}s~$\Struct M$ lan~$\Struct M'$
+padha ing kabèh unsur basa kang katon ing ukara~$!A$
+lan nduwèni ranah kang padha,~$\Struct M$ lan~$\Struct M'$
 uga mesthi padha bab apa $!A$ iku bener.
 \end{explain}
 
@@ -31,26 +31,26 @@ uga mesthi padha bab apa $!A$ iku bener.
   Upamakna $!A$ iku !!a{formula}, $\Struct M_1$ lan
   $\Struct M_2$ iku !!{structure}s kanthi
   $\Domain{M_1} = \Domain{M_2}$, lan $s$ iku
-  pangaji variabel ing $\Domain{M_1} = \Domain{M_2}$.
-  Yen $\Assign{c}{M_1} = \Assign{c}{M_2}$,
+  pangaji variabèl ing $\Domain{M_1} = \Domain{M_2}$.
+  Yèn $\Assign{c}{M_1} = \Assign{c}{M_2}$,
   $\Assign{R}{M_1}=\Assign{R}{M_2}$, lan
   $\Assign{f}{M_1} = \Assign{f}{M_2}$ kanggo saben
   !!{constant}~$c$, simbol relasi~$R$, lan
   !!{function} $f$ kang katon ing~$!A$, mula
-  $\Sat{M_1}{!A}[s]$ yen lan mung yen $\Sat{M_2}{!A}[s]$.
+  $\Sat{M_1}{!A}[s]$ yèn lan mung yèn $\Sat{M_2}{!A}[s]$.
 \end{prop}
 
 \begin{proof}
   Kaping pisan, buktèkna (kanthi induksi miturut~$t$)
-  yen kanggo saben terma,
+  yèn kanggo saben terma,
   $\Value{t}{M_1}[s] = \Value{t}{M_2}[s]$.
  Banjur buktèkna proposisi kanthi induksi
-  miturut~$!A$, nggunakake klaim kang mentas dibuktekake
+  miturut~$!A$, nggunakaké klaim kang mentas dibuktèkaké
   kanggo kasus dhasar induksi (nalika $!A$ atom).
 \end{proof}
 
 \begin{prob}
-Tindakake bukti \olref[fol][syn][ext]{prop:extensionality}
+Tindakaké bukti \olref[fol][syn][ext]{prop:extensionality}
 kanthi rinci.
 \end{prob}
 
@@ -58,7 +58,7 @@ kanthi rinci.
   \ollabel{cor:extensionality-sent}
   Upamakna $!A$ iku !!a{sentence} lan $\Struct{M_1}$,
   $\Struct{M_2}$ kaya ing \olref{prop:extensionality}.
-  Mula $\Sat{M_1}{!A}$ yen lan mung yen $\Sat{M_2}{!A}$.
+  Mula $\Sat{M_1}{!A}$ yèn lan mung yèn $\Sat{M_2}{!A}$.
 \end{cor}
 
 \begin{proof}
@@ -66,13 +66,13 @@ Iki miturut \olref{prop:extensionality} lan
 \olref[ass]{cor:sat-sentence}.
 \end{proof}
 
-Salajengipun, nilai terma lan apa !!a{structure}
+Sabanjuré, nilai terma lan apa !!a{structure}
 nyukupi !!a{formula} mung gumantung marang
 nilai subterma-subterma kasebut.
 
 \begin{prop}\ollabel{prop:ext-terms}
 Upamakna $\Struct M$ iku !!a{structure}, $t$ lan
-$t'$ terma, lan $s$ pangaji variabel. Mula
+$t'$ terma, lan $s$ pangaji variabèl. Mula
 $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \Value{t}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
@@ -80,25 +80,25 @@ $\Value{\Subst{t}{t'}{x}}{M}[s] =
 \begin{proof}
 Kanthi induksi miturut~$t$.
 \begin{enumerate}
-\item Yen $t$ konstanta, upamane $t\ident c$, mula
+\item Yèn $t$ konstanta, upamané $t\ident c$, mula
   $\Subst{t}{t'}{x} = c$, lan $\Value{c}{M}[s] =
   \Assign{c}{M} =
   \Value{c}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 
-\item Yen $t$ variabel saliyane~$x$, upamane
+\item Yèn $t$ variabèl saliyané~$x$, upamané
   $t \ident y$, mula $\Subst{t}{t'}{x} = y$, lan
   $\Value{y}{M}[s] =
   \Value{y}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}]$
   amarga $\varAssign{s}{\Subst{s}{\Value{t'}{M}[s]}{x}}{x}$.
 
-\item Yen $t \ident x$, mula $\Subst{t}{t'}{x} = t'$.
+\item Yèn $t \ident x$, mula $\Subst{t}{t'}{x} = t'$.
   Nanging
   $\Value{x}{M}[\Subst{s}{\Value{t'}{M}[s]}{x}] =
   \Value{t'}{M}[s]$ miturut definisi
   $\Subst{s}{\Value{t'}{M}[s]}{x}$.
 
-\item Yen $t \ident \Atom{f}{t_1,\dots,t_n}$,
-mula kita nduweni:
+\item Yèn $t \ident \Atom{f}{t_1,\dots,t_n}$,
+mula kita nduwèni:
 \begin{multline*}
   \Value{\Subst{t}{t'}{x}}{M}[s]  = \\
   \begin{aligned}[b]
@@ -120,13 +120,13 @@ mula kita nduweni:
 \begin{prop}\ollabel{prop:ext-formulas}
 Upamakna $\Struct M$ iku !!a{structure},
 $!A$ iku !!a{formula}, $t'$~terma, lan $s$~pangaji
-variabel. Mula $\Sat{M}{\Subst{!A}{t'}{x}}[s]$
-yen lan mung yen
+variabèl. Mula $\Sat{M}{\Subst{!A}{t'}{x}}[s]$
+yèn lan mung yèn
 $\Sat{M}{!A}[\Subst{s}{\Value{t'}{M}[s]}{x}]$.
 \end{prop}
 
 \begin{proof}
-Gladhen.
+Gladhèn.
 \end{proof}
 
 \begin{prob}
@@ -136,21 +136,21 @@ Buktèkna \olref[fol][syn][ext]{prop:ext-formulas}
 \begin{explain}
   Maksud saka
   \zcref{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
-  yaiku mangkene. Upamakna kita nduweni terma $t$ utawa
+  yaiku mangkéné. Upamakna kita nduwèni terma $t$ utawa
   !!a{formula}~$!A$ lan sawijining terma~$t'$, lan arep
   ngerti nilai saka $\Subst{t}{t'}{x}$ utawa apa
   $\Subst{!A}{t'}{x}$ dicukupi ing
   !!a{structure}~$\Struct M$ relatif marang pangaji
-  !!a{variable}~$s$. Kita bisa luwih dhisik nindakake
+  !!a{variable}~$s$. Kita bisa luwih dhisik nindakaké
   substitusi, banjur nimbang nilai utawa relasi nyukupi
   relatif marang $\Struct{M}$ lan~$s$; utawa luwih dhisik
-  nemtokake nilai~$m = \Value{t'}{M}[s]$ saka $t'$ ing
+  nemtokaké nilai~$m = \Value{t'}{M}[s]$ saka $t'$ ing
   $\Struct{M}$ relatif marang~$s$, ngganti pangaji
   !!{variable} dadi~$\Subst{s}{m}{x}$, banjur nimbang
   nilai~$t$ ing $\Struct{M}$ lan~$\Subst{s}{m}{x}$,
   utawa apa $\Sat{M}{!A}[\Subst{s}{m}{x}]$.
   \zcref[S]{fol:syn:ext:prop:ext-terms,fol:syn:ext:prop:ext-formulas}
-  njamin yen wangsulane padha, cara endi wae kang dipilih.
+  njamin yèn wangsulané padha, cara endi waé kang dipilih.
 \end{explain}
 
 \end{document}

@@ -11,38 +11,38 @@
 \begin{document}
 
 \olfileid[jv]{fol}{com}{mcs}
-\olsection{Himpunan \usetoken{P}{sentence} kang Konsisten Maksimal}
+\olsection{Himpunan \usetoken{P}{sentence} kang Konsistèn Maksimal}
 
-\begin{defn}[Himpunan konsisten maksimal]
+\begin{defn}[Himpunan konsistèn maksimal]
 \ollabel{mcs}
 Himpunan~$\Gamma$ saka !!{sentence}s iku
-\emph{konsisten maksimal} yèn lan mung yèn
+\emph{konsistèn maksimal} yèn lan mung yèn
 \begin{enumerate}
-\item $\Gamma$ konsisten, lan
-\item yèn $\Gamma \subsetneq \Gamma'$, mula $\Gamma'$ ora konsisten.
+\item $\Gamma$ konsistèn, lan
+\item yèn $\Gamma \subsetneq \Gamma'$, mula $\Gamma'$ ora konsistèn.
 \end{enumerate}
 \end{defn}
 
 \begin{explain}
 Definisi liya kang padha tegesé yaiku: himpunan $\Gamma$
-saka ukara iku \emph{konsisten maksimal} yèn lan mung yèn
+saka ukara iku \emph{konsistèn maksimal} yèn lan mung yèn
 \begin{enumerate}
-\item $\Gamma$ konsisten, lan
-\item yèn $\Gamma \cup \{ !A \}$ konsisten, mula $!A \in \Gamma$.
+\item $\Gamma$ konsistèn, lan
+\item yèn $\Gamma \cup \{ !A \}$ konsistèn, mula $!A \in \Gamma$.
 \end{enumerate}
 Kanthi tembung liya, ora bisa nambah !!{sentence}s kang
-durung ana ing~$\Gamma$ marang himpunan konsisten maksimal~$\Gamma$
-tanpa njalari himpunan kang luwih gedhé dadi ora konsisten.
+durung ana ing~$\Gamma$ marang himpunan konsistèn maksimal~$\Gamma$
+tanpa njalari himpunan kang luwih gedhé dadi ora konsistèn.
 \end{explain}
 
 \begin{explain}
-Himpunan konsisten maksimal wigati ing bukti kelengkapan,
-amarga saben himpunan konsisten saka !!{sentence}s~$\Gamma$
-bisa dilebokaké ing sawijining himpunan konsisten maksimal~$\Gamma^*$.
-Kajaba iku, kanggo saben !!{sentence}~$!A$, himpunan konsisten
+Himpunan konsistèn maksimal wigati ing bukti kelengkapan,
+amarga saben himpunan konsistèn saka !!{sentence}s~$\Gamma$
+bisa dilebokaké ing sawijining himpunan konsistèn maksimal~$\Gamma^*$.
+Kajaba iku, kanggo saben !!{sentence}~$!A$, himpunan konsistèn
 maksimal ngemot $!A$ utawa negasiné $\lnot !A$.
 Iki uga bener kanggo !!{sentence}s atomik. Mula, saka himpunan
-konsisten maksimal ing basa kang wis ditambahi !!{constant}s
+konsistèn maksimal ing basa kang wis ditambahi !!{constant}s
 kanthi cocog, kita bisa mbangun !!a{structure} kang interpretasi
 !!{predicate}s ditemtokaké déning !!{sentence}s atomik endi
 kang ana ing~$\Gamma^*$. Banjur bisa dituduhaké yèn !!{structure}
@@ -55,7 +55,7 @@ $(!A \lor !B) \in \Gamma^*$ yèn lan mung yèn $!A
 
 \begin{prop}
 \ollabel{prop:mcs}
-Anggepen $\Gamma$ konsisten maksimal. Mula:
+Anggepen $\Gamma$ konsistèn maksimal. Mula:
 \begin{enumerate}
 \item \ollabel{prop:mcs-prov-in} Yèn $\Gamma \Proves !A$, mula $!A \in
   \Gamma$.
@@ -76,33 +76,33 @@ Anggepen $\Gamma$ konsisten maksimal. Mula:
 
 \begin{proof}
 Kanggo sakabèhé ing ngisor iki, anggepen $\Gamma$
-konsisten maksimal.
+konsistèn maksimal.
 \begin{enumerate}
 \item Yèn $\Gamma \Proves !A$, mula $!A \in \Gamma$.
 
 Anggepen $\Gamma \Proves !A$. Kanggo mbantah, anggepen $!A
-\notin \Gamma$. Amarga $\Gamma$ konsisten maksimal, $\Gamma
-\cup \{!A\}$ ora konsisten, mula $\Gamma \cup \{!A\} \Proves
+\notin \Gamma$. Amarga $\Gamma$ konsistèn maksimal, $\Gamma
+\cup \{!A\}$ ora konsistèn, mula $\Gamma \cup \{!A\} \Proves
 \lfalse$. Miturut
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-contr},prfND/{fol:ntd:prv:prop:provability-contr}},
-$\Gamma$ ora konsisten. Iki mbantah anggepan yèn
-$\Gamma$ konsisten. Mula, ora bisa $!A \notin
+$\Gamma$ ora konsistèn. Iki mbantah asumsi yèn
+$\Gamma$ konsistèn. Mula, ora bisa $!A \notin
 \Gamma$, dadi $!A \in \Gamma$.
 
 \item Kanggo saben $!A$, $!A \in \Gamma$ utawa $\lnot !A \in \Gamma$.
 
 Kanggo mbantah, anggepen ana~$!A$ kang nyukupi $!A \notin \Gamma$
-lan $\lnot !A \notin \Gamma$. Amarga $\Gamma$ konsisten maksimal,
+lan $\lnot !A \notin \Gamma$. Amarga $\Gamma$ konsistèn maksimal,
 $\Gamma \cup \{!A\}$ lan $\Gamma \cup \{\lnot !A\}$ padha-padha
-ora konsisten, mula $\Gamma \cup \{!A\} \Proves \lfalse$ lan $\Gamma \cup
+ora konsistèn, mula $\Gamma \cup \{!A\} \Proves \lfalse$ lan $\Gamma \cup
 \{\lnot !A\} \Proves \lfalse$. Miturut
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-exhaustive},prfND/{fol:ntd:prv:prop:provability-exhaustive}},
-$\Gamma$ ora konsisten, sawijining kontradiksi. Mula ora ana
+$\Gamma$ ora konsistèn, sawijining kontradiksi. Mula ora ana
 !!a{sentence}~$!A$ kaya mangkono, lan kanggo saben $!A$,
 $!A \in \Gamma$ utawa $\lnot !A \in \Gamma$.
 
 \tagitem{defAnd}{}{%
-\iftag{probAnd}{Gladhen.}{%
+\iftag{probAnd}{Gladhèn.}{%
 $(!A \land !B) \in \Gamma$ yèn lan mung yèn
 $!A \in \Gamma$ lan $!B \in \Gamma$:
 
@@ -120,17 +120,17 @@ $\Gamma \Proves !A \land !B$. Miturut \olref{prop:mcs-prov-in},
 $(!A \land !B) \in \Gamma$.}}
 
 \tagitem{defOr}{}{%
-\iftag{probOr}{Gladhen.}{%
+\iftag{probOr}{Gladhèn.}{%
 $(!A \lor !B) \in \Gamma$ yèn lan mung yèn
 $!A \in \Gamma$ utawa $!B \in \Gamma$.
 
 Kanggo kontrapositif arah maju, anggepen $!A
 \notin \Gamma$ lan $!B \notin \Gamma$. Kita arep nuduhaké
-$(!A \lor !B) \notin \Gamma$. Amarga $\Gamma$ konsisten maksimal,
+$(!A \lor !B) \notin \Gamma$. Amarga $\Gamma$ konsistèn maksimal,
 $\Gamma \cup \{!A\} \Proves \lfalse$ lan $\Gamma \cup \{!B\} \Proves \lfalse$.
 Miturut
 \tagrefs{prfSC/{fol:seq:prv:prop:provability-lor-left},prfND/{fol:ntd:prv:prop:provability-lor-left}},
-$\Gamma \cup \{(!A \lor !B)\}$ ora konsisten. Mula $(!A \lor !B)
+$\Gamma \cup \{(!A \lor !B)\}$ ora konsistèn. Mula $(!A \lor !B)
 \notin \Gamma$, kaya kang dikarepaké.
 
 Kanggo arah walikan, anggepen $!A \in \Gamma$ utawa $!B \in
@@ -140,24 +140,24 @@ $\Gamma \Proves !A \lor !B$. Miturut \olref{prop:mcs-prov-in},
 $(!A \lor !B) \in \Gamma$, kaya kang dikarepaké.}}
 
 \tagitem{defIf}{}{%
-\iftag{probIf}{Gladhen.}{%
+\iftag{probIf}{Gladhèn.}{%
 $(!A \lif !B) \in \Gamma$ yèn lan mung yèn
 $!A \notin \Gamma$ utawa $!B \in \Gamma$:
 
 Kanggo arah maju, anggepen $(!A \lif !B) \in \Gamma$,
 lan kanggo mbantah anggepen $!A \in \Gamma$ sarta
-$!B \notin \Gamma$. Saka anggepan iki,
+$!B \notin \Gamma$. Saka asumsi iki,
 $\Gamma \Proves !A \lif !B$ lan $\Gamma \Proves !A$. Miturut
 \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-left},prfND/{fol:ntd:ppr:prop:provability-lif-left}},
 $\Gamma \Proves !B$. Nanging miturut \olref{prop:mcs-prov-in},
-$!B \in \Gamma$, mbantah anggepan yèn $!B \notin \Gamma$.
+$!B \in \Gamma$, mbantah asumsi yèn $!B \notin \Gamma$.
 
 Kanggo arah walikan, dhisik delengen kahanan $!A \notin
 \Gamma$. Miturut \olref{prop:mcs-either-or},
 $\lnot !A \in \Gamma$, mula $\Gamma \Proves \lnot !A$. Miturut
 \tagrefs{prfSC/{fol:seq:ppr:prop:provability-lif-right},prfND/{fol:ntd:ppr:prop:provability-lif-right}},
 $\Gamma \Proves !A \lif !B$. Miturut \olref{prop:mcs-prov-in}
-sapisan manèh, kita olèh $(!A \lif !B) \in \Gamma$,
+sepisan manèh, kita olèh $(!A \lif !B) \in \Gamma$,
 kaya kang dikarepaké.
 
 Saiki delengen kahanan $!B \in \Gamma$. Mula $\Gamma \Proves !B$,

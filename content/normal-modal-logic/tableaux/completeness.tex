@@ -11,201 +11,197 @@
 \olsection{Kelengkapan kanggo \Log{K}}
 
 \begin{explain}
-  Kanggo nuduhake yen metode !!{tableau}s iku jangkep, kita kudu
-  nuduhake yen nalika ora ana !!{tableau} katutup kang nuduhake
+  Kanggo nuduhaké yèn metodhe !!{tableau}s iku jangkep, kita kudu
+  nuduhaké yèn nalika ora ana !!{tableau} katutup kang nuduhaké
   $\Gamma \Proves !A$, mula $\Gamma \Entails/ !A$, yaiku ana
-  kontramodel. Nanging ``ora ana !!{tableau} katutup'' ateges saben
-  cara nyoba mbangun tableau kasebut bakal gagal nutup kabeh cabange.
-  Bab kang wigati yaiku yen kabeh cara gagal, cara tartamtu kang
-  \emph{sistematis lan tuntas} uga bakal gagal. Kosok baline, cara
-  sistematis lan tuntas iki bakal nutup yen ana !!{tableau} katutup.
-  Tableau siji iki, liwat cabang-cabang bukake, ngemot kabeh informasi
-  kang dibutuhake kanggo netepake kontramodel. Kontramodel saka
-  sawijining cabang bukak nggunakake kabeh prefiks ing cabang iku
-  minangka donya-donyane, lan !!a{propositional
-    variable}~$p$ bener ing $\sigma$ yen lan mung yen
+  kontramodèl. Nanging ``ora ana !!{tableau} katutup'' ateges saben
+  cara nyoba mbangun tableau kasebut kudu gagal katutup. Triké yaiku weruh yèn, manawa kabèh cara mangkono gagal katutup, cara tartamtu kang
+  \emph{sistematis lan tuntas} uga gagal katutup. Lan cara
+  sistematis lan tuntas iki bakal nutup yèn ana !!{tableau} katutup.
+  Tableau siji iki, ing antarané cabang-cabang bukaké, bakal ngemot kabèh informasi
+  kang dibutuhaké kanggo netepaké kontramodèl. Kontramodèl kang diwènèhaké déning cabang bukak ing tableau iki bakal ngemot kabèh prefiks kang digunakaké ing cabang iku
+  minangka donya-donyané, lan !!a{propositional
+    variable}~$p$ bener ing $\sigma$ yèn lan mung yèn
   $\sFmla{\True}{p}[\sigma]$ katon ing cabang kasebut.
 \end{explain}
 
 \begin{defn}
-  Cabang ing !!a{tableau} diarani jangkep yen, saben cabang iku ngemot
+  Cabang ing !!a{tableau} diarani jangkep yèn, saben cabang iku ngemot
   !!{formula} mawa prefiks $\sFmla{S}{!A}[\sigma]$ kang bisa dikenani
   aturan, cabang iku uga ngemot
   \begin{enumerate}
-    \item !!{formula}s mawa prefiks kang dadi kesimpulan aturan kang
-      cocog, kanggo aturan proposisional kang numpuk rumus ing siji
-      cabang;
+    \item !!{formula}s mawa prefiks kang dadi kesimpulan cocog saka
+      aturan kasebut, kanggo aturan proposisional kang numpuk;
     \item salah siji !!{formula}s kesimpulan kang cocog kanggo aturan
       proposisional kang mecah cabang;
     \item paling ora siji kesimpulan kang bisa ana kanggo aturan modal
-      kang mbutuhake prefiks anyar;
+      kang mbutuhaké prefiks anyar;
     \item kesimpulan kang cocog kanggo saben prefiks kang katon ing
-      cabang, kanggo aturan modal kang mbutuhake prefiks kang wis dienggo.
+      cabang, kanggo aturan modal kang mbutuhaké prefiks kang wis dienggo.
   \end{enumerate}
-Prefiks kang cocog ditemtokake dening aturan modal kang ditrapake.
 \end{defn}
 
 \begin{explain}
-Upamane, cabang jangkep ngemot $\sFmla{\True}{!B}[\sigma]$ lan
+Upamané, cabang jangkep ngemot $\sFmla{\True}{!B}[\sigma]$ lan
 $\sFmla{\True}{!C}[\sigma]$ saben cabang iku ngemot $\sFmla{\True}{!B
-  \land !C}$. Yen ngemot $\sFmla{\True}{!B \lor !C}[\sigma]$,
+  \land !C}$. Yèn ngemot $\sFmla{\True}{!B \lor !C}[\sigma]$,
 cabang iku ngemot paling ora salah siji saka $\sFmla{\False}{!B}[\sigma]$
-lan $\sFmla{\True}{!C}[\sigma]$. Yen ngemot \iftag{prvBox}
+lan $\sFmla{\True}{!C}[\sigma]$. Yèn ngemot \iftag{prvBox}
   {$\sFmla{\False}{\Box}[\sigma]$} {$\sFmla{\True}{\Diamond}[\sigma]$},
   cabang iku uga ngemot \iftag{prvBox} {$\sFmla{\False}{\Box}[\sigma.n]$}
   {$\sFmla{\True}{\Diamond}[\sigma.n]$} kanggo paling ora siji~$n$. Lan
   saben ngemot \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
   {$\sFmla{\False}{\Diamond}[\sigma]$}, cabang iku uga ngemot \iftag{prvBox}
   {$\sFmla{\True}{\Box}[\sigma.n]$}
-  {$\sFmla{\False}{\Diamond}[\sigma.n]$} kanggo saben~$n$ kang ndadekake
+  {$\sFmla{\False}{\Diamond}[\sigma.n]$} kanggo saben~$n$ kang ndadèkaké
 $\sigma.n$ wis dienggo ing cabang.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
-  Saben $\Gamma$ winates nduweni !!a{tableau} kang saben cabange jangkep.
+  Saben $\Gamma$ winates nduwèni !!a{tableau} kang saben cabangé jangkep.
 \end{prop}
 
 \begin{proof}
-  Gatekna cabang bukak ing !!a{tableau} kanggo~$\Gamma$. Ana
-  !!{formula}s mawa prefiks kang winates cacahe ing cabang iku lan
-  bisa dikenani aturan. Miturut urutan kang tetep (upamane saka
+  Gatèkna cabang bukak ing !!a{tableau} kanggo~$\Gamma$. Ana
+  !!{formula}s mawa prefiks kang winates cacahé ing cabang iku lan
+  bisa dikenani aturan. Miturut urutan kang tetep (upamané saka
   ndhuwur menyang ngisor), kanggo saben !!{formula}s mawa prefiks
-  kang durung nyukupi sarat (1)--(4), trapna aturan kang bisa
-  ditrapake supaya cabang iku diambakake. Ing sawetara kasus, iki
+  kang durung nyukupi syarat (1)--(4), trapna aturan kang bisa
+  ditrapaké supaya cabang iku diambakaké. Ing sawetara kasus, iki
   bakal mecah cabang; trapna aturan ing pucuk saben cabang asil kanggo
-  kabeh !!{formula}s mawa prefiks kang isih kari. Amarga cacahe
+  kabèh !!{formula}s mawa prefiks kang isih kari. Amarga cacahé
   !!{formula}s mawa prefiks lan prefiks kang wis dienggo ing cabang
-  winates, prosedur iki pungkasane ngasilake cabang-cabang (bisa uga
-  akeh) kang ngambakake cabang wiwitan. Trapna prosedur marang saben
-  cabang mau, banjur baleni. Nanging miturut pambangunane, saben cabang katutup.
+  winates, prosedur iki pungkasané ngasilaké cabang-cabang (bisa uga
+  akèh) kang ngambakaké cabang wiwitan. Trapna prosedur marang saben
+  cabang mau, banjur balèni. Nanging miturut pambangunané, saben cabang katutup.
 \end{proof}
 
 \begin{thm}[Kelengkapan]
   \ollabel{thm:tableau-completeness}
-  Yen $\Gamma$ ora nduweni !!{tableau} katutup, $\Gamma$ bisa dicukupi.
+  Yèn $\Gamma$ ora nduwèni !!{tableau} katutup, $\Gamma$ bisa dicukupi.
 \end{thm}
 
 \begin{proof}
-  Miturut proposisi kasebut, $\Gamma$ nduweni !!a{tableau} kang saben
-  cabange jangkep.
+  Miturut proposisi kasebut, $\Gamma$ nduwèni !!a{tableau} kang saben
+  cabangé jangkep.
 Amarga ora ana !!{tableau} katutup, ana !!a{tableau}
-kang paling ora siji cabange bukak lan jangkep. Upamane $\Delta$
+kang paling ora siji cabangé bukak lan jangkep. Upamané $\Delta$
 himpunan !!{formula}s mawa prefiks ing cabang iku, lan $P(\Delta)$
 himpunan prefiks kang katon ing kono.
 
-Kita netepake model~$\mModel{M(\Delta)} = \tuple{P(\Delta), R, V}$,
-kanthi donya-donyane yaiku prefiks kang katon ing~$\Delta$, lan relasi
-aksesibilitase ditetepake mangkene:
+Kita netepaké modèl~$\mModel{M(\Delta)} = \tuple{P(\Delta), R, V}$,
+kanthi donya-donyané yaiku prefiks kang katon ing~$\Delta$, lan relasi
+aksesibilitasé ditetepaké mangkéné:
 \[
-R\sigma\sigma' \quad \text{yen lan mung yen} \quad
+R\sigma\sigma' \quad \text{yèn lan mung yèn} \quad
 \sigma'=\sigma.n \quad \text{kanggo sawijining~$n$}
 \]
 lan
 \[
 V(p) = \Setabs{\sigma}{\sFmla{\True}{p}[\sigma] \in \Delta}.
 \]
-Kita nuduhake kanthi induksi miturut~$!A$ yen
+Kita nuduhaké kanthi induksi miturut~$!A$ yèn
 $\sFmla{\True}{!A}[\sigma] \in \Delta$ mula
-$\mSat{M(\Delta)}{!A}[\sigma]$, lan yen
+$\mSat{M(\Delta)}{!A}[\sigma]$, lan yèn
 $\sFmla{\False}{!A}[\sigma] \in \Delta$ mula
 $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
 \begin{enumerate}
-  \item \indcase{!A}{p}{Yen $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
-    mula $\sigma \in V(p)$ (miturut definisi~$V$), saengga
+  \item \indcase{!A}{p}{Yèn $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$,
+    mula $\sigma \in V(p)$ (miturut definisi~$V$), saéngga
     $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-    Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
-    $\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$, amarga yen ora,
-    cabange bakal katutup. Dadi $\sigma \notin V(p)$, mula
+    Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
+    $\sFmla{\True}{\indfrm}[\sigma] \notin \Delta$, amarga yèn ora,
+    cabangé bakal katutup. Dadi $\sigma \notin V(p)$, mula
     $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
-  \item \indcase{!A}{\lnot !B}{\iftag{probNot}{Gladhen.}{Yen
+  \item \indcase{!A}{\lnot !B}{\iftag{probNot}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
-      $\sFmla{\False}{!B}[\sigma] \in \Delta$ amarga cabange
+      $\sFmla{\False}{!B}[\sigma] \in \Delta$ amarga cabangé
       jangkep. Miturut hipotesis induksi,
-      $\mSat/{M(\Delta)}{!B}[\sigma]$, saengga
+      $\mSat/{M(\Delta)}{!B}[\sigma]$, saéngga
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-      Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
-      $\sFmla{\True}{!B}[\sigma] \in \Delta$ amarga cabange
+      Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
+      $\sFmla{\True}{!B}[\sigma] \in \Delta$ amarga cabangé
       jangkep. Miturut hipotesis induksi,
-      $\mSat{M(\Delta)}{!B}[\sigma]$, saengga
+      $\mSat{M(\Delta)}{!B}[\sigma]$, saéngga
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{Gladhen.}{Yen
+  \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ lan
-      $\sFmla{\True}{!C}[\sigma] \in \Delta$ loro-lorone amarga
-      cabange jangkep. Miturut hipotesis induksi,
+      $\sFmla{\True}{!C}[\sigma] \in \Delta$ loro-loroné amarga
+      cabangé jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma]$ lan
       $\mSat{M(\Delta)}{!C}[\sigma]$. Mula
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-      Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
+      Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ utawa
-      $\sFmla{\False}{!C}[\sigma] \in \Delta$ amarga cabange
+      $\sFmla{\False}{!C}[\sigma] \in \Delta$ amarga cabangé
       jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma]$ utawa
       $\mSat/{M(\Delta)}{!B}[\sigma]$. Mula
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Gladhen.}{Yen
+  \item \indcase{!A}{!B \lor !C}{\iftag{probOr}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ utawa
-      $\sFmla{\True}{!C}[\sigma] \in \Delta$ amarga cabange
+      $\sFmla{\True}{!C}[\sigma] \in \Delta$ amarga cabangé
       jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma]$ utawa
       $\mSat{M(\Delta)}{!C}[\sigma]$. Mula
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-      Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
+      Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ lan
-      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-lorone amarga
-      cabange jangkep. Miturut hipotesis induksi,
+      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-loroné amarga
+      cabangé jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma]$ lan
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-lorone. Mula
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-loroné. Mula
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Gladhen.}{Yen
+  \item \indcase{!A}{!B \lif !C}{\iftag{probIf}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ utawa
-      $\sFmla{\True}{!C}[\sigma] \in \Delta$ amarga cabange
+      $\sFmla{\True}{!C}[\sigma] \in \Delta$ amarga cabangé
       jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma]$ utawa
       $\mSat{M(\Delta)}{!C}[\sigma]$. Mula
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-      Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
+      Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ lan
-      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-lorone amarga
-      cabange jangkep. Miturut hipotesis induksi,
+      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-loroné amarga
+      cabangé jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma]$ lan
-      $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-lorone. Mula
+      $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-loroné. Mula
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{\Box !B}{\iftag{probBox}{Gladhen.}{Yen
+  \item \indcase{!A}{\Box !B}{\iftag{probBox}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula, amarga
-      cabange jangkep, $\sFmla{\True}{!B}[\sigma.n] \in \Delta$ kanggo
+      cabangé jangkep, $\sFmla{\True}{!B}[\sigma.n] \in \Delta$ kanggo
       saben $\sigma.n$ kang wis dienggo ing cabang, yaiku kanggo saben
       $\sigma' \in P(\Delta)$ kang nyukupi $R\sigma\sigma'$. Miturut
       hipotesis induksi, $\mSat{M(\Delta)}{!B}[\sigma']$ kanggo saben
       $\sigma'$ kang nyukupi $R\sigma\sigma'$. Mula,
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-      Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula kanggo
+      Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula kanggo
       sawetara $\sigma.n$, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$
-      amarga cabange jangkep. Miturut hipotesis induksi,
+      amarga cabangé jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma.n]$. Amarga $R\sigma(\sigma.n)$,
       ana~$\sigma'$ kang nyukupi
       $\mSat/{M(\Delta)}{!B}[\sigma']$. Dadi
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
-  \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{Gladhen.}{Yen
+  \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula kanggo sawetara
       $\sigma.n$, $\sFmla{\True}{!B}[\sigma.n] \in \Delta$ amarga
-      cabange jangkep. Miturut hipotesis induksi,
+      cabangé jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma.n]$. Amarga $R\sigma(\sigma.n)$,
       ana~$\sigma'$ kang nyukupi
       $\mSat{M(\Delta)}{!B}[\sigma']$. Dadi
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
-      Yen $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula, amarga
-      cabange jangkep, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$
+      Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula, amarga
+      cabangé jangkep, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$
       kanggo saben $\sigma.n$ kang wis dienggo ing cabang, yaiku kanggo
       saben $\sigma' \in P(\Delta)$ kang nyukupi $R\sigma\sigma'$.
       Miturut hipotesis induksi, $\mSat/{M(\Delta)}{!B}[\sigma']$
@@ -221,12 +217,12 @@ Jangkepna bukti \olref[nml][tab][cpl]{thm:tableau-completeness}.
 
 \begin{cor}
 \ollabel{cor:entailment-completeness}
-Yen $\Gamma \Entails !A$, mula $\Gamma \Proves !A$.
+Yèn $\Gamma \Entails !A$, mula $\Gamma \Proves !A$.
 \end{cor}
 
 \begin{cor}
 \ollabel{cor:weak-completeness}
-Yen $!A$ bener ing saben model, mula $\Proves !A$.
+Yèn $!A$ bener ing saben modèl, mula $\Proves !A$.
 \end{cor}
 
 \end{document}

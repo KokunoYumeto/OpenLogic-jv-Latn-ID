@@ -7,22 +7,22 @@
 \begin{document}
 
 \olfileid[jv]{cmp}{rec}{cmp}
-\olsection{Fungsi Rekursif Primitif Iku Komputabel}
+\olsection{Fungsi Rekursif Primitif Iku Komputabèl}
 
 Upamana fungsi $h$ ditegesi kanthi rekursi primitif
 \begin{eqnarray*}
 h(\vec x, 0)     & = & f(\vec x) \\
 h(\vec x, y + 1) & = & g(\vec x, y, h(\vec x, y))
 \end{eqnarray*}
-lan upamana fungsi $f$ lan $g$ iku komputabel. (Kita nganggo
+lan upamana fungsi $f$ lan $g$ iku komputabèl. (Kita nganggo
 $\vec x$ minangka cekakan kanggo $x_0$, \dots, $x_{k-1}$.)
 Banjur $h(\vec x, 0)$ temtu bisa diitung, amarga mung padha
-karo $f(\vec x)$ kang dianggep komputabel. Sabanjure
+karo $f(\vec x)$ kang dianggep komputabèl. Sabanjuré
 $h(\vec x, 1)$ uga bisa diitung, amarga $1 = 0 + 1$ lan mula
 $h(\vec x, 1)$ mung
 \begin{align*}
  h(\vec x, 1) & = g(\vec x, 0, h(\vec x, 0)) =  g(\vec x, 0, f(\vec x)).
-\intertext{Kita bisa nerusake cara iki lan ngitung}
+\intertext{Kita bisa nerusaké cara iki lan ngitung}
 h(\vec x, 2) & = g(\vec x, 1, h(\vec x, 1)) = g(\vec x, 1, g(\vec x, 0, f(\vec x)))\\
 h(\vec x, 3) & = g(\vec x, 2, h(\vec x, 2)) = g(\vec x, 2, g(\vec x, 1, g(\vec x, 0, f(\vec x))))\\
 h(\vec x, 4) & = g(\vec x, 3, h(\vec x, 3)) = g(\vec x, 3, g(\vec x, 2, g(\vec x, 1, g(\vec x, 0, f(\vec x)))))\\
@@ -32,14 +32,14 @@ Dadi, kanggo ngitung $h(\vec x, y)$ kanthi umum, itungen
 mbaka siji $h(\vec x, 0)$, $h(\vec x, 1)$, \dots, nganti
 tekan $h(\vec x, y)$.
 
-Mula, definisi rekursif primitif ngasilake fungsi anyar kang
-komputabel yen fungsi $f$ lan $g$ komputabel. Komposisi fungsi
-uga ngasilake fungsi komputabel yen fungsi $f$ lan $g_i$
-komputabel.
+Mula, definisi rekursif primitif ngasilaké fungsi anyar kang
+komputabèl yèn fungsi $f$ lan $g$ komputabèl. Komposisi fungsi
+uga ngasilaké fungsi komputabèl yèn fungsi $f$ lan $g_i$
+komputabèl.
 
 Amarga fungsi dhasar $\Zero$, $\Succ$, lan $\Proj{n}{i}$
-komputabel, lan komposisi lan rekursi primitif ngasilake
-fungsi komputabel saka fungsi-fungsi kang komputabel,
-tegese saben fungsi rekursif primitif iku komputabel.
+komputabèl, lan komposisi lan rekursi primitif ngasilaké
+fungsi komputabèl saka fungsi-fungsi kang komputabèl,
+tegesé saben fungsi rekursif primitif iku komputabèl.
 
 \end{document}

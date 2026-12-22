@@ -8,62 +8,60 @@
 
 \olfileid[jv]{int}{sc}{mod}
 
-\olsection{Model Kanonik}
+\olsection{Modèl Kanonik}
 
-Donya ing model kita bakal awujud urutan winates~$\sigma$ saka
-wilangan asli, yaiku $\sigma \in \Nat^*$. $\Nat^*$ ditetepake sacara
-induktif dening:
+Donya ing modèl kita bakal awujud rerangkèn winates~$\sigma$ saka
+wilangan asli, yaiku $\sigma \in \Nat^*$. $\Nat^*$ ditetepaké sacara
+induktif déning:
 \begin{enumerate}
 \item $\emptyseq \in \Nat^*$.
-\item Yen $\sigma \in \Nat^*$ lan $n \in \Nat$, mula $\sigma.n \in
+\item Yèn $\sigma \in \Nat^*$ lan $n \in \Nat$, mula $\sigma.n \in
   \Nat^*$ (kanthi $\sigma.n$ yaiku $\sigma \concat \tuple{n}$ lan
   $\sigma \concat \sigma'$ yaiku konkatenasi saka $\sigma$ lan $\sigma'$).
-\item Ora ana liyane kang ana ing $\Nat^*$.
+\item Ora ana liyané kang ana ing $\Nat^*$.
 \end{enumerate}
-Mula kita bisa nggunakake $\Nat^*$ kanggo menehi definisi induktif.
+Mula kita bisa nggunakaké $\Nat^*$ kanggo mènèhi definisi induktif.
 
-Upamane $\tuple{!B_0, !C_0}$, $\tuple{!B_1, !C_1}$, \dots, iku
-enumerasi kabeh pasangan !!{formula}s. Yen diwenehi himpunan
+Upamané $\tuple{!B_1, !C_1}$, $\tuple{!B_2, !C_2}$, \dots, iku
+enumerasi kabèh pasangan !!{formula}s. Yèn diwènèhi himpunan
 !!{formula}s~$\Delta$, tetepa $\Delta(\sigma)$ nganggo induksi
-kaya mangkene:
+kaya mangkéné:
 \begin{enumerate}
 \item $\Delta(\emptyseq) = \Delta$
 \item $\Delta(\sigma.n) = {}$
   \[
   \begin{cases}
     (\Delta(\sigma) \cup \{!B_n\})^* &
-    \text{yen $\Delta(\sigma) \cup \{!B_n\} \Proves/ !C_n$} \\
-    \Delta(\sigma) & \text{yen ora}
+    \text{yèn $\Delta(\sigma) \cup \{!B_n\} \Proves/ !C_n$} \\
+    \Delta(\sigma) & \text{yèn ora}
   \end{cases}
   \]
 \end{enumerate}
-Ing kene, $(\Delta(\sigma) \cup \{!B_n\})^*$ tegese himpunan prim saka
+Ing kéné, $(\Delta(\sigma) \cup \{!B_n\})^*$ tegesé himpunan prim saka
 !!{formula}s kang ana miturut \olref[lin]{lem:lindenbaum}, kanthi
-lema iku ditrapake marang himpunan $\Delta(\sigma) \cup \{!B_n\}$
-lan !!{formula}~$!C_n$. Miturut definisi iki, yen
+lema iku ditrapaké marang himpunan $\Delta(\sigma) \cup \{!B_n\}$
+lan !!{formula}~$!C_n$. Miturut definisi iki, yèn
 $\Delta(\sigma) \cup \{!B_n\} \Proves/ !C_n$, mula
 $\Delta(\sigma.n) \Proves !B_n$ lan $\Delta(\sigma.n) \Proves/ !C_n$.
 Uga $\Delta(\sigma) \subseteq \Delta(\sigma.n)$ kanggo sembarang~$n$.
-Yen $\Delta$ prim, mula $\Delta(\sigma)$ prim kanggo kabeh~$\sigma$.
-Enumerasi diwiwiti saka nol supaya saben indeks wilangan asli nduweni pasangan rumus.
+Yèn $\Delta$ prim, mula $\Delta(\sigma)$ prim kanggo kabèh~$\sigma$.
 
 \begin{defn}\ollabel{defn:canonical-model}
-  Upamane $\Delta$ prim. Mula \emph{model kanonik} $\mModel{M(\Delta)}$
-  kanggo $\Delta$ ditetepake dening:
+  Upamané $\Delta$ prim. Mula \emph{modèl kanonik} $\mModel{M(\Delta)}$
+  kanggo $\Delta$ ditetepaké déning:
   \begin{enumerate}
-  \item $W = \Nat^*$, himpunan urutan winates saka wilangan asli.
-  \item $R$ iku urutan parsial kanthi $R\sigma\sigma'$ yen lan mung yen
-    $\sigma$ iku segmen wiwitan saka~$\sigma'$ (yaiku
-    $\sigma' = \sigma \concat \sigma''$ kanggo sawenehing urutan~$\sigma''$).
+  \item $W = \Nat^*$, himpunan rerangkèn winates saka wilangan asli.
+  \item $R$ iku urutan parsial kanthi $R\sigma\sigma'$ yèn lan mung yèn
+    $\sigma$ iku segmèn wiwitan saka~$\sigma'$ (yaiku
+    $\sigma' = \sigma \concat \sigma''$ kanggo sawenèhing rerangkèn~$\sigma''$).
   \item $V(p) = \Setabs{\sigma}{p \in \Delta(\sigma)}$.
   \end{enumerate}
 \end{defn}
 
-Gampang dipriksa yen $R$ pancen urutan parsial. Syarat monotonisitas
+Gampang dipriksa yèn $R$ pancèn urutan parsial. Syarat monotonisitas
 tumrap~$V$ uga kasembadan. Amarga
 $\Delta(\sigma) \subseteq \Delta(\sigma.n)$, kita entuk
 $\Delta(\sigma) \subseteq \Delta(\sigma')$ saben $R\sigma\sigma'$
-nganggo induksi tumrap dawa urutan kang ditambahake marang~$\sigma$.
-Induksi tumrap dawa sufiks njlentrehake cara nerusake inklusi siji langkah menyang kabeh ekstensi.
+nganggo induksi tumrap~$\sigma$.
 
 \end{document}

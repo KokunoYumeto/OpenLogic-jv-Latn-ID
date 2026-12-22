@@ -9,108 +9,108 @@
 \olfileid[jv]{lam}{syn}{eta}
 \olsection{Konversi-$\eta$}
 
-Ana relasi liya ing suku-$\lambda$.
-Ing \olref[fv]{sec} kita nggunakake
-conto $\lambd[x][(fx)]$, kang
-nampa argumen banjur ngetrapake
-$f$ marang argumen iku.
+Ana relasi liya ing terma-$\lambda$.
+Ing \olref[fv]{sec} kita nggunakaké
+tuladha $\lambd[x][(fx)]$, kang
+nampa argumèn banjur ngetrapaké
+$f$ marang argumèn iku.
 Kanthi tembung liya, iki fungsi
 kang padha karo~$f$:
 $\lambd[x][(fx)]N$ lan $fN$
-loro-lorone direduksi dadi~$fN$.
-Kita nggunakake reduksi-$\eta$
+loro-loroné direduksi dadi~$fN$.
+Kita nggunakaké reduksi-$\eta$
 (lan ekstensi-$\eta$) kanggo
-ngandharake gagasan iki.
+ngandharaké gagasan iki.
 
 \begin{defn}[Kontraksi-$\eta$, $\eredone$]
   \ollabel{defn:beredone}
   \emph{Kontraksi-$\eta$} ($\eredone$)
-  yaiku relasi kompatibel paling cilik
-  ing suku kang nyukupi syarat iki:
+  yaiku relasi kompatibèl paling cilik
+  ing terma kang nyukupi syarat iki:
   \[
-    \lambd[x][M x] \eredone M \text{ yen } x \notin FV(M)
+    \lambd[x][M x] \eredone M \text{ yèn } x \notin FV(M)
   \]
 \end{defn}
 
 \begin{defn}[Reduksi-$\beta\eta$, $\bered$] \ollabel{defn:bered}
   \emph{Reduksi-$\beta\eta$} ($\bered$)
   yaiku relasi refleksif lan transitif
-  paling cilik ing suku kang ngemot
+  paling cilik ing terma kang ngemot
   $\bredone$ lan $\eredone$.
-  Tegese, kajaba aturan refleksivitas
+  Tegesé, kajaba aturan refleksivitas
   lan transitivitas, ana rong aturan iki:
   \begin{enumerate}
-  \item Yen $M \bredone N$, mula $M \bered N$. \ollabel{defn:bered3}
-  \item Yen $M \eredone N$, mula $M \bered N$. \ollabel{defn:bered4}
+  \item Yèn $M \bredone N$, mula $M \bered N$. \ollabel{defn:bered3}
+  \item Yèn $M \eredone N$, mula $M \bered N$. \ollabel{defn:bered4}
   \end{enumerate}
 
 \end{defn}
 
 \begin{defn}
-  Kita nggedhekake relasi ekuivalensi
+  Kita nggedhèkaké relasi ekuivalènsi
   $\equal$ kanthi aturan konversi-$\eta$:
   \[
   \lambd[x][f x] \equal f
   \]
-  lan nglambangake relasi kang
-  digedhekake iku minangka
+  lan nglambangaké relasi kang
+  digedhèkaké iku minangka
   $\equal[\eta]$.
 \end{defn}
 
-Ekuivalensi-$\eta$ wigati amarga
-ana gandhengane karo ekstensionalitas
-suku lambda:
+Ekuivalènsi-$\eta$ wigati amarga
+ana gandhèngané karo ekstensionalitas
+terma lambda:
 
 \begin{defn}[Ekstensionalitas]
-  Kita nggedhekake relasi ekuivalensi
+  Kita nggedhèkaké relasi ekuivalènsi
   $\equal$ kanthi aturan (\ext):
   \begin{center}
-  Yen $Mx \equal Nx$, mula $M \equal N$,
+  Yèn $Mx \equal Nx$, mula $M \equal N$,
   kanthi syarat $x \notin FV(MN)$.
   \end{center}
-  Relasi kang digedhekake iku
-  kita lambangake $\equal[\ext]$.
+  Relasi kang digedhèkaké iku
+  kita lambangaké $\equal[\ext]$.
 \end{defn}
 
-Kurang luwih, aturan iki ngandharake
-yen rong suku minangka fungsi kudu
-dianggep padha yen tumindake padha
-marang argumen kang padha.
+Kurang luwih, aturan iki ngandharaké
+yèn rong terma minangka fungsi kudu
+dianggep padha yèn tumindaké padha
+marang argumèn kang padha.
 
-Saiki kita buktekake yen aturan
-$\eta$ menehi ekstensionalitas
-pas, tanpa nambah relasi liyane.
+Saiki kita buktèkaké yèn aturan
+$\eta$ mènèhi ekstensionalitas
+pas, tanpa nambah relasi liyané.
 
 \begin{thm}
-  $M \equal[\ext] N$ yen lan mung yen $M \equal[\eta] N$.
+  $M \equal[\ext] N$ yèn lan mung yèn $M \equal[\eta] N$.
 \end{thm}
 
 \begin{proof}
-  Sepisan, kita buktekake yen
+  Sepisan, kita buktèkaké yèn
   $\equal[\eta]$ katutup marang
-  aturan ekstensionalitas. Tegese,
+  aturan ekstensionalitas. Tegesé,
   aturan $ext$ ora nambah apa-apa
   marang $\equal[\eta]$.
   Mula $\equal[\eta]$ ngemot
-  $\equal[\ext]$, lan yen
+  $\equal[\ext]$, lan yèn
   $M \equal[\ext] N$, mula
   $M \equal[\eta] N$.
 
-  Kanggo mbuktekake yen $\equal[\eta]$ katutup marang \ext,
-  gatekna yen kanggo saben $M\equal N$ kang diturunake nganggo
+  Kanggo mbuktèkaké yèn $\equal[\eta]$ katutup marang \ext,
+  gatèkna yèn kanggo saben $M\equal N$ kang diturunaké nganggo
   aturan \ext{}, premisé yaiku $Mx\equal[\eta]Nx$.
   Banjur $\lambd[x][Mx]\equal[\eta]\lambd[x][Nx]$ miturut
-  sawijining aturan $\equal$; kanthi ngetrapake $\eta$ ing
-  sisih loro, kita oleh $M\equal[\eta]N$.
+  sawijining aturan $\equal$; kanthi ngetrapaké $\eta$ ing
+  sisih loro, kita olèh $M\equal[\eta]N$.
 
-  Semono uga, kita buktekake
-  yen aturan $\eta$ wis kakandhut
+  Semono uga, kita buktèkaké
+  yèn aturan $\eta$ wis kakandhut
   ing $\equal[ext]$.
   Kanggo $\lambd[x][Mx]$ lan
   $M$ kanthi $x \notin FV(M)$,
-  kita nduweni
+  kita nduwèni
   $(\lambd[x][Mx])x \equal[\ext] Mx$,
-  mula kita oleh
+  mula kita olèh
   $\lambd[x][Mx] \equal[\ext] M$
 miturut aturan \ext{}.
 \end{proof}

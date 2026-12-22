@@ -10,86 +10,86 @@
 
 \olsection{Teori Himpunan}
 
-Meh kabeh matematika bisa dikembangake ing teori himpunan.
-Ngembangake matematika ing teori iki nyakup sawetara prakara.
-Kapisan, dibutuhake himpunan aksioma kanggo relasi~$\in$.
-Wis dikembangake maneka sistem aksioma, kang kadhang
-nduweni sipat-sipat~$\in$ kang padha nentang.
+Mèh kabèh matématika bisa dikembangaké ing teori himpunan.
+Ngembangaké matématika ing teori iki nyakup sawetara prakara.
+Kapisan, dibutuhaké himpunan aksioma kanggo relasi~$\in$.
+Wis dikembangaké manéka sistem aksioma, kang kadhang
+nduwèni sipat-sipat~$\in$ kang padha nentang.
 Sistem aksioma kang dikenal minangka $\Log{ZFC}$,
 teori himpunan Zermelo--Fraenkel kanthi aksioma pilihan,
-ngadeg dhewe: sistem iki kang paling akeh digunakake
-lan ditliti, amarga aksioma-aksiomane kabukten cukup
-kanggo mbuktekake meh kabeh bab kang dikarepake
-para matematikawan bisa dibuktekake. Nanging sadurunge
-iku bisa ditetepake, luwih dhisik kudu dijlentrehake
-kepriye kita bisa \emph{nyatakake} kabeh bab kang
-kepengin dinyatakake dening para matematikawan.
+ngadeg dhéwé: sistem iki kang paling akèh digunakaké
+lan ditliti, amarga aksioma-aksiomané kabuktèn cukup
+kanggo mbuktèkaké mèh kabèh bab kang dikarepaké
+para matématikawan bisa dibuktèkaké. Nanging sadurungé
+iku bisa ditetepaké, luwih dhisik kudu dijlèntrèhaké
+kepriyé kita bisa \emph{nyatakaké} kabèh bab kang
+kepéngin dinyatakaké déning para matématikawan.
 Kaping pisan, basa iki ora ngemot !!{constant}s
 utawa !!{function}s, mula sepisanan katon ora cetha
-kepriye kita bisa ngrembug himpunan tartamtu
+kepriyé kita bisa ngrembug himpunan tartamtu
 (kayata $\emptyset$ utawa $\Nat$), operasi tumrap
 himpunan (kayata $X \cup Y$ lan $\Pow{X}$),
-apa maneh konstruksi liyane kang nyakup barang
-liya saliyane himpunan, kayata relasi lan fungsi.
+apa manèh konstruksi liyané kang nyakup barang
+liya saliyané himpunan, kayata relasi lan fungsi.
 
-Kanggo miwiti, "dadi anggota saka" dudu siji-sijine
-relasi kang kita gatekake: "dadi subhimpunan saka"
-katon meh padha wigatine. Nanging kita bisa
-\emph{nemtokake} "dadi subhimpunan saka" lumantar
-"dadi anggota saka". Kanggo nindakake iki,
-kita kudu nemokake !!a{formula}~$!A(x, y)$
-ing basa teori himpunan kang dicukupi dening
-pasangan himpunan~$\tuple{X, Y}$ yen lan mung
-yen $X \subseteq Y$. Dene $X$ iku subhimpunan
-saka $Y$ yen lan mung yen kabeh !!{element}s
+Kanggo miwiti, ``dadi anggota saka'' dudu siji-sijiné
+relasi kang kita gatèkaké: ``dadi subhimpunan saka''
+katon mèh padha wigatiné. Nanging kita bisa
+\emph{nemtokaké} ``dadi subhimpunan saka'' lumantar
+``dadi anggota saka''. Kanggo nindakaké iki,
+kita kudu nemokaké !!a{formula}~$!A(x, y)$
+ing basa teori himpunan kang dicukupi déning
+pasangan himpunan~$\tuple{X, Y}$ yèn lan mung
+yèn $X \subseteq Y$. Déné $X$ iku subhimpunan
+saka $Y$ yèn lan mung yèn kabèh !!{element}s
 saka~$X$ uga !!{element}s saka~$Y$. Mula,
-kita bisa nemtokake $\subseteq$ kanthi formula
+kita bisa nemtokaké $\subseteq$ kanthi formula
 \[
 \lforall[z][(z \in x \lif z \in y)]
 \]
-Saiki, kapan wae kita arep nggunakake relasi~$\subseteq$
-ing sawijining formula, kita bisa nggantine
+Saiki, kapan waé kita arep nggunakaké relasi~$\subseteq$
+ing sawijining formula, kita bisa nggantiné
 nganggo formula kasebut (kanthi $x$ lan $y$ diganti
-kaya perlune, lan variabel kaiket~$z$ diwenehi
-jeneng anyar yen perlu). Upamane, ekstensionalitas
-himpunan ateges yen sembarang himpunan~$x$ lan $y$
-padha-padha ngemot sijine, mula $x$ lan $y$ iku
-himpunan kang padha. Iki bisa dinyatakake kanthi
+kaya perluné, lan variabèl kaiket~$z$ diwènèhi
+jeneng anyar yèn perlu). Upamané, ekstensionalitas
+himpunan ateges yèn sembarang himpunan~$x$ lan $y$
+padha-padha ngemot sijiné, mula $x$ lan $y$ iku
+himpunan kang padha. Iki bisa dinyatakaké kanthi
 $\lforall[x][\lforall[y][((x \subseteq y \land y
-    \subseteq x) \lif x = y)]]$, utawa, yen
+    \subseteq x) \lif x = y)]]$, utawa, yèn
 $\subseteq$ diganti nganggo definisi ing ndhuwur,
 kanthi
 \[
 \lforall[x][\lforall[y][((\lforall[z][(z \in x \lif z \in y)] \land
     \lforall[z][(z \in y \lif z \in x)]) \lif x = y)]].
 \]
-Iki pancen salah siji aksioma $\Log{ZFC}$, yaiku
-"aksioma ekstensionalitas".
+Iki pancèn salah siji aksioma $\Log{ZFC}$, yaiku
+``aksioma ekstensionalitas''.
 
 Ora ana !!{constant} kanggo $\emptyset$, nanging
-kita bisa nyatakake "$x$ kosong" kanthi
+kita bisa nyatakaké ``$x$ kosong'' kanthi
 $\lnot \lexists[y][y \in x]$. Banjur
-"$\emptyset$ ana" dadi !!{sentence}~
+``$\emptyset$ ana'' dadi !!{sentence}
 $\lexists[x][\lnot \lexists[y][y \in
-    x]]$. Iki aksioma liyane saka~$\Log{ZFC}$.
-(Gatekna yen aksioma ekstensionalitas ngakibatake
-yen mung ana siji himpunan kosong.) Kapan wae
+    x]]$. Iki aksioma liyané saka~$\Log{ZFC}$.
+(Gatèkna yèn aksioma ekstensionalitas ngakibataké
+yèn mung ana siji himpunan kosong.) Kapan waé
 kita arep ngrembug $\emptyset$ ing basa teori
-himpunan, kita bakal nulis minangka "ana
-himpunan kang kosong lan \dots" Upamane,
-kanggo nyatakake yen $\emptyset$ iku
+himpunan, kita bakal nulis minangka ``ana
+himpunan kang kosong lan \dots'' Upamané,
+kanggo nyatakaké yèn $\emptyset$ iku
 subhimpunan saka saben himpunan, kita bisa nulis
 \[
 \lexists[x][(\lnot\lexists[y][y \in x] \land \lforall[z][x \subseteq
     z])]
 \]
 ing ngendi, mesthi, $x \subseteq z$ kudu diganti
-karo definisine.
+karo definisiné.
 
 Kanggo ngrembug operasi ing himpunan, kayata
-$X \cup Y$ lan $\Pow{X}$, kita kudu nggunakake
+$X \cup Y$ lan $\Pow{X}$, kita kudu nggunakaké
 cara kang padha. Ora ana simbol fungsi ing basa
-teori himpunan, nanging kita bisa nyatakake relasi
+teori himpunan, nanging kita bisa nyatakaké relasi
 fungsional $X \cup Y = Z$ lan $\Pow{X} = Y$ kanthi
 \begin{align*}
 & \lforall[u][((u \in x \lor u \in y) \liff u \in z)]\\
@@ -99,56 +99,56 @@ amarga !!{element}s saka $X \cup Y$ persis
 himpunan-himpunan kang dadi !!{element}s saka~$X$
 utawa !!{element}s saka~$Y$, lan
 !!{element}s saka $\Pow{X}$ persis subhimpunan
-saka~$X$. Nanging iki ora marakake kita bisa
-nggunakake $x \cup y$ utawa $\Pow{x}$ kaya-kaya
-iku terma: kita mung bisa nggunakake sakabehing
-!!{formula}s kang nemtokake relasi
-$X \cup Y = Z$ lan $\Pow{X} = Y$. Nyatane,
+saka~$X$. Nanging iki ora marakaké kita bisa
+nggunakaké $x \cup y$ utawa $\Pow{x}$ kaya-kaya
+iku terma: kita mung bisa nggunakaké sakabèhing
+!!{formula}s kang nemtokaké relasi
+$X \cup Y = Z$ lan $\Pow{X} = Y$. Nyatané,
 kita ora ngerti apa relasi-relasi iki tau dicukupi, yaiku,
 kita ora ngerti apa gabungan lan himpunan pangkat
-tansah ana. Upamane,
+tansah ana. Upamané,
 !!{sentence} $\lforall[x][\lexists[y][\Pow{x} = y]]$
-iku aksioma liyane saka~$\Log{ZFC}$
+iku aksioma liyané saka~$\Log{ZFC}$
 (aksioma himpunan pangkat).
 
-Saiki kepriye anggone ngrembug pasangan urut
-utawa fungsi? Ing kene kita kudu njlentrehake
-kepriye pasangan urut lan fungsi bisa dianggep
+Saiki kepriyé anggoné ngrembug pasangan urut
+utawa fungsi? Ing kéné kita kudu njlèntrèhaké
+kepriyé pasangan urut lan fungsi bisa dianggep
 minangka jinis himpunan tartamtu. Salah siji cara
-nemtokake pasangan urut $\tuple{x, y}$ yaiku
+nemtokaké pasangan urut $\tuple{x, y}$ yaiku
 minangka himpunan $\{\{x\}, \{x, y\}\}$.
-Nanging kaya sadurunge, kita ora bisa ngenalake
-!!a{function} kang menehi jeneng marang
-himpunan iki; kita mung bisa nemtokake relasi
+Nanging kaya sadurungé, kita ora bisa ngenalaké
+!!a{function} kang mènèhi jeneng marang
+himpunan iki; kita mung bisa nemtokaké relasi
 $\tuple{x, y} = z$, yaiku,
 $\{\{x\}, \{x, y\}\} = z$:
 \[
 \lforall[u][(u \in z \liff (\lforall[v][(v \in u \liff v = x)] \lor
   \lforall[v][(v \in u \liff (v = x \lor v = y))]))]
 \]
-Iki nyatakake yen !!{element}s~$u$ saka~$z$
-persis himpunan-himpunan kang mung nduweni $x$
-minangka !!{element}, utawa mung nduweni $x$
+Iki nyatakaké yèn !!{element}s~$u$ saka~$z$
+persis himpunan-himpunan kang mung nduwèni $x$
+minangka !!{element}, utawa mung nduwèni $x$
 lan~$y$ minangka !!{element}s (kanthi tembung liya,
 himpunan kang padha karo $\{x\}$ utawa
 padha karo $\{x, y\}$). Sawisé iku, kita bisa
-nyatakake bab liyane, upamane, yen $X \times Y = Z$:
+nyatakaké bab liyané, upamané, yèn $X \times Y = Z$:
 \[
 \lforall[z][(z \in Z \liff \lexists[x][\lexists[y][(x \in
         X \land y \in Y \land \tuple{x, y} = z)]])]
 \]
 
 Fungsi $f \colon X \to Y$ bisa dianggep minangka
-relasi $f(x) = y$, yaiku, minangka himpunan pasangan~
+relasi $f(x) = y$, yaiku, minangka himpunan pasangan
 $\Setabs{\tuple{x,y}}{f(x) = y}$. Banjur kita bisa
-kandha yen himpunan~$f$ iku fungsi saka $X$ menyang
-$Y$ yen (a) iku relasi
+kandha yèn himpunan~$f$ iku fungsi saka $X$ menyang
+$Y$ yèn (a) iku relasi
 $\subseteq X \times Y$, (b) total, yaiku
 kanggo saben $x \in X$ ana $y \in Y$ saéngga
 $\tuple{x, y} \in f$, lan (c) fungsional,
-yaiku kapan wae $\tuple{x, y}, \tuple{x, y'} \in f$,
+yaiku kapan waé $\tuple{x, y}, \tuple{x, y'} \in f$,
 $y = y'$ (amarga nilai fungsi kudu tunggal).
-Dadi " $f$ iku fungsi saka $X$ menyang $Y$ "
+Dadi `` $f$ iku fungsi saka $X$ menyang $Y$ ''
 bisa ditulis minangka:
 \begin{align*}
  \lforall[u][(u \in f \lif {}] & \lexists[x][\lexists[y][(x \in X \land y \in
@@ -158,13 +158,13 @@ bisa ditulis minangka:
 & (\lforall[y][\lforall[y'][((\mathrm{maps}(f, x, y) \land
     \mathrm{maps}(f, x, y')) \lif y = y')]])))
 \end{align*}
-ing ngendi $\mathrm{maps}(f, x, y)$ nyepetake
+ing ngendi $\mathrm{maps}(f, x, y)$ nyepetaké
 $\lexists[v][(v \in f \land
   \tuple{x, y} = v)]$ (!!{formula} iki
-nyatakake "$f(x) = y$").
+nyatakaké ``$f(x) = y$'').
 
-Saiki uga ora angel nyatakake yen
-$f\colon X \to Y$ iku !!{injective}, upamane:
+Saiki uga ora angèl nyatakaké yèn
+$f\colon X \to Y$ iku !!{injective}, upamané:
 \begin{multline*}
  f \colon X \to Y \land \lforall[x][\lforall[x'][((x \in X \land x' \in
      X \land {}]] \\
@@ -172,11 +172,11 @@ $f\colon X \to Y$ iku !!{injective}, upamane:
         x', y))]) \lif x = x')
 \end{multline*}
 Fungsi~$f\colon X \to Y$ iku !!{injective}
-yen lan mung yen, kapan wae $f$ masangake
+yèn lan mung yèn, kapan waé $f$ masangaké
 $x, x' \in X$ karo siji~$y$, mula $x = x'$.
-Yen formula iki dicekak minangka
+Yèn formula iki dicekak minangka
 $\mathrm{inj}(f, X, Y)$, kita wis bisa
-nyatakake ing basa teori himpunan bab kang
+nyatakaké ing basa teori himpunan bab kang
 ora prasaja kaya Teorema Cantor:
 ora ana fungsi !!{injective} saka $\Pow{X}$
 menyang $X$:
@@ -185,41 +185,41 @@ menyang $X$:
     \lnot\lexists[f][\mathrm{inj}(f, Y, X)])]]
 \]
 
-Ana kang bisa ngira yen teori himpunan mbutuhake
-aksioma liyane kang njamin anane himpunan kanggo
-saben sipat kang nemtokake. Yen $!A(x)$ iku formula
-teori himpunan kang variabel~$x$ katon bebas,
+Ana kang bisa ngira yèn teori himpunan mbutuhaké
+aksioma liyané kang njamin anané himpunan kanggo
+saben sipat kang nemtokaké. Yèn $!A(x)$ iku formula
+teori himpunan kang variabèl~$x$ katon bébas,
 kita bisa nggatèkaké !!{sentence} iki
 \[
 \lexists[y][\lforall[x][(x \in y \liff !A(x))]].
 \]
-!!{sentence} iki nyatakake yen ana himpunan~$y$
-kang !!{element}s-e persis kabeh $x$ kang
+!!{sentence} iki nyatakaké yèn ana himpunan~$y$
+kang !!{element}s-é persis kabèh $x$ kang
 nyukupi~$!A(x)$. Skema iki diarani
-"prinsip komprehensi". Katon migunani banget;
-nanging sayange ora konsisten. Jupuken
+``prinsip komprehensi''. Katon migunani banget;
+nanging sayangé ora konsistèn. Jupuken
 $!A(x) \ident \lnot x \in x$, mula prinsip
-komprehensi nyatakake
+komprehensi nyatakaké
 \[
 \lexists[y][\lforall[x][(x \in y \liff x \notin x)]],
 \]
-yaiku nyatakake anane himpunan kabeh himpunan
-kang dudu !!{element}s saka awake dhewe.
+yaiku nyatakaké anané himpunan kabèh himpunan
+kang dudu !!{element}s saka awaké dhéwé.
 Himpunan kaya mangkono ora bisa ana---
-iki Paradoks Russell. Nyatane, $\Log{ZFC}$
-ngemot versi prinsip iki kang diwatesi lan konsisten, yaiku prinsip pemisahan:
+iki Paradoks Russell. Nyatané, $\Log{ZFC}$
+ngemot vèrsi prinsip iki kang diwatesi lan konsistèn, yaiku prinsip pamisahan:
 \[
 \lforall[z][\lexists[y][\lforall[x][(x \in y \liff (x \in z \land
       !A(x)))]]].
 \]
 
 \begin{prob}
-Tuduhna yen prinsip komprehensi ora konsisten
-kanthi menehi !!a{derivation} kang nuduhake
+Tuduhna yèn prinsip komprehensi ora konsistèn
+kanthi mènèhi !!a{derivation} kang nuduhaké
 \[
 \lexists[y][\lforall[x][(x \in y \liff x \notin x)]] \Proves \lfalse.
 \]
-Mbokmenawa migunani yen luwih dhisik nuduhake
+Mbokmenawa migunani yèn luwih dhisik nuduhaké
 $(A \lif \lnot A) \land (\lnot A \lif A)
 \Proves \lfalse$.
 \end{prob}

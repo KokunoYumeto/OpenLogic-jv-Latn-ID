@@ -14,13 +14,13 @@
 % <langid> by the two-character language code and <language> by the
 % babel language name of your translation
 \newcommand*{\ollangid}{jv}
-\newcommand*{\ollanguage}{english}
+\newcommand*{\ollanguage}{javanese}
 
-\newcommand*{\olreferencelanguage}{english}
-\input{\olpath/locale/\ollangid/open-logic-layout-preamble.tex}
-\input{\olpath/locale/\ollangid/open-logic-jobname.sty}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+% babel has the locale of Javanese as an ini file only
+\PassOptionsToPackage{provide=*}{babel}
 \input{\olpath/sty/open-logic.sty}
-\input{\olpath/locale/\ollangid/open-logic-page-layout.sty}
 \input{\olpath/sty/open-logic-debug.sty}
 
 

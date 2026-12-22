@@ -10,15 +10,15 @@
 
 \olsection{Normalisasi}
 
-Ing bagean iki kita mbuktekaké yen, kanthi sawijining urutan reduksi,
-saben dedhuksi bisa direduksi dadi dedhuksi normal, sing diarani
-\emph{sipat normalisasi}. Kita bakal nggunakake korespondhensi
+Ing bagéyan iki kita mbuktèkaké yèn, kanthi sawijining urutan reduksi,
+saben deduksi bisa direduksi dadi deduksi normal, kang diarani
+\emph{sipat normalisasi}. Kita bakal nggunakaké korespondènsi
 proposisi minangka tipe: kita nuduhaké yèn saben terma bukti bisa
 direduksi dadi wujud normal; banjur normalisasi tumrap
-!!{derivation}s dedhuksi alami bisa dipikolehi.
+!!{derivation}s deduksi alami bisa dipikolèhi.
 
 Sepisanan kita netepaké sawetara fungsi kanggo ngukur kerumitan terma.
-\emph{Dawa}~$\len{!A}$ sawijining !!a{formula}s ditetepake kanthi
+\emph{Dawa}~$\len{!A}$ sawijining !!a{formula}s ditetepaké kanthi
 \begin{align*}
   \len{p} &= 0\\
   \len{!A \land !B} &= \len{!A} + \len{!B} + 1\\
@@ -37,7 +37,7 @@ Kerumitan redex~$M$ diukur kanthi \emph{pangkat
     {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}} &=
   \len{!A} + \len{!B} + 1
 \end{align*}
-Kerumitan terma bukti diukur kanthi redex sing paling ruwet ing terma
+Kerumitan terma bukti diukur kanthi redex kang paling ruwet ing terma
 kasebut, lan regané $0$ yèn terma iku normal:
 \[
   \maxrank{M} = \max \{\cutrank{N} | N \text{ iku subterma saka } M \text{
@@ -48,7 +48,7 @@ kasebut, lan regané $0$ yèn terma iku normal:
   Yèn $\Subst{M}{\typeof{N}{!A}}{\typeof{x}{!A}}$ iku redex lan $M
   \not\ident x$, salah siji kasus ing ngisor iki dumadi:
   \begin{enumerate}
-  \item $M$ dhewe iku redex, utawa
+  \item $M$ dhéwé iku redex, utawa
   \item $M$ awujud $\ande{i}{x}$, lan $N$ awujud
     $\andi{P_1}{P_2}$
   \item $M$ awujud $\ore{i}{x_1}{P_1}{x_2}{P_2}$, lan $N$
@@ -57,12 +57,12 @@ kasebut, lan regané $0$ yèn terma iku normal:
     $\lambd[x][P]$
   \end{enumerate}
   Ing kasus kapisan, $\cutrank{\Subst{M}{N}{x}} = \cutrank{M}$; ing
-  kasus liyane, $\cutrank{\Subst{M}{N}{x}} = \len{!A}$.
+  kasus liyané, $\cutrank{\Subst{M}{N}{x}} = \len{!A}$.
 \end{lem}
 \begin{proof}
   Bukti kanthi induksi marang~$M$.
   \begin{enumerate}
-  \item Yèn $M$ mung variabel $y$ lan $y \not\ident x$,
+  \item Yèn $M$ mung variabèl $y$ lan $y \not\ident x$,
     $\Subst{y}{N}{x}$ iku $y$, mula dudu redex.
   \item Yèn $M$ awujud $\andi{N_1}{N_2}$, utawa $\lambd[x][N]$, utawa
     $\ori{i}{!A}{N}$, $\Subst{M}{\typeof{N}{!A}}{\typeof{x}{!A}}$ uga
@@ -70,23 +70,23 @@ kasebut, lan regané $0$ yèn terma iku normal:
   \item Yèn $M$ awujud $\ande{i}{P}$, kita nimbang rong kasus.
     \begin{enumerate}
       \item Yèn $P$ awujud $\andi{P_1}{P_2}$, $M \ident
-        \ande{i}{\andi{P_1}{P_2}}$ iku redex, lan cetha yen
+        \ande{i}{\andi{P_1}{P_2}}$ iku redex, lan cetha yèn
         \[
         \Subst{M}{N}{x} \ident
         \ande{i}{\andi{\Subst{P_1}{N}{x}}{\Subst{P_2}{N}{x}}}
         \]
-        uga redex. Pangkat cut kalorone padha.
-      \item Yèn $P$ mung variabel, variabel iku kudu $x$ supaya asil
+        uga redex. Pangkat cut kaloroné padha.
+      \item Yèn $P$ mung variabèl, variabèl iku kudu $x$ supaya asil
         substitusi dadi redex, lan $N$ kudu awujud
         $\andi{P_1}{P_2}$. Saiki gatèkna
         \[
         \Subst{M}{N}{x} \ident \Subst{\ande{i}{x}}{\andi{P_1}{P_2}}{x},
         \]
-        sing padha karo $\ande{i}{\andi{P_1}{P_2}}$. Pangkat cute padha karo
+        kang padha karo $\ande{i}{\andi{P_1}{P_2}}$. Pangkat cuté padha karo
         $\cutrank{x}$, yaiku $\len{!A}$.
     \end{enumerate}
   \end{enumerate}
-  Kasus $\ore{N}{x_1}{N_1}{x_2}{N_2}$ lan $P Q$ padha carane.
+  Kasus $\ore{N}{x_1}{N_1}{x_2}{N_2}$ lan $P Q$ padha carané.
 \end{proof}
 
 \begin{lem}
@@ -100,14 +100,14 @@ kasebut, lan regané $0$ yèn terma iku normal:
   \begin{enumerate}
   \item Yèn $M$ awujud $\ande{i}{\andi{M_1}{M_2}}$, $M'$ iku
     $M_i$; amarga saben subterma saka $M_i$ uga subterma sejati
-    saka $M$, pratelan kasebut bener.
+    saka $M$, pratélan kasebut bener.
   \item Yèn $M$ awujud
     $(\lambd[\typeof{x}{!A}][N])\typeof{Q}{!A}$, $M'$ iku
     $\Subst{N}{\typeof{Q}{!A}}{\typeof{x}{!A}}$. Gatèkna redex ing
-    $M'$. Bisa uga ana redex sing cocog ing $N$ kanthi pangkat cut
-    sing padha, sing luwih cilik tinimbang $\cutrank{M}$ miturut asumsi,
+    $M'$. Bisa uga ana redex kang cocog ing $N$ kanthi pangkat cut
+    kang padha, kang luwih cilik tinimbang $\cutrank{M}$ miturut asumsi,
     utawa pangkat cut-é padha karo $\len{!A}$,
-    sing miturut dhefinisi luwih cilik tinimbang
+    kang miturut definisi luwih cilik tinimbang
     $\cutrank{(\lambd[x^{!A}][N])Q}$.
   \item Yèn $M$ awujud
     \[
@@ -116,10 +116,10 @@ kasebut, lan regané $0$ yèn terma iku normal:
         {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}},
     \]
     mula $M' \ident \Subst{N_i}{N}{\typeof{x_i}{!A_i}}$. Gatèkna
-    redex ing~$M'$. Bisa uga ana redex sing cocog ing $N_i$ kanthi
-    pangkat cut sing padha, sing luwih cilik tinimbang $\cutrank{M}$ miturut
+    redex ing~$M'$. Bisa uga ana redex kang cocog ing $N_i$ kanthi
+    pangkat cut kang padha, kang luwih cilik tinimbang $\cutrank{M}$ miturut
     asumsi; utawa pangkat cut-é padha karo
-    $\len{!A_i}$, sing miturut dhefinisi luwih cilik tinimbang
+    $\len{!A_i}$, kang miturut definisi luwih cilik tinimbang
     $\cutrank{\ore{\ori{i}{}{\typeof{N}{!A_i}}}
       {\typeof{x_1}{!A_1}}{\typeof{N_1}{!C}}
       {\typeof{x_2}{!A_2}}{\typeof{N_2}{!C}}}$.
@@ -131,8 +131,8 @@ kasebut, lan regané $0$ yèn terma iku normal:
   kabèh !!{derivation}s direduksi dadi !!{derivation}s normal.
 \end{thm}
 \begin{proof}
-  Pratelan kapindho iku akibat saka pratelan kapisan. Pratelan kapisan
-  kita buktekaké kanthi induksi jangkep tumrap $m=\maxrank{M}$, kanthi
+  Pratélan kapindho iku akibat saka pratélan kapisan. Pratélan kapisan
+  kita buktèkaké kanthi induksi jangkep tumrap $m=\maxrank{M}$, kanthi
   $M$ sawijining terma bukti.
   \begin{enumerate}
   \item Yèn $m=0$, $M$ wis normal.
@@ -141,7 +141,7 @@ kasebut, lan regané $0$ yèn terma iku normal:
     \begin{enumerate}
     \item Yèn $n=1$, pilih sembarang redex $N$ kang
       $m = \cutrank{N} > \cutrank{P}$ kanggo saben subterma sejati
-      $P$ kang uga redex. Redex kaya mangkono mesthi ana, awit
+      $P$ kang mesthi waé uga redex. Redex kaya mangkono mesthi ana, awit
       saben terma mung nduwèni subterma kang cacahé winates.
 
       Upamané $N'$ asil reduksi saka $N$. Miturut lema ing ndhuwur,
@@ -161,40 +161,40 @@ tegesé saben terma kaya mangkono \emph{nduwèni wujud normal}.
 Yèn kita nganggep reduksi $\beta$ tumrap terma $\lambd$ menyang
 wujud normalé minangka nindakaké komputasi, lan wujud normal iku
 minangka nilai komputasi mau, iki tegesé saben komputasi ing
-kalkulus $\lambd$ mawa tipe pungkasané mandheg lan ngasilaké nilai. Kajaba iku, panglestaren tipe njamin yèn nilai kasebut
-nduwèni tipe sing bener. Contone, yèn $N$ nduwèni tipe $!A \lif !B$
-(yaiku fungsi sing dikarepake bisa nampa argumen mawa tipe~$!A$ lan
+kalkulus $\lambd$ mawa tipe pungkasané mandheg lan ngasilaké nilai. Kajaba iku, panglestarèn tipe njamin yèn nilai kasebut
+nduwèni tipe kang bener. Tuladhané, yèn $N$ nduwèni tipe $!A \lif !B$
+(yaiku fungsi kang dikarepaké bisa nampa argumèn mawa tipe~$!A$ lan
 ngasilaké nilai mawa tipe~$!B$), lan kita ngetrapaké fungsi iku marang
-terma~$M$ mawa tipe~$!A$ (input), $(NM)$ direduksi dadi terma $N'$
+terma~$M$ mawa tipe~$!A$ (masukan), $(NM)$ direduksi dadi terma $N'$
 (output), lan output iku mesthi mawa tipe~$!B$.
 
-Sejatine, terma ing kalkulus $\lambd$ mawa tipe ora mung direduksi dadi
+Sejatiné, terma ing kalkulus $\lambd$ mawa tipe ora mung direduksi dadi
 wujud normal kanthi siji cara ngetrapaké reduksi $\beta$ marang
 subterma, nanging \emph{saben} cara ngetrapaké reduksi $\beta$ marang
 subterma pungkasané mandheg ing wujud normal. Sipat iki diarani
-\emph{normalisasi kuwat}. Tegese, ora mung ana cara kanggo njamin yen
+\emph{normalisasi kuwat}. Tegesé, ora mung ana cara kanggo njamin yèn
 komputasi pungkasané mandheg lan ngasilaké nilai, nanging \emph{saben}
-cara nindakake komputasi pungkasané ngasilaké nilai.
+cara nindakaké komputasi pungkasané ngasilaké nilai.
 
-Kepiye kita ngerti yèn cara-cara nindakake komputasi sing béda ngasilaké
-nilai sing \emph{padha}? Nganti saiki kita mung ngerti (saka panglestaren
-tipe) yèn kabèh nilai sing diasilake nduwèni tipe sing padha. Kalkulus
-$\lambd$ mawa tipe nduwèni sipat wigati liyane: kalkulus iki
+Kepriyé kita ngerti yèn cara-cara nindakaké komputasi kang béda ngasilaké
+nilai kang \emph{padha}? Nganti saiki kita mung ngerti (saka panglestarèn
+tipe) yèn kabèh nilai kang diasilaké nduwèni tipe kang padha. Kalkulus
+$\lambd$ mawa tipe nduwèni sipat wigati liyané: kalkulus iki
 \emph{konfluen}, utawa \emph{Church-Rosser}. Yèn $N \red N_1$ lan $N \red
-N_2$, ana terma~$N'$ kanthi $N_1 \red N'$ lan $N_2 \red N'$. Elinga
-yèn $N \red N'$ tegesé $N'$ diasilake saka nol utawa luwih langkah
-reduksi $\redone$. Yèn $N_1$ awujud normal, siji-sijine terma $N'$
-kanthi $N_1 \red N'$ iku $N_1$ dhewe (kanthi nol langkah reduksi
-$\redone$). Mula yèn $N_1$ lan $N_2$ kalorone awujud normal, kita
+N_2$, ana terma~$N'$ kanthi $N_1 \red N'$ lan $N_2 \red N'$. Élinga
+yèn $N \red N'$ tegesé $N'$ diasilaké saka nol utawa luwih langkah
+reduksi $\redone$. Yèn $N_1$ awujud normal, siji-sijiné terma $N'$
+kanthi $N_1 \red N'$ iku $N_1$ dhéwé (kanthi nol langkah reduksi
+$\redone$). Mula yèn $N_1$ lan $N_2$ kaloroné awujud normal, kita
 nduwèni $N_1 = N' = N_2$. Kanthi tembung liya, amarga $\red$
 nduwèni normalisasi kuwat, saben cara ngreduksi terma pungkasané
 ngasilaké wujud normal. Amarga $\red$ nduwèni sipat Church-Rosser,
 saben rong wujud normal padha. Mula komputasi ing kalkulus $\lambd$
-mawa tipe tansah mandheg, lan nilai (wujud normal) sing diasilake
-padha, sanajan cara komputasine béda.
+mawa tipe tansah mandheg, lan nilai (wujud normal) kang diasilaké
+padha, sanajan cara komputasiné béda.
 
-Mbuktekaké yèn sawijining relasi konfluen lumrahe angel. Nanging,
-kita bisa netepaké syarat sing luwih ringkih ing ngisor iki:
+Mbuktèkaké yèn sawijining relasi konfluen lumrahé angèl. Nanging,
+kita bisa netepaké syarat kang luwih ringkih ing ngisor iki:
 
 \begin{prop}[Sipat Church-Rosser Ringkih]
 Yèn $N \redone N_1$ lan $N \redone N_2$, ana terma $N'$ kanthi
@@ -202,17 +202,17 @@ $N_1 \red N'$ lan $N_2 \red N'$.
 \end{prop}
 
 \begin{proof}
-  Rong terma $N_1$ lan $N_2$ diasilake saka $N$ kanthi ngganti redex
-  $M_1$ utawa $M_2$ nganggo asil kontraksine. Redex $M_1$ lan $M_2$
-  iku subterma saka $N$, mula ora bisa tumpang tindih.
-  Tegese, salah siji iku subterma saka sijine, utawa kalorone dumunung
-  ing papan béda sing ora tumpang tindih ing $N$. Gatèkna kasus kapindho:
-  $N$ awujud $N(M_1,M_2)$. Ngganti $M_1$ nganggo asil kontraksine $M_1'$
+  Rong terma $N_1$ lan $N_2$ diasilaké saka $N$ kanthi ngganti redex
+  $M_1$ utawa $M_2$ nganggo asil kontraksiné, miturut urutané. Redex $M_1$ lan $M_2$
+  iku subterma saka $N$, mula ora bisa tumpang tindhih.
+  Tegesé, salah siji iku subterma saka sijiné, utawa kaloroné dumunung
+  ing papan béda kang ora tumpang tindhih ing $N$. Gatèkna kasus kapindho:
+  $N$ awujud $N(M_1,M_2)$. Ngganti $M_1$ nganggo asil kontraksiné $M_1'$
   ngasilaké $N_1$, yaiku $N(M_1',M_2)$, lan ngganti $M_2$ nganggo
-  asil kontraksine $M_2'$ ngasilaké $N_2$, yaiku $N(M_1,M_2')$.
-  Kalorone direduksi dadi $N(M_1',M_2')$. Kanggo kasus liyane,
-  upamane $M_2$ iku subterma saka~$M_1$ (kasus kosokbaline simetris),
-  lan bédakna kasus miturut jinis redex $M_1$. Contone, yèn $M_1 \ident
+  asil kontraksiné $M_2'$ ngasilaké $N_2$, yaiku $N(M_1,M_2')$.
+  Kaloroné direduksi dadi $N(M_1',M_2')$. Kanggo kasus liyané,
+  upamané $M_2$ iku subterma saka~$M_1$ (kasus kosok baliné simètris),
+  lan bédakna kasus miturut jinis redex $M_1$. Tuladhané, yèn $M_1 \ident
   \proj{1}{\pair{O_1}{O_2}}$, terma iki direduksi dadi $O_1$. Yèn $M_2$
   iku subterma saka $O_1$, ngowahi $M_2$ ngasilaké $O_1'$. Mula
   ngowahi $M_1$ dhisik, banjur $M_2$, ngasilaké $O_1'$. Nanging,
@@ -226,26 +226,26 @@ relasi iki konfluen.
 \end{lem}
 
 \begin{proof}
-  Amarga $\red$ nduwèni normalisasi kuwat, saben urutan reduksi
+  Amarga $\red$ nduwèni normalisasi kuwat, saben rerangkèn reduksi
   ngasilaké wujud normal. Wujud normal tunggal yèn lan mung yèn $\red$
-  konfluen. Mula upamane sawijining terma $N$ nduwèni rong wujud normal
-  sing béda, yaiku $N'$ lan $N''$, minangka asil saka urutan reduksi
+  konfluen. Mula upamané sawijining terma $N$ nduwèni rong wujud normal
+  kang béda, yaiku $N'$ lan $N''$, minangka asil saka rerangkèn reduksi
   \begin{align*}
   N & = N_1' \redone N_2' \redone \dots \redone N_k' = N' \text{ lan}\\
   N & = N_1'' \redone N_2'' \redone \dots \redone N_l'' = N''
   \end{align*}
-  (Urutan reduksi kudu nduwèni dawa $>0$, amarga yèn ora, $N$ wis
+  (Rerangkèn reduksi kudu nduwèni dawa $>0$, amarga yèn ora, $N$ wis
   awujud normal.)
 
-  Yèn $N_1' = N_1''$, terma iki nduwèni rong wujud normal sing béda
+  Yèn $N_1' = N_1''$, terma iki nduwèni rong wujud normal kang béda
   ($N'$ lan $N''$). Yèn $N_1' \neq N_1''$, miturut sipat Church-Rosser
   ringkih ana $N'''$ kanthi $N_1' \red N'''$ lan
   $N_1'' \red N'''$. Amarga $N' \neq N''$, salah siji saka
   $N''' \neq N'$ utawa $N''' \neq N''$ bener. Mula salah siji saka
-  $N_1'$ utawa $N_1''$ nduwèni rong wujud normal sing béda. Kita wis
-  nuduhaké yèn nalika $N$ nduwèni rong wujud normal sing béda, ana
+  $N_1'$ utawa $N_1''$ nduwèni rong wujud normal kang béda. Kita wis
+  nuduhaké yèn nalika $N$ nduwèni rong wujud normal kang béda, ana
   $N_1$ kanthi $N \redone N_1$ lan $N_1$ nduwèni rong wujud normal
-  sing béda. Kita bisa nerusake lan ngasilaké $N \redone N_1
+  kang béda. Kita bisa nerusaké lan ngasilaké $N \redone N_1
   \redone N_2 \redone \dots$, nanging iki mokal amarga $\redone$
   nduwèni normalisasi kuwat.
 \end{proof}

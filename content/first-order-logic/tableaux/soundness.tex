@@ -13,139 +13,138 @@
 \olsection{Kasahihan}
 
 \begin{explain}
-Sawijining sistem !!{derivation}, kayata tableau, iku \emph{sah} yen ora bisa
-!!{derive} bab kang sejatine ora lumaku. Mula kasahihan iku sawijining
+Sawijining sistem !!{derivation}, kayata tableau, iku \emph{valid} yèn ora bisa
+!!{derive} bab kang sejatiné ora lumaku. Mula kasahihan iku sawijining
 sipat kaslametan kang dijamin kanggo sistem !!{derivation}. Gumantung marang
-sipat teoretis-bukti kang dirembug, kita kepengin ngerti, upamane, yen
+sipat teoretis-bukti kang dirembug, kita kepéngin ngerti, upamané, yèn
 \begin{enumerate}
 \item saben~$!A$ kang !!{derivable} iku \iftag{FOL}{valid}{tautologi};
-\item yen !!a{sentence} iku !!{derivable} saka ukara-ukara liyane,
+\item yèn !!a{sentence} iku !!{derivable} saka ukara-ukara liyané,
   ukara iku uga dadi akibat saka ukara-ukara kasebut;
-\item yen sawijining himpunan !!{sentence}s ora konsisten, himpunan
+\item yèn sawijining himpunan !!{sentence}s ora konsistèn, himpunan
   iku ora bisa dicukupi.
 \end{enumerate}
-Iki sipat-sipat wigati saka sawijining sistem !!{derivation}. Yen salah sijine
+Iki sipat-sipat wigati saka sawijining sistem !!{derivation}. Yèn salah sijiné
 ora lumaku, sistem !!{derivation} kasebut cacad---sistem iku bakal
-!!{derive} kakehan. Mula, netepake kasahihan sawijining sistem !!{derivation}
+!!{derive} kakèhan. Mula, netepaké kasahihan sawijining sistem !!{derivation}
 iku wigati banget.
 
-Amarga kabeh sipat teoretis-bukti iki ditemtokake liwat !!{tableau}s
-katutup kanthi sawijining wujud, mbuktekake (1)--(3) ing ndhuwur
-mbutuhake bukti ngenani sipat semantis !!{tableau}s katutup. Kaping
+Amarga kabèh sipat teoretis-bukti iki ditemtokaké liwat !!{tableau}s
+katutup kanthi sawijining wujud, mbuktèkaké (1)--(3) ing ndhuwur
+mbutuhaké bukti ngenani sipat semantis !!{tableau}s katutup. Kaping
 pisan kita nemtokaké apa tegesé !!a{signed formula} dicukupi ing
-sawijining struktur. Banjur kita mbuktekaké yèn !!{tableau} katutup,
-ora ana struktur kang nyukupi kabèh asumsiné. Asil (1)--(3)
-banjur dadi korolari.
+sawijining struktur. Banjur kita mbuktèkaké yèn !!{tableau} katutup,
+ora ana struktur kang nyukupi kabèh asumsiné. (1)--(3) banjur ndhèrèk minangka korolari saka asil iki.
 \end{explain}
 
 \begin{defn}
 \iftag{FOL}{!!^a{structure}}{!!^a{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-\emph{nyukupi} !!a{signed formula} $\sFmla{\True}{!A}$ yen lan mung
-yen $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, lan nyukupi
-$\sFmla{\False}{!A}$ yen lan mung yen
+\emph{nyukupi} !!a{signed formula} $\sFmla{\True}{!A}$ yèn lan mung
+yèn $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, lan nyukupi
+$\sFmla{\False}{!A}$ yèn lan mung yèn
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-nyukupi himpunan !!{signed formula}s~$\Gamma$ yen lan mung yen nyukupi
+nyukupi himpunan !!{signed formula}s~$\Gamma$ yèn lan mung yèn nyukupi
 saben $\sFmla{S}{!A} \in \Gamma$. $\Gamma$~iku \emph{bisa dicukupi}
-yen ana \iftag{FOL}{!!a{structure}}{!!a{valuation}} kang nyukupi
-himpunan iku, lan \emph{ora bisa dicukupi} yen ora ana.
+yèn ana \iftag{FOL}{!!a{structure}}{!!a{valuation}} kang nyukupi
+himpunan iku, lan \emph{ora bisa dicukupi} yèn ora ana.
 \end{defn}
 
 \begin{thm}[Kasahihan]
   \ollabel{thm:tableau-soundness}
-  Yen $\Gamma$ nduweni !!{tableau} katutup, $\Gamma$ ora bisa dicukupi.
+  Yèn $\Gamma$ nduwèni !!{tableau} katutup, $\Gamma$ ora bisa dicukupi.
 \end{thm}
 
 \begin{proof}
-Sebuten sawijining cabang saka !!a{tableau} bisa dicukupi yen
-lan mung yen himpunan !!{signed formula}s ing cabang iku bisa dicukupi,
-lan sebuten !!a{tableau} bisa dicukupi yen ngemot paling ora
+Sebuten sawijining cabang saka !!a{tableau} bisa dicukupi yèn
+lan mung yèn himpunan !!{signed formula}s ing cabang iku bisa dicukupi,
+lan sebuten !!a{tableau} bisa dicukupi yèn ngemot paling ora
 siji cabang kang bisa dicukupi.
 
-Kita nuduhake pratelan iki: ngambakake !!{tableau} kang bisa dicukupi
-nganggo salah siji aturan inferensi mesthi ngasilake !!{tableau} kang
-bisa dicukupi. Iki bakal mbuktekake teorema: saben !!{tableau} katutup
-diasilake kanthi ngetrapake aturan inferensi marang !!{tableau} kang
-mung dumadi saka asumsi-asumsi saka~$\Gamma$. Dadi, yen $\Gamma$ bisa
+Kita nuduhaké pratélan iki: ngambakaké !!{tableau} kang bisa dicukupi
+nganggo salah siji aturan inferènsi mesthi ngasilaké !!{tableau} kang
+bisa dicukupi. Iki bakal mbuktèkaké teorema: saben !!{tableau} katutup
+diasilaké kanthi ngetrapaké aturan inferènsi marang !!{tableau} kang
+mung dumadi saka asumsi-asumsi saka~$\Gamma$. Dadi, yèn $\Gamma$ bisa
 dicukupi, saben !!{tableau} kanggo himpunan iku uga bisa dicukupi.
 Nanging !!{tableau} katutup cetha ora bisa dicukupi: saben cabang
 ngemot $\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$, lan ora ana
 struktur kang bisa nyukupi lan ora nyukupi~$!A$ bebarengan.
 
-Upamana kita duwe !!{tableau} kang bisa dicukupi, yaiku !!a{tableau}
-kanthi paling ora siji cabang kang bisa dicukupi. Ngetrapake aturan
-inferensi bisa nambahake !!{signed formula}s ing sawijining cabang
-utawa mecah cabang dadi loro. Yen !!{tableau} nduweni cabang kang bisa
-dicukupi lan cabang iku ora diambakake dening aplikasi aturan kang
+Upamana kita duwé !!{tableau} kang bisa dicukupi, yaiku !!a{tableau}
+kanthi paling ora siji cabang kang bisa dicukupi. Ngetrapaké aturan
+inferènsi bisa nambahaké !!{signed formula}s ing sawijining cabang
+utawa mecah cabang dadi loro. Yèn !!{tableau} nduwèni cabang kang bisa
+dicukupi lan cabang iku ora diambakaké déning aplikasi aturan kang
 dirembug, cabang kasebut tetep bisa dicukupi ing !!{tableau} kang wis
-  diambakake; mula tableau kang wis diambakake bisa dicukupi. Dadi,
-kita mung kudu nimbang kasus nalika aturan ditrapake marang cabang
+  diambakaké; mula tableau kang wis diambakaké bisa dicukupi. Dadi,
+kita mung kudu nimbang kasus nalika aturan ditrapaké marang cabang
 kang bisa dicukupi.
 
 Tetepna $\Gamma$ minangka himpunan !!{signed formula}s ing cabang kasebut,
 lan $\sFmla{S}{!A} \in \Gamma$ minangka !!{signed formula} kang
-ditrapi aturan. Yen aturan kasebut ora mecah cabang, kita kudu
-nuduhake yen cabang kang wis diambakake, yaiku $\Gamma$ bebarengan
-karo kesimpulan aturan, isih bisa dicukupi. Yen aturan mecah cabang,
-kita kudu nuduhake yen paling ora salah siji saka rong cabang asil
+ditrapi aturan. Yèn aturan kasebut ora mecah cabang, kita kudu
+nuduhaké yèn cabang kang wis diambakaké, yaiku $\Gamma$ bebarengan
+karo kesimpulan aturan, isih bisa dicukupi. Yèn aturan mecah cabang,
+kita kudu nuduhaké yèn paling ora salah siji saka rong cabang asil
 bisa dicukupi.
   
-Kaping pisan, kita nimbang inferensi-inferensi kang ora mecah cabang.
+Kaping pisan, kita nimbang inferènsi-inferènsi kang ora mecah cabang.
 \begin{enumerate}
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lnot}$
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lnot}$
   marang $\sFmla{\True}{\lnot !B} \in \Gamma$. Banjur cabang kang wis
-  diambakake ngemot !!{signed formula}s $\Gamma \cup
+  diambakaké ngemot !!{signed formula}s $\Gamma \cup
   \{\sFmla{\False}{!B}\}$. Upamana
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Mligine,
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Mliginé,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !B}$. Mula,
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$, yaiku
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ nyukupi
   $\sFmla{\False}{!B}$.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lnot}$
-  marang $\sFmla{\False}{\lnot !B} \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\land}$
-  marang $\sFmla{\True}{!B \land !C} \in \Gamma$, kang ngasilake
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lnot}$
+  marang $\sFmla{\False}{\lnot !B} \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\land}$
+  marang $\sFmla{\True}{!B \land !C} \in \Gamma$, kang ngasilaké
   rong !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}$ lan
   $\sFmla{\True}{!C}$. Upamana
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mligine
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mliginé
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B \land !C}$. Banjur
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ lan
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Iki ateges
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ nyukupi
-  $\sFmla{\True}{!B}$ lan $\sFmla{\True}{!C}$ kalorone.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lor}$
-  marang $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lif}$
-  marang $\sFmla{\False}{!B \lif !C} \in \Gamma$: Iki ngasilake
+  $\sFmla{\True}{!B}$ lan $\sFmla{\True}{!C}$ kaloroné.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lor}$
+  marang $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lif}$
+  marang $\sFmla{\False}{!B \lif !C} \in \Gamma$: Iki ngasilaké
   rong !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}$ lan
   $\sFmla{\False}{!C}$. Upamana
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mligine
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mliginé
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \lif !C}$. Banjur
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ lan
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Iki ateges
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ nyukupi
-  $\sFmla{\True}{!B}$ lan $\sFmla{\False}{!C}$ kalorone.
+  $\sFmla{\True}{!B}$ lan $\sFmla{\False}{!C}$ kaloroné.
 
 \iftag{FOL}{%
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lforall}$
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lforall}$
   marang $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$: Iki
-  ngasilake !!{signed formula} anyar~$\sFmla{\True}{!A(t)}$ ing
-  cabang. Upamana $\Sat{M}{\Gamma}$, mligine
+  ngasilaké !!{signed formula} anyar~$\sFmla{\True}{!A(t)}$ ing
+  cabang. Upamana $\Sat{M}{\Gamma}$, mliginé
   $\Sat{M}{\lforall[x][!A(x)]}$. Miturut
   \olref[syn][sem]{prop:quant-terms}, $\Sat{M}{!A(t)}$. Mula,
   $\Struct{M}$ nyukupi $\sFmla{\True}{!A(t)}$.
 
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lforall}$
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lforall}$
   marang $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$: Iki
-  ngasilake !!{signed formula} anyar~$\sFmla{\False}{!A(a)}$, ing
+  ngasilaké !!{signed formula} anyar~$\sFmla{\False}{!A(a)}$, ing
   ngendi $a$ iku !!a{constant} kang ora muncul ing~$\Gamma$. Amarga
-  $\Gamma$ bisa dicukupi, ana $\Struct{M}$ saengga
-  $\Sat{M}{\Gamma}$, mligine
-  $\Sat/{M}{\lforall[x][!B(x)]}$. Kita kudu nuduhake yen $\Gamma \cup
-  \{\sFmla{\False}{!A(a)}\}$ bisa dicukupi. Kanggo nindakake iki,
+  $\Gamma$ bisa dicukupi, ana $\Struct{M}$ saéngga
+  $\Sat{M}{\Gamma}$, mliginé
+  $\Sat/{M}{\lforall[x][!B(x)]}$. Kita kudu nuduhaké yèn $\Gamma \cup
+  \{\sFmla{\False}{!A(a)}\}$ bisa dicukupi. Kanggo nindakaké iki,
   kita nemtokaké $\Struct{M'}$ kang trep kaya mangkéné.
 
   Miturut \olref[syn][ass]{prop:sat-quant},
-  $\Sat/{M}{\lforall[x][!B(x)]}$ yen lan mung yen kanggo sawijining
+  $\Sat/{M}{\lforall[x][!B(x)]}$ yèn lan mung yèn kanggo sawijining
   $s$, $\Sat/{M}{!B(x)}[s]$. Saiki tetepna $\Struct{M'}$ minangka
   struktur kang padha karo $\Struct{M}$, kajaba $\Assign{a}{M'} = s(x)$. Miturut
   \olref[syn][ext]{cor:extensionality-sent}, kanggo saben
@@ -159,18 +158,18 @@ Kaping pisan, kita nimbang inferensi-inferensi kang ora mecah cabang.
   $!A(a)$ iku !!a{sentence}, miturut
   \olref[syn][ass]{prop:sentence-sat-true}, $\Sat/{M'}{!A(a)}$, yaiku
   $\Struct{M'}$ nyukupi $\sFmla{\False}{!A(a)}$.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lexists}$
-  marang $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\lexists}$
-  marang $\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$: Gladhen.}{}
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lexists}$
+  marang $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lexists}$
+  marang $\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$: Gladhèn.}{}
 \end{enumerate}
-Saiki kita nimbang inferensi-inferensi kang mecah cabang.
+Saiki kita nimbang inferènsi-inferènsi kang mecah cabang.
 \begin{enumerate}
-\item Cabang diambakake kanthi ngetrapake $\TRule{\False}{\land}$
-  marang $\sFmla{\False}{!B \land !C} \in \Gamma$, kang ngasilake
-  rong cabang: cabang kiwa nerusake liwat $\sFmla{\False}{!B}$, lan
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\land}$
+  marang $\sFmla{\False}{!B \land !C} \in \Gamma$, kang ngasilaké
+  rong cabang: cabang kiwa nerusaké liwat $\sFmla{\False}{!B}$, lan
   cabang tengen liwat $\sFmla{\False}{!C}$. Upamana
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mligine
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mliginé
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B \land !C}$. Banjur
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$ utawa
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Ing kasus kapisan,
@@ -180,12 +179,12 @@ Saiki kita nimbang inferensi-inferensi kang mecah cabang.
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ nyukupi
   $\sFmla{\False}{!C}$, yaiku $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
   nyukupi formula-formula ing cabang tengen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lor}$
-  marang $\sFmla{\True}{!B \lor !C} \in \Gamma$: Gladhen.
-\item Cabang diambakake kanthi ngetrapake $\TRule{\True}{\lif}$
-  marang $\sFmla{\True}{!B \lif !C} \in \Gamma$: Gladhen.
-\item Cabang diambakake nganggo \Cut: Iki ngasilake rong cabang,
-  siji ngemot $\sFmla{\True}{!B}$ lan sijine ngemot
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lor}$
+  marang $\sFmla{\True}{!B \lor !C} \in \Gamma$: Gladhèn.
+\item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lif}$
+  marang $\sFmla{\True}{!B \lif !C} \in \Gamma$: Gladhèn.
+\item Cabang diambakaké nganggo \Cut: Iki ngasilaké rong cabang,
+  siji ngemot $\sFmla{\True}{!B}$ lan sijiné ngemot
   $\sFmla{\False}{!B}$. Amarga
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ lan salah siji
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ utawa
@@ -209,38 +208,38 @@ Jangkepana bukti \olref[pl][tab][sou]{thm:tableau-soundness}.
 
 \begin{cor}
 \ollabel{cor:weak-soundness}
-Yen $\Proves !A$, mula $!A$ iku \iftag{FOL}{valid}{tautologi}.
+Yèn $\Proves !A$, mula $!A$ iku \iftag{FOL}{valid}{tautologi}.
 \end{cor}
 
 \begin{cor}
 \ollabel{cor:entailment-soundness}
-Yen $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
+Yèn $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
 \end{cor}
 
 \begin{proof}
-  Yen $\Gamma \Proves !A$, mula kanggo sawetara $!B_1$, \dots,
+  Yèn $\Gamma \Proves !A$, mula kanggo sawetara $!B_1$, \dots,
   $!B_n \in \Gamma$, himpunan $\{\sFmla{\False}{!A},
-  \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$ nduweni
+  \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$ nduwèni
   !!{tableau} katutup. Miturut
   \olref{thm:tableau-soundness}, saben
   \iftag{FOL}{!!{structure}}{!!{valuation}}~$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$
-  nggawe sawetara $!B_i$ salah utawa nggawe $!A$ bener. Mula, yen
+  nggawé sawetara $!B_i$ salah utawa nggawé $!A$ bener. Mula, yèn
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, banjur uga
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{proof}
 
 \begin{cor}
 \ollabel{cor:consistency-soundness}
-Yen $\Gamma$ bisa dicukupi, mula himpunan iku konsisten.
+Yèn $\Gamma$ bisa dicukupi, mula himpunan iku konsistèn.
 \end{cor}
 
 \begin{proof}
-Kita mbuktekake kontraposisine. Upamana $\Gamma$ ora konsisten. Banjur
-ana dhaptar ora kosong $!B_1$, \dots, $!B_n \in \Gamma$ lan !!{tableau} katutup kanggo
+Kita mbuktèkaké kontraposisiné. Upamana $\Gamma$ ora konsistèn. Banjur
+ana $!B_1$, \dots, $!B_n \in \Gamma$ lan !!{tableau} katutup kanggo
 $\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$. Miturut
 \olref{thm:tableau-soundness}, ora ana
-$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ saengga
-$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$ kanggo kabeh $i=1$, \dots,~$n$.
+$\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ saéngga
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$ kanggo kabèh $i=1$, \dots,~$n$.
 Mula $\Gamma$ ora bisa dicukupi.
 \end{proof}
 

@@ -10,25 +10,25 @@
 \olsection{Ngenumerasi Mesin Turing}
 
 \begin{explain}
-Kita bisa nuduhake yen himpunan kabeh mesin Turing iku
-!!{enumerable}. Iki ndherek saka kasunyatan yen saben
-mesin Turing bisa diterangake kanthi winates. Himpunan
+Kita bisa nuduhaké yèn himpunan kabèh mesin Turing iku
+!!{enumerable}. Iki ndhèrèk saka kasunyatan yèn saben
+mesin Turing bisa diterangaké kanthi winates. Himpunan
 kahanan lan kosakata pita iku himpunan winates. Fungsi
 transisi iku fungsi parsial saka $Q \times \Sigma$
 menyang $Q \times \Sigma \times \{\TMleft, \TMright, \TMstay\}$,
-mula uga bisa diterangake kanthi ndhaptar nilaine
-kanggo pasangan argumen winates cacahe kang dadi
-daerah tegesé.
+mula uga bisa diterangaké kanthi ndhaptar nilainé
+kanggo pasangan argumèn winates cacahé kang dadi
+dhaérah tegesé.
 
-Nganti kene pratelan iku bener, nanging ana prabédan
-kang alus. Definisi mesin Turing ora matesi apa wae
+Nganti kéné pratélan iku bener, nanging ana prabédan
+kang alus. Definisi mesin Turing ora matesi apa waé
 kang bisa dadi !!{element}s ing himpunan kahanan
-lan alfabet pita. Mula, contone, kanggo saben
-wilangan real, sacara teknis ana mesin Turing
-kang nggunakake wilangan iku minangka kahanan.
-Nanging \emph{tumindake} mesin Turing ora gumantung
-marang obyèk apa kang dadi kahanan lan simbol.
-Gatekna rong mesin Turing ing \olref{fig:variants}.
+lan alfabèt pita. Mula, tuladhané, kanggo saben
+wilangan real, sacara tèknis ana mesin Turing
+kang nggunakaké wilangan iku minangka kahanan.
+Nanging \emph{tumindaké} mesin Turing ora gumantung
+marang objèk apa kang dadi kahanan lan simbol.
+Gatèkna rong mesin Turing ing \olref{fig:variants}.
 \begin{figure}
 \begin{center}
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
@@ -57,26 +57,26 @@ edge [bend left] node {\TMtrans{A}{A}{\TMright}} (A);
 \caption{Varian mesin \emph{Genep}}
 \ollabel{fig:variants}
 \end{figure}
-Rong diagram iki nggambarake rong mesin: $M$ kanthi
-alfabet pita $\Sigma = \{\TMendtape,\TMblank,\TMstroke\}$
+Rong diagram iki nggambaraké rong mesin: $M$ kanthi
+alfabèt pita $\Sigma = \{\TMendtape,\TMblank,\TMstroke\}$
 lan himpunan kahanan $\{q_0,q_1\}$, sarta $M'$ kanthi
-alfabet $\Sigma' = \{\TMendtape,\TMblank,A\}$ lan
-kahanan $\{s,h\}$. Nanging instruksi liyane padha:
-$M$ mandheg nalika maca rerangken $n$~$\TMstroke$
-yen lan mung yen $n$ genep, lan $M'$ mandheg nalika
-maca rerangken $n$~$A$ yen lan mung yen $n$ genep.
+alfabèt $\Sigma' = \{\TMendtape,\TMblank,A\}$ lan
+kahanan $\{s,h\}$. Nanging instruksi liyané padha:
+$M$ mandheg nalika maca rerangkèn $n$~$\TMstroke$
+yèn lan mung yèn $n$ genep, lan $M'$ mandheg nalika
+maca rerangkèn $n$~$A$ yèn lan mung yèn $n$ genep.
 Kita mung ngganti jeneng $\TMstroke$ dadi~$A$,
 $q_0$ dadi~$s$, lan $q_1$ dadi~$h$. Tuladha iki
 bisa digeneralisasi: kita bisa nganggep rong mesin
-Turing padha yen siji bisa diasilake saka sijine
+Turing padha yèn siji bisa diasilaké saka sijiné
 kanthi ngganti jeneng simbol lan kahanan kaya iki.
-Malah simbol lan kahanan mesin Turing bisa wae
+Malah simbol lan kahanan mesin Turing bisa waé
 kita anggep minangka wilangan wutuh positif:
 tinimbang $\sigma_0$ gunakna~$1$, tinimbang
-$\sigma_1$ gunakna~$2$, lan sateruse;
+$\sigma_1$ gunakna~$2$, lan saterusé;
 $\TMendtape$ dadi~$1$, $\TMblank$ dadi~$2$,
-lan sateruse. Kanthi cara iki, mesin \emph{Genep}
-dadi mesin kang digambarake ing
+lan saterusé. Kanthi cara iki, mesin \emph{Genep}
+dadi mesin kang digambaraké ing
 \olref{fig:standard-even}.
 \begin{figure}
 \[\begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
@@ -94,37 +94,37 @@ edge [bend left] node {\TMtrans{3}{3}{\TMright}} (A);
 \caption{Mesin \emph{Genep} standar}
 \ollabel{fig:standard-even}
 \end{figure}
-Mesin Turing kang kahanan lan simbole awujud
+Mesin Turing kang kahanan lan simbolé awujud
 wilangan wutuh positif bisa kita arani mesin
 \emph{standar}, lan wiwit saiki kita mung bakal
-nggatekake mesin standar.\footnote{Istilah
+nggatèkaké mesin standar.\footnote{Istilah
 ``mesin standar'' iku dudu istilah baku.}
 
-Kita kepengin nuduhake yen himpunan mesin Turing iku
+Kita kepéngin nuduhaké yèn himpunan mesin Turing iku
 !!{enumerable}; kanthi tetimbangan ing ndhuwur, cukup
-nuduhake yen himpunan mesin Turing standar iku
-!!{enumerable}. Upamane ana mesin Turing standar
-$M = \tuple{Q, \Sigma, q_0, \delta}$. Kepriye carane
-njlentrehake mesin iku nganggo rerangken winates
-wilangan wutuh positif? Dhisik kita dhaptar cacahe
-kahanan, kahanan-kahanane, cacahe simbol, simbol-simbole,
-lan kahanan wiwitan. (Elinga, kabeh iki wilangan
+nuduhaké yèn himpunan mesin Turing standar iku
+!!{enumerable}. Upamané ana mesin Turing standar
+$M = \tuple{Q, \Sigma, q_0, \delta}$. Kepriyé carané
+njlèntrèhaké mesin iku nganggo rerangkèn winates
+wilangan wutuh positif? Dhisik kita dhaptar cacahé
+kahanan, kahanan-kahanané, cacahé simbol, simbol-simbolé,
+lan kahanan wiwitan. (Élinga, kabèh iki wilangan
 wutuh positif amarga $M$ mesin standar.) Banjur
-kepriye karo~$\delta$? Himpunan argumen kang mungkin,
+kepriyé karo~$\delta$? Himpunan argumèn kang mungkin,
 yaiku pasangan $\tuple{q,\sigma}$, winates amarga
 $Q$ lan~$\Sigma$ winates. Mula katrangan ngenani
-$\delta$ mung dhaptar winates kabeh tupel-$5$
+$\delta$ mung dhaptar winates kabèh tupel-$5$
 $\tuple{q, \sigma, q', \sigma', d}$ kang
 $\delta(q,\sigma) = \tuple{q', \sigma', D}$, lan
-$d$ wilangan kang ngode arah~$D$ (upamane,
+$d$ wilangan kang ngode arah~$D$ (upamané,
 $1$ kanggo~$\TMleft$, $2$ kanggo~$\TMright$,
 lan $3$ kanggo~$\TMstay$).
 
 Kanthi cara iki, saben mesin Turing standar bisa
-diterangake nganggo dhaptar winates wilangan
-wutuh positif, yaiku minangka rerangken $s_M \in
-(\PosInt)^*$. Contone, mesin \emph{Genep} standar
-dikode nganggo rerangken iki:
+diterangaké nganggo dhaptar winates wilangan
+wutuh positif, yaiku minangka rerangkèn $s_M \in
+(\PosInt)^*$. Tuladhané, mesin \emph{Genep} standar
+dikode nganggo rerangkèn iki:
 \[
 2, \underbrace{1, 2}_Q, 3, \overbrace{1, 2, 3}^\Sigma, 1, \underbrace{1, 3, 2, 3, 2}_{\delta(1,3) = \tuple{2,3,R}}, 
 \overbrace{2, 2, 2, 2, 2}^{\delta(2,2) = \tuple{2,2,R}},
@@ -134,48 +134,48 @@ dikode nganggo rerangken iki:
 
 \begin{thm}
 Ana fungsi saka $\Nat$ menyang~$\Nat$ kang
-ora bisa diitung dening mesin Turing.
+ora bisa diitung déning mesin Turing.
 \end{thm}
 
 \begin{proof}
-Kita ngerti yen himpunan rerangken winates wilangan
+Kita ngerti yèn himpunan rerangkèn winates wilangan
 wutuh positif~$(\PosInt)^*$ iku !!{enumerable}
 (\zcref{sfr:siz:zigzag:prob:posint-star}). Mula
 himpunan andharan mesin Turing standar, minangka
 subhimpunan saka~$(\PosInt)^*$, uga
-!!{enumerable}. Saben fungsi saka $\Nat$ menyang~$\Nat$
-kang bisa diitung dening mesin Turing diitung
-dening sawijining mesin Turing (malah akeh mesin).
+bisa didhaptar. Saben fungsi saka $\Nat$ menyang~$\Nat$
+kang bisa diitung déning mesin Turing diitung
+déning sawijining mesin Turing (malah akèh mesin).
 Kanthi ngganti jeneng kahanan lan simbol dadi
-wilangan wutuh positif (mligine $\TMendtape$
+wilangan wutuh positif (mliginé $\TMendtape$
 dadi~$1$, $\TMblank$ dadi~$2$, lan $\TMstroke$
-dadi~$3$), kita weruh yen saben fungsi kang
-bisa diitung dening mesin Turing uga bisa
-diitung dening mesin Turing standar. Tegese,
-himpunan kabeh fungsi saka $\Nat$ menyang~$\Nat$
-kang bisa diitung dening mesin Turing uga
-!!{enumerable}.
+dadi~$3$), kita weruh yèn saben fungsi kang
+bisa diitung déning mesin Turing uga bisa
+diitung déning mesin Turing standar. Tegesé,
+himpunan kabèh fungsi saka $\Nat$ menyang~$\Nat$
+kang bisa diitung déning mesin Turing uga
+bisa didhaptar.
 
-Nanging, himpunan kabeh fungsi saka $\Nat$
+Nanging, himpunan kabèh fungsi saka $\Nat$
 menyang~$\Nat$ ora !!{enumerable}
-(\zcref{sfr:siz:red:prob:nat-nat}). Yen kabeh
-fungsi bisa diitung dening mesin Turing,
-kita mesthi bisa ngenumerasi himpunan kabeh
-fungsi kanthi ndhaptar kabeh andharan mesin
+(\zcref{sfr:siz:red:prob:nat-nat}). Yèn kabèh
+fungsi bisa diitung déning mesin Turing,
+kita mesthi bisa ngenumerasi himpunan kabèh
+fungsi kanthi ndhaptar kabèh andharan mesin
 Turing kang ngitung fungsi-fungsi iku. Mula
-ana fungsi kang ora bisa diitung dening
+ana fungsi kang ora bisa diitung déning
 mesin Turing.
 \end{proof}
 
 \begin{prob}
-  Apa kowe bisa nemokake cara njlentrehake mesin
+  Apa kowé bisa nemokaké cara njlèntrèhaké mesin
   Turing tanpa kudu ndhaptar kahanan lan simbol
-  alfabet kanthi eksplisit? Kowe oleh netepake
-  pangertenmu dhewe bab mesin ``standar'', nanging
+  alfabèt kanthi èksplisit? Kowé olèh netepaké
+  pangertènmu dhéwé bab mesin ``standar'', nanging
   %
- terangna sethithik apa sebabe saben mesin Turing
-  bisa diitung dening mesin ``standar'' miturut
-  pangerten anyar iku.
+ terangna sethithik apa sebabé saben mesin Turing
+  bisa diitung déning mesin ``standar'' miturut
+  pangertèn anyar iku.
 \end{prob}
 
 \end{document}

@@ -8,23 +8,23 @@
 
 \olfileid[jv]{nml}{com}{tru}
 
-\olsection{Lemma Bebener}
+\olsection{Lema Bebener}
 
-Model kanonik~$\mModel{M^\Sigma}$ ditetepake saengga
-$\mSat{M^\Sigma}{!A}[\Delta]$ yen lan mung yen $!A \in \Delta$.
+Modèl kanonik~$\mModel{M^\Sigma}$ ditetepaké saéngga
+$\mSat{M^\Sigma}{!A}[\Delta]$ yèn lan mung yèn $!A \in \Delta$.
 Kanggo !!{propositional
-variable}s, iki langsung diturunake saka
-definisi $V^\Sigma$. Nanging, kita kudu mbuktekake yen ekuivalensi
-iki bener kanggo kabeh !!{formula}s. Kita nindakake iki kanthi induksi.
-Langkah induksi kalebu mbuktekake ekuivalensi kanggo !!{formula}s kang
-ngemot operator proposisional (kanthi nggunakake
-\olref[ccs]{prop:ccs-properties}) lan operator modal (kanthi nggunakake
+variable}s, iki langsung diturunaké saka
+definisi $V^\Sigma$. Nanging, kita kudu mbuktèkaké yèn ekuivalènsi
+iki bener kanggo kabèh !!{formula}s. Kita nindakaké iki kanthi induksi.
+Langkah induksi kalebu mbuktèkaké ekuivalènsi kanggo !!{formula}s kang
+ngemot operator proposisional (kanthi nggunakaké
+\olref[ccs]{prop:ccs-properties}) lan operator modal (kanthi nggunakaké
 asil ing \olref[mod]{sec}).
 
-\begin{prop}[Lemma Bebener]
+\begin{prop}[Lema Bebener]
   \ollabel{prop:truthlemma}
-  Kanggo saben !!{formula}~$!A$, $\mSat{M^\Sigma}{!A}[\Delta]$ yen lan
-  mung yen $!A \in \Delta$.
+  Kanggo saben !!{formula}~$!A$, $\mSat{M^\Sigma}{!A}[\Delta]$ yèn lan
+  mung yèn $!A \in \Delta$.
 \end{prop}
 
 \begin{proof}
@@ -39,60 +39,60 @@ asil ing \olref[mod]{sec}).
         miturut \olref[syn][trw]{defn:mmodels}, lan $\ltrue \in \Delta$ miturut
         \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-ltrue}.}}{}
 
-    \item \indcase{!A}{p}{$\mSat{M^\Sigma}{p}[\Delta]$ yen lan mung yen
+    \item \indcase{!A}{p}{$\mSat{M^\Sigma}{p}[\Delta]$ yèn lan mung yèn
       $\Delta \in V^\Sigma(p)$ miturut \olref[syn][trw]{defn:mmodels}.
-      Kajaba iku, $\Delta \in V^\Sigma(p)$ yen lan mung yen
+      Kajaba iku, $\Delta \in V^\Sigma(p)$ yèn lan mung yèn
       $p \in \Delta$ miturut definisi~$V^\Sigma$.}
 
     \tagitem{prvNot}{\indcase{!A}{\lnot !B}{%
-        \iftag{probNot}{Gladhen.}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
-          yen lan mung yen $\mSat/{M^\Sigma}{!B}[\Delta]$
-          (\olref[syn][trw]{defn:mmodels}); yen lan mung yen $!B \notin \Delta$
-          (miturut hipotesis induksi); yen lan mung yen $\lnot !B \in \Delta$
+        \iftag{probNot}{Gladhèn.}{$\mSat{M^\Sigma}{\lnot !B}[\Delta]$
+          yèn lan mung yèn $\mSat/{M^\Sigma}{!B}[\Delta]$
+          (\olref[syn][trw]{defn:mmodels}); yèn lan mung yèn $!B \notin \Delta$
+          (miturut hipotesis induksi); yèn lan mung yèn $\lnot !B \in \Delta$
           (miturut
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lnot}).}}}{}
 
     \tagitem{prvAnd}{\indcase{!A}{!B \land !C}{%
-        \iftag{probAnd}{Gladhen.}{$\mSat{M^\Sigma}{!B \land
-            !C}[\Delta]$ yen lan mung yen $\mSat{M^\Sigma}{!B}[\Delta]$ lan
+        \iftag{probAnd}{Gladhèn.}{$\mSat{M^\Sigma}{!B \land
+            !C}[\Delta]$ yèn lan mung yèn $\mSat{M^\Sigma}{!B}[\Delta]$ lan
           $\mSat{M^\Sigma}{!C}[\Delta]$ (miturut
-          \olref[syn][trw]{defn:mmodels}); yen lan mung yen $!B \in \Delta$
-          lan $!C \in \Delta$ (miturut hipotesis induksi); yen lan mung yen
+          \olref[syn][trw]{defn:mmodels}); yèn lan mung yèn $!B \in \Delta$
+          lan $!C \in \Delta$ (miturut hipotesis induksi); yèn lan mung yèn
           $!B \land !C \in \Delta$ (miturut
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-land}).}}}{}
 
     \tagitem{prvOr}{\indcase{!A}{!B \lor !C}{%
-        \iftag{probOr}{Gladhen.}{$\mSat{M^\Sigma}{!B \lor
-            !C}[\Delta]$ yen lan mung yen $\mSat{M^\Sigma}{!B}[\Delta]$
+        \iftag{probOr}{Gladhèn.}{$\mSat{M^\Sigma}{!B \lor
+            !C}[\Delta]$ yèn lan mung yèn $\mSat{M^\Sigma}{!B}[\Delta]$
           utawa $\mSat{M^\Sigma}{!C}[\Delta]$ (miturut
-          \olref[syn][trw]{defn:mmodels}); yen lan mung yen $!B \in \Delta$
-          utawa $!C \in \Delta$ (miturut hipotesis induksi); yen lan mung
-          yen $!B \lor !C \in \Delta$ (miturut
+          \olref[syn][trw]{defn:mmodels}); yèn lan mung yèn $!B \in \Delta$
+          utawa $!C \in \Delta$ (miturut hipotesis induksi); yèn lan mung
+          yèn $!B \lor !C \in \Delta$ (miturut
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lor}).}}}{}
 
     \tagitem{prvIf}{\indcase{!A}{!B \lif !C}{%
-        \iftag{probIf}{Gladhen.}{$\mSat{M^\Sigma}{!B \lif
-            !C}[\Delta]$ yen lan mung yen $\mSat/{M^\Sigma}{!B}[\Delta]$
+        \iftag{probIf}{Gladhèn.}{$\mSat{M^\Sigma}{!B \lif
+            !C}[\Delta]$ yèn lan mung yèn $\mSat/{M^\Sigma}{!B}[\Delta]$
           utawa $\mSat{M^\Sigma}{!C}[\Delta]$ (miturut
-          \olref[syn][trw]{defn:mmodels}); yen lan mung yen $!B \notin \Delta$
-          utawa $!C \in \Delta$ (miturut hipotesis induksi); yen lan mung
-          yen $!B \lif !C \in \Delta$ (miturut
+          \olref[syn][trw]{defn:mmodels}); yèn lan mung yèn $!B \notin \Delta$
+          utawa $!C \in \Delta$ (miturut hipotesis induksi); yèn lan mung
+          yèn $!B \lif !C \in \Delta$ (miturut
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-lif}).}}}{}
 
     \tagitem{prvIff}{\indcase{!A}{!B \liff !C}{%
-        \iftag{probIff}{Gladhen.}{$\mSat{M^\Sigma}{!B \liff
-            !C}[\Delta]$ yen lan mung yen $\mSat{M^\Sigma}{!B}[\Delta]$
+        \iftag{probIff}{Gladhèn.}{$\mSat{M^\Sigma}{!B \liff
+            !C}[\Delta]$ yèn lan mung yèn $\mSat{M^\Sigma}{!B}[\Delta]$
           lan $\mSat{M^\Sigma}{!C}[\Delta]$, utawa
           $\mSat/{M^\Sigma}{!B}[\Delta]$ lan
           $\mSat/{M^\Sigma}{!C}[\Delta]$ (miturut
-          \olref[syn][trw]{defn:mmodels}); yen lan mung yen $!B \in \Delta$
+          \olref[syn][trw]{defn:mmodels}); yèn lan mung yèn $!B \in \Delta$
           lan $!C \in \Delta$, utawa $!B \notin \Delta$ lan $!C \notin
-          \Delta$ (miturut hipotesis induksi); yen lan mung yen
+          \Delta$ (miturut hipotesis induksi); yèn lan mung yèn
           $!B \liff !C \in \Delta$ (miturut
           \olref[ccs]{prop:ccs-properties}\olref[ccs]{prop:ccs-liff}).}}}{}
 
     \tagitem{prvBox}{\indcase{!A}{\Box !B}{%
-        \iftag{probBox}{Gladhen.}{Sepisan, upamane
+        \iftag{probBox}{Gladhèn.}{Sepisan, upamané
           $\mSat{M^\Sigma}{\Box !B}[\Delta]$. Miturut
           \olref[syn][trw]{defn:mmodels}, kanggo saben $\Delta'$ kang
           $R^\Sigma \Delta\Delta'$, dadi
@@ -103,19 +103,19 @@ asil ing \olref[mod]{sec}).
           $!B \in \Delta'$. Miturut \olref[mod]{prop:box},
           $\Box !B \in \Delta$.
 
-          Saiki upamane $\Box !B \in \Delta$. Jupuken $\Delta' \in W^\Sigma$
+          Saiki upamané $\Box !B \in \Delta$. Jupuken $\Delta' \in W^\Sigma$
           kang $R^\Sigma \Delta\Delta'$, yaiku $\Box^{-1}\Delta
           \subseteq \Delta'$. Amarga $\Box !B \in \Delta$, $!B \in
           \Box^{-1} \Delta$. Mula, $!B \in \Delta'$. Miturut hipotesis
           induksi, $\mSat{M^\Sigma}{!B}[\Delta']$. Amarga $\Delta'$ iki
-          sembarang kang $R^\Sigma \Delta\Delta'$, kanggo kabeh
+          sembarang kang $R^\Sigma \Delta\Delta'$, kanggo kabèh
           $\Delta' \in W^\Sigma$ kang $R^\Sigma \Delta\Delta'$, bener
           $\mSat{M^\Sigma}{!B}[\Delta']$. Miturut
           \olref[syn][trw]{defn:mmodels}, $\mSat{M^\Sigma}{\Box
             !B}[\Delta]$.}}}{}
 
     \tagitem{prvDiamond}{\indcase{!A}{\Diamond !B}{%
-        \iftag{probDiamond}{Gladhen.}{Sepisan, upamane
+        \iftag{probDiamond}{Gladhèn.}{Sepisan, upamané
           $\mSat{M^\Sigma}{\Diamond !B}[\Delta]$. Miturut
           \olref[syn][trw]{defn:mmodels}, ana $\Delta'$ kang
           $R^\Sigma \Delta\Delta'$ lan
@@ -129,9 +129,9 @@ asil ing \olref[mod]{sec}).
           Amarga $!B \in \Delta'$, $\Diamond !B \in \Diamond
           \Delta'$, mula $\Diamond !B \in \Delta$.
 
-          Saiki upamane $\Diamond !B \in \Delta$. Miturut
-          \olref[mod]{prop:diamond}, ana himpunan $\Sigma$-konsisten
-          jangkep $\Delta' \in W^\Sigma$ saengga
+          Saiki upamané $\Diamond !B \in \Delta$. Miturut
+          \olref[mod]{prop:diamond}, ana himpunan $\Sigma$-konsistèn
+          jangkep $\Delta' \in W^\Sigma$ saéngga
           $\Diamond \Delta' \subseteq \Delta$ lan $!B \in
           \Delta'$.\iftag{prvBox}{ Miturut \olref[mod]{lem:box-iff-diamond},
             ana $\Delta' \in W^\Sigma$ kang $\Box^{-1}

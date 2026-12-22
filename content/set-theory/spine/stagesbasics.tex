@@ -5,14 +5,14 @@
 \olfileid[jv]{sth}{spine}{Valphabasic}
 \olsection{Sipat Dhasar Tataran}
 
-Kanggo nuduhake wigatine definisi himpunan-himpunan
-$V_\alpha$ tumrap dhasar teori, kita bakal nerangake
+Kanggo nuduhaké wigatiné definisi himpunan-himpunan
+$V_\alpha$ tumrap dhasar teori, kita bakal nerangaké
 sawetara asil dhasar. Kita miwiti saka sawijining
 definisi:\footnote{Durung ana istilah baku kanggo
-``potent''; iki jeneng kang dienggo dening
+``potent''; iki jeneng kang dienggo déning
 \citet{ButtonLT1}.}
 \begin{defn}
-	Himpunan $A$ iku \emph{poten} yen lan mung yen
+	Himpunan $A$ iku \emph{poten} yèn lan mung yèn
 	$\forall x((\exists y \in A)x \subseteq y \lif x \in A)$.
 \end{defn}
 \begin{lem}\ollabel{Valphabasicprops}
@@ -20,7 +20,7 @@ Kanggo saben ordinal $\alpha$:
 \begin{enumerate}
 	\item\ollabel{Valphatrans} Saben $V_\alpha$ transitif.
 	\item\ollabel{Valphapotent} Saben $V_\alpha$ poten.
-	\item\ollabel{Valphacum} Yen $\gamma \in \alpha$,
+	\item\ollabel{Valphacum} Yèn $\gamma \in \alpha$,
 	mula $V_\gamma \in V_\alpha$ (lan mula uga
 	$V_\gamma \subseteq V_\alpha$ miturut
 	\olref{Valphatrans}).
@@ -28,39 +28,39 @@ Kanggo saben ordinal $\alpha$:
 \end{lem}
 
 \begin{proof}
-Kita mbuktekake kanthi induksi transfinit bebarengan.
-Kanggo langkah induksi, upamane
+Kita mbuktèkaké kanthi induksi transfinit bebarengan.
+Kanggo langkah induksi, upamané
 \olref{Valphatrans}--\olref{Valphacum} lumaku
 kanggo saben ordinal $\beta < \alpha$.
 
 Kasus $\alpha = \emptyset$ cetha.
 
-Upamane $\alpha = \ordsucc{\beta}$. Kanggo mbuktekake
-\olref{Valphacum}, yen $\gamma \in \alpha$
+Upamané $\alpha = \ordsucc{\beta}$. Kanggo mbuktèkaké
+\olref{Valphacum}, yèn $\gamma \in \alpha$
 mula $V_\gamma \subseteq V_\beta$ miturut
-hipotesis induksi utawa refleksivitas, dadi
+hipotesis, dadi
 $V_\gamma \in \Pow{V_\beta} = V_\alpha$.
-Kanggo mbuktekake \olref{Valphapotent}, upamane
+Kanggo mbuktèkaké \olref{Valphapotent}, upamané
 $A \subseteq B \in V_\alpha$, yaiku
 $A \subseteq B \subseteq V_\beta$; mula
 $A \subseteq V_\beta$, dadi $A \in V_\alpha$.
-Kanggo mbuktekake \olref{Valphatrans}, yen
-$x \in A \in V_\alpha$, kita duwe
+Kanggo mbuktèkaké \olref{Valphatrans}, yèn
+$x \in A \in V_\alpha$, kita duwé
 $A \subseteq V_\beta$, dadi $x \in V_\beta$.
 Mula $x \subseteq V_\beta$ amarga
 $V_\beta$ transitif miturut hipotesis,
 lan dadi $x \in V_\alpha$.
 
-Upamane $\alpha$ ordinal limit. Kanggo mbuktekake
-\olref{Valphacum}, yen $\gamma \in \alpha$
+Upamané $\alpha$ ordinal limit. Kanggo mbuktèkaké
+\olref{Valphacum}, yèn $\gamma \in \alpha$
 mula $\gamma \in \ordsucc{\gamma} \in \alpha$.
 Mula $V_\gamma \in V_{\ordsucc{\gamma}}$
-miturut hipotesis induksi, saengga
+miturut asumsi, saéngga
 $V_\gamma \in \bigcup_{\beta \in \alpha} V_\beta
-= V_\alpha$. Kanggo mbuktekake
+= V_\alpha$. Kanggo mbuktèkaké
 \olref{Valphatrans} lan \olref{Valphapotent},
-elinga yen gabungan himpunan-himpunan transitif
-(utawa poten) tetep transitif (utawa poten).
+cukup gatèkna yèn gabungan himpunan-himpunan transitif
+(miturut urutané, poten) iku transitif (miturut urutané, poten).
 \end{proof}
 
 \begin{lem}\ollabel{Valphanotref}
@@ -68,71 +68,71 @@ Kanggo saben ordinal $\alpha$, $V_\alpha \notin V_\alpha$.
 \end{lem}
 
 \begin{proof}
-Kanthi induksi transfinit. Cetha yen
+Kanthi induksi transfinit. Cetha yèn
 $V_\emptyset \notin V_\emptyset$.
 
-Yen $V_{\ordsucc{\alpha}} \in V_{\ordsucc{\alpha}} =
+Yèn $V_{\ordsucc{\alpha}} \in V_{\ordsucc{\alpha}} =
 \Pow{V_\alpha}$, mula
 $V_{\ordsucc{\alpha}} \subseteq V_\alpha$;
 lan amarga $V_\alpha \in V_{\ordsucc{\alpha}}$
-miturut \olref{Valphabasicprops}, kita oleh
-$V_\alpha \in V_\alpha$. Mula, yen
+miturut \olref{Valphabasicprops}, kita olèh
+$V_\alpha \in V_\alpha$. Kosok baliné: yèn
 $V_\alpha \notin V_\alpha$, mesthi
 $V_{\ordsucc{\alpha}} \notin V_{\ordsucc{\alpha}}$.
 
-Yen $\alpha$ ordinal limit lan
+Yèn $\alpha$ ordinal limit lan
 $V_\alpha \in V_\alpha = \bigcup_{\beta \in
 \alpha}V_\beta$, mula $V_\alpha \in V_\beta$
 kanggo sawijining $\beta \in \alpha$; nanging
-$V_\beta \in V_\alpha$ uga, saengga
+$V_\beta \in V_\alpha$ uga, saéngga
 $V_\beta \in V_\beta$ miturut
 \olref{Valphabasicprops} (dienggo kaping pindho).
-Mula, yen $V_\beta \notin V_\beta$ kanggo saben
+Kosok baliné, yèn $V_\beta \notin V_\beta$ kanggo saben
 $\beta \in \alpha$, mesthi
 $V_\alpha \notin V_\alpha$.
 \end{proof}
 
 \begin{cor}
-Kanggo ordinal sebarang $\alpha, \beta$:
-$\alpha \in \beta$ yen lan mung yen
+Kanggo ordinal sembarang $\alpha, \beta$:
+$\alpha \in \beta$ yèn lan mung yèn
 $V_\alpha \in V_\beta$.
 \end{cor}
 
 \begin{proof}
-\Olref{Valphabasicprops} mbuktekake salah siji
-arah. Kosok baline, upamane $V_\alpha \in V_\beta$.
+\Olref{Valphabasicprops} mbuktèkaké salah siji
+arah. Kosok baliné, upamané $V_\alpha \in V_\beta$.
 Dadi $\alpha \neq \beta$ miturut
 \olref{Valphanotref};
-lan $\beta \notin \alpha$, awit yen ora,
-kita bakal duwe $V_\beta \in V_\alpha$,
+lan $\beta \notin \alpha$, awit yèn ora,
+kita bakal duwé $V_\beta \in V_\alpha$,
 banjur $V_\beta \in V_\beta$ miturut
 \olref{Valphabasicprops} (dienggo kaping pindho),
 nentang \olref{Valphanotref}.
 Dadi $\alpha \in \beta$ miturut trikotomi.
 \end{proof}
 \noindent
-Kabeh iki ngidini kita nganggep saben $V_\alpha$
+Kabèh iki ngidini kita nganggep saben $V_\alpha$
 minangka tataran kaping-$\alpha$ ing hierarki.
-Mangkene alesane.
+Mangkéné alesané.
 
 Saben $V_\alpha$ bisa dianggep kabentuk liwat
-proses \emph{iteratif}, amarga panganggone ordinal
-nglacak urutan iterasi. Kajaba iku, yen siji
+prosès \emph{iteratif}, amarga panganggoné ordinal
+nglacak urutan iterasi. Kajaba iku, yèn siji
 tataran kabentuk luwih dhisik tinimbang tataran
-liyane, yaiku $V_\beta \in V_\alpha$, utawa
-$\beta \in \alpha$, proses pambentukane
+liyané, yaiku $V_\beta \in V_\alpha$, utawa
+$\beta \in \alpha$, prosès pambentukané
 \emph{kumulatif}, amarga
-$V_\beta \subseteq V_\alpha$. Pungkasane,
-kita pancen mbentuk \emph{kabeh} himpunan kang
-bisa dikumpulake saka himpunan-himpunan kang wis
-ana ing tataran sadurunge, amarga saben tataran
+$V_\beta \subseteq V_\alpha$. Pungkasané,
+kita pancèn mbentuk \emph{kabèh} himpunan kang
+bisa dikumpulaké saka himpunan-himpunan kang wis
+ana ing tataran sadurungé, amarga saben tataran
 panerus $V_{\ordsucc{\alpha}}$ iku Himpunan
-Pangkat saka tataran sadurunge, $V_\alpha$.
+Pangkat saka tataran sadurungé, $V_\alpha$.
 
 Dadi, kanthi $\ZFminus$, kita wis
-\emph{meh} rampung njlentrehake gagasan babagan
+\emph{mèh} rampung njlèntrèhaké gagasan babagan
 hierarki himpunan kang iteratif lan kumulatif.
-(Nanging, kita isih kudu menehi dhasar kanggo
+(Nanging, kita isih kudu mènèhi dhasar kanggo
 Aksioma Panggantian.)
 
 \end{document}

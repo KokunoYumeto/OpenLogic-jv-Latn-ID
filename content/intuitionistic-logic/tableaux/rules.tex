@@ -12,14 +12,12 @@
 
 Aturan kanggo konektif $\land$ lan $\lor$ padha karo kanggo
 !!{tableau}s proposisional mawa tandha biasa, mung ditambahi prefiks.
-Ing saben kasus, aturan kang ditrapake marang !!{formula} mawa tandha
-$\sFmla{S}{!A}[\sigma]$ ngasilake !!{formula}s anyar kang uga
-mawa prefiks~$\sigma$. Iki cetha sacara intuitif: upamane yen
-$!A \land !B$ bener ing (donya kang dijenengi dening)~$\sigma$,
-mula $!A$ lan $!B$ bener ing~$\sigma$ (aturan iki ngenalake
-formula ing prefiks iku, tanpa nyingkirake kabeneran ing donya liyane).
-Aturan kanggo $\land$ lan $\lor$ diklumpukake ing \olref{tab:prop-rules}.
-Ukara parentetik njlentrehake prefiks kesimpulan aturan, tanpa nglarang kabeneran ing donya liyane.
+Ing saben kasus, aturan kang ditrapaké marang !!{formula} mawa tandha
+$\sFmla{S}{!A}[\sigma]$ ngasilaké !!{formula}s anyar kang uga
+mawa prefiks~$\sigma$. Iki cetha sacara intuitif: upamané yèn
+$!A \land !B$ bener ing (donya kang dijenengi déning)~$\sigma$,
+mula $!A$ lan $!B$ bener ing~$\sigma$ (lan ora ing donya liyané).
+Aturan kanggo $\land$ lan $\lor$ diklumpukaké ing \olref{tab:prop-rules}.
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -57,58 +55,58 @@ Ukara parentetik njlentrehake prefiks kesimpulan aturan, tanpa nglarang kabenera
   \ollabel{tab:prop-rules}
 \end{table}
 
-Syarat penutupan padha karo kanggo !!{tableau}s biasa, nanging ora
-mung !!{formula}s kang kudu cocog, prefikse uga kudu cocog.
-Sejatine, syarate bisa luwih longgar: ing model intuisionistik,
+Syarat panutupan padha karo kanggo !!{tableau}s biasa, nanging ora
+mung !!{formula}s kang kudu cocog, prefiksé uga kudu cocog.
+Sejatiné, syaraté bisa rada luwih longgar: ing modèl intuisionistik,
 !!{formula}s kang wis bener tetep bener, mula mokal $!A$
-bener ing~$\sigma$ nanging salah ing prefiks aksesibel
-~$\sigma.{*}$. Dadi cabang katutup yen ngemot loro-lorone
+bener ing~$\sigma$ nanging salah ing prefiks aksesibèl
+$\sigma.{*}$. Dadi cabang katutup yèn ngemot loro-loroné
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{lan}\quad \sFmla{\False}{!A}[\sigma.{*}]
 \]
-kanggo sawenehing prefiks $\sigma$ lan !!{formula}~$!A$.
-Yen tandhane dibalik, yaiku yen ngemot
+kanggo sawenèhing prefiks $\sigma$ lan !!{formula}~$!A$.
+Gatèkna: yèn tandhané dibalik, yaiku yèn ngemot
 \[
 \sFmla{\False}{!A}[\sigma] \quad\text{lan}\quad \sFmla{\True}{!A}[\sigma.{*}]
 \]
-cabang katutup mung yen $*$ iku urutan kosong.
+cabang katutup mung yèn $*$ iku rerangkèn kosong.
 
-Kajaba iku, cabang katutup yen ngemot~$\sFmla{\True}{\bot}[\sigma]$.
+Kajaba iku, cabang katutup yèn ngemot~$\sFmla{\True}{\bot}[\sigma]$.
 
-Aturan kanggo nyetel asumsi uga padha karo kanggo !!{tableau}s
-biasa, nanging kanggo asumsi kita tansah nggunakake prefiks~$1$.
-(Ora dadi prakara prefiks endi kang digunakake, anggere padha
-kanggo kabeh asumsi.) Dadi, upamane, kita nyebut
+Aturan kanggo nyetèl asumsi uga padha karo kanggo !!{tableau}s
+biasa, nanging kanggo asumsi kita tansah nggunakaké prefiks~$1$.
+(Ora dadi prakara prefiks endi kang digunakaké, anggeré padha
+kanggo kabèh asumsi.) Dadi, upamané, kita nyebut
 \[
 !B_1, \dots, !B_n \Proves !A
 \]
-yen lan mung yen ana tabelau katutup kanggo asumsi
+yèn lan mung yèn ana tabèlau katutup kanggo asumsi
 \[
 \sFmla{\True}{!B_1}[1], \dots, \sFmla{\True}{!B_n}[1],
 \sFmla{\False}{!A}[1].
 \]
 
-Kanggo kondisional~$\lif$, aturane beda karo kasus klasik lan modal.
-Aturan $\TRule{\True}{\lif}$ ngluwihi cabang kang ngemot
+Kanggo kondisional~$\lif$, aturané béda karo kasus klasik lan modal.
+Aturan $\TRule{\lif}{\True}$ ngambakaké cabang kang ngemot
 $\sFmla{\True}{!A \lif !B}[\sigma]$ nganggo
-$\sFmla{\False}{!A}[\sigma.{*}]$ lan $\sFmla{\True}{!B}[\sigma.{*}]$
-ing rong cabang kang beda. Aturan iki mung bisa ditrapake kanggo
+$\sFmla{\True}{!A}[\sigma.{*}]$ lan $\sFmla{\False}{!B}[\sigma.{*}]$
+ing rong cabang kang béda. Aturan iki mung bisa ditrapaké kanggo
 prefiks~$\sigma.{*}$ kang \emph{wis} ana ing cabang kang dadi
-papan penerapane. Prefiks kaya mangkono diarani ``wis digunakake''
-(ing cabang iku). (Amarga $\sigma.{*}$ ngemot $\sigma$ dhewe,
-aturan iki tansah bisa ditrapake kanthi nambahake formula mawa
-tandha lan prefiks $\sFmla{\False}{!A}[\sigma]$ lan
-$\sFmla{\True}{!B}[\sigma]$ ing cabang kang kapisah.)
+papan panrapané. Prefiks kaya mangkono diarani ``wis digunakaké''
+(ing cabang iku). (Amarga $\sigma.{*}$ ngemot $\sigma$ dhéwé,
+aturan iki tansah bisa ditrapaké kanthi nambahaké formula mawa
+tandha lan prefiks $\sFmla{\True}{!A}[\sigma]$ lan
+$\sFmla{\False}{!B}[\sigma]$ ing cabang kang kapisah.)
 
-Aturan $\TRule{\False}{\lif}$ ngluwihi cabang kang ngemot
-$\sFmla{\False}{!A \lif !B}[\sigma]$ nganggo loro-lorone
+Aturan $\TRule{\lif}{\False}$ ngambakaké cabang kang ngemot
+$\sFmla{\False}{!A \lif !B}[\sigma]$ nganggo loro-loroné
 $\sFmla{\True}{!A}[\sigma.n]$ lan $\sFmla{\False}{!B}[\sigma.n]$
 ing cabang kang padha, kanthi $\sigma.n$ prefiks anyar ing cabang iku.
 
-Aturan kanggo $\lnot$ ditetepake kanthi cara kang padha
-(nggunakake definisi $\lnot !A$ minangka $!A \lif \lfalse$).
+Aturan kanggo $\lnot$ ditetepaké kanthi cara kang padha
+(nggunakaké definisi $\lnot !A$ minangka $!A \lif \lfalse$).
 
-Aturan iku diwenehake ing \olref{tab:rules-lif-lnot}.
+Aturan iku diwènèhaké ing \olref{tab:rules-lif-lnot}.
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -123,7 +121,7 @@ Aturan iku diwenehake ing \olref{tab:rules-lif-lnot}.
     \UnaryInfC{\sFmla{\True}{!A}[\sigma.n]}
     \DisplayProof
     \\[1ex]
-    \text{$\sigma.{*}$ wis digunakake} & \text{$\sigma.n$ anyar}\\
+    \text{$\sigma.{*}$ wis digunakaké} & \text{$\sigma.n$ anyar}\\
     \hline
     \AxiomC{\sFmla{\True}{!A \lif !B}[\sigma]}
     \RightLabel{\TRule{\True}{\lif}}
@@ -138,7 +136,7 @@ Aturan iku diwenehake ing \olref{tab:rules-lif-lnot}.
     \UnaryInfC{\sFmla{\False}{!B}[\sigma.n]}
     \DisplayProof
     \\[1ex]
-    \text{$\sigma.{*}$ wis digunakake} & \text{$\sigma.n$ anyar}\\
+    \text{$\sigma.{*}$ wis digunakaké} & \text{$\sigma.n$ anyar}\\
     \hline
   \end{array}\]
   \caption{Aturan !!{tableau} mawa prefiks kanggo $\lnot$ lan $\lif$}

@@ -9,107 +9,107 @@
 \olfileid[jv]{lam}{syn}{alp}
 \olsection{Konversi-$\alpha$}
 
-Apa sesambungane $\lambd[x][x]$ lan
-$\lambd[y][y]$? Loro-lorone makili
-fungsi identitas. Mesthi wae, minangka
-suku, sintaksise beda. Bedane mung
-jeneng variabel kaiket; suku siji bisa
-dipikolehi kanthi ngganti jeneng
-variabel kaiket ing suku sijine.
+Apa sesambungané $\lambd[x][x]$ lan
+$\lambd[y][y]$? Loro-loroné makili
+fungsi identitas. Mesthi waé, minangka
+terma, sintaksisé béda. Bédané mung
+jeneng variabèl kaiket; terma siji bisa
+dipikolèhi kanthi ``ngganti jeneng''
+variabèl kaiket ing terma sijiné.
 Iki diarani \emph{konversi-$\alpha$}.
 
-\begin{defn}[Owah-owahan variabel kaiket, $\aconvone$]
-  Yen suku $M$ ngemot muncule
+\begin{defn}[Owah-owahan variabèl kaiket, $\aconvone$]
+  Yèn terma $M$ ngemot munculé
   $\lambd[x][N]$,
   $y \notin \FV{N}$, lan
-  $\Subst{N}{y}{x}$ katetepake,
-  mula ngganti muncule iku nganggo
+  $\Subst{N}{y}{x}$ katetepaké,
+  mula ngganti munculé iku nganggo
   \begin{equation*}
     \lambd[y][\Subst{N}{y}{x}]
   \end{equation*}
-  nganti ngasilake $M'$ diarani
-  \emph{owah-owahan variabel kaiket},
+  nganti ngasilaké $M'$ diarani
+  \emph{owah-owahan variabèl kaiket},
   ditulis $M \redone[\alpha] M'$.
 \end{defn}
 
 \begin{defn}[Kompatibilitas relasi]
-  Relasi $R$ ing suku diarani
-  \emph{kompatibel} yen nyukupi
+  Relasi $R$ ing terma diarani
+  \emph{kompatibèl} yèn nyukupi
   syarat-syarat iki:
   \begin{enumerate}
-  \item Yen $R N N'$, mula
+  \item Yèn $R N N'$, mula
     $R \lambd[x][N] \lambd[x][N']$.
-  \item Yen $R P P'$, mula $R (PQ) (P'Q)$.
-  \item Yen $R Q Q'$, mula $R (PQ) (PQ')$.
+  \item Yèn $R P P'$, mula $R (PQ) (P'Q)$.
+  \item Yèn $R Q Q'$, mula $R (PQ) (PQ')$.
   \end{enumerate}
 \end{defn}
 
 Dadi, definisi kasebut bisa
-dinyatakake maneh:
-\begin{defn}[Owah-owahan variabel kaiket, $\aconvone$]
-  \emph{Owah-owahan variabel kaiket}
+dinyatakaké manèh:
+\begin{defn}[Owah-owahan variabèl kaiket, $\aconvone$]
+  \emph{Owah-owahan variabèl kaiket}
   ($\redone[\alpha]$) yaiku relasi
-  kompatibel paling cilik ing suku
+  kompatibèl paling cilik ing terma
   kang nyukupi syarat iki:
   \begin{align*}
-    &\lambd[x][N] \redone[\alpha] \lambd[y][\Subst{N}{y}{x}] && \text{yen
+    &\lambd[x][N] \redone[\alpha] \lambd[y][\Subst{N}{y}{x}] && \text{yèn
       $x \neq y$, $y \notin \FV{N}$} \\
-    & &&\text{lan $\Subst{N}{y}{x}$ katetepake}
+    & &&\text{lan $\Subst{N}{y}{x}$ katetepaké}
   \end{align*}
 \end{defn}
 
-Tembung ``paling cilik'' tegese relasi
-iku mung ngemot pasangan kang diwajibake
-dening kompatibilitas lan syarat tambahan
+Tembung ``paling cilik'' tegesé relasi
+iku mung ngemot pasangan kang diwajibaké
+déning kompatibilitas lan syarat tambahan
 ing ndhuwur. Mula relasi iki uga bisa
-ditetepake kaya mangkene:
+ditetepaké kaya mangkéné:
 
-\begin{defn}[Owah-owahan variabel kaiket, $\aconvone$] \ollabel{defn:aconvone}
-  \emph{Owah-owahan variabel kaiket}
-  ($\aconvone$) ditetepake kanthi
-  induktif kaya mangkene:
+\begin{defn}[Owah-owahan variabèl kaiket, $\aconvone$] \ollabel{defn:aconvone}
+  \emph{Owah-owahan variabèl kaiket}
+  ($\aconvone$) ditetepaké kanthi
+  induktif kaya mangkéné:
   \begin{enumerate}
-  \item Yen $N \aconvone N'$, mula
+  \item Yèn $N \aconvone N'$, mula
     $\lambd[x][N] \aconvone
     \lambd[x][N']$. \ollabel{defn:aconvone1}
-  \item Yen $P \aconvone P'$, mula
+  \item Yèn $P \aconvone P'$, mula
     $(PQ) \aconvone (P'Q)$. \ollabel{defn:aconvone2}
-  \item Yen $Q \aconvone Q'$, mula
+  \item Yèn $Q \aconvone Q'$, mula
     $(PQ) \aconvone (PQ')$. \ollabel{defn:aconvone3}
-  \item Yen $x \neq y$, $y \notin \FV{N}$,
-    lan $\Subst{N}{y}{x}$ katetepake,
+  \item Yèn $x \neq y$, $y \notin \FV{N}$,
+    lan $\Subst{N}{y}{x}$ katetepaké,
     mula $\lambd[x][N] \redone[\alpha]
     \lambd[y][\Subst{N}{y}{x}]$.
     \ollabel{defn:aconvone4}
   \end{enumerate}
 \end{defn}
 
-Definisi-definisi iki ekuivalen,
-nanging buktine dadi latihan.
-Sabanjure kita nggunakake
+Definisi-definisi iki ekuivalèn,
+nanging buktiné dadi gladhèn.
+Sabanjuré kita nggunakaké
 definisi induktif.
 
 \begin{defn}[Konversi-$\alpha$, $\aconv$]
   \emph{Konversi-$\alpha$} ($\aconv$)
   yaiku relasi refleksif lan transitif
-  paling cilik ing suku kang ngemot
+  paling cilik ing terma kang ngemot
   $\aconvone$.
 \end{defn}
 
 Kaya ing ndhuwur, ``paling cilik''
 ateges relasi iku mung ngemot pasangan
-kang diwajibake dening transitivitas
+kang diwajibaké déning transitivitas
 lan $\aconvone$.
-Mula kita oleh definisi ekuivalen iki:
+Mula kita olèh definisi ekuivalèn iki:
 
 \begin{defn}[Konversi-$\alpha$, $\aconv$] \ollabel{defn:aconv}
   \emph{Konversi-$\alpha$} ($\aconv$)
-  ditetepake kanthi induktif kaya mangkene:
+  ditetepaké kanthi induktif kaya mangkéné:
   \begin{enumerate}
-  \item Yen $P \aconv Q$ lan $Q \aconv R$,
+  \item Yèn $P \aconv Q$ lan $Q \aconv R$,
     mula $P \aconv R$.
     \ollabel{defn:aconv1}
-  \item Yen $P \aconvone Q$, mula
+  \item Yèn $P \aconvone Q$, mula
     $P \aconv Q$. \ollabel{defn:aconv2}
   \item $P \aconv P$. \ollabel{defn:aconv3}
   \end{enumerate}
@@ -118,24 +118,24 @@ Mula kita oleh definisi ekuivalen iki:
 \begin{ex}
   $\lambd[x][f x]$ bisa dikonversi-$\alpha$
   dadi $\lambd[y][f y]$, lan uga
-  kosok baline. Miturut intuisi,
-  loro-lorone fungsi kang nampa
-  argumen lan mbalekake asil $f$
-  ing argumen iku, kanthi $f$
-  ngrujuk marang variabel lingkungan.
+  kosok baliné. Miturut intuisi,
+  loro-loroné fungsi kang nampa
+  argumèn lan mbalèkaké asil $f$
+  ing argumèn iku, kanthi $f$
+  ngrujuk marang variabèl lingkungan.
 
   $\lambd[x][f x]$ ora bisa
   dikonversi-$\alpha$ dadi
   $\lambd[x][g x]$. Miturut intuisi,
   suku-suku iku ngrujuk marang
-  variabel lingkungan $f$ lan~$g$
-  kanthi urut. Mula fungsine beda:
-  tumindake beda ing lingkungan
-kang biji $f$ lan $g$ beda.
+  variabèl lingkungan $f$ lan~$g$
+  kanthi urut. Mula fungsiné béda:
+  tumindaké béda ing lingkungan
+kang biji $f$ lan $g$ béda.
 \end{ex}
 
 \begin{prob}
-  Apa pasangan suku ing ngisor iki
+  Apa pasangan terma ing ngisor iki
   bisa dikonversi-$\alpha$?
   \begin{enumerate}
   \item $\lambd[x][\lambd[y][x]]$ lan $\lambd[y][\lambd[x][y]]$
@@ -145,7 +145,7 @@ kang biji $f$ lan $g$ beda.
 \end{prob}
 
 \begin{lem}\ollabel{lem:fv-one}
-  Yen $P \aconvone Q$, mula
+  Yèn $P \aconvone Q$, mula
   $\FV{P} = \FV{Q}$.
 \end{lem}
 
@@ -153,18 +153,18 @@ kang biji $f$ lan $g$ beda.
   Kanthi induksi tumrap !!{derivation}
   saka $P \aconvone Q$.
   \begin{enumerate}
-  \item Yen aturan pungkasan yaiku
+  \item Yèn aturan pungkasan yaiku
     \olref{defn:aconvone4}, mula
     $P$ awujud $\lambd[x][N]$
     lan $Q$ awujud
     $\lambd[y][\Subst{N}{y}{x}]$,
     kanthi $x \neq y$,
     $y \notin \FV{N}$ lan
-    $\Subst{N}{y}{x}$ katetepake.
-    Kita mbedakake kasus manut
+    $\Subst{N}{y}{x}$ katetepaké.
+    Kita mbédakaké kasus manut
     apa $x \in \FV{N}$:
     \begin{enumerate}
-    \item Yen $x \in FV(N)$, mula:
+    \item Yèn $x \in FV(N)$, mula:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]} &=
         \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -173,7 +173,7 @@ kang biji $f$ lan $g$ beda.
         & = \FV{N} \setminus \{x\} \\
         & = \FV{\lambd[x][N]}
       \end{align*}
-    \item Yen $x \notin FV(N)$, mula:
+    \item Yèn $x \notin FV(N)$, mula:
       \begin{align*}
         \FV{\lambd[y][\Subst{N}{y}{x}]}
         & = \FV{\Subst{N}{y}{x}} \setminus \{y\} \\
@@ -182,7 +182,7 @@ kang biji $f$ lan $g$ beda.
         & = \FV{\lambd[x][N]}.
       \end{align*}
     \end{enumerate}
-  \item Telung kasus liyane dadi latihan.
+  \item Telung kasus liyané dadi gladhèn.
   \end{enumerate}
 \end{proof}
 
@@ -191,7 +191,7 @@ kang biji $f$ lan $g$ beda.
 \end{prob}
 
 \begin{lem}\ollabel{lem:inv}
-  Yen $P \aconvone Q$, mula
+  Yèn $P \aconvone Q$, mula
   $Q \aconvone P$.
 \end{lem}
 
@@ -199,20 +199,20 @@ kang biji $f$ lan $g$ beda.
   Kanthi induksi tumrap !!{derivation}
   saka $P \aconvone Q$.
   \begin{enumerate}
-  \item Yen aturan pungkasan yaiku
+  \item Yèn aturan pungkasan yaiku
     \olref{defn:aconvone4}, mula
     $P$ awujud $\lambd[x][N]$
     lan $Q$ awujud
     $\lambd[y][\Subst{N}{y}{x}]$,
     kanthi $x \neq y$,
     $y \notin \FV{N}$ lan
-    $\Subst{N}{y}{x}$ katetepake.
+    $\Subst{N}{y}{x}$ katetepaké.
     Kapisan, $y \notin
     \FV{\Subst{N}{y}{x}}$ miturut
     \olref[sub]{thm:clr}. Miturut
     \olref[sub]{thm:inv},
     $\Subst{\Subst{N}{y}{x}}{x}{y}$
-    katetepake lan padha karo~$N$.
+    katetepaké lan padha karo~$N$.
     Dadi, miturut
     \olref{defn:aconvone4},
     $\lambd[y][\Subst{N}{y}{x}]
@@ -228,42 +228,42 @@ kang biji $f$ lan $g$ beda.
 
 \begin{thm}
   Konversi-$\alpha$ iku relasi
-  ekuivalensi ing suku, yaiku
-  refleksif, simetris, lan transitif.
+  ekuivalènsi ing terma, yaiku
+  refleksif, simètris, lan transitif.
 \end{thm}
 
 \begin{proof}
   \begin{enumerate}
-  \item Kanggo saben suku $M$,
+  \item Kanggo saben terma $M$,
     $M$ bisa diowahi dadi $M$
     kanthi \emph{nol} owah-owahan
-    variabel kaiket.
-  \item Yen $P$ dikonversi-$\alpha$
+    variabèl kaiket.
+  \item Yèn $P$ dikonversi-$\alpha$
     dadi $Q$ kanthi runtutan owah-owahan
-    variabel kaiket, saka $Q$ kita
-    bisa mbalikke owah-owahan mau
+    variabèl kaiket, saka $Q$ kita
+    bisa mbalikaké owah-owahan mau
     miturut \olref{lem:inv}
-    kanthi urutan kosok balen kanggo
-    ngasilake~$P$.
-  \item Yen $P$ dikonversi-$\alpha$
+    kanthi urutan kosok balèn kanggo
+    ngasilaké~$P$.
+  \item Yèn $P$ dikonversi-$\alpha$
     dadi $Q$ kanthi sawijining runtutan,
-    lan $Q$ dadi $R$ kanthi runtutan liyane,
+    lan $Q$ dadi $R$ kanthi runtutan liyané,
     kita bisa ngowahi $P$ dadi $R$
-    kanthi nindakake runtutan kapisan
+    kanthi nindakaké runtutan kapisan
     banjur runtutan kapindho.
   \end{enumerate}
 \end{proof}
 
-Sabanjure, $M$ lan $N$ diarani
-\emph{ekuivalen-$\alpha$}, $M
-\aeq N$, yen lan mung yen $M$
+Sabanjuré, $M$ lan $N$ diarani
+\emph{ekuivalèn-$\alpha$}, $M
+\aeq N$, yèn lan mung yèn $M$
 bisa dikonversi-$\alpha$ dadi $N$.
 Miturut asil ing ndhuwur, iki
-ekuivalen karo $N$ bisa
+ekuivalèn karo $N$ bisa
 dikonversi-$\alpha$ dadi~$M$.
 
 \begin{thm}\ollabel{thm:fv}
-  Yen $M \aeq N$, mula
+  Yèn $M \aeq N$, mula
   $\FV{M} = \FV{N}$.
 \end{thm}
 
@@ -272,37 +272,37 @@ Langsung saka \olref{lem:fv-one}.
 \end{proof}
 
 \begin{lem}\ollabel{lem:sub:R}
-  Yen $R \aeq R'$ lan
-  $\Subst{M}{R}{y}$ katetepake,
+  Yèn $R \aeq R'$ lan
+  $\Subst{M}{R}{y}$ katetepaké,
   mula $\Subst{M}{R'}{y}$
-  katetepake lan ekuivalen-$\alpha$
+  katetepaké lan ekuivalèn-$\alpha$
   karo $\Subst{M}{R}{y}$.
 \end{lem}
 
 \begin{proof}
-  Latihan.
+  Gladhèn.
 \end{proof}
 
 \begin{prob}
-  Buktikna \olref[lam][syn][alp]{lem:sub:R}.
+  Buktèkna \olref[lam][syn][alp]{lem:sub:R}.
 \end{prob}
 
-Elinga yen ing \olref[sub]{sec},
-substitusi ora katetepake ing sawetara
+Élinga yèn ing \olref[sub]{sec},
+substitusi ora katetepaké ing sawetara
 kasus. Nanging kanthi konversi-$\alpha$
-ing suku, kita bisa ngganti jeneng
-variabel kaiket supaya substitusi
-tansah katetepake. Asile njaga
-ekuivalensi-$\alpha$, kaya kang
-dituduhake teorema iki:
+ing terma, kita bisa ngganti jeneng
+variabèl kaiket supaya substitusi
+tansah katetepaké. Asilé njaga
+ekuivalènsi-$\alpha$, kaya kang
+dituduhaké teorema iki:
 
 \begin{thm}\ollabel{thm:sub}
   Kanggo sembarang $M$, $R$, lan~$y$,
-  ana $M'$ saengga $M \aeq M'$
-  lan $\Subst{M'}{R}{y}$ katetepake.
-  Saliyane iku, yen ana pasangan liya
+  ana $M'$ saéngga $M \aeq M'$
+  lan $\Subst{M'}{R}{y}$ katetepaké.
+  Saliyané iku, yèn ana pasangan liya
   $M'' \aeq M$ lan $R''$ kang
-  $\Subst{M''}{R''}{y}$ katetepake
+  $\Subst{M''}{R''}{y}$ katetepaké
   sarta $R'' \aeq R$, mula
   $\Subst{M'}{R}{y} \aeq
   \Subst{M''}{R''}{y}$.
@@ -311,20 +311,20 @@ dituduhake teorema iki:
 \begin{proof}
 Kanthi induksi tumrap pambentukan $M$:
 \begin{enumerate}
-  \item $M$ iku variabel~$z$: latihan.
-  \item Upamakna $M$ awujud $\lambd[x][N]$. Pilihen variabel
-    $z$ kang beda saka $x$ lan $y$ lan nyukupi $z \notin \FV{N}$ lan
+  \item $M$ iku variabèl~$z$: gladhèn.
+  \item Upamakna $M$ awujud $\lambd[x][N]$. Pilihen variabèl
+    $z$ kang béda saka $x$ lan $y$ lan nyukupi $z \notin \FV{N}$ lan
     $z \notin \FV{R}$. Miturut hipotesis induksi, ana $N'$ kang
-    nyukupi $N' \aeq N$ lan $\Subst{N'}{z}{x}$ katetepake. Mula
+    nyukupi $N' \aeq N$ lan $\Subst{N'}{z}{x}$ katetepaké. Mula
     $\lambd[x][N] \aeq \lambd[x][N']$ uga, miturut
     \olref{defn:aconvone}\olref{defn:aconvone1}. Saiki $\lambd[x][N']
     \aeq \lambd[z][\Subst{N'}{z}{x}]$ miturut
-    \olref{defn:aconvone}\olref{defn:aconvone4}. Iki bisa ditindakake
+    \olref{defn:aconvone}\olref{defn:aconvone4}. Iki bisa ditindakaké
     amarga $z \ne x$, $z \notin FV(N')$ lan $\Subst{N'}{z}{x}$
-    katetepake. Pungkasan, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$
-    katetepake amarga $z \neq y$ lan $z \notin FV(R)$.
+    katetepaké. Pungkasan, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$
+    katetepaké amarga $z \neq y$ lan $z \notin FV(R)$.
 
-    Saliyane iku, yen ana $N''$ lan $R''$ liyane kang nyukupi
+    Saliyané iku, yèn ana $N''$ lan $R''$ liyané kang nyukupi
     syarat kang padha,
     \begin{multline*}
       \Subst{(\lambd[z][\Subst{N''}{z}{x}])}{R''}{y} =\\
@@ -337,7 +337,7 @@ Kanthi induksi tumrap pambentukan $M$:
       &=\Subst{(\lambd[z][\Subst{N'}{z}{x}])}{R}{y}
     \end{aligned}
     \end{multline*}
-  \item $M$ awujud $(PQ)$: latihan.
+  \item $M$ awujud $(PQ)$: gladhèn.
 \end{enumerate}
 \end{proof}
 
@@ -348,12 +348,12 @@ Kanthi induksi tumrap pambentukan $M$:
 \begin{cor}\ollabel{cor:sub}
   Kanggo sembarang $M$, $R$, lan~$y$,
   ana pasangan $M'$ lan $R'$
-  saengga $M' \aeq M$, $R \aeq R'$,
+  saéngga $M' \aeq M$, $R \aeq R'$,
   lan $\Subst{M'}{R'}{y}$
-  katetepake. Yen ana pasangan liya
+  katetepaké. Yèn ana pasangan liya
   $M'' \aeq M$ lan $R''$
   kanthi $\Subst{M'}{R'}{y}$
-  katetepake, mula
+  katetepaké, mula
   $\Subst{M'}{R'}{y} \aeq
   \Subst{M''}{R''}{y}$.
 \end{cor}

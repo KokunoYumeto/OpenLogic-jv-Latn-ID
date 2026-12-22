@@ -9,70 +9,70 @@
 \olfileid[jv]{cmp}{thy}{fix}
 \olsection{Teorema Titik Tetep}
 
-Ayo kita gatekake maneh masalah mandheg. Minangka notasi
+Ayo kita gatèkaké manèh masalah mandheg. Minangka notasi
 sawetara wektu, ayo nulis $\gn{\cfind{x}(y)}$ kanggo
 $\tuple{x, y}$; anggepen iki minangka ``jeneng'' kanggo
 nilai $\cfind{x}(y)$. Kanthi notasi iki, kita bisa
-ngandharake maneh salah siji bukti yen masalah
-mandheg ora bisa diputusake. Jeneng sementara iki kode pasangan program lan input, dudu nilai kang wis diitung; kode kasebut tetep ana sanajan komputasine ora mandheg.
+ngandharaké manèh salah siji bukti yèn masalah
+mandheg ora bisa diputusaké.
 
-Pitakon: apa ana fungsi komputabel $h$ kang nduwé
+Pitakon: apa ana fungsi komputabèl $h$ kang nduwé
 sipat ing ngisor iki? Kanggo saben $x$ lan $y$,
 \[
 h(\gn{\cfind{x}(y)}) =
 \begin{cases}
-1 & \text{yen $\cfind{x}(y) \fdefined$} \\
-0 & \text{yen ora.}
+1 & \text{yèn $\cfind{x}(y) \fdefined$} \\
+0 & \text{yèn ora.}
 \end{cases}
 \]
 
-Wangsulan: Ora; yen ana, fungsi parsial
+Wangsulan: Ora; yèn ana, fungsi parsial
 \[
 g(x) \simeq
 \begin{cases}
-0 & \text{yen $h(\gn{\cfind{x}(x)}) = 0$} \\
-\text{ora ditegesi} & \text{yen ora}
+0 & \text{yèn $h(\gn{\cfind{x}(x)}) = 0$} \\
+\text{ora ditegesi} & \text{yèn ora}
 \end{cases}
 \]
-bakal komputabel, mula nduwé sawijining indeks~$e$.
+bakal komputabèl, mula nduwé sawijining indèks~$e$.
 Nanging banjur kita nduwé
 \[
 \cfind{e}(e) \simeq
 \begin{cases}
-0 & \text{yen $h(\gn{\cfind{e}(e)}) = 0$} \\
-\text{ora ditegesi} & \text{yen ora,}
+0 & \text{yèn $h(\gn{\cfind{e}(e)}) = 0$} \\
+\text{ora ditegesi} & \text{yèn ora,}
 \end{cases}
 \]
-lan ing kahanan iki $\cfind{e}(e)$ ditegesi yen
-lan mung yen ora ditegesi, yaiku kontradiksi.
+lan ing kahanan iki $\cfind{e}(e)$ ditegesi yèn
+lan mung yèn ora ditegesi, yaiku kontradiksi.
 
-Saiki gatekna persamaan kang ngemot $\cfind{e}$.
-Ing kono ana sawijining wujud rujukan marang awake
-dhewe: kita wis ngatur supaya nilai $\cfind{e}(e)$
+Saiki gatèkna persamaan kang ngemot $\cfind{e}$.
+Ing kono ana sawijining wujud rujukan marang awaké
+dhéwé: kita wis ngatur supaya nilai $\cfind{e}(e)$
 gumantung marang $\gn{\cfind{e}(e)}$ kanthi cara
-tartamtu. Teorema titik tetep nyebut yen kita
-{\em bisa} nindakake iki sacara umum---ora mung
-kanggo mbuktekake kontradiksi.
+tartamtu. Teorema titik tetep nyebut yèn kita
+{\em bisa} nindakaké iki sacara umum---ora mung
+kanggo mbuktèkaké kontradiksi.
 
-\olref{lem:fixed-equiv} menehi rong cara ekuivalen
+\olref{lem:fixed-equiv} mènèhi rong cara ekuivalèn
 kanggo nyebut teorema titik tetep. Miturut logika,
-kalorone ekuivalen amarga kalorone bener; nanging
-kang tenan kita maksud yaiku saben pratelan
-bisa diturunake kanthi langsung saka liyane,
-saengga bisa dadi rong rumusan alternatif
+kaloroné ekuivalèn amarga kaloroné bener; nanging
+kang tenan kita maksud yaiku saben pratélan
+bisa diturunaké kanthi langsung saka liyané,
+saéngga bisa dadi rong rumusan alternatif
 saka teorema kang padha.
 
 \begin{lem}
 \ollabel{lem:fixed-equiv}
-Pratelan-pratelan ing ngisor iki ekuivalen:
+Pratélan-pratélan ing ngisor iki ekuivalèn:
 \begin{enumerate}
-\item Kanggo saben fungsi komputabel parsial $g(x,y)$,
-  ana indeks~$e$ saengga kanggo saben~$y$,
+\item Kanggo saben fungsi komputabèl parsial $g(x,y)$,
+  ana indèks~$e$ saéngga kanggo saben~$y$,
 \[
 \cfind{e}(y) \simeq g(e,y).
 \]
-\item Kanggo saben fungsi komputabel~$f(x)$,
-  ana indeks~$e$ saengga kanggo saben~$y$,
+\item Kanggo saben fungsi komputabèl~$f(x)$,
+  ana indèks~$e$ saéngga kanggo saben~$y$,
 \[
 \cfind{e}(y) \simeq \cfind{f(e)}(y).
 \]
@@ -80,45 +80,45 @@ Pratelan-pratelan ing ngisor iki ekuivalen:
 \end{lem}
 
 \begin{proof}
-$(1) \Rightarrow (2)$: Yen diwenehi $f$, tetepna
+$(1) \Rightarrow (2)$: Yèn diwènèhi $f$, tetepna
 $g$ kanthi $g(x,y) \simeq \fn{Un}(f(x),y)$.
-Gunakna (1) kanggo ngasilake indeks~$e$
-saengga kanggo saben~$y$,
+Gunakna (1) kanggo ngasilaké indèks~$e$
+saéngga kanggo saben~$y$,
 \begin{align*}
-\cfind{e}(y) & \simeq \fn{Un}(f(e),y) \\
-& \simeq \cfind{f(e)}(y).
+\cfind{e}(y) & = \fn{Un}(f(e),y) \\
+& = \cfind{f(e)}(y).
 \end{align*}
 
-$(2) \Rightarrow (1)$: Yen diwenehi $g$,
-gunakna teorema $s$-$m$-$n$ kanggo ngasilake
-$f$ saengga kanggo saben $x$ lan~$y$,
+$(2) \Rightarrow (1)$: Yèn diwènèhi $g$,
+gunakna teorema $s$-$m$-$n$ kanggo ngasilaké
+$f$ saéngga kanggo saben $x$ lan~$y$,
 $\cfind{f(x)}(y) \simeq g(x,y)$. Gunakna (2)
-kanggo ngasilake indeks~$e$ saengga
+kanggo ngasilaké indèks~$e$ saéngga
 \begin{align*}
-\cfind{e}(y) & \simeq \cfind{f(e)}(y) \\
-& \simeq g(e,y).
+\cfind{e}(y) & = \cfind{f(e)}(y) \\
+& = g(e,y).
 \end{align*}
-Iki ngrampungake bukti.
+Iki ngrampungaké bukti.
 \end{proof}
 
 \begin{explain}
-Sadurunge nuduhake yen pratelan (1) bener
-(lan mulane (2) uga bener), pikirna sepira
-anehe pratelan iku. Anggepen $e$ minangka
-program komputer; pratelan (1) nyebut yen
-kanggo fungsi komputabel parsial $g(x,y)$
-sembarang, kowe bisa nemokake program
+Sadurungé nuduhaké yèn pratélan (1) bener
+(lan mulané (2) uga bener), pikirna sepira
+anèhé pratélan iku. Anggepen $e$ minangka
+program komputer; pratélan (1) nyebut yèn
+kanggo fungsi komputabèl parsial $g(x,y)$
+sembarang, kowé bisa nemokaké program
 komputer $e$ kang ngitung $g_e(y) \simeq g(e,y)$.
-Kanthi tembung liya, kowe bisa nemokake
+Kanthi tembung liya, kowé bisa nemokaké
 program komputer kang ngitung fungsi
-kang ngrujuk marang program iku dhewe.
+kang ngrujuk marang program iku dhéwé.
 \end{explain}
 
 \begin{thm}
-Rong pratelan ing \olref{lem:fixed-equiv}
-iku bener. Mligine, kanggo saben fungsi
-komputabel parsial $g(x,y)$, ana indeks~$e$
-saengga kanggo saben~$y$,
+Rong pratélan ing \olref{lem:fixed-equiv}
+iku bener. Mliginé, kanggo saben fungsi
+komputabèl parsial $g(x,y)$, ana indèks~$e$
+saéngga kanggo saben~$y$,
 \[
 \cfind{e}(y) \simeq g(e,y).
 \]
@@ -127,25 +127,25 @@ saengga kanggo saben~$y$,
 \begin{proof}
 Bahan-bahan bukti iki wis kasirat ing rembugan
 bab masalah mandheg ing ndhuwur. Tetepna
-$\fn{diag}(x)$ minangka fungsi komputabel kang,
-kanggo saben $x$, mbalekake indeks kanggo fungsi
+$\fn{diag}(x)$ minangka fungsi komputabèl kang,
+kanggo saben $x$, mbalèkaké indèks kanggo fungsi
 $f_x(y) \simeq \cfind{x}(x,y)$, yaiku
 \[
 \cfind{\fn{diag}(x)}(y) \simeq \cfind{x}(x,y).
 \]
 Anggepen $\fn{diag}$ minangka fungsi kang ngowahi
-program kanggo fungsi rong argumen dadi program
-kanggo fungsi siji argumen, kanthi netepake
-program asal minangka argumen kapisane. Indeks program iki diwaca ing aritas loro sadurungé argumen kapisan ditetepaké.
-Fungsi $\fn{diag}$ bisa ditetepake sacara formal
-mangkene: luwih dhisik tetepna $s$ kanthi
+program kanggo fungsi rong argumèn dadi program
+kanggo fungsi siji argumèn, kanthi netepaké
+program asal minangka argumèn kapisané.
+Fungsi $\fn{diag}$ bisa ditetepaké sacara formal
+mangkéné: luwih dhisik tetepna $s$ kanthi
 \[
 s(x,y) \simeq \fn{Un}^2(x,x,y),
 \]
 ing ngendi $\fn{Un}^2$ minangka fungsi telung
-argumen kang universal kanggo fungsi komputabel
-parsial rong argumen. Banjur miturut teorema
-$s$-$m$-$n$, kita bisa nemokake fungsi rekursif
+argumèn kang universal kanggo fungsi komputabèl
+parsial rong argumèn. Banjur miturut teorema
+$s$-$m$-$n$, kita bisa nemokaké fungsi rekursif
 primitif $\fn{diag}$ kang nyukupi
 \[
 \cfind{\fn{diag}(x)}(y) \simeq s(x,y).
@@ -155,8 +155,8 @@ Saiki tetepna fungsi $l$ kanthi
 \[
 l(x,y) \simeq g(\fn{diag}(x),y).
 \]
-lan tetepna $\gn{l}$ minangka indeks kanggo $l$.
-Pungkasane, tetepna $e = \fn{diag}(\gn{l})$.
+lan tetepna $\gn{l}$ minangka indèks kanggo $l$.
+Pungkasané, tetepna $e = \fn{diag}(\gn{l})$.
 Mula kanggo saben $y$, kita nduwé
 \begin{align*}
 \cfind{e}(y) & \simeq \cfind{\fn{diag}(\gn{l})}(y) \\
@@ -165,94 +165,94 @@ Mula kanggo saben $y$, kita nduwé
 & \simeq g(\fn{diag}(\gn{l}),y) \\
 & \simeq g(e, y),
 \end{align*}
-kaya kang dikarepake.
+kaya kang dikarepaké.
 \end{proof}
 
 \begin{explain}
-Apa kang kedadeyan? Upamane kowe diwenehi
+Apa kang kedadéyan? Upamané kowé diwènèhi
 tugas nulis program komputer kang nyithak
-program iku dhewe. Upamane uga kowe
+program iku dhéwé. Upamané uga kowé
 nganggo basa pamrograman kang nduwé
-pustaka fungsi rerangken aksara kang
-sugih lan aneh. Mligine, upamane basa
+pustaka fungsi rerangkèn aksara kang
+sugih lan anèh. Mliginé, upamané basa
 pamrogramanmu nduwé fungsi $\fn{diag}$
-kang makarya mangkene: yen diwenehi
-rerangken aksara~$s$, $\fn{diag}$ nemokake
-saben simbol `x' ing~$s$, banjur ngganteni
-simbol iku nganggo versi nganggo tandha
-petik saka rerangken aksara asal. Tuladhane,
-yen diwenehi rerangken aksara
+kang makarya mangkéné: yèn diwènèhi
+rerangkèn aksara~$s$, $\fn{diag}$ nemokaké
+saben simbol `x' ing~$s$, banjur nggantèni
+simbol iku nganggo vèrsi nganggo tandha
+petik saka rerangkèn aksara asal. Tuladhané,
+yèn diwènèhi rerangkèn aksara
 \begin{quote}
 \begin{verbatim}
 hello x world
 \end{verbatim}
 \end{quote}
-minangka input, fungsi iku mbalekake
+minangka masukan, fungsi iku mbalèkaké
 \begin{quote}
 \begin{verbatim}
 hello 'hello x world' world
 \end{verbatim}
 \end{quote}
 minangka output. Ing kahanan iku,
-gampang nulis program kang dikarepake;
-kowe bisa mriksa yen
+gampang nulis program kang dikarepaké;
+kowé bisa mriksa yèn
 \begin{quote}
 \begin{verbatim}
 print(diag('print(diag(x))'))
 \end{verbatim}
 \end{quote}
-nindakake iku. Kanggo basa pamrograman
+nindakaké iku. Kanggo basa pamrograman
 kang luwih umum kaya C++ lan Java,
 gagasan kang padha (kanthi cara
-ngetrapake kang luwih ruwet) isih bisa.
+ngetrapaké kang luwih ruwet) isih bisa.
 
 Saiki kita mung kari sawetara langkah
 menyang bukti teorema titik tetep.
-Upamane sawijining varian fungsi print
-$\fn{print}(x,y)$ nampa rerangken aksara $x$
-lan argumen angka liyane $y$, banjur
-nyithak rerangken aksara $x$ bola-bali,
+Upamané sawijining varian fungsi print
+$\fn{print}(x,y)$ nampa rerangkèn aksara $x$
+lan argumèn angka liyané $y$, banjur
+nyithak rerangkèn aksara $x$ bola-bali,
 cacah $y$ kaping. Mula ``program''
 \begin{quote}
 \begin{verbatim}
 getinput(y); print(diag('getinput(y); print(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
-nyithak program iku dhewe $y$ kaping
-nalika nampa input $y$. Yen rangka
+nyithak program iku dhéwé $y$ kaping
+nalika nampa masukan $y$. Yèn rangka
 $\fn{getinput}$---$\fn{print}$---$\fn{diag}$
 diganti karo fungsi sembarang $g(x,y)$,
-kita ngasilake
+kita ngasilaké
 \begin{quote}
 \begin{verbatim}
 g(diag('g(diag(x), y)'), y)
 \end{verbatim}
 \end{quote}
-yaiku program kang, nalika nampa input $y$,
-nglakokake $g$ marang program iku dhewe
-lan $y$. Yen ``menehi tandha petik''
-dianggep minangka ``nganggo indeks kanggo'',
-kita ngasilake bukti ing ndhuwur.
+yaiku program kang, nalika nampa masukan $y$,
+nglakokaké $g$ marang program iku dhéwé
+lan $y$. Yèn ``mènèhi tandha petik''
+dianggep minangka ``nganggo indèks kanggo'',
+kita ngasilaké bukti ing ndhuwur.
 
-Saiki ora apa-apa.\ yen kowe nganggep
+Saiki ora apa-apa.\ yèn kowé nganggep
 bukti iki minangka siasat formal utawa
-sihir. Nanging kowe kudune bisa
-nyusun maneh rincian argumen ing ndhuwur.
-Nalika kita mbuktekake teorema-teorema
-ketaklengkapan (lan ``teorema titik tetep''
+sihir. Nanging kowé kuduné bisa
+nyusun manèh rincian argumèn ing ndhuwur.
+Nalika kita mbuktèkaké teorema-teorema
+ora jangkep (lan ``teorema titik tetep''
 kang gegayutan), kita bakal ngrembug
-cara liyane kanggo mangerteni sebabe
+cara liyané kanggo mangertèni sebabé
 cara iki bisa lumaku.
 \end{explain}
 
 \begin{tagblock}{lambda}
 \begin{digress}
-Gagasan kang padha bisa digunakake kanggo
-ngasilake kombinator ``titik tetep''.
-Upamane kowe nduwé term lambda $g$,
-lan kepengin term liyane $k$ kang
-nduwé sipat yen $k$ ekuivalen-$\beta$
-karo $gk$. Pilihen $x$ kang ora bebas ing $g$, banjur tetepna term-term
+Gagasan kang padha bisa digunakaké kanggo
+ngasilaké kombinator ``titik tetep''.
+Upamané kowé nduwé term lambda $g$,
+lan kepéngin term liyané $k$ kang
+nduwé sipat yèn $k$ ekuivalèn-$\beta$
+karo $gk$. Tetepna term-term
 \[
 \fn{diag}(x) = xx
 \]
@@ -269,7 +269,7 @@ k & = (\lambd[x][g(xx)])(\lambd[x][g(xx)]) \\
 & \red  g((\lambd[x][g(xx)])(\lambd[x][g(xx)])) \\
 & = gk.
 \end{align*}
-Yen kita njupuk
+Yèn kita njupuk
 \[
 Y = \lambd[g][((\lambd[x][g(xx)])(\lambd[x][g(xx)]))]
 \]
@@ -277,13 +277,13 @@ mula $Yg$ lan $g(Yg)$ padha-padha bisa
 direduksi menyang sawijining term kang padha;
 dadi $Yg \equiv_\beta
 g(Yg)$. Iki diarani ``kombinator Curry''.
-Yen minangka gantine kita njupuk
+Yèn minangka gantiné kita njupuk
 \[
 Y = (\lambd[xg][g(xxg)])(\lambd[xg][g(xxg)])
 \]
-mula sejatine $Yg$ bisa direduksi menyang
-$g(Yg)$, pratelan kang luwih kuwat.
-Versi $Y$ kang kapindho iki diarani
+mula sejatiné $Yg$ bisa direduksi menyang
+$g(Yg)$, pratélan kang luwih kuwat.
+Vèrsi $Y$ kang kapindho iki diarani
 ``kombinator Turing''.
 \end{digress}
 \end{tagblock}

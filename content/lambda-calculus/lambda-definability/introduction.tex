@@ -10,135 +10,135 @@
 \olfileid[jv]{lam}{ldf}{int}
 \olsection{Pambuka}
 
-Yen dideleng sapisan, kalkulus
-lambda mung kalkulus ekspresi
+Yèn dideleng sepisan, kalkulus
+lambda mung kalkulus èksprèsi
 kang abstrak banget kanggo
 makili fungsi lan aplikasi
-fungsi marang fungsi liyane.
+fungsi marang fungsi liyané.
 Ora ana ing sintaksis
-kalkulus lambda kang nuduhake
-yen fungsi-fungsi iki gegayutan
-karo jinis objek tartamtu;
-mligine, sintaksise ora nyebut
+kalkulus lambda kang nuduhaké
+yèn fungsi-fungsi iki gegayutan
+karo jinis objèk tartamtu;
+mliginé, sintaksisé ora nyebut
 wilangan asli.
-Operasi dhasare---aplikasi
+Operasi dhasaré---aplikasi
 lan abstraksi lambda---bisa
-ditrapake marang fungsi apa wae,
+ditrapaké marang fungsi apa waé,
 ora mung fungsi ing wilangan
 asli.
 
-Nanging, kanthi rekadaya,
-kita bisa netepake fungsi
+Nanging, kanthi rékadaya,
+kita bisa netepaké fungsi
 aritmetika, yaiku fungsi
 ing wilangan asli, ing
 kalkulus lambda.
 Kanggo iku, saben wilangan
-asli~$n \in \Nat$ diwenehi
-suku-$\lambd$ mligi~$\num n$,
+asli~$n \in \Nat$ diwènèhi
+terma-$\lambd$ mligi~$\num n$,
 yaiku \emph{numeral Church}
 kanggo~$n$.
 (Numeral Church dijenengi
 miturut Alonzo Church.)
 
 \begin{defn}
-  Yen $n \in \Nat$,
+  Yèn $n \in \Nat$,
   \emph{numeral Church}
   kang cocog, $\num{n}$,
   makili~$n$:
   \[
     \num{n} \ident \lambd[fx][f^n(x)]
   \]
-  Ing kene $f^n(x)$
-  ateges asil ngetrapake
+  Ing kéné $f^n(x)$
+  ateges asil ngetrapaké
   $f$ marang~$x$
   ping $n$.
-  Contone, $\num{0}$
+  Tuladhané, $\num{0}$
   yaiku $\lambd[fx][x]$,
   lan $\num{3}$ yaiku
   $\lambd[fx][f(f(f\,x))]$.
 \end{defn}
   
 Numeral Church $\num n$
-dikodeake minangka suku
+dikodeaké minangka terma
 lambda kang makili fungsi
-kang nampa rong argumen,
+kang nampa rong argumèn,
 $f$ lan $x$, banjur
-ngasilake $f^n(x)$.
+ngasilaké $f^n(x)$.
 Numeral Church cetha
 ana ing wujud normal.
 
 Perwakilan wilangan asli
 ing kalkulus lambda
-mung migunani yen kita
+mung migunani yèn kita
 bisa ngitung nganggo
 wilangan kasebut.
 Ngitung nganggo numeral
 Church ing kalkulus lambda
-ateges ngetrapake
-suku-$\lambd$~$F$ marang
+ateges ngetrapaké
+terma-$\lambd$~$F$ marang
 numeral Church mau,
-banjur ngreduksi suku
+banjur ngreduksi terma
 gabungan~$F\, \num n$
 nganti wujud normal.
-Yen suku iki mesthi
+Yèn terma iki mesthi
 direduksi nganti wujud
-normal lan wujud normale
+normal lan wujud normalé
 mesthi numeral Church~$\num m$,
-asil pangétungan bisa
+asil pangitungan bisa
 dianggep wilangan~$m$.
 Mula $F$ bisa dianggep
-netepake fungsi
+netepaké fungsi
 $f\colon \Nat \to \Nat$,
 yaiku fungsi kang
-$f(n) = m$ yen lan
-mung yen $F\, \num n
+$f(n) = m$ yèn lan
+mung yèn $F\, \num n
 \red \num m$.
 Miturut sipat Church--Rosser,
 wujud normal iku tunggal
-yen ana. Dadi, yen
+yèn ana. Dadi, yèn
 $F\, \num n \red \num m$,
-ora ana suku wujud normal
-liya, mligine ora ana
+ora ana terma wujud normal
+liya, mliginé ora ana
 numeral Church liya,
 kang bisa digayuh saka
 $F \, \num n$ kanthi
 reduksi.
 
-Kosok baline, kanggo
+Kosok baliné, kanggo
 fungsi $f\colon \Nat \to \Nat$,
 kita bisa takon apa ana
-suku $F$ kang netepake~$f$
+terma $F$ kang netepaké~$f$
 kanthi cara iki.
-Yen ana, kita kandha
-yen $F$ \emph{!!{lambda define}s}~$f$,
+Yèn ana, kita kandha
+yèn $F$ \emph{!!{lambda define}s}~$f$,
 lan $f$ iku
 !!{lambda definable}.
-Konsep iki bisa ditambahi
-marang fungsi kang aritase
+Konsèp iki bisa ditambahi
+marang fungsi kang aritasé
 luwih saka siji lan fungsi
 parsial.
 
 \begin{defn}
 Upamana $f\colon \Nat^k \to \Nat$.
-Suku lambda~$F$ diarani
+Terma lambda~$F$ diarani
 \emph{!!{lambda define}s}
-$f$ yen kanggo saben
+$f$ yèn kanggo saben
 $n_0$, \dots,~$n_{k-1}$,
 \[
 F \, \num{n_0} \, \num{n_1} \dots \num{n_{k-1}} \red \num{f(n_0, n_1, \dots,
   n_{k-1})}
 \]
-yen $f(n_0, \dots, n_{k-1})$
-katetepake, lan
+yèn $f(n_0, \dots, n_{k-1})$
+katetepaké, lan
 $F \, \num{n_0} \,
 \num{n_1} \dots \num{n_{k-1}}$
-ora nduweni wujud normal
-yen fungsine ora katetepake.
+ora nduwèni wujud normal
+yèn fungsiné ora katetepaké.
 \end{defn}
 
-Conto kang prasaja banget
+Tuladha kang prasaja banget
 yaiku fungsi konstan.
-Suku $C_k \ident
+Terma $C_k \ident
 \lambd[x][\num{k}]$
 !!{lambda define}s
 fungsi $c_k\colon \Nat \to
@@ -150,17 +150,16 @@ Jalaran, $C_k \, \num n \ident
 kanggo sembarang~$n$.
 Fungsi identitas
 !!{lambda defined}
-dening $\lambd[x][x]$.
+déning $\lambd[x][x]$.
 Fungsi kang luwih rumit
-mesthi luwih angel
-ditetepake lan asring
-mbutuhake rekadaya akeh.
-Mula rada nggumunake yen
-saben fungsi kang bisa
-diitung iku
+mesthi luwih angèl
+ditetepaké lan asring
+mbutuhaké rékadaya akèh.
+Mula rada nggumunaké yèn
+saben fungsi komputabèl iku
 !!{lambda definable}.
-Kosok baline uga bener:
-yen fungsi iku
+Kosok baliné uga bener:
+yèn fungsi iku
 !!{lambda definable},
 fungsi iku bisa diitung.
 

@@ -12,89 +12,89 @@
 
 \begin{thm}[\emph{Asas induksi ing !!{formula}s}]
   \ollabel{thm:induction}  
-  Yen sawijining sipat~$P$ lumaku tumrap kabeh !!{formula}s atomik lan
-  nyukupi sarat-sarat iki
+  Yèn sawijining sipat~$P$ lumaku tumrap kabèh !!{formula}s atomik lan
+  nyukupi syarat-syarat iki
   \begin{enumerate}
-    \tagitem{prvNot}{sipat iku lumaku tumrap $\lnot !A$ yen sipat iku
+    \tagitem{prvNot}{sipat iku lumaku tumrap $\lnot !A$ yèn sipat iku
       lumaku tumrap~$!A$;}{}
     \tagitem{prvAnd}{sipat iku lumaku tumrap $(!A \land !B)$
-      yen sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
+      yèn sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
     \tagitem{prvOr}{sipat iku lumaku tumrap $(!A \lor !B)$
-      yen sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
+      yèn sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
     \tagitem{prvIf}{sipat iku lumaku tumrap $(!A \lif !B)$
-      yen sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
+      yèn sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
     \tagitem{prvIff}{sipat iku lumaku tumrap $(!A \liff !B)$
-      yen sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
+      yèn sipat iku lumaku tumrap $!A$ lan~$!B$;}{}
   \end{enumerate}
-  mula $P$ lumaku tumrap kabeh !!{formula}s.
+  mula $P$ lumaku tumrap kabèh !!{formula}s.
 \end{thm}
 
 \begin{proof}
-  Tetepna $S$ minangka himpunan kabeh !!{formula}s kang nduweni sipat~$P$. Cetha yen
-  $S \subseteq \Frm[L_0]$. $S$~nyukupi kabeh syarat ing
-  \olref[fml]{defn:formulas}: himpunan iku ngemot kabeh !!{formula}s atomik lan
+  Tetepna $S$ minangka himpunan kabèh !!{formula}s kang nduwèni sipat~$P$. Cetha yèn
+  $S \subseteq \Frm[L_0]$. $S$~nyukupi kabèh syarat ing
+  \olref[fml]{defn:formulas}: himpunan iku ngemot kabèh !!{formula}s atomik lan
   katutup marang !!{operator}s. $\Frm[L_0]$ iku kelas paling cilik kang
   kaya mangkono, mula $\Frm[L_0] \subseteq S$. Dadi $\Frm[L_0] = S$, lan
-  saben formula nduweni sipat~$P$.
+  saben formula nduwèni sipat~$P$.
 \end{proof}
 
 \begin{prop}\ollabel{prop:balanced}
-   Saben !!{formula} ing~$\Frm[L_0]$ iku \emph{imbang}, yaiku nduweni
-   tandha kurung kiwa lan tengen kang padha cacahe.
+   Saben !!{formula} ing~$\Frm[L_0]$ iku \emph{imbang}, yaiku nduwèni
+   tandha kurung kiwa lan tengen kang padha cacahé.
 \end{prop}
 
 \begin{prob}
-Buktekna \olref[pl][syn][pre]{prop:balanced}
+Buktèkna \olref[pl][syn][pre]{prop:balanced}
 \end{prob}
 
 \begin{prop} \ollabel{prop:noinit}
-Ora ana perangan wiwitan sejati saka !!a{formula} kang uga dadi
+Ora ana pérangan wiwitan sejati saka !!a{formula} kang uga dadi
 !!a{formula}.
 \end{prop}
 
 \begin{prob}
-  Buktekna \olref[pl][syn][pre]{prop:noinit}
+  Buktèkna \olref[pl][syn][pre]{prop:noinit}
 \end{prob}
 
 \begin{prop}[Mung Bisa Diwaca kanthi Siji Cara]
-Saben !!{formula}~$!A$ ing $ \Frm[L_0]$ mung bisa diuraikake kanthi
+Saben !!{formula}~$!A$ ing $ \Frm[L_0]$ mung bisa diuraikaké kanthi
 siji cara dadi salah siji wujud ing ngisor iki
 \begin{enumerate}
 \tagitem{prvFalse}{$\lfalse$.}{}
 
 \tagitem{prvTrue}{$\ltrue$.}{}
 
-\item $\Obj p_n$ kanggo sawatara $\Obj p_n \in  \PVar$.
+\item $\Obj p_n$ kanggo sawetara $\Obj p_n \in  \PVar$.
   
-\tagitem{prvNot}{$\lnot !B$ kanggo sawatara !!{formula}~$!B$.}{}
+\tagitem{prvNot}{$\lnot !B$ kanggo sawetara !!{formula}~$!B$.}{}
 
-\tagitem{prvAnd}{$(!B \land !C)$ kanggo sawatara !!{formula}s $!B$ lan~$!C$.}{}
+\tagitem{prvAnd}{$(!B \land !C)$ kanggo sawetara !!{formula}s $!B$ lan~$!C$.}{}
 
-\tagitem{prvOr}{$(!B \lor !C)$ kanggo sawatara !!{formula}s $!B$ lan~$!C$.}{}
+\tagitem{prvOr}{$(!B \lor !C)$ kanggo sawetara !!{formula}s $!B$ lan~$!C$.}{}
 
-\tagitem{prvIf}{$(!B \lif !C)$ kanggo sawatara !!{formula}s $!B$ lan~$!C$.}{}
+\tagitem{prvIf}{$(!B \lif !C)$ kanggo sawetara !!{formula}s $!B$ lan~$!C$.}{}
 
-\tagitem{prvIff}{$(!B \liff !C)$ kanggo sawatara !!{formula}s $!B$ lan~$!C$.}{}
+\tagitem{prvIff}{$(!B \liff !C)$ kanggo sawetara !!{formula}s $!B$ lan~$!C$.}{}
 \end{enumerate}
-Kajaba iku, cara nguraikake iki \emph{mung siji}.
+Kajaba iku, cara nguraikaké iki \emph{mung siji}.
 \end{prop}
 
 \begin{proof}
-Kanthi induksi tumrap $!A$. Contoné, upamakna $!A$ nduwèni rong
+Kanthi induksi tumrap $!A$. Tuladhané, upamakna $!A$ nduwèni rong
 uraian kang béda, yaiku $(!B \lif !C)$ lan $(!B' \lif !C')$.
 Mula $!B$ lan $!B'$ kudu padha (yèn ora, salah sijiné dadi pérangan
 wiwitan sejati saka sijiné manèh). Dadi, yèn loro uraian $!A$ iku
 béda, sebabé mesthi amarga $!C$ lan $!C'$ iku rong uraian kang béda
-saka rerangken simbol kang padha. Iki mokal miturut hipotesis induksi.
+saka rerangkèn simbol kang padha. Iki mokal miturut hipotesis induksi.
 \end{proof}
 
 
 \begin{defn}[Substitusi Seragam]
-Yen $!A$ lan $!B$ iku !!{formula}s, lan $\Obj p_i$ iku !!{propositional
-variable}, mula $\Subst{!A}{!B}{\Obj p_i}$ nglambangake asil ngganti
-saben muncule $\Obj p_i$ nganggo sawijining muncule $!B$ sajrone $!A$;
+Yèn $!A$ lan $!B$ iku !!{formula}s, lan $\Obj p_i$ iku !!{propositional
+variable}, mula $\Subst{!A}{!B}{\Obj p_i}$ nglambangaké asil ngganti
+saben munculé $\Obj p_i$ nganggo sawijining munculé $!B$ sajroné $!A$;
 semono uga, substitusi bebarengan kanggo $\Obj p_1$, \dots,~$\Obj p_n$ nganggo
-!!{formula}s $!B_1$, \dots,~$!B_n$ dilambangake kanthi
+!!{formula}s $!B_1$, \dots,~$!B_n$ dilambangaké kanthi
 $\SSubst{!A}{\subst{!B_1}{\Obj p_1},\dots,\subst{!B_n}{\Obj p_n}}$.
 \end{defn}
 
@@ -113,7 +113,7 @@ $\SSubst{!A}{\subst{!B_1}{\Obj p_1},\dots,\subst{!B_n}{\Obj p_n}}$.
 \end{prob}
 
 \begin{prob}
-Kanthi induksi, wenehana definisi matematis kang tliti kanggo
+Kanthi induksi, wènèhana definisi matématis kang tliti kanggo
 $\Subst{!A}{!B}{p}$.
 \end{prob}
 

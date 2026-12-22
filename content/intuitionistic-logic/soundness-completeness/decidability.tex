@@ -9,41 +9,42 @@
 \olfileid[jv]{int}{sc}{dec}
 
 \olsection{Desidabilitas}
-Bukti teorema kelengkapan menehi, kanggo saben $\Gamma \Proves/ !A$,
-model kanthi donya kang cacahe tanpa wates kang dadi saksi yen
-$\Gamma \Entails/ !A$. Teorema iki nuduhake yen kanggo mbuktekake
-$\Entails !A$, cukup mbuktekake $\mSat{M}{!A}$ kanggo kabeh model
-winates, yaiku model kanthi himpunan donya kang winates.
+Gatèkna yèn bukti teorema kelengkapan mènèhi, kanggo saben
+$\Gamma \Proves/ !A$, modèl kanthi donya kang cacahé tanpa wates kang
+dadi saksi yèn $\Gamma \Entails/ !A$. Proposisi ing ngisor iki nuduhaké yèn kanggo mbuktèkaké
+$\Entails !A$, cukup mbuktèkaké $\mSat{M}{!A}$ kanggo kabèh modèl
+winates, yaiku modèl kanthi himpunan donya kang winates.
 
 \begin{thm}\ollabel{thm:decidability}
-  Yen $\Entails/ !A$, ana model winates kanthi $\mSat/{M'}{!A}$.
+  Yèn $\Entails/ !A$, ana modèl winates kanthi $\mSat/{M'}{!A}$.
 \end{thm}
 
 \begin{proof}
-  Upamane $\mModel{M}=\tuple{W, R, V}$ nyukupi $\mSat/{M}{!A}$ lan $S$
-  iku himpunan kabeh !!{subformula}s saka~$!A$. Tetepa
+  Upamané $\mModel{M}=\tuple{W, R, V}$ nyukupi $\mSat/{M}{!A}$ lan $P$
+  iku himpunan !!{propositional variable}s kang ana ing~$!A$. Tetepa
   $\mModel{M'}=\tuple{W', R', V'}$ kanthi $W' = \Setabs{[w]}{w \in W}$,
-  kang $[w] = \Setabs{!B \in S}{\mSat{M}{!B}[w]}$, $R'$ iku relasi
-  inklusi kang ngidini himpunan padha, lan $V'(p)=\Setabs{[w]}{p \in [w]}$.
+  kang $[w] = \Setabs{p \in P}{w \in V(p)}$, $R'$ iku relasi
+  subhimpunan, lan $V'(p)=\Setabs{[w]}{p \in [w]}$.
   Cetha yèn $W'$ iku himpunan winates lan $\mModel{M'}$ iku
   !!a{relational model}.
 
-  Kanthi induksi tumrap formula ing himpunan subformula iku,
-  kita bisa nuduhake yen
+  Kanthi induksi tumrap~$!A$, bisa dituduhaké yèn
   \[
-    \mSat{M}{!B}[w] \text{ yen lan mung yen } \mSat{M'}{!B}[{[w]}]
+    \mSat{M}{!A}[w] \text{ yèn lan mung yèn } \mSat{M'}{!A}[{[w]}]
   \]
-  kanggo kabeh !!{formula}s $!B \in S$.
-  Iki ditinggal minangka latihan kanggo pamaca.
+  kanggo kabèh !!{formula}s $!A$ kang mung ngemot
+  !!{propositional variable}s saka~$P$.
+  Iki ditinggal minangka gladhèn kanggo pamaca.
 \end{proof}
 
 \begin{prob}
-Jangkepna bukti \olref[int][sc][dec]{thm:decidability} kanthi nuduhake
-yen $\mSat{M}{!B}[w]$ yen lan mung yen $\mSat{M'}{!B}[{[w]}]$
-kanggo kabeh !!{formula}s~$!B \in S$.
+Jangkepna bukti \olref[int][sc][dec]{thm:decidability} kanthi nuduhaké
+yèn $\mSat{M,w}{!A}$ yèn lan mung yèn $\mSat{M',[w]}{!A}$
+kanggo kabèh !!{formula}s~$!A$ kang mung ngemot variabèl proposisional
+saka~$P$.
 \end{prob}
 
-Saka \olref{thm:decidability}, ana algoritma kanggo mutusake
+Saka \olref{thm:decidability}, ana algoritma kanggo mutusaké
 apa~$\Entails !A$.
 
 

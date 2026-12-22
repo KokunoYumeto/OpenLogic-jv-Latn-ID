@@ -10,61 +10,61 @@
 
 \olsection{Lema Lindenbaum}
 
-Teorema kelengkapan kanggo logika intuisionistik dibuktekake kanthi
-nganggep $\Gamma \Proves/ !A$ lan mbangun model kanthi
+Teorema kelengkapan kanggo logika intuisionistik dibuktèkaké kanthi
+nganggep $\Gamma \Proves/ !A$ lan mbangun modèl kanthi
 $\mSat{M}{\Gamma}$ lan~$\mSat/{M}{!A}$.
 
 Ing logika klasik, relasi !!{derivability} bisa direduksi dadi
-pangerten konsistensi, amarga !!a{formula}~$!A$ iku !!{derivable}
-saka himpunan !!{formula}s yen lan mung yen himpunan iku bebarengan
-karo negasi saka~$!A$ ora konsisten. Iki ora bisa ditindakake ing
-logika intuisionistik. Ing logika intuisionistik, yen $\lnot!A$ ora
-konsisten, kita mung entuk $\Proves \lnot\lnot !A$. Amarga
+pangertèn konsistènsi, amarga !!a{formula}~$!A$ iku !!{derivable}
+saka himpunan !!{formula}s yèn lan mung yèn himpunan iku bebarengan
+karo negasi saka~$!A$ ora konsistèn. Iki ora bisa ditindakaké ing
+logika intuisionistik. Ing logika intuisionistik, yèn $\lnot!A$ ora
+konsistèn, kita mung entuk $\Proves \lnot\lnot !A$. Amarga
 $\lnot\lnot!A \lif !A$ ora lumaku sacara intuisionistik ing umum,
-kita ora bisa nyimpulake yen~$\Proves !A$.
+kita ora bisa nyimpulaké yèn~$\Proves !A$.
 
-Mula nalika mbangun model~$\mModel{M}$, kita kudu njaga supaya
+Mula nalika mbangun modèl~$\mModel{M}$, kita kudu njaga supaya
 !!{derivability} kanggo !!{formula}~$!A$ tetep ora kelakon. Dadi kita
-ora bisa nggunakake himpunan jangkep $\Gamma^* \supseteq \Gamma$
-kanggo mbangun model $\mModel{M}$, amarga ing saben himpunan lengkap
-$\Gamma^*$, kita nduweni $\Gamma^* \Proves !A \lor \lnot !A$.
+ora bisa nggunakaké himpunan jangkep $\Gamma^* \supseteq \Gamma$
+kanggo mbangun modèl $\mModel{M}$, amarga ing saben himpunan jangkep
+$\Gamma^*$, kita nduwèni $\Gamma^* \Proves !A \lor \lnot !A$.
 
-Minangka gantine himpunan jangkep~$\Gamma^*$, kita bakal nggunakake
-pangerten himpunan formula kang prim:
+Minangka gantiné himpunan jangkep~$\Gamma^*$, kita bakal nggunakaké
+pangertèn himpunan formula kang prim:
 
 \begin{defn}\ollabel{defn:prime}
-  Himpunan !!{formula}s~$\Gamma$ iku \emph{prim} yen lan mung yen
+  Himpunan !!{formula}s~$\Gamma$ iku \emph{prim} yèn lan mung yèn
   \begin{enumerate}
-  \item\ollabel{defn:prime1} $\Gamma$ konsisten, yaiku $\Gamma \Proves/ \lfalse$;
-  \item\ollabel{defn:prime2} yen $\Gamma \Proves !A$, mula $!A \in \Gamma$; lan
-  \item\ollabel{defn:prime3} yen $!A \lor !B \in \Gamma$, mula $!A \in
+  \item\ollabel{defn:prime1} $\Gamma$ konsistèn, yaiku $\Gamma \Proves/ \lfalse$;
+  \item\ollabel{defn:prime2} yèn $\Gamma \Proves !A$, mula $!A \in \Gamma$; lan
+  \item\ollabel{defn:prime3} yèn $!A \lor !B \in \Gamma$, mula $!A \in
     \Gamma$ utawa $!B \in \Gamma$.
   \end{enumerate}
 \end{defn}
 
 \begin{lem}[Lema Lindenbaum]
-  \ollabel{lem:lindenbaum} Yen $\Gamma \Proves/ !A$, ana
+  \ollabel{lem:lindenbaum} Yèn $\Gamma \Proves/ !A$, ana
   $\Gamma^* \supseteq \Gamma$ kanthi $\Gamma^*$ prim lan
   $\Gamma^* \Proves/ !A$.
 \end{lem}
 
 \begin{proof}
-  Upamane $!B_1 \lor !C_1$, $!B_2 \lor !C_2$, \dots, iku enumerasi
-  kabeh !!{formula}s kang awujud~$!B \lor !C$. Kita bakal nemtokake
-  urutan himpunan !!{formula}s~$\Gamma_n$ kang mundhak, kanthi saben
-  $\Gamma_{n+1}$ ditetepake minangka $\Gamma_n$ bebarengan karo siji
+  Upamané $!B_1 \lor !C_1$, $!B_2 \lor !C_2$, \dots, iku enumerasi
+  kabèh !!{formula}s kang awujud~$!B \lor !C$. Kita bakal nemtokaké
+  rerangkèn himpunan !!{formula}s~$\Gamma_n$ kang mundhak, kanthi saben
+  $\Gamma_{n+1}$ ditetepaké minangka $\Gamma_n$ bebarengan karo siji
   !!{formula} anyar. $\Gamma^*$
-  bakal dadi gabungan kabeh~$\Gamma_n$. !!{formula}s anyar dipilih
+  bakal dadi gabungan kabèh~$\Gamma_n$. !!{formula}s anyar dipilih
   supaya $\Gamma^*$ prim lan tetep $\Gamma^* \Proves/ !A$.
-  Tegese, ing saben langkah kita kudu nemokake disjungsi kapisan
-  ~$!B_i \lor !C_i$ kanthi:
+  Tegesé, ing saben langkah kita kudu nemokaké disjungsi kapisan
+  $!B_i \lor !C_i$ kanthi:
   \begin{enumerate}
   \item\ollabel{gamma-1} $\Gamma_n \Proves !B_i \lor !C_i$
   \item\ollabel{gamma-2} $!B_i \notin \Gamma_n$ lan $!C_i \notin \Gamma_n$
   \end{enumerate}
-  Kita nambahake marang $\Gamma_n$ salah siji $!B_i$ yen
-  $\Gamma_n \cup \{!B_i\} \Proves/ !A$, utawa $!C_i$ yen ora.
-  Kita kudu nuduhake yen cara iki kasil. Sauntara, tetepa $i(n)$
+  Kita nambahaké marang $\Gamma_n$ salah siji $!B_i$ yèn
+  $\Gamma_n \cup \{!B_i\} \Proves/ !A$, utawa $!C_i$ yèn ora.
+  Kita kudu nuduhaké yèn cara iki kasil. Sauntara, tetepa $i(n)$
   minangka $i$ paling cilik kang nyukupi \olref{gamma-1}
   lan~\olref{gamma-2}.
   
@@ -72,79 +72,79 @@ pangerten himpunan formula kang prim:
   \[
   \Gamma_{n+1} = \begin{cases}
     \Gamma_n \cup \{!B_{i(n)}\} &
-    \text{yen $\Gamma_n \cup \{!B_{i(n)}\} \Proves/ !A$} \\
-    \Gamma_n \cup \{!C_{i(n)}\} & \text{yen ora}
+    \text{yèn $\Gamma_n \cup \{!B_{i(n)}\} \Proves/ !A$} \\
+    \Gamma_n \cup \{!C_{i(n)}\} & \text{yèn ora}
     \end{cases}
   \]
-  Yen $i(n)$ ora ditetepake, yaiku saben $\Gamma_n \Proves !B \lor !C$,
-  salah siji $!B \in \Gamma_n$ utawa $!C \in \Gamma_n$, kita nemtokake
+  Yèn $i(n)$ ora ditetepaké, yaiku saben $\Gamma_n \Proves !B \lor !C$,
+  salah siji $!B \in \Gamma_n$ utawa $!C \in \Gamma_n$, kita nemtokaké
   $\Gamma_{n+1} = \Gamma_n$. Saiki tetepa
   $\Gamma^* = \bigcup_{n=0}^\infty \Gamma_n$.
 
-  Sepisan, kita nuduhake yen kanggo kabeh $n$, $\Gamma_n \Proves/ !A$.
-  Kita nganggo induksi tumrap~$n$. Kanggo $n = 0$, pratelan iki
+  Sepisan, kita nuduhaké yèn kanggo kabèh $n$, $\Gamma_n \Proves/ !A$.
+  Kita nganggo induksi tumrap~$n$. Kanggo $n = 0$, pratélan iki
   bener miturut hipotesis teorema, yaiku $\Gamma \Proves/ !A$.
-  Kanggo $n>0$, kita kudu nuduhake yen $\Gamma_n \Proves/ !A$,
-  mula $\Gamma_{n+1} \Proves/ !A$. Yen $i(n)$ ora ditetepake,
-  $\Gamma_{n+1} = \Gamma_n$ lan ora ana kang kudu dibuktekake.
-  Mula upamane $i(n)$ ditetepake. Supaya prasaja, tetepa $i = i(n)$.
+  Kanggo $n>0$, kita kudu nuduhaké yèn $\Gamma_n \Proves/ !A$,
+  mula $\Gamma_{n+1} \Proves/ !A$. Yèn $i(n)$ ora ditetepaké,
+  $\Gamma_{n+1} = \Gamma_n$ lan ora ana kang kudu dibuktèkaké.
+  Mula upamané $i(n)$ ditetepaké. Supaya prasaja, tetepa $i = i(n)$.
   
-  Kita bakal mbuktekake kontrapositif pratelan iki. Upamane
+  Kita bakal mbuktèkaké kontrapositif pratélan iki. Upamané
   $\Gamma_{n+1} \Proves !A$. Miturut konstruksi,
-  $\Gamma_{n+1} = \Gamma_n \cup \{!B_i\}$ yen
-  $\Gamma_n \cup \{!B_i\} \Proves/ !A$, utawa yen ora,
+  $\Gamma_{n+1} = \Gamma_n \cup \{!B_i\}$ yèn
+  $\Gamma_n \cup \{!B_i\} \Proves/ !A$, utawa yèn ora,
   $\Gamma_{n+1} = \Gamma_n \cup \{!C_i\}$. Cetha ora bisa kang
   kapisan, amarga banjur $\Gamma_{n+1} \Proves/ !A$. Mula
   $\Gamma_n \cup \{!B_i\} \Proves !A$ lan
   $\Gamma_{n+1} = \Gamma_n \cup \{!C_i\}$. Miturut definisi $i(n)$,
-  kita nduweni $\Gamma _n \Proves !B_i \lor !C_i$.
-  Kita nduweni $\Gamma_n \cup \{!B_i\} \Proves !A$. Uga
+  kita nduwèni $\Gamma _n \Proves !B_i \lor !C_i$.
+  Kita nduwèni $\Gamma_n \cup \{!B_i\} \Proves !A$. Uga
   $\Gamma_{n+1} = \Gamma_n \cup \{!C_i\} \Proves !A$.
-  Mula $\Gamma_n \Proves !A$, kaya kang arep dituduhake.
+  Mula $\Gamma_n \Proves !A$, kaya kang arep dituduhaké.
 
-  Yen $\Gamma^* \Proves !A$, ana subhimpunan winates
+  Yèn $\Gamma^* \Proves !A$, ana subhimpunan winates
   $\Gamma' \subseteq \Gamma^*$ kanthi $\Gamma' \Proves !A$.
-  Saben $!D \in \Gamma'$ kudu ana ing $\Gamma_i$ kanggo sawenehing~$i$.
-Anggepen $n$ kang paling gedhe ing antarane indeks-indeks iku.
-  Amarga $\Gamma_i \subseteq \Gamma_n$ yen $i \le n$,
+  Saben $!D \in \Gamma'$ kudu ana ing $\Gamma_i$ kanggo sawenèhing~$i$.
+Anggepen $n$ kang paling gedhé ing antarané indèks-indèks iku.
+  Amarga $\Gamma_i \subseteq \Gamma_n$ yèn $i \le n$,
   $\Gamma' \subseteq \Gamma_n$. Nanging banjur $\Gamma_n \Proves !A$,
-  nalisir bukti ing ndhuwur yen $\Gamma_n \Proves/ !A$.
+  nalisir bukti ing ndhuwur yèn $\Gamma_n \Proves/ !A$.
 
-  Pungkasan, kita nuduhake yen $\Gamma^*$ prim, yaiku nyukupi syarat
+  Pungkasan, kita nuduhaké yèn $\Gamma^*$ prim, yaiku nyukupi syarat
   \olref{defn:prime1}, \olref{defn:prime2}, lan~\olref{defn:prime3}
   saka \olref{defn:prime}.
 
-  Sepisan, $\Gamma^* \Proves/ !A$, mula $\Gamma^*$ konsisten.
+  Sepisan, $\Gamma^* \Proves/ !A$, mula $\Gamma^*$ konsistèn.
   Dadi \olref{defn:prime1} kasembadan.
 
-  Saiki kita nuduhake yen $\Gamma^* \Proves !B \lor !C$, mula salah
-  siji $!B \in \Gamma^*$ utawa $!C \in \Gamma^*$. Iki mbuktekake
-  \olref{defn:prime3}, amarga yen $!B \lor !C \in \Gamma^*$,
-  uga $\Gamma^* \Proves !B \lor !C$. Mula upamane
+  Saiki kita nuduhaké yèn $\Gamma^* \Proves !B \lor !C$, mula salah
+  siji $!B \in \Gamma^*$ utawa $!C \in \Gamma^*$. Iki mbuktèkaké
+  \olref{defn:prime3}, amarga yèn $!B \lor !C \in \Gamma^*$,
+  uga $\Gamma^* \Proves !B \lor !C$. Mula upamané
   $\Gamma^* \Proves !B \lor !C$ nanging $!B \notin \Gamma^*$ lan
   $!C \notin \Gamma^*$. Amarga $\Gamma^* \Proves !B \lor !C$,
-  $\Gamma_n \Proves !B \lor !C$ kanggo sawenehing~$n$.
-  $!B \lor !C$ ana ing enumerasi kabeh disjungsi, upamane minangka
+  $\Gamma_n \Proves !B \lor !C$ kanggo sawenèhing~$n$.
+  $!B \lor !C$ ana ing enumerasi kabèh disjungsi, upamané minangka
   $!B_j \lor !C_j$. $!B_j \lor !C_j$ nyukupi sipat-sipat ing definisi
-  $i(n)$, yaiku $\Gamma_n \Proves !B_j \lor !C_j$, dene
+  $i(n)$, yaiku $\Gamma_n \Proves !B_j \lor !C_j$, déné
   $!B_j \notin \Gamma_n$ lan $!C_j \notin \Gamma_n$.
 Ing saben tahap, cacah disjungsi $!B_i \lor !C_i$ kang nyukupi
 syarat kasebut suda paling ora siji (amarga ing saben tahap kita
-nambahake salah siji $!B_i$ utawa $!C_i$).
-  Mula ing sawenehing tahap~$m$, kita bakal nduweni $j = i(m)$.
+nambahaké salah siji $!B_i$ utawa $!C_i$).
+  Mula ing sawenèhing tahap~$m$, kita bakal nduwèni $j = i(m)$.
   Nanging banjur salah siji $!B \in \Gamma_{m+1}$ utawa
-  $!C \in \Gamma_{m+1}$, nalisir asumsi yen $!B \notin \Gamma^*$
+  $!C \in \Gamma_{m+1}$, nalisir asumsi yèn $!B \notin \Gamma^*$
   lan $!C \notin \Gamma^*$.
 
-  Saiki upamane $\Gamma^* \Proves !B$. Mula $\Gamma^* \Proves !B \lor !B$.
-  Nanging kita lagi wae mbuktekake yen $\Gamma^* \Proves !B \lor !B$,
+  Saiki upamané $\Gamma^* \Proves !B$. Mula $\Gamma^* \Proves !B \lor !B$.
+  Nanging kita lagi waé mbuktèkaké yèn $\Gamma^* \Proves !B \lor !B$,
   mula $!B \in \Gamma^*$. Dadi $\Gamma^*$ nyukupi
-  ~\olref{defn:prime2} saka~\olref{defn:prime}.
+  \olref{defn:prime2} saka~\olref{defn:prime}.
 \end{proof}
 
 \begin{prob}
-Tuduhna yen $\Gamma \Proves/ \bot$, mula $\Gamma$ konsisten ing logika
-klasik, yaiku ana valuasi kang ndadekake kabeh formula ing~$\Gamma$ bener.
+Tuduhna yèn $\Gamma \Proves/ \bot$, mula $\Gamma$ konsistèn ing logika
+klasik, yaiku ana valuasi kang ndadèkaké kabèh formula ing~$\Gamma$ bener.
 \end{prob}
 
 \end{document}

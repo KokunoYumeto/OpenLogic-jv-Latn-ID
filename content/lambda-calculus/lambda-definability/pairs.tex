@@ -7,12 +7,12 @@
 \begin{document}
 
 \olfileid[jv]{lam}{ldf}{pai}
-\olsection{Pasangan lan Fungsi Sadurunge}
+\olsection{Pasangan lan Fungsi Sadurungé}
 
 \begin{defn}
 Pasangan saka $M$ lan $N$
 (ditulis $\tuple{M,N}$)
-ditetepake kaya mangkene:
+ditetepaké kaya mangkéné:
 \[
 \tuple{M,N} \ident \lambd[f][fMN].
 \]
@@ -20,24 +20,24 @@ ditetepake kaya mangkene:
   
 Miturut intuisi, pasangan iku
 fungsi kang nampa sawijining
-fungsi banjur ngetrapake
+fungsi banjur ngetrapaké
 fungsi mau marang rong unsur
 pasangan kasebut.
 Miturut gagasan iki, kita
-nduweni konstruktor kang
-nampa rong suku lan ngasilake
+nduwèni konstruktor kang
+nampa rong terma lan ngasilaké
 pasangan kang ngemot
-loro-lorone:
+loro-loroné:
 \[
   \fn{Pair} \ident \lambd[mn][\lambd[f][fmn]]
 \]
 Saka pasangan, kita uga
-perlu njupuk maneh
-unsur-unsure.
-Kanggo iku dibutuhake
+perlu njupuk manèh
+unsur-unsuré.
+Kanggo iku dibutuhaké
 rong fungsi pangakses
 kang nampa pasangan minangka
-argumen lan ngasilake
+argumèn lan ngasilaké
 unsur kapisan utawa kapindho:
 \begin{align*}
   \fn{Fst} & \ident \lambd[p][p(\lambd[mn][m])]\\
@@ -52,31 +52,31 @@ unsur kapisan utawa kapindho:
 
 Kanthi pasangan, saiki kita
 bisa !!{lambda define}
-fungsi sadurunge:
+fungsi sadurungé:
 \[
   \fn{Pred} \ident \lambd[n][\fn{Fst}(n (\lambd[p][\tuple{\fn{Snd}\, {p}, \fn{Succ}(\fn{Snd}\, {p})}]) \tuple{\num 0, \num 0})]
 \]
-Elinga yen $\num n\, f x$
+Élinga yèn $\num n\, f x$
 direduksi dadi $f^{n}(x)$;
-ing kene $f$ iku fungsi kang
+ing kéné $f$ iku fungsi kang
 nampa pasangan $p$ lan
-ngasilake pasangan anyar
+ngasilaké pasangan anyar
 kang ngemot unsur kapindho
-saka $p$ lan penerus
+saka $p$ lan panerus
 unsur kapindho kasebut;
 $x$ iku pasangan
 $\tuple{0,0}$.
-Mula asile
+Mula asilé
 $\tuple{0,0}$
-yen $n=0$, lan
+yèn $n=0$, lan
 $\tuple{\num{n-1}, \num n}$
-yen liyane.
+yèn liyané.
 Sawisé iku $\fn{Pred}$
-ngasilake unsur kapisan
+ngasilaké unsur kapisan
 saka pasangan asil.
 
-Pengurangan bisa ditetepake
-kanthi ngetrapake
+Pangurangan bisa ditetepaké
+kanthi ngetrapaké
 $\fn{Pred}$ marang $a$
 ping $b$:
 \[

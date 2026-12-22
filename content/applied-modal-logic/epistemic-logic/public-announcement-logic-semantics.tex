@@ -11,60 +11,60 @@
 
 \olsection{Semantik Logika Wara-Wara Umum}
 
-Model relasional kanggo logika wara-wara umum padha karo model ing
+Modèl relasional kanggo logika wara-wara umum padha karo modèl ing
 logika epistemik. Nanging, semantik operator wara-wara umum iku anyar.
 
 \begin{defn}\ollabel{defn:mmodels} \emph{Kabeneran !!a{formula}~$!A$
-  ing~$w$} sajroning~$\mModel M = \tuple{W, R, V}$, kang dinotasikake
-  $\mSat{M}{!A}[w]$, ditetepake kanthi induksi kaya mangkene:
+  ing~$w$} sajroning~$\mModel M = \tuple{W, R, V}$, kang dinotasikaké
+  $\mSat{M}{!A}[w]$, ditetepaké kanthi induksi kaya mangkéné:
   \begin{enumerate}
-  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ ora nate kelakon}.}{}
+  \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\mSat{M}{\lfalse}[w]$ ora naté kelakon}.}{}
   \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\mSat{M}{\ltrue}[w]$ tansah kelakon}.}{}
-  \item $\mSat{M}{p}[w]$ yen lan mung yen $w \in V(p)$
-  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+  \item $\mSat{M}{p}[w]$ yèn lan mung yèn $w \in V(p)$
+  \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat/{M}{!B}[w]$}.}{}
-  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+  \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$}.}{}
-  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
-    $\mSat{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$} (utawa loro-lorone).}{}
-  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+  \tagitem{prvOr}{\indcase{!A}{(!B \lor !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
+    $\mSat{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$} (utawa loro-loroné).}{}
+  \tagitem{prvIf}{\indcase{!A}{(!B \lif !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat/{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$}.}{}
-  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
-    $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-lorone kelakon,
-    utawa $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-lorone ora kelakon}.}{}
+  \tagitem{prvIff}{\indcase{!A}{(!B \liff !C)}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
+    $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-loroné kelakon,
+    utawa $\mSat{M}{!B}[w]$ lan $\mSat{M}{!C}[w]$ loro-loroné ora kelakon}.}{}
   \item\ollabel{defn:sub:mmodels-box}
-    \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
+    \indcase{!A}{\Knows_a !B}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
     $\mSat{M}{!B}[w']$ kanggo saben $w' \in W$ kang nyukupi $R_a ww'$}
   \item\ollabel{defn:sub:mmodels-pal}
-    \indcase{!A}{[!B] !C}{$\mSat{M}{\indfrm}[w]$ yen lan mung yen
-    $\mSat{M}{!B}[w]$ ngimplikasekake $\mSat{M \mid !B}{!C}[w]$}
+    \indcase{!A}{[!B] !C}{$\mSat{M}{\indfrm}[w]$ yèn lan mung yèn
+    $\mSat{M}{!B}[w]$ ngimplikasikaké $\mSat{M \mid !B}{!C}[w]$}
 
   
-  Ing kene $\mModel M \mid !B = \tuple{W', R', V'}$ ditetepake
-  kaya mangkene:
+  Ing kéné $\mModel M \mid !B = \tuple{W', R', V'}$ ditetepaké
+  kaya mangkéné:
   \begin{enumerate}
     \item $W' = \Setabs{ u \in W}{\mSat{M}{!B}[u]}$. Dadi donya-donya ing
       $\mModel M \mid !B$ yaiku donya-donya ing~$\mModel M$ kang $!B$
       bener.
     \item $R'_a = R_a \cap (W' \times W')$. Relasi aksesibilitas saben
-      agen mung diwatesi marang donya-donya kang isih ana ing~$W'$.
+      agèn mung diwatesi marang donya-donya kang isih ana ing~$W'$.
     \item $V'(p) = \Setabs{ u \in W'}{u \in V(p) }$. Mangkono uga,
       valuasi proposisional ing saben donya tetep padha. Iki
-      nglambangake gagasan yen prastawa informasi ora ngowahi nilai
-      kabeneran variabel proposisional.
+      nglambangaké gagasan yèn prastawa informasi ora ngowahi nilai
+      kabeneran variabèl proposisional.
   \end{enumerate}
   
   \end{enumerate} 
 \end{defn}
 
 Mula, ciri khas logika wara-wara umum yaiku kabeneran !!a{formula}
-ing~$\mModel M$ kadhang mung bisa ditemtokake kanthi ngrujuk marang
-model liyane saliyane~$\mModel M$ dhewe.
+ing~$\mModel M$ kadhang mung bisa ditemtokaké kanthi ngrujuk marang
+modèl liyané saliyané~$\mModel M$ dhéwé.
 
-Elinga uga yen semantik iki nganggep operator wara-wara minangka
-operator~$\Box$. Mula yen !!a{formula}~$!A$ ora bisa diwara-warake
+Élinga uga yèn semantik iki nganggep operator wara-wara minangka
+operator~$\Box$. Mula yèn !!a{formula}~$!A$ ora bisa diwara-waraké
 kanthi bener ing sawijining donya, $[!A] !B$ bener kanthi kosong ing
-donya iku, kaya kabeh !!{formula}s mawa $\Box$ kang bener ing titik pungkasan.
+donya iku, kaya kabèh !!{formula}s mawa $\Box$ kang bener ing titik pungkasan.
 
 \begin{figure}
   \begin{center}
@@ -91,41 +91,36 @@ donya iku, kaya kabeh !!{formula}s mawa $\Box$ kang bener ing titik pungkasan.
      
     \end{tikzpicture}
   \end{center}
-  \caption{Sadurunge lan sawise wara-wara umum babagan $p$.}
+  \caption{Sadurungé lan sawisé wara-wara umum babagan $p$.}
   \ollabel{fig:announcement-example}
 \end{figure}
 
-Wara-wara umum babagan !!a{formula} bisa dianggep nyilikake model,
-utawa matesi model marang donya-donya kang !!{formula} mau bener.
-\olref{fig:announcement-example} menehi tuladha akibat saka
-wara-wara umum babagan~$p$. Ing model iku, agen~$b$ dadi ngerti
-yen~$p$ amarga wara-wara mau, dene agen~$a$ wis ngerti pratelan iki sadurunge wara-wara
-(amarga $a$ wis ngerti yen~$p$ bener).
+Wara-wara umum babagan !!a{formula} bisa dianggep nyilikaké modèl,
+utawa matesi modèl marang donya-donya kang !!{formula} mau bener.
+\olref{fig:announcement-example} mènèhi tuladha akibat saka
+wara-wara umum babagan~$p$. Ing modèl iku, agèn~$b$ dadi ngerti
+yèn~$p$ amarga wara-wara mau, déné agèn~$a$ wis ngerti pratélan iki sadurungé wara-wara
+(amarga $a$ wis ngerti yèn~$p$ bener).
 
-Luwih resmi, kita duwe $\mSat{M}{\lnot \Knows_b p}[w_1]$, nanging
+Luwih resmi, kita duwé $\mSat{M}{\lnot \Knows_b p}[w_1]$, nanging
 $\mSat{M
 \mid p}{\Knows_b p}[w'_1]$. Mula $\mSat{M}{[p] \Knows_b
-p}[w_1]$. Nanging, kita uga bisa nyatakake akibat wara-wara kang
-luwih kuwat. Nyatane,
-$\mSat{M}{[p]\CKnows_{\{a,b\}} p}[w_1]$. Tegese, sawise $p$
-diwara-warake, pratelan iku dadi \emph{kawruh umum}.
+p}[w_1]$. Nanging, kita uga bisa nyatakaké akibat wara-wara kang
+luwih kuwat. Nyatané,
+$\mSat{M}{[p]\CKnows_{\{a,b\}} p}[w_1]$. Tegesé, sawisé $p$
+diwara-waraké, pratélan iku dadi \emph{kawruh umum}.
 
 Nanging, apa iki uga kelakon ing saben kasus? Apa wara-wara kang bener
-babagan~$!A$ \emph{tansah} ndadekake $!A$ dadi kawruh umum? Wangsulane,
-kang bisa wae ngagetake, ora. Nyatane, ana !!{formula}s kang bisa
-diwara-warake kanthi bener nanging dadi ora bener sawise diwara-warake.
-Contone, delengen akibat wara-wara babagan $p \land \lnot \Knows_b p$
-ing~$w_1$ ing \olref{fig:announcement-example}. Satemene,
+babagan~$!A$ \emph{tansah} ndadèkaké $!A$ dadi kawruh umum? Wangsulané,
+kang bisa waé ngagetaké, ora. Nyatané, ana !!{formula}s kang bisa
+diwara-waraké kanthi bener nanging dadi ora bener sawisé diwara-waraké.
+Tuladhané, delengen akibat wara-wara babagan $p \land \lnot \Knows_b p$
+ing~$w_1$ ing \olref{fig:announcement-example}. Satemené,
 $\mModel M \mid p$ lan $\mModel M \mid (p \land \lnot \Knows_b p)$
-ora padha: model kapindho uga nyingkirake donya ing sisih ndhuwur.
+iku modèl kang padha.
 Nanging, kaya kang wis dicathet, $\mSat{M \mid p}{\Knows_b
-p}[w'_1]$. Ing model kapindho, agen b uga mung bisa ngakses donya
-wiwitan, mula dheweke tetep ngerti pratelan atom kasebut. Dadi,
-\[
-\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
-(p \land \lnot \Knows_b p)}[w'_1],
-\]
-mula iki !!a{formula} kang
-dadi ora bener sawise diwara-warake.
+p}[w'_1]$. Mula, $\mSat{M \mid (p \land \lnot \Knows_b p)}{\lnot
+(p \land \lnot \Knows_b p)}[w'_1]$, dadi iki !!a{formula} kang
+dadi ora bener sawisé diwara-waraké.
 
 \end{document}

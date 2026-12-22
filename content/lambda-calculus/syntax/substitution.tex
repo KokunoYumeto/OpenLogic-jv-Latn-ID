@@ -10,30 +10,30 @@
 \olsection{Substitusi}
 
 \begin{explain}
-Variabel bebas iku rujukan marang variabel
-ing lingkungan, mula ana gunane yen kita
-nggunakake biji tartamtu kanggo ngganti
-variabel bebas. Umpamane, kita bisa
+Variabèl bébas iku rujukan marang variabèl
+ing lingkungan, mula ana gunané yèn kita
+nggunakaké biji tartamtu kanggo ngganti
+variabèl bébas. Upamané, kita bisa
 ngganti $f$ ing $\lambd[x][f x]$
-nganggo suku tartamtu, kayata fungsi
-identitas $\lambd[y][y]$. Asile
+nganggo terma tartamtu, kayata fungsi
+identitas $\lambd[y][y]$. Asilé
 $\lambd[x][(\lambd[y][y]) x]$.
-Proses ngganti variabel bebas nganggo
-suku lambda diarani substitusi.
+Prosès ngganti variabèl bébas nganggo
+terma lambda diarani substitusi.
 \end{explain}
 
 \begin{defn}[Substitusi] \ollabel{defn:substitution}
-  \emph{Substitusi} suku $N$ kanggo
-  variabel $x$ ing suku $M$,
-  $\Subst{M}{N}{x}$, ditetepake
-  kanthi induktif kaya mangkene:
+  \emph{Substitusi} terma $N$ kanggo
+  variabèl $x$ ing terma $M$,
+  $\Subst{M}{N}{x}$, ditetepaké
+  kanthi induktif kaya mangkéné:
   \begin{enumerate}
     \item $\Subst{x}{N}{x} = N$. \ollabel{defn:substitution-1} 
-    \item $\Subst{y}{N}{x}  = y$ yen $x \neq y$. \ollabel{defn:substitution-2} 
+    \item $\Subst{y}{N}{x}  = y$ yèn $x \neq y$. \ollabel{defn:substitution-2} 
     \item $\Subst{PQ}{N}{x}  = (\Subst{P}{N}{x}) (\Subst{Q}{N}{x})$.
       \ollabel{def:substitution-3}
     \item $\Subst{(\lambd[y][P])}{N}{x} = \lambd[y][\Subst{P}{N}{x}]$,
-      yen $x \neq y$ lan $y \notin \FV{N}$; saliyané iku ora katetepake.
+      yèn $x \neq y$ lan $y \notin \FV{N}$; saliyané iku ora katetepaké.
       \ollabel{defn:substitution-4}
   \end{enumerate}
 \end{defn}
@@ -41,33 +41,33 @@ suku lambda diarani substitusi.
 \begin{explain}
 Ing \olref{defn:substitution}\olref{defn:substitution-4},
 syarat $x \neq y$ njaga supaya
-muncule variabel~$x$ kang \emph{kaiket}
-ing~$M$ ora diganti dening~$N$.
-Umpamane, substitusi
+munculé variabèl~$x$ kang \emph{kaiket}
+ing~$M$ ora diganti déning~$N$.
+Upamané, substitusi
 $\Subst{\lambd[x][x]}{y}{x}$
 asil kang dikarepaké dudu $\lambd[x][y]$,
 nanging tetep $\lambd[x][x]$.
 
 Nalika nyubstitusi $N$ kanggo~$x$ ing
-$\lambd[y][P]$, kita uga mbutuhake
-$y \notin \FV{N}$. Umpamane,
+$\lambd[y][P]$, kita uga mbutuhaké
+$y \notin \FV{N}$. Upamané,
 kita ora bisa nyubstitusi $y$ kanggo $x$
 ing $\lambd[y][x]$, yaiku
 $\Subst{\lambd[y][x]}{y}{x}$,
-amarga iku bakal ngasilake
-$\lambd[y][y]$, suku kang makili
-fungsi kang nampa argumen lan
-langsung mbalekake argumen iku.
+amarga iku bakal ngasilaké
+$\lambd[y][y]$, terma kang makili
+fungsi kang nampa argumèn lan
+langsung mbalèkaké argumèn iku.
 Nanging $\lambd[y][x]$ makili
-fungsi kang tansah mbalekake suku~$x$
-(utawa apa wae kang dirujuk dening $x$).
-Mula asil kang kita karepake yaiku
-fungsi kang nampa argumen,
-nglirwakake argumen iku, lan
-mbalekake variabel lingkungan~$y$.
-Kanggo nindakake iki kanthi bener,
-kita kudu luwih dhisik ngganti jeneng
-variabel~$y$ kang kaiket.
+fungsi kang tansah mbalèkaké terma~$x$
+(utawa apa waé kang dirujuk déning $x$).
+Mula asil kang kita karepaké yaiku
+fungsi kang nampa argumèn,
+nglirwakaké argumèn iku, lan
+mbalèkaké variabèl lingkungan~$y$.
+Kanggo nindakaké iki kanthi bener,
+kita kudu luwih dhisik ``ngganti jeneng''
+variabèl~$y$ kang kaiket.
 \end{explain}
 
 \begin{prob}
@@ -80,23 +80,23 @@ variabel~$y$ kang kaiket.
 \end{prob}
 
 \begin{thm} \ollabel{thm:notinfv}
-  Yen $x \notin \FV{M}$, mula
+  Yèn $x \notin \FV{M}$, mula
   $\FV{\Subst{M}{N}{x}} = \FV{M}$
-  yen sisih kiwane katetepake.
+  yèn sisih kiwané katetepaké.
 \end{thm}
 
 \begin{proof}
   Kanthi induksi tumrap pambentukan $M$.
   \begin{enumerate}
-  \item $M$ iku variabel: latihan.
-  \item $M$ awujud $(PQ)$: latihan.
+  \item $M$ iku variabèl: gladhèn.
+  \item $M$ awujud $(PQ)$: gladhèn.
   \item $M$ awujud $\lambd[y][P]$.
     Amarga
     $\Subst{\lambd[y][P]}{N}{x}$
-    katetepake, asile
+    katetepaké, asilé
     $\lambd[y][\Subst{P}{N}{x}]$.
     Mula $\Subst{P}{N}{x}$
-  kudu katetepake. Kajaba iku,
+  kudu katetepaké. Kajaba iku,
   $x \neq y$ lan $x \notin \FV{Q}$.
     Dadi:
     \begin{multline*}
@@ -118,34 +118,34 @@ variabel~$y$ kang kaiket.
 \end{prob}
 
 \begin{thm} \ollabel{thm:infv}
-  Yen $x \in \FV{M}$, mula
+  Yèn $x \in \FV{M}$, mula
   $\FV{\Subst{M}{N}{x}} = (\FV{M} \setminus
-  \{x\}) \cup \FV{N}$, yen sisih kiwane
-  katetepake.
+  \{x\}) \cup \FV{N}$, yèn sisih kiwané
+  katetepaké.
 \end{thm}
 
 \begin{proof}
   Kanthi induksi tumrap pambentukan $M$.
   \begin{enumerate}
-  \item $M$ iku variabel: latihan.
+  \item $M$ iku variabèl: gladhèn.
   \item $M$ awujud $PQ$: Amarga
-    $\Subst{(PQ)}{N}{y}$ katetepake,
-    asile mesthi
+    $\Subst{(PQ)}{N}{y}$ katetepaké,
+    asilé mesthi
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$,
-    lan substitusi ing loro-lorone
-    subsuku katetepake. Saka
-    $x \in \FV{PQ}$, oleh
+    lan substitusi ing loro-loroné
+    subsuku katetepaké. Saka
+    $x \in \FV{PQ}$, olèh
     $x \in \FV{P}$ utawa
-    $x \in \FV{Q}$, utawa loro-lorone.
-    Sisa buktine dadi latihan.
+    $x \in \FV{Q}$, utawa loro-loroné.
+    Sisa buktiné dadi gladhèn.
   \item $M$ awujud $\lambd[y][P]$.
     Amarga $\Subst{\lambd[y][P]}{N}{x}$
-    katetepake, asile mesthi
+    katetepaké, asilé mesthi
     $\lambd[y][\Subst{P}{N}{x}]$,
-    kanthi $\Subst{P}{N}{x}$ katetepake,
+    kanthi $\Subst{P}{N}{x}$ katetepaké,
     $x \neq y$ lan $y \notin \FV{N}$.
     Kajaba iku, amarga $y \in \FV{\lambd[x][P]}$,
-    uga oleh $y \in \FV{P}$.
+    uga olèh $y \in \FV{P}$.
     Mula:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
@@ -168,29 +168,29 @@ variabel~$y$ kang kaiket.
 
 \begin{thm}\ollabel{thm:clr}
   $x \notin \FV{\Subst{M}{N}{x}}$
-  yen sisih tengene katetepake
+  yèn sisih tengené katetepaké
   lan $x \notin \FV{N}$.
 \end{thm}
 
 \begin{proof}
-  Latihan.
+  Gladhèn.
 \end{proof}
 
 \begin{prob}
-  Buktikna \olref[lam][syn][sub]{thm:clr}.
+  Buktèkna \olref[lam][syn][sub]{thm:clr}.
 \end{prob}
 
 
 \begin{thm}\ollabel{thm:inv}
-  Yen $\Subst{M}{y}{x}$ katetepake
+  Yèn $\Subst{M}{y}{x}$ katetepaké
   lan $y \notin \FV{M}$,
   mula $\Subst{\Subst{M}{y}{x}}{x}{y} = M$.
 \end{thm}
 
 \begin{proof}
-  Gunakake induksi tumrap pambentukan $M$.
+  Gunakaké induksi tumrap pambentukan $M$.
   \begin{enumerate}
-  \item $M$ iku variabel $z$: latihan.
+  \item $M$ iku variabèl $z$: gladhèn.
   \item $M$ awujud $(PQ)$. Mula:
     \begin{align*}
       \Subst{\Subst{(PQ)}{y}{x}}{x}{y}
@@ -200,8 +200,8 @@ variabel~$y$ kang kaiket.
     \end{align*}
   \item $M$ awujud $\lambd[z][N]$.
     Amarga $\Subst{\lambd[z][N]}{y}{x}$
-    katetepake,
-    kita ngerti yen $z \neq y$. Dadi:
+    katetepaké,
+    kita ngerti yèn $z \neq y$. Dadi:
     \begin{align*}
       \Subst{\Subst{(\lambd[z][N])}{y}{x}}{x}{y}\\
       & = \Subst{(\lambd[z][\Subst{N}{y}{x}])}{x}{y} \\

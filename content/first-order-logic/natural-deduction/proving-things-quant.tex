@@ -11,21 +11,21 @@
 \olsection{\usetoken{P}{derivation} kanthi Kuantor}
 
 \begin{ex}
-Nalika nangani kuantor, kita kudu mesthekake supaya ora nerak syarat
-eigenvariabel, lan kadhangkala iki mbutuhake kita ngowahi urutan
-panrapan inferensi tartamtu. Umume, luwih gampang yen kita nyoba
-nangani luwih dhisik aturan kang kaiket dening syarat eigenvariabel
+Nalika nangani kuantor, kita kudu mesthèkaké supaya ora nerak syarat
+eigenvariabèl, lan kadhangkala iki mbutuhaké kita ngowahi urutan
+panrapan inferènsi tartamtu. Umumé, luwih gampang yèn kita nyoba
+nangani luwih dhisik aturan kang kaiket déning syarat eigenvariabèl
 (aturan-aturan iki bakal ana ing sisih ngisor bukti kang wis rampung).
 
-Ayo ndeleng carane menehi !!a{derivation} saka !!{formula}
+Ayo ndeleng carané mènèhi !!a{derivation} saka !!{formula}
 $\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$.
-Kaya lumrahe, kita miwiti kanthi nulis
+Kaya lumrahé, kita miwiti kanthi nulis
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
-Kita miwiti kanthi nulis apa kang dibutuhake supaya langkah pungkasan
-nduweni dhasar miturut aturan \Intro{\lif}.
+Kita miwiti kanthi nulis apa kang dibutuhaké supaya langkah pungkasan
+nduwèni dhasar miturut aturan \Intro{\lif}.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \DeduceC{$\lnot \lforall[x][!A(x)]$}
@@ -35,7 +35,7 @@ nduweni dhasar miturut aturan \Intro{\lif}.
 Amarga ora ana aturan kang cetha bisa ditrapaké kanggo
 $\lnot \lforall[x][!A(x)]$, kita nata !!{derivation} supaya bisa
 nggunakaké aturan \Elim{\lexists}. Ing kéné kita kudu nggatèkaké
-syarat eigenvariabel lan milih konstanta kang ora katon ing
+syarat eigenvariabèl lan milih konstanta kang ora katon ing
 $\lexists[x][!A(x)]$ utawa ing asumsi apa waé kang dadi dhasaré.
 (Nanging amarga ora ana !!{constant}s kang katon, pilihan apa waé bisa.)
 \begin{prooftree}
@@ -48,11 +48,11 @@ $\lexists[x][!A(x)]$ utawa ing asumsi apa waé kang dadi dhasaré.
 \UnaryInfC{$\lexists[x][\lnot !A(x)] \lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 Supaya $\lnot \lforall[x][!A(x)]$ bisa diderivasi, kita bakal nyoba
-nggunakake aturan \Intro{\lnot}: iki mbutuhake supaya kontradiksi bisa
-diderivasi, bisa uga kanthi nggunakake $\lforall[x][!A(x)]$ minangka
-asumsi tambahan. Mesthi wae, kontradiksi iki bisa nyakup asumsi
-$\lnot !A(a)$ kang bakal dibubarake dening inferensi
-\Elim{\lexists}. Kita bisa nata bukti kaya mangkene:
+nggunakaké aturan \Intro{\lnot}: iki mbutuhaké supaya kontradiksi bisa
+diderivasi, bisa uga kanthi nggunakaké $\lforall[x][!A(x)]$ minangka
+asumsi tambahan. Mesthi waé, kontradiksi iki bisa nyakup asumsi
+$\lnot !A(a)$ kang bakal dibubaraké déning inferènsi
+\Elim{\lexists}. Kita bisa nata bukti kaya mangkéné:
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}, \Discharge{\lforall[x][!A(x)]}{3}$}
@@ -64,11 +64,11 @@ $\lnot !A(a)$ kang bakal dibubarake dening inferensi
 \DischargeRule{\Intro{\lif}}{1}
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
-Katone kita wis meh ngasilake kontradiksi. Aturan kang paling gampang
-ditrapake yaiku \Elim{\lforall}, kang ora nduweni syarat
-eigenvariabel. Amarga kita bisa ngganti $x$ kang dikuantifikasi
-universal nganggo sembarang terma, luwih trep yen kita
-tetep nggunakake~$a$ supaya bisa nggayuh kontradiksi.
+Katoné kita wis mèh ngasilaké kontradiksi. Aturan kang paling gampang
+ditrapaké yaiku \Elim{\lforall}, kang ora nduwèni syarat
+eigenvariabèl. Amarga kita bisa ngganti $x$ kang dikuantifikasi
+universal nganggo sembarang terma, luwih trep yèn kita
+tetep nggunakaké~$a$ supaya bisa nggayuh kontradiksi.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -85,34 +85,34 @@ tetep nggunakake~$a$ supaya bisa nggayuh kontradiksi.
 \UnaryInfC{$\lexists[x][\lnot !A(x)]\lif \lnot \lforall[x][!A(x)]$}
 \end{prooftree}
 
-Ing tahap iki, mligine nalika nangani kuantor, kita kudu mriksa maneh
-manawa syarat eigenvariabel ora dilanggar. Amarga siji-sijine aturan
-kang kita trapake lan kena syarat eigenvariabel yaiku
-\Elim{\exists}, lan eigenvariabel~$a$ ora ana ing
-asumsi apa waé kang dadi gandhèngané inferensi iku,
+Ing tahap iki, mliginé nalika nangani kuantor, kita kudu mriksa manèh
+manawa syarat eigenvariabèl ora dilanggar. Amarga siji-sijiné aturan
+kang kita trapaké lan kena syarat eigenvariabèl yaiku
+\Elim{\exists}, lan eigenvariabèl~$a$ ora ana ing
+asumsi apa waé kang dadi gandhèngané inferènsi iku,
 mula iki !!{derivation} kang bener.
 \end{ex}
 
 \begin{ex}
-Kadhangkala !!a{formula} bisa diderivasi saka !!{formula}s liyane.
-Ing kasus iki bisa ana asumsi kang durung dibubarake. Mula kita kudu
+Kadhangkala !!a{formula} bisa diderivasi saka !!{formula}s liyané.
+Ing kasus iki bisa ana asumsi kang durung dibubaraké. Mula kita kudu
 nyathet asumsi-asumsi kasebut uga ancas pungkasan.
 
-Ayo ndeleng carane menehi !!a{derivation} saka !!{formula}
+Ayo ndeleng carané mènèhi !!a{derivation} saka !!{formula}
 $\lexists[x][!C(x,b)]$ adhedhasar asumsi $\lexists[x][(!A(x)
 \land !B(x))]$ lan $\lforall[x][(!B(x) \lif !C(x,b))]$.
-Kaya lumrahe, kita nulis kesimpulan ing sisih ngisor.
+Kaya lumrahé, kita nulis kesimpulan ing sisih ngisor.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-Kita duwe rong premis kang bisa digunakake. Kanggo nggunakake premis
-kapisan, yaiku nyoba nemokake !!a{derivation} saka
+Kita duwé rong premis kang bisa digunakaké. Kanggo nggunakaké premis
+kapisan, yaiku nyoba nemokaké !!a{derivation} saka
 $\lexists[x][!C(x, b)]$ adhedhasar $\lexists[x][(!A(x)
-  \land !B(x))]$, kita bakal nggunakake aturan \Elim{\lexists}.
-Amarga ana syarat eigenvariabel, aturan iki kita trapaké luwih dhisik.
-Kita éntuk wit ing ngisor iki.
+  \land !B(x))]$, kita bakal nggunakaké aturan \Elim{\lexists}.
+Amarga ana syarat eigenvariabèl, aturan iki kita trapaké luwih dhisik.
+Kita entuk wit ing ngisor iki.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) \land !B(a)}{1}$}
@@ -120,8 +120,8 @@ Kita éntuk wit ing ngisor iki.
 \DischargeRule{\Elim{\lexists}}{1}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-Rong asumsi kang kita gunakake padha-padha ngemot~$!B$. Ing tahap iki
-bisa migunani yen \Elim{\land} ditrapake kanggo misahake~$!B(a)$.
+Rong asumsi kang kita gunakaké padha-padha ngemot~$!B$. Ing tahap iki
+bisa migunani yèn \Elim{\land} ditrapaké kanggo misahaké~$!B(a)$.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x)])$}
 \AxiomC{$\Discharge{!A(a)
@@ -133,11 +133,11 @@ bisa migunani yen \Elim{\land} ditrapake kanggo misahake~$!B(a)$.
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
 
-Asumsi kapindho kang bisa digunakake yaiku~$\lforall[x][(!B(x) \lif
-  !C(x,b))]$. Amarga ora ana syarat eigenvariabel, kita bisa
+Asumsi kapindho kang bisa digunakaké yaiku~$\lforall[x][(!B(x) \lif
+  !C(x,b))]$. Amarga ora ana syarat eigenvariabèl, kita bisa
 ngganti $x$ nganggo !!{constant}~$a$ liwat \Elim{\lforall} kanggo
-ngasilake $!B(a) \lif !C(a, b)$. Saiki kita duwe $!B(a) \lif !C(a,b)$
-lan $!B(a)$. Langkah sabanjure yaiku panrapan langsung saka aturan
+ngasilaké $!B(a) \lif !C(a, b)$. Saiki kita duwé $!B(a) \lif !C(a,b)$
+lan $!B(a)$. Langkah sabanjuré yaiku panrapan langsung saka aturan
 \Elim{\lif}.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
@@ -155,7 +155,7 @@ lan $!B(a)$. Langkah sabanjure yaiku panrapan langsung saka aturan
 \insertBetweenHyps{\hspace{-5em}}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-Wis cedhak banget!{} Siji panrapan \Intro{\lexists} maneh lan kita
+Wis cedhak banget!{} Siji panrapan \Intro{\lexists} manèh lan kita
 wis nggayuh ancas.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
@@ -174,8 +174,8 @@ wis nggayuh ancas.
 \insertBetweenHyps{\hspace{-5em}}
 \BinaryInfC{$\lexists[x][!C(x,b)]$}
 \end{prooftree}
-Amarga ing saben langkah kita wis mesthekake manawa syarat
-eigenvariabel ora dilanggar, kita bisa yakin yen iki !!{derivation}
+Amarga ing saben langkah kita wis mesthèkaké manawa syarat
+eigenvariabèl ora dilanggar, kita bisa yakin yèn iki !!{derivation}
 kang bener.
 \end{ex}
 
@@ -183,13 +183,13 @@ kang bener.
 Wènèhana !!a{derivation} saka !!{formula}
 $\lnot\lforall[x][!A(x)]$ adhedhasar asumsi $\lforall[x][!A(x)]
 \lif \lexists[y][!B(y)]$ lan $\lnot\lexists[y][!B(y)]$.
-Kaya lumrahe, kita nulis !!{formula} sasaran ing sisih ngisor.
+Kaya lumrahé, kita nulis !!{formula} sasaran ing sisih ngisor.
 \begin{prooftree}
 \AxiomC{}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-Larik pungkasan !!{derivation} iku negasi, mula ayo nyoba nggunakake
-\Intro{\lnot}. Iki mbutuhake kita nemokake cara kanggo !!{derive}
+Larik pungkasan !!{derivation} iku negasi, mula ayo nyoba nggunakaké
+\Intro{\lnot}. Iki mbutuhaké kita nemokaké cara kanggo !!{derive}
 kontradiksi.
 \begin{prooftree}
 \AxiomC{$\Discharge{\lforall[x][!A(x)]}{1}$}
@@ -197,11 +197,11 @@ kontradiksi.
 \DischargeRule{\Intro{\lnot}}{1}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-Nganti kene kabeh lumaku becik. Kita bisa nggunakake \Elim{\lforall},
+Nganti kéné kabèh lumaku becik. Kita bisa nggunakaké \Elim{\lforall},
 nanging durung cetha apa aturan iku bakal mbantu nggayuh ancas.
-Mula, ayo nggunakake salah siji asumsi kita.
+Mula, ayo nggunakaké salah siji asumsi kita.
 $\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$ bebarengan karo
-$\lforall[x][!A(x)]$ ngidini kita nggunakake aturan \Elim{\lif}.
+$\lforall[x][!A(x)]$ ngidini kita nggunakaké aturan \Elim{\lif}.
 \begin{prooftree}
 \AxiomC{$\lforall[x][!A(x)] \lif \lexists[y][!B(y)]$}
 \AxiomC{$\Discharge{\lforall[x][!A(x)]}{1}$}
@@ -211,8 +211,8 @@ $\lforall[x][!A(x)]$ ngidini kita nggunakake aturan \Elim{\lif}.
 \DischargeRule{\Intro{\lnot}}{1}
 \UnaryInfC{$\lnot\lforall[x][!A(x)]$}
 \end{prooftree}
-Saiki isih ana siji asumsi pungkasan kang bisa digunakake, lan
-katone asumsi iki bakal mbantu kita nggayuh kontradiksi liwat
+Saiki isih ana siji asumsi pungkasan kang bisa digunakaké, lan
+katoné asumsi iki bakal mbantu kita nggayuh kontradiksi liwat
 \Elim{\lnot}.
 \begin{prooftree}
 \AxiomC{$\lnot\lexists[y][!B(y)]$}
@@ -228,7 +228,7 @@ katone asumsi iki bakal mbantu kita nggayuh kontradiksi liwat
 \end{ex}
 
 \begin{prob}
-Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
+Wènèhana !!{derivation}s kang nuduhaké prakara-prakara iki:
 \begin{enumerate}
 \item $\Proves (\lforall[x][!A(x)] \land \lforall[y][!B(y)]) \lif
 \lforall[z][(!A(z) \land !B(z))]$.
@@ -243,7 +243,7 @@ Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
 \end{prob}
 
 \begin{prob}
-Wènèhana !!{derivation}s kang nuduhake prakara-prakara iki:
+Wènèhana !!{derivation}s kang nuduhaké prakara-prakara iki:
 \begin{enumerate}
 \item $\Proves \lnot\lforall[x][!A(x)] \lif \lexists[x][\lnot!A(x)]$.
 \item $(\lforall[x][!A(x)] \lif !B) \Proves \lexists[y][(!A(y) \lif !B)]$.

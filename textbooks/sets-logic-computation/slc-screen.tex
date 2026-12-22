@@ -1,33 +1,43 @@
-\input{olpkit-before-class}
-\def\OLPScreenEdition{1}
+% slc-screen.tex
+
+% driver file slc-screen.tex to produce the Sets, Logic, Computation
+% textbook on with same type block as in printed version, but with
+% on-screen features (color, links, etc).
+
+% options for babel, as in the SLC driver of this localization
+\PassOptionsToPackage{provide=*}{babel}
 \documentclass[screen]{../../../../sty/open-logic-book}
 
 \usepackage[all]{nowidow}
 
-\definecolor{OLPcolor}{RGB}{151,86,7}
+\definecolor{OLPcolor}{RGB}{248,154,14}
 \definecolor{OLPdkcolor}{RGB}{104,65,6}
 \definecolor{OLPltcolor}{RGB}{248,203,137}
 
 \def\oljobname{slc}
 
+% \olpath has to point to the location of the OLP main
+% directory/folder. We're compiling from subdirectory
+% courses/sets-logic-computation/, so the main directory is two
+% levels up.
+
 \newcommand{\olpath}{../../../..}
+
+\newcommand*{\ollangid}{jv}
+\newcommand*{\ollanguage}{javanese}
 
 % load all the Open Logic definitions. This will also load the
 % local definitions in open-logic-sample-config.sty
 
-\input{olpkit-before-olp}
 \input{\olpath/sty/open-logic.sty}
-\input{slc-layout.sty}
 
-\usepackage[toc,style=index]{glossaries}
+% `glossaries` must come after `hyperref` (loaded by `open-logic.sty`),
+% or the links to the glossary entries have no targets
+
+\usepackage[nonumberlist,toc,style=index]{glossaries}
 \makeglossaries
-\input{olpkit-after-olp}
 
 \input{slc-metadata}
-\input{slc-displays.sty}
-% Clear the descender of the subtitle above the portrait panel.
-\patchcmd{\OLPscreencover}{\vspace*{1cm}}{\vspace*{.48cm}}{}{\PackageError{OpenLogic}{Unknown cover subtitle position}{}}
-\patchcmd{\OLPscreencover}{\vspace*{1.7cm}}{\vspace*{1.53cm}}{}{\PackageError{OpenLogic}{Unknown cover top position}{}}
 
 % we want all the problems deferred to the very end
 
@@ -39,27 +49,23 @@
 
 % end preamble
 
-\makeatletter
-% The screen book has consecutive leaves. Ignore the print-only verso step.
-\def\slcSkipVersoTest\ifodd\value#1\stepcounter#2\fi{}
-\AtBeginDocument{\def\cleartoverso{\clearpage\@ifnextchar\ifodd{\slcSkipVersoTest}{}}}
-\makeatother
-\input{slc-production}
-\renewcommand*{\olpCoverPortraitWidth}{0.218}
-\renewcommand*{\olpCoverPortraitSpacing}{0.218}
+% the translated title needs a smaller title font on the cover than the English one (Richard sets
+% 40pt/45pt on his IC screen cover); size from tb7/jv/COVER_FONTS.tsv
+\renewcommand*{\OLPtitlecoverfont}{\fontsize{40pt}{45pt}\sffamily\bfseries}
+
 \begin{document}
 \raggedbottom
 
-\OLPscreencover{\hfill\hspace{\olpCoverPortraitSpacing\textwidth}\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\hfill{}
+\OLPscreencover{\hfill\hspace{.29\textwidth}\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/cantor-circle.pdf}\hfill{}
 
 \hfill{}
-\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
-\hfil\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\hfil{}
-\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/goedel-circle.pdf}
+\hfil\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/turing-circle.pdf}\hfil{}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/skolem-circle.pdf}
 \hfill{}
 
 \hfill{}
-\includegraphics[width=\olpCoverPortraitWidth\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\hspace{\olpCoverPortraitSpacing\textwidth}\hfill{}
+\includegraphics[width=.29\textwidth]{\olpath/assets/portraits/noether-circle.pdf}\hspace{.29\textwidth}\hfill{}
 }
 
 % Now load the actual text

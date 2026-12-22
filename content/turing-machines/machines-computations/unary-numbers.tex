@@ -10,21 +10,21 @@
 \olsection{Representasi Wilangan kanthi Siji Simbol}
 
 \begin{explain}
-Mesin Turing makarya nganggo rerangken simbol kang ditulis
-ing pitane. Gumantung marang alfabet kang digunakake mesin
-Turing, rerangken simbol iki bisa nggambarake maneka masukan
+Mesin Turing makarya nganggo rerangkèn simbol kang ditulis
+ing pitané. Gumantung marang alfabèt kang digunakaké mesin
+Turing, rerangkèn simbol iki bisa nggambaraké manéka masukan
 lan asil. Kang mesthi wigati yaiku mesin Turing kang
 ngitung fungsi \emph{aritmetika}, yaiku fungsi ing wilangan
-asli. Cara prasaja kanggo nggambarake wilangan wutuh positif
-yaiku ngode nganggo rerangken siji jinis simbol~$\TMstroke$.
-Yen $n \in \Nat$, tetepna $\TMstroke^n$ minangka rerangken
-kosong yen $n = 0$, lan yen ora, minangka rerangken kang
+asli. Cara prasaja kanggo nggambaraké wilangan wutuh positif
+yaiku ngode nganggo rerangkèn siji jinis simbol~$\TMstroke$.
+Yèn $n \in \Nat$, tetepna $\TMstroke^n$ minangka rerangkèn
+kosong yèn $n = 0$, lan yèn ora, minangka rerangkèn kang
 dumadi saka persis $n$ simbol $\TMstroke$.
 \end{explain}
 
 \begin{defn}[Komputasi]
 Mesin Turing~$M$ \emph{ngitung} fungsi
-$f\colon \Nat^k \to \Nat$ yen lan mung yen
+$f\colon \Nat^k \to \Nat$ yèn lan mung yèn
 $M$~mandheg nalika nampa masukan
 \[
 \TMstroke^{n_1} \TMblank \TMstroke^{n_2} \TMblank \dots \TMblank \TMstroke^{n_k}
@@ -33,19 +33,19 @@ kanthi asil $\TMstroke^{f(n_1, \dots, n_k)}$.
 \end{defn}
 
 \begin{prob}
-  Wenehana definisi kapan mesin Turing~$M$
+  Wènèhana definisi kapan mesin Turing~$M$
   ngitung fungsi $f\colon \Nat^k \to \Nat^m$.
 \end{prob}
 
 \begin{ex}\ollabel{ex:adder}
 \emph{Panambahan:}
-Ayo kita gawe mesin kang ngitung fungsi $f(n,m) = n + m$.
-Iki mbutuhake mesin kang diwiwiti nganggo rong blok
+Ayo kita gawé mesin kang ngitung fungsi $f(n,m) = n + m$.
+Iki mbutuhaké mesin kang diwiwiti nganggo rong blok
 $\TMstroke$ dawa $n$ lan~$m$ ing pita, banjur mandheg
 kanthi siji blok kang dumadi saka
 $n+m$~$\TMstroke$. Rong blok masukan~$\TMstroke$
-dipisahake dening~$\TMblank$, mula salah siji
-carane yaiku nulis guratan ing kothak kang ngemot
+dipisahaké déning~$\TMblank$, mula salah siji
+carané yaiku nulis guratan ing kothak kang ngemot
 $\TMblank$ lan mbusak~$\TMstroke$ pungkasan.
 \begin{figure}\[
 \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
@@ -70,37 +70,37 @@ $\TMblank$ lan mbusak~$\TMstroke$ pungkasan.
 \begin{prob}
 Telusurana konfigurasi mesin ing
 \olref[tur][mac][una]{ex:adder} kanggo masukan~$\tuple{3,2}$.
-Apa kang kedadeyan yen mesin ngitung $0+0$?
+Apa kang kedadéyan yèn mesin ngitung $0+0$?
 \end{prob}
 
 \begin{explain}
-Ing \olref[rep]{ex:doubler}, kita menehi tuladha
-mesin Turing kang nampa rerangken~$\TMstroke$
-minangka masukan lan mandheg kanthi rerangken
-$\TMstroke$ kang cacahe tikel loro ing pita
+Ing \olref[rep]{ex:doubler}, kita mènèhi tuladha
+mesin Turing kang nampa rerangkèn~$\TMstroke$
+minangka masukan lan mandheg kanthi rerangkèn
+$\TMstroke$ kang cacahé tikel loro ing pita
 ---mesin pangganda. Nanging amarga asilé
 ngemot $\TMblank$ ing sisih kiwa blok
-$\TMstroke$ kang wis digandakake, mesin iku
-sejatine ora ngitung fungsi $f(x) = 2x$,
-senajan mbokmenawa kowe nganggep mangkono.
-Kita bakal njlentrehake rong cara kanggo
-mbenerake iki.
+$\TMstroke$ kang wis digandakaké, mesin iku
+sejatiné ora ngitung fungsi $f(x) = 2x$,
+sanajan mbokmenawa kowé nganggep mangkono.
+Kita bakal njlèntrèhaké rong cara kanggo
+mbeneraké iki.
 \end{explain}
 
 \begin{ex}
 Mesin ing \olref{fig:doubler-disc} ngitung fungsi
-$f(x) = 2x$. Beda karo tumindake mbusak masukan
+$f(x) = 2x$. Béda karo tumindaké mbusak masukan
 lan nulis rong $\TMstroke$ ing sisih tengen
 adoh kanggo saben $\TMstroke$ ing masukan
 kaya mesin saka \olref[rep]{ex:doubler},
 mesin iki nambah siji~$\TMstroke$ ing sisih
 tengen kanggo saben~$\TMstroke$ ing masukan.
-Mesin kudu ngerti papan pungkasane masukan,
-mula ditinggalake~$\TMblank$ ing antarane
+Mesin kudu ngerti papan pungkasané masukan,
+mula ditinggalaké~$\TMblank$ ing antarané
 masukan lan guratan tambahan, kang ing pungkasan
 diisi~$\TMstroke$. Kita uga kudu
-``ngelingi'' papan saiki ing masukan,
-mula sawatara wektu siji~$\TMstroke$ ing
+``ngélingi'' papan saiki ing masukan,
+mula sawetara wektu siji~$\TMstroke$ ing
 blok masukan diganti dadi~$\TMblank$.
   \begin{figure}
 \[
@@ -146,27 +146,27 @@ Cara kapindho kanggo ngitung $f(x) = 2x$
 yaiku tetep nganggo mesin pangganda asal,
 nanging nambah kahanan lan instruksi ing
 pungkasan kang mindhah blok guratan kang
-wis digandakake menyang sisih kiwa paling adoh
+wis digandakaké menyang sisih kiwa paling adoh
 ing pita. Mesin ing \olref{fig:mover}
-nindakake bagean pungkasan iki: yen diwiwiti
+nindakaké bagéyan pungkasan iki: yèn diwiwiti
 ing pita kang dumadi saka blok~$\TMblank$
 banjur blok~$\TMstroke$ (kanthi sirah ana
 ing papan sembarang ing blok~$\TMblank$),
 mesin mbusak $\TMstroke$ siji-siji lan
-nulis maneh ing wiwitan pita. Supaya bisa
+nulis manèh ing wiwitan pita. Supaya bisa
 ngerti kapan wis rampung, mesin luwih
-dhisik nandhani pungkasane blok $\TMstroke$
+dhisik nandhani pungkasané blok $\TMstroke$
 nganggo simbol~$\TMendtape$, kang banjur
 dibusak ing pungkasan. Kita miwiti nomer
-kahanan saka~$q_6$, supaya bisa ditambahake
-marang mesin pangganda. Kang dibutuhake
+kahanan saka~$q_6$, supaya bisa ditambahaké
+marang mesin pangganda. Kang dibutuhaké
 mung instruksi tambahan $\delta(q_0,
 \TMblank) = \tuple{q_6,\TMblank,\TMstay}$,
 yaiku panah saka~$q_0$ menyang~$q_6$
 kanthi tandha~$\TMtrans{\TMblank}{\TMblank}{\TMstay}$.
 (Ana sawijining masalah cilik: mesin kang
-diasilake ora lumaku kanggo masukan~$x=0$.
-Iki kita tinggalake dadi latihan.)
+diasilaké ora lumaku kanggo masukan~$x=0$.
+Iki kita tinggalaké dadi gladhèn.)
 \begin{figure}
   \[
   \begin{tikzpicture}[->,>=stealth',shorten >=1pt,auto,node distance=2.8cm,
@@ -207,21 +207,21 @@ Iki kita tinggalake dadi latihan.)
 \end{ex}
 
 \begin{prob}
-Ing \olref[tur][mac][una]{ex:mover}, kita njlentrehake
-mesin kang nyawijikake mesin pangganda saka
+Ing \olref[tur][mac][una]{ex:mover}, kita njlèntrèhaké
+mesin kang nyawijèkaké mesin pangganda saka
 \olref[tur][mac][rep]{ex:doubler} lan mesin
 pamindhah saka \olref[tur][mac][una]{fig:mover}.
-Apa kang kedadeyan yen mesin gabungan iki
+Apa kang kedadéyan yèn mesin gabungan iki
 diwiwiti nganggo masukan~$x=0$, yaiku pita kosong?
-Kepriye carane mbenerake mesin supaya ing kahanan
+Kepriyé carané mbeneraké mesin supaya ing kahanan
 iki mesin mandheg kanthi asil~$2x=0$?
-(Kowe kudune bisa nindakake iki kanthi nambah
+(Kowé kuduné bisa nindakaké iki kanthi nambah
 siji kahanan lan siji transisi.)
 \end{prob}
 
 \begin{prob}
 \emph{Pangurangan:} Rancangna mesin Turing kang
-yen diwenehi masukan rong rerangken guratan ora kosong
+yèn diwènèhi masukan rong rerangkèn guratan ora kosong
 kanthi dawa $n$ lan~$m$, ing ngendi $n >
 m$, ngitung fungsi $f(n,m) = n - m$.
 \end{prob}
@@ -232,8 +232,8 @@ ngitung fungsi ing ngisor iki:
 \[
 \fn{equality}(n,m) = 
 \begin{cases}
-  \text{1} & \text{yen~$n = m$} \\
-  \text{0} & \text{yen~$n \neq m$}
+  \text{1} & \text{yèn~$n = m$} \\
+  \text{0} & \text{yèn~$n \neq m$}
 \end{cases}
 \]
 ing ngendi~$n$ lan~$m \in \PosInt$.
@@ -242,24 +242,24 @@ ing ngendi~$n$ lan~$m \in \PosInt$.
 \begin{prob}
 Rancangna mesin Turing kanggo ngitung fungsi
 $\min(x,y)$ nalika $x$ lan $y$ wilangan wutuh
-positif kang digambarake ing pita minangka
-rerangken $\TMstroke$ kang dipisahake dening
-$\TMblank$. Kowe oleh nganggo simbol tambahan
-ing alfabet mesin.
+positif kang digambaraké ing pita minangka
+rerangkèn $\TMstroke$ kang dipisahaké déning
+$\TMblank$. Kowé olèh nganggo simbol tambahan
+ing alfabèt mesin.
 
 Fungsi $\min$ milih nilai paling cilik saka
-argumene, mula $\min(3,5)=3$, $\min(20,16)=16$,
-lan $\min(4,4)=4$, lan sateruse.
+argumèné, mula $\min(3,5)=3$, $\min(20,16)=16$,
+lan $\min(4,4)=4$, lan saterusé.
 \end{prob}
 
 \begin{defn}
   Mesin Turing~$M$ ngitung fungsi parsial $f\colon \Nat^k
-  \pto \Nat$ yen lan mung yen
+  \pto \Nat$ yèn lan mung yèn
   \begin{enumerate}
     \item $M$ mandheg nalika nampa masukan $\TMstroke^{n_1}\concat\TMblank\concat
-    \dots \concat\TMblank\concat\TMstroke^{n_k}$ kanthi asil $\TMstroke^{m}$ yen $f(n_1, \dots, n_k) = m$.
+    \dots \concat\TMblank\concat\TMstroke^{n_k}$ kanthi asil $\TMstroke^{m}$ yèn $f(n_1, \dots, n_k) = m$.
     \item $M$ ora mandheg babar pisan, utawa mandheg kanthi
-    asil kang dudu siji blok~$\TMstroke$, yen
+    asil kang dudu siji blok~$\TMstroke$, yèn
     $f(n_1, \dots, n_k)$ ora ditegesi.
   \end{enumerate}
 \end{defn}

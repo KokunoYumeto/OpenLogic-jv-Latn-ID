@@ -1,0 +1,347 @@
+% !TeX root = ./settheory-screen.tex
+% settheory.tex
+%
+% driver file settheory.tex to produce text
+
+\preto\OLEndChapterHook{\IfFileExists{include/summary-\thechapter}
+        {\section*{Ringkesan}\addcontentsline{toc}{section}{Ringkesan}
+        \let\emph\textbf\input{include/summary-\thechapter}\let\emph\textit}{}}
+
+\problemsperchapter
+
+\allowdisplaybreaks
+
+\frontmatter
+
+\OLPfrontmatter
+
+\input{include/preface}
+
+\mainmatter
+
+\part{Bebuka}
+
+\olchapter{his}{set}{Sajarah lan Mitologi}
+
+Kanggo mangertèni wigatiné teori himpunan sacara filosofis, bakal
+mbantu yèn nduwèni gambaran sethithik ngapa teori himpunan muncul. Kanggo mangertèni
+iku, bakal mbantu yèn mikiraké sethithik bab sajarah lan
+mitologi matématika. Mula, sadurungé kita wiwit ngrembug teori
+himpunan iku dhéwé, kita bakal miwiti nganggo ``sajarah'' kang cekak banget. Nanging kita mènèhi
+tandha petik ing kono, amarga cekak banget, milih-milih banget,
+lan rada bisa didebat.
+
+\olimport*[history/set-theory]{infinitesimals}
+\olimport*[history/set-theory]{limits}
+\olimport*[history/set-theory]{pathologies}
+\olimport*[history/set-theory]{mythology}
+
+\section{Peta Dalan}
+
+Sapérangan piwulang saka pérangan sadurungé yaiku yèn sajarah
+matématika sapérangan gedhé ditulis déning pihak kang menang. Wong-wong iku nduwèni kapentingan
+dhéwé; kapentingan filosofis lan matématis. Panyinaon kang tenanan marang
+sajarah matématika iku tenanan angèl (lan ana pituwasé), lan
+Manuk Beluk Minerva mung mabur nalika surup.
+
+Sanajan mangkono, ora bisa dibantah yèn asil-asil ``patologis''
+nglibataké pangrembakan piranti matématika anyar kang nggumunaké, lan
+pamikiran ulang marang standar kaketatan matématis. Upamané, asil-asil iku
+mbutuhaké pamikiran ngenani kontinum (``garis real'') kanthi cara
+tartamtu, lan nganggep fungsi minangka pemetaan titik demi titik. Lan, ing
+pungkasané, pangrembakan kang wutuh saka kabèh piranti iki mbutuhaké pangrembakan
+teori himpunan kang ketat. Pérangan liyané saka buku iki bakal njlèntrèhaké sapérangan
+saka pangrembakan kasebut.
+
+\Olref[sfr][][]{part} bakal nyajèkaké vèrsi teori himpunan \emph{naif},
+kang kanthi gampang cukup kanggo ngrembakakaké kabèh matématika
+kang lagi waé diandharaké. Iki bakal mbutuhaké wektu. Nanging, ing pungkasan
+\olref[sfr][][]{part} kita bakal ana ing posisi kanggo mangertèni kepriyé
+nganggep wilangan real minangka himpunan tartamtu, lan kepriyé nganggep fungsi ing
+wilangan real---kalebu kurva kang ngebaki bidang---minangka himpunan \emph{liyané manèh}.
+
+Nanging \emph{kanaifan} teori himpunan iki bakal katon ing
+\olref[sth][][]{part}, nalika kita nemoni paradoks-paradoks teori himpunan, lan
+rasa butuh kanggo ngandharaké bab-bab kanthi luwih pas banget. Ing titik iki,
+kita bakal perlu ngrembakakaké andharan aksiomatis bab himpunan, kang bisa kita
+enggo njupuk manèh kabèh asil naif kita, sinambi (muga-muga)
+nyingkiri paradoks. (Manuk Beluk kaketatan matématis uga mung mabur
+nalika surup.)
+
+\OLEndChapterHook
+
+\olpart{sfr}{Teori Himpunan Naif}
+
+\section*{Pambuka kanggo \Olref[sfr][][]{part}}
+
+Ing \olref[sfr][][]{part}, kita bakal nimbang himpunan kanthi cara naif lan
+informal. \Olref[sfr][set][]{chap} bakal nepungaké gagasan dhasar, yèn himpunan
+iku kumpulan kang ditimbang sacara ekstensional, lan bakal nepungaké sawetara
+operasi dhasar banget. Banjur \zcref[range]{sfr:rel::chap,sfr:fun::chap} bakal
+njlèntrèhaké kepriyé teori himpunan ngidini kita ngrembug relasi lan
+(mula) fungsi.
+
+\zcref[S,range]{sfr:siz::chap,sfr:infinite::chap} banjur bakal nimbang sawetara
+prestasi wiwitan teori himpunan naif. Ing
+\olref[sfr][siz][]{chap}, kita njlajah kepriyé mbandhingaké himpunan miturut
+gedhéné. Ing \olref[sfr][arith][]{chap}, kita njlajah kepriyé wong
+bisa ngreduksi wilangan wutuh, rasional, lan real menyang teori himpunan ditambah
+aritmetika dhasar. Ing \olref[sfr][infinite][]{chap}, kita nimbang kepriyé wong
+bisa mujudaké aritmetika dhasar ing njero teori himpunan.
+
+Kanggo mbalèni, kabèh iki bakal ditindakaké kanthi \emph{naif}. Nanging kabèh
+kang kita tindakaké ing \olref[sfr][][]{part} bisa ditindakaké kanthi ketat sampurna, ing
+teori himpunan formal kang kita tepungaké ing \olref[sth][][]{part}.
+
+\olchapter{sfr}{set}{Miwiti}
+
+\olimport*[sets-functions-relations/sets]{basics}
+\olimport*[sets-functions-relations/sets]{subsets}
+\olimport*[sets-functions-relations/sets]{important-sets}
+\olimport*[sets-functions-relations/sets]{unions-and-intersections}
+\olimport*[sets-functions-relations/sets]{pairs-and-products}
+\olimport*[sets-functions-relations/sets]{russells-paradox}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{rel}{Relasi}
+
+\olimport*[sets-functions-relations/relations]{relations-as-sets}
+\olimport*[sets-functions-relations/relations]{reflections}
+\olimport*[sets-functions-relations/relations]{special-properties}
+\olimport*[sets-functions-relations/relations]{equivalence-relations}
+\olimport*[sets-functions-relations/relations]{orders}
+\olimport*[sets-functions-relations/relations]{operations}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{fun}{Fungsi}
+
+\olimport*[sets-functions-relations/functions]{function-basics}
+\olimport*[sets-functions-relations/functions]{function-kinds}
+\olimport*[sets-functions-relations/functions]{functions-relations}
+\olimport*[sets-functions-relations/functions]{inverses}
+\olimport*[sets-functions-relations/functions]{composition}
+
+\OLEndChapterHook
+
+\olchapter{sfr}{siz}{Gedhéné Himpunan}
+
+\olimport*[sets-functions-relations/size-of-sets]{introduction}
+\olimport*[sets-functions-relations/size-of-sets]{enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{zig-zag}
+\olimport*[sets-functions-relations/size-of-sets]{pairing}
+\olimport*[sets-functions-relations/size-of-sets]{non-enumerability-alt}
+\olimport*[sets-functions-relations/size-of-sets]{reduction-alt}
+\olimport*[sets-functions-relations/size-of-sets]{equinumerous-sets}
+\olimport*[sets-functions-relations/size-of-sets]{comparing-size}
+\olimport*[sets-functions-relations/size-of-sets]{schroder-bernstein}
+\olimport*[history/set-theory]{cantor-plane}
+\olimport*[history/set-theory]{hilbert-curve}
+
+\OLEndChapterHook
+
+\olsetchapter{nosection}
+\chapter{Aritmetisasi}
+
+Ing \olref[his][set][]{chap}, kita wis nimbang sawetara latar
+sajarah, bab \emph{ngapa} kita nganti nduwèni teori himpunan.
+\zcref[range]{sfr:set::chap,sfr:siz::chap} banjur wis ngrembug
+sawetara prinsip teori himpunan naif. Dadi saiki kita mangertèni,
+kanthi naif, kepriyé mbangun relasi lan fungsi sarta mbandhingaké
+gedhéné himpunan, lan \emph{bab-bab kaya mangkono}.
+
+Kanthi bekal iki, kita bisa nyedhaki sawetara prestasi
+wiwitan teori himpunan, sajroning ngreduksi (ing sawijining teges) pérangan gedhé
+matématika menyang teori himpunan lan aritmetika. Iku ancas bab
+iki.
+
+\olimport*[sets-functions-relations/arithmetization]{arithmetization}
+
+\chapter{Himpunan Tanpa Wates}
+
+Ing bab sadurungé, kita wis nuduhaké kepriyé mbangun sawetara
+bab---wilangan wutuh, rasional, lan real---kanthi nganggep sawetara teori himpunan
+naif lan wilangan asli. Pitakonan kanggo bab iki yaiku: Apa
+kita bisa mbangun himpunan wilangan asli \emph{iku dhéwé} nganggo teori
+himpunan?
+
+\olimport*[sets-functions-relations/infinite]{infinite}
+\olresetchapter
+
+\OLEndPartHook
+
+\olpart{sth}{Konsèpsi Iteratif}
+
+\section*{Pambuka kanggo \Olref[sth][][]{part}}
+
+\Olref[sfr][][]{part} wis ngrembug himpunan kanthi cara naif lan informal. Saiki
+wektuné ngencengaké iki, lan nyedhiyakaké teori himpunan formal.
+Iku ancas saka \olref[sth][][]{part}.
+
+Teori formal kita iku teori tataran kapisan mawa mung siji predikat rong panggonan,
+$\in$. Kita bakal nemtokaké sawetara aksioma kang ngatur
+prilaku relasi kaanggotaan. Nanging, kita bakal nepungaké aksioma-aksioma iki
+mung nalika kita butuhaké, lan nimbang kepriyé kita bisa mbeneraké nalika
+kita nemoni. Asilé, kita bakal nepungaké aksioma-aksioma kita
+\emph{ing saindhenging} bab-bab sabanjuré.
+
+Sanajan mangkono, bisa uga migunani kanggo pamaca yèn nduwèni dhaptar kabèh
+aksioma ing siji papan. Dadi, iki \emph{kabèh} aksioma kang bakal kita
+timbang ing \olref[sth][][]{part}. Kaya ing \olref[sfr][][]{part},
+pamilihan aksara cilik lan aksara gedhé mung dituntun déning
+kagampangan diwaca:
+
+\begin{defish}
+\emph{Ekstensionalitas.}
+\[\forall A \forall B(\forall x(x \in A \liff x \in B) \lif A = B)\]
+\end{defish}
+
+\begin{defish}
+\emph{Gabungan.}
+\[
+\forall A \exists U \forall x(x \in U \liff (\exists b \in A)x \in b),
+\]
+yaiku, $\bigcup A$ ana kanggo sembarang himpunan~$A$.
+\end{defish}
+
+\begin{defish}
+\emph{Pasangan.}
+\[
+\forall a \forall b \exists P \forall x (x \in P \liff
+(x = a \lor x = b)),
+\]
+yaiku, $\{a, b\}$ ana kanggo sembarang $a$ lan~$b$.
+\end{defish}
+
+\begin{defish}
+\emph{Himpunan Pangkat.}
+\[
+\forall A \exists P \forall x(x \in P \liff (\forall z \in x)z \in A),
+\]
+yaiku, $\Pow{A}$ ana kanggo sembarang himpunan~$A$.
+\end{defish}
+
+\begin{defish}
+\emph{Tanpa Wates.}
+\begin{multline*}
+\exists I((\exists o \in I)\forall x(x \notin o) \land {}\\
+(\forall x \in I)(\exists s \in I)\forall z(z \in s \liff (z \in x \lor z = x))),
+\end{multline*}
+yaiku, ana himpunan kang nduwèni $\emptyset$ minangka !!a{element} lan kang
+katutup tumrap $x \mapsto x \cup \{x\}$.
+\end{defish}
+
+\begin{defish}
+\emph{Landhesan.}
+\[
+\forall A(\forall x\, x \notin A \lor (\exists b \in A)(\forall x \in A)x \notin b),
+\]
+yaiku, $A = \emptyset$ utawa $(\exists b \in A)A\cap b = \emptyset$.
+\end{defish}
+
+\begin{defish}
+\emph{Pengurutan Becik.}
+Kanggo saben himpunan $A$, ana relasi kang ngurutaké $A$ kanthi becik.
+(Nulisaké aksioma iki ing logika tataran kapisan kakèhan rekasané, mula ora perlu ditindakaké.)
+\end{defish}
+
+\begin{defish}
+\emph{Skema Pamisahan.}
+Kanggo sembarang formula $\phi(x)$ kang ora ngemot~``$S$'':
+\[
+\forall A \exists S \forall x(x \in S \liff (\phi(x) \land x \in A)),
+\]
+yaiku, $\Setabs{x \in A}{\phi(x)}$ ana kanggo sembarang himpunan~$A$.
+\end{defish}
+
+\begin{defish}
+\emph{Skema Panggantian.} Kanggo sembarang formula $\phi(x, y)$ kang ora ngemot~``$B$'':
+\[
+\forall A((\forall x \in A)\lexists![y][\phi(x,y)] \lif \exists B \forall y (y \in B \liff (\exists x \in A)\phi(x,y))),
+\]
+yaiku, $\Setabs{y}{(\exists x \in A)\phi(x,y)}$ ana kanggo sembarang $A$, yèn $\phi$ iku ``fungsional.''
+\end{defish}
+
+Ing kaloro skema kasebut, formula-formulané bisa ngemot paramèter. Pancèn,
+ing saindhenging \olref[sth][][]{part}, kita manut konvensi yèn sembarang
+formula bisa ngemot paramèter. (Delengen
+\olref[sfr][infinite][induction]{sec} minangka pangéling-éling apa tegesé
+ngandhakaké yèn sawijining formula bisa ngemot paramèter.)
+
+\begin{description}
+\item[$\Zminus$] yaiku Ekstensionalitas, Gabungan, Pasangan, Himpunan Pangkat, Tanpa Wates, Pamisahan.
+\item[$\Z$] yaiku $\Zminus$ ditambah Landhesan.
+\item[$\ZFminus$] yaiku $\Z$ ditambah Panggantian.
+\item[$\ZF$] yaiku $\ZFminus$ ditambah Landhesan.
+\item[$\ZFC$] yaiku $\ZF$ ditambah Pengurutan Becik.
+\end{description}
+
+\olimport*[set-theory/story]{story}
+
+\chapter{Langkah-langkah Tumuju $\Z$}
+
+Ing bab sadurungé, kita wis nimbang konsèpsi iteratif
+bab himpunan. Ing bab iki, kita bakal nyoba njupuk sapérangan gedhé aksioma-aksioma
+teori himpunan Zermelo, yaiku,~$\Z$. Pendekatan iki \emph{sakabèhé}
+diilhami déning \citet{Boolos1971}, \citet{Scott1974}, lan
+\citet{Shoenfield:AST}.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/z]{z}
+\olresetchapter
+
+\olimport*[set-theory/ordinals]{ordinals}
+
+\olimport*[set-theory/spine]{spine}
+
+\olimport*[set-theory/replacement]{replacement}
+
+\olimport*[set-theory/ord-arithmetic]{ord-arithmetic}
+
+\olimport*[set-theory/cardinals]{cardinals}
+
+\chapter{Aritmetika Kardinal}
+
+Ing \olref[sth][cardinals][]{chap}, kita wis ngrembakakaké teori kardinal.
+Langkah sabanjuré kita yaiku ngandharaké garis-garis gedhé teori aritmetika kardinal. Bab
+iki kanthi ringkes ngringkes sawetara fakta dhasar, banjur
+nuduhaké sawetara kangèlan, kang jebul nggumunaké banget
+lan sugih sacara filosofis.
+
+\olsetchapter{nosection}
+\olimport*[set-theory/card-arithmetic]{card-arithmetic}
+\olresetchapter
+
+\olimport*[set-theory/choice]{choice}
+
+\stopproblems
+\def\ifproblems#1{}
+
+\appendix
+\part*{Lampiran}\addcontentsline{toc}{part}{Lampiran}
+\def\figurename{Gambar}
+\setlength{\olphotowidth}{.45\textwidth}
+
+\chapter{Biografi}
+
+\olimport*[history/biographies]{georg-cantor}
+
+\olimport*[history/biographies]{kurt-goedel}
+
+\olimport*[history/biographies]{bertrand-russell}
+
+\olimport*[history/biographies]{alfred-tarski}
+
+\olimport*[history/biographies]{ernst-zermelo}
+
+\backmatter
+
+\clearpage
+
+\photocredits
+
+\bibliographystyle{\olpath/bib/natbib-oup}
+\bibliography{\olpath/bib/open-logic}
+
+\olimport*{\olpath/locale/\ollangid/content/open-logic-about}

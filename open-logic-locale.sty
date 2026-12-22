@@ -1,23 +1,72 @@
-% ---------------------------------------------------------------------------
-% Names for cross-references.
-% The texts use \zcref and \zcpageref. These lines work with both versions of
-% sty/open-logic.sty. If it loads zref-clever, the names are declared below
-% and the \crefname lines in the files of this translation have no effect.
-% If it loads cleveref, \zcref is passed on to cleveref.
-\ifdefined\zcsetup
-\providecommand*\crefname[3]{}
-\providecommand*\Crefname[3]{}
-\providecommand*\crefformat[2]{}
-\providecommand*\Crefformat[2]{}
-\providecommand*\crefpairconjunction{}
-\providecommand*\crefmiddleconjunction{}
-\providecommand*\creflastconjunction{}
-\providecommand*\crefpairgroupconjunction{}
-\providecommand*\crefmiddlegroupconjunction{}
-\providecommand*\creflastgroupconjunction{}
-\providecommand*\crefrangeconjunction{}
+% Tèks tetep terjemahan basa Jawa
+
+\setlocalecaption{javanese}{photocredits}{Atribusi Foto}
+\setlocalecaption{javanese}{history}{Cathetan Sejarah}
+\setlocalecaption{javanese}{reading}{Wacan Luwih Lanjut}
+\setlocalecaption{javanese}{appendix}{Lampiran}
+\setlocalecaption{javanese}{appendices}{Lampiran}
+
+\setlocalecaption{javanese}{theorem}{Teorema}
+\setlocalecaption{javanese}{example}{Tuladha}
+\setlocalecaption{javanese}{definition}{Definisi}
+\setlocalecaption{javanese}{lemma}{Lema}
+\setlocalecaption{javanese}{proposition}{Proposisi}
+\setlocalecaption{javanese}{corollary}{Korolari}
+\setlocalecaption{javanese}{problem}{Soal}
+\setlocalecaption{javanese}{problems}{Soal}
+\setlocalecaption{javanese}{remark}{Cathetan}
+\setlocalecaption{javanese}{axiom}{Aksioma}
+\setlocalecaption{javanese}{note}{Cathetan}
+\setlocalecaption{javanese}{case}{Kasus}
+\setlocalecaption{javanese}{convention}{Konvensi}
+
+\setlocalecaption{javanese}{OLP}{Open Logic Project}
+\setlocalecaption{javanese}{OLT}{The Open Logic Text}
+\setlocalecaption{javanese}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
+\setlocalecaption{javanese}{license}{Lisènsi Creative Commons Atribusi 4.0 Internasional}
+\setlocalecaption{javanese}{instigator}{Pangrintis}
+\setlocalecaption{javanese}{editorialboard}{Dewan Panyunting}
+\setlocalecaption{javanese}{contributors}{Panyumbang}
+
+\setlocalecaption{javanese}{preface}{Purwaka}
+\setlocalecaption{javanese}{contents}{Isiné}
+\setlocalecaption{javanese}{chapter}{Bab}
+\setlocalecaption{javanese}{part}{Pérangan}
+\setlocalecaption{javanese}{figure}{Gambar}
+\setlocalecaption{javanese}{table}{Tabèl}
+\setlocalecaption{javanese}{listfigure}{Dhaptar Gambar}
+\setlocalecaption{javanese}{listtable}{Dhaptar Tabèl}
+\setlocalecaption{javanese}{proof}{Bukti}
+\setlocalecaption{javanese}{abstract}{Ringkesan}
+\setlocalecaption{javanese}{bib}{Kapustakan}
+\setlocalecaption{javanese}{ref}{Kapustakan}
+\setlocalecaption{javanese}{index}{Indèks}
+\setlocalecaption{javanese}{glossary}{Glosarium}
+\setlocalecaption{javanese}{page}{Kaca}
+\setlocalecaption{javanese}{see}{delengen}
+\setlocalecaption{javanese}{also}{delengen uga}
+\setlocalecaption{javanese}{encl}{Lampiran}
+\setlocalecaption{javanese}{cc}{Tembusan}
+\setlocalecaption{javanese}{headto}{Kagem}
+
+% babel sets the fixed texts of a language that it loads from its locale files
+% inside a language switch. The address of the source has to stay without it.
+\babelensure[exclude=\OLTlinkname]{javanese}
+% TeX has no hyphenation patterns for Javanese in Latin script. Those of
+% Indonesian never divide its dh and th.
+\babelprovide[hyphenrules=indonesian]{javanese}
+
+% Names for cross-references. The texts use \zcref and \zcpageref.
+% Examples, lemmas, propositions, corollaries and definitions share the theorem
+% counter, and exercises restart in every chapter. Without this line, lists of
+% references to several chapters come out in the wrong order.
+\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter}}
+% In an appendix, a section keeps the name of a section, and a paragraph that of a paragraph.
+\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=paragraph,subparagraph=paragraph}}}
 \zcDeclareLanguage{javanese}
 \zcsetup{cap=false,lang=javanese}
+% A range in the text (\zcref[range]) stays a range when it has only two members (Pedro Lima's settings, 20 Dec 2026).
+\zcsetup{rangetopair=false}
 \zcLanguageSetup{javanese}{
   namesep={\nobreakspace},
   pairsep={ lan },
@@ -105,10 +154,10 @@
     Name-sg={Soal},
     Name-pl={Soal},
   type=proposition,
-    name-sg={\mbox{Proposisi}},
-    name-pl={\mbox{Proposisi}},
-    Name-sg={\mbox{Proposisi}},
-    Name-pl={\mbox{Proposisi}},
+    name-sg={Proposisi},
+    name-pl={Proposisi},
+    Name-sg={Proposisi},
+    Name-pl={Proposisi},
   type=remark,
     name-sg={Cathetan},
     name-pl={Cathetan},
@@ -130,8 +179,7 @@
     Name-sg={Teorema},
     Name-pl={Teorema},
 }
-
-% Keep the language-specific reference names for these types.
+% keep the names declared here for the types that the style files set up without a name
 \AddToHook{begindocument/end}[olp-locale-reference-names]{%
  \zcRefTypeSetup{equation}{name-sg,name-pl,Name-sg,Name-pl}%
  \zcRefTypeSetup{axiom}{name-sg,name-pl,Name-sg,Name-pl}%
@@ -139,62 +187,46 @@
  \zcRefTypeSetup{conv}{name-sg,name-pl,Name-sg,Name-pl}%
  \zcRefTypeSetup{note}{name-sg,name-pl,Name-sg,Name-pl}%
 }
-\zcsetup{counterresetby={ex=chapter,lem=chapter,prop=chapter,cor=chapter,defn=chapter,probd=chapter},rangetopair=false}
-\AddToHook{cmd/appendix/after}{\zcsetup{countertype={section=section,subsection=section,subsubsection=section,paragraph=section,subparagraph=section}}}
-\else
-\makeatletter
-\DeclareRobustCommand*\zcref[2][]{%
-  \def\olzcreftype{#1}\def\olzcrefS{S}\def\olzcrefrange{range}%
-  \ifx\olzcreftype\olzcrefS \Cref{#2}%
-  \else\ifx\olzcreftype\olzcrefrange \olzcrefranges#2\@nil
-  \else \cref{#2}\fi\fi}
-\def\olzcrefranges#1,#2\@nil{\crefrange{#1}{#2}}
-\DeclareRobustCommand*\zcpageref[1]{\cpageref{#1}}
-\makeatother
-\AddToHook{begindocument/end}[olp-locale-reference-appendix]{%
-  \crefname{appendix}{lampiran}{lampiran}\Crefname{appendix}{Lampiran}{Lampiran}%
-  \crefname{subappendix}{lampiran}{lampiran}\Crefname{subappendix}{Lampiran}{Lampiran}%
-}
-\fi
-% ---------------------------------------------------------------------------
 
-% Locale captions and cross-reference names.
-
-% Keep the repository URL directly expandable in footer hyperlinks.
-\usetikzlibrary{babel}
-\AddToHook{begindocument/end}{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-\expandafter\addto\csname extrasenglish\endcsname{\def\OLTlinkname{https://github.com/OpenLogicProject/OpenLogic}}
-
-\setlocalecaption{english}{OLP}{Open Logic Project}
-\setlocalecaption{english}{OLT}{The Open Logic Text}
-\setlocalecaption{english}{OLTlink}{https://github.com/OpenLogicProject/OpenLogic}
-\setlocalecaption{english}{license}{Creative Commons Attribution 4.0 International License}
-
-\renewcommand*{\ollicensetext}[3]{Karya #1 anggitané #2 iki nganggo lisènsi #3.}
-\renewcommand*{\olshortlicensetext}[1]{\textit{\href{\OLTlinkname}{\jobname}}\ifgitinfo{} anggitané #1 / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
-\renewcommand*{\oluselicensetext}{%
-  Buku iki adhedhasar \textit{\href{\OLTlinkname}{\OLTname}}
-  anggitané \href{https://openlogicproject.org/}{\OLPname},
+% Tèks lisènsi, sampul, lan kaca-kaca ngarep
+\renewcommand*{\ollicensetext}[3]
+  {\textit{#1} anggitané #2 diterbitaké miturut #3.}
+\renewcommand*{\olshortlicensetext}[1]
+  {\textit{\href{\OLTlinkname}{\jobname}}
+  \ifgitinfo\ 
+  anggitané #1 /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+\renewcommand*{\oluselicensetext}
+  {Buku iki adhedhasar
+  \textit{\href{\OLTlinkname}{\OLTname}}
+  anggitané \href{http://openlogicproject.org/}{\OLPname},
   kang dienggo miturut
-  \href{https://creativecommons.org/licenses/by/4.0/}{\licensename}.}
-\renewcommand*{\olshortuselicensetext}[2]{\textit{#1} anggitané #2 adhedhasar \href{https://openlogicproject.org/}{OLP} / \href{https://creativecommons.org/licenses/by/4.0/}{CC BY 4.0}.}
-\renewcommand*{\olremixedby}{Disusun manèh déning \OLPauthor}
-\renewcommand*{\olacknowledgements}{%
-  Open Logic Project ngaturaké panuwun awit saka panyengkuyung kang loma saka
-  \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of
-  Teaching and Learning} ing University of Calgary lan Alberta
-  Open Educational Resources (ABOER) Initiative, kang kaleksanan amarga
+  \href{http://creativecommons.org/licenses/by/4.0/}{\licensename}.}
+\renewcommand*{\olshortuselicensetext}[2]
+  {\textit{#1}
+  anggitané #2, adhedhasar
+  \href{http://openlogicproject.org/}{OLP} /
+  \href{http://creativecommons.org/licenses/by/4.0/}{CC--BY}.}
+
+\renewcommand*{\olremixedby}
+  {Disusun manèh déning \OLPauthor}
+\renewcommand*{\olacknowledgements}
+  {Open Logic Project ngaturaké panuwun awit saka panyengkuyung kang loma
+  saka \href{https://taylorinstitute.ucalgary.ca/}{Taylor Institute of
+  Teaching and Learning} ing University of Calgary lan Alberta Open
+  Educational Resources (ABOER) Initiative, kang kaleksanan amarga
   pambiyayan saka pamréntah Alberta.}
-\renewcommand*{\olillustrations}{Ilustrasi sampul anggitané \href{http://mattleadbeater.com}{Matthew Leadbeater}, dienggo miturut lisènsi \href{https://creativecommons.org/licenses/by-nc/4.0/}{Creative Commons Attribution-NonCommercial 4.0 International}.}
-\renewcommand*{\olcolophon}{%
-  \small Andharan logika tataran kapisan uga nganggo karya Jeremy Avigad.
-  Pethikan layang Hilbert marang Frege saka Open Logic.
-  Terjemahan basa Inggris déning Hans Kaal ing \emph{Philosophical and Mathematical
-  Correspondence} (1980), kaca 39--40.
-  GPT-6.0 Astra lan GPT-6 Astra (ChatGPT Pro) nyelarasaké tèks
-  Open Logic. Claude Opus 5.5 (Anthropic, max) nggabungaké bahan
-  lan nyiapaké edhisi sadurungé. OpenAI Codex (GPT-6.3 Astra,
-  upaya nalar max) nerjemahaké pérangan tambahan, nyunting
-  tèks, nggandhèngaké istilah karo glosarium lan nata edhisi iki.
-  Buku iki ditata nganggo Baskervald X lan Nimbus Sans kanthi \LaTeX.}
-\renewcommand*{\olbookrevision}{Edhisi \emph{\OLPbooktitle} iki digawé saka revisi \href{https://github.com/OpenLogicProject/OpenLogic/tree/0c87d6b912a97f6d74dff9e9425ff52f7fa39bbb}{Open Logic 0c87d6b9} saka Open Logic Project. Bisa diundhuh tanpa mbayar ing \url{\OLPsourcelink}.}
+\renewcommand*{\olillustrations}
+  {Ilustrasi sampul anggitané \href{http://mattleadbeater.com}{Matthew
+  Leadbeater}, dienggo miturut
+  \href{https://creativecommons.org/licenses/by-nc/4.0/}{lisènsi Creative
+  Commons Atribusi-NonKomersial 4.0 Internasional}.}
+\renewcommand*{\olcolophon}
+  {Ditata nganggo Baskervald X lan Nimbus Sans kanthi \LaTeX.}
+\renewcommand*{\olbookrevision}
+  {Vèrsi \emph{\OLPbooktitle} iki digawé saka revisi \gitAbbrevHash{}
+  (\gitAuthorDate) terjemahan basa Jawa. Bisa diundhuh tanpa mbayar
+  ing:\\[.5ex]
+  \url{\OLPsourcelink}}
+
+\usetikzlibrary{babel}

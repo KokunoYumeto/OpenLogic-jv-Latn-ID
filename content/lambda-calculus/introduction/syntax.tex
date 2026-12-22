@@ -9,50 +9,50 @@
 \olfileid[jv]{lam}{int}{syn}
 \olsection{Sintaksis Kalkulus Lambda}
 
-Kita miwiti nganggo rerangken variabel $x$, $y$,
+Kita miwiti nganggo rerangkèn variabèl $x$, $y$,
 $z$,~\dots lan sawetara simbol konstanta $a$, $b$,
-$c$,~\dots. Himpunan suku ditetepake kanthi induktif
-kaya mangkene:
+$c$,~\dots. Himpunan terma ditetepaké kanthi induktif
+kaya mangkéné:
 \begin{enumerate}
-\item Saben variabel iku suku.
-\item Saben konstanta iku suku.
-\item Yen $M$ lan $N$ iku suku, mula $(MN)$ uga suku.
-\item Yen $M$ iku suku lan $x$ iku variabel, mula
-  $(\lambd[x][M])$ uga suku.
+\item Saben variabèl iku terma.
+\item Saben konstanta iku terma.
+\item Yèn $M$ lan $N$ iku terma, mula $(MN)$ uga terma.
+\item Yèn $M$ iku terma lan $x$ iku variabèl, mula
+  $(\lambd[x][M])$ uga terma.
 \end{enumerate}
-Suku kang wujude $(MN)$ diarani \emph{aplikasi},
-dene suku kang wujude $(\lambd[x][M])$
+Terma kang wujudé $(MN)$ diarani \emph{aplikasi},
+déné terma kang wujudé $(\lambd[x][M])$
 diarani \emph{abstraksi}.
 
 Sistem kang ora ngemot konstanta babar pisan diarani
-kalkulus lambda \emph{murni}. Kita mligine bakal
-nggarap kalkulus-$\lambd$ murni, mula kabeh aksara
-cilik makili variabel. Aksara gedhe ($M$, $N$,
-lan sateruse) digunakake kanggo makili suku
+kalkulus lambda \emph{murni}. Kita mliginé bakal
+nggarap kalkulus-$\lambd$ murni, mula kabèh aksara
+cilik makili variabèl. Aksara gedhé ($M$, $N$,
+lan saterusé) digunakaké kanggo makili terma
 kalkulus-$\lambd$.
 
 Kita bakal netepi sawetara paugeran notasi:
 
 \begin{conv}
 \begin{enumerate}
-\item Yen tandha kurung ora ditulis, aplikasi
-  ditindakake saka kiwa menyang tengen.
-  Umpamane, yen $M$, $N$, $P$, lan $Q$ iku
-  suku, mula $MNPQ$ iku singkatan saka
+\item Yèn tandha kurung ora ditulis, aplikasi
+  ditindakaké saka kiwa menyang tengen.
+  Upamané, yèn $M$, $N$, $P$, lan $Q$ iku
+  terma, mula $MNPQ$ iku singkatan saka
   $(((MN)P)Q)$.
-\item Maneh, yen tandha kurung ora ditulis,
-  abstraksi lambda diwenehi cakupan paling
-  amba. Umpamane, $\lambd[x][MNP]$
+\item Manèh, yèn tandha kurung ora ditulis,
+  abstraksi lambda diwènèhi cakupan paling
+  amba. Upamané, $\lambd[x][MNP]$
   diwaca $(\lambd[x][((MN)P)])$.
-\item Lambda bisa digunakake kanggo
-  ngabstraksi sawetara variabel bebarengan.
-  Umpamane, $\lambd[xyz][M]$ iku
+\item Lambda bisa digunakaké kanggo
+  ngabstraksi sawetara variabèl bebarengan.
+  Upamané, $\lambd[xyz][M]$ iku
   singkatan saka
   $\lambd[x][\lambd[y][\lambd[z][M]]]$.
 \end{enumerate}
 \end{conv}
 
-Umpamane,
+Upamané,
 \[
 \lambd[xy][xxyx \lambd[z][xz]]
 \]
@@ -60,27 +60,27 @@ iku singkatan saka
 \[
 \lambd[x][\lambd[y][((((xx)y)x)(\lambd[z][(xz)]))]].
 \]
-Paugeran iki kudu dielingi. Wiwitane bisa nggawe
+Paugeran iki kudu diélingi. Wiwitané bisa nggawé
 mumet, nanging mengko bakal kulina,
-lan suwene-suwene paugeran iki ora semumet
+lan suwéné-suwéné paugeran iki ora semumet
 tinimbang kudu ngurusi kurung kang ruwet
 ora karuan.
 
-Rong suku kang mung beda jeneng variabel kaiket
-diarani ekuivalen-$\alpha$; umpamane,
+Rong terma kang mung béda jeneng variabèl kaiket
+diarani ekuivalèn-$\alpha$; upamané,
 $\lambd[x][x]$ lan $\lambd[y][y]$.
-Luwih trep yen loro iku dianggep minangka suku
+Luwih trep yèn loro iku dianggep minangka terma
 kang ``padha''; kanthi tembung liya,
-nalika kita nyebut $M$ lan $N$ padha, maksude
-uga ``nganti owah-owahan jeneng variabel
-kaiket''. Variabel kang ana ing cakupan sawijining
-$\lambd$ diarani ``kaiket'', dene liyane
-diarani ``bebas''.
-Ora ana variabel bebas ing tuladha sadurunge;
+nalika kita nyebut $M$ lan $N$ padha, maksudé
+uga ``nganti owah-owahan jeneng variabèl
+kaiket''. Variabèl kang ana ing cakupan sawijining
+$\lambd$ diarani ``kaiket'', déné liyané
+diarani ``bébas''.
+Ora ana variabèl bébas ing tuladha sadurungé;
 nanging ing
 \[
 (\lambd[z][yz])x
 \]
-$y$ lan $x$ iku bebas, dene $z$ kaiket.
+$y$ lan $x$ iku bébas, déné $z$ kaiket.
 
 \end{document}

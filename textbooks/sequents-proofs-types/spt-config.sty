@@ -1,0 +1,88 @@
+% Configuration file for Logic II textbook
+
+% Let's be unpretentious and use A, B, C, etc. for formulas ...
+
+\ollatinformulas
+
+% ... and use bold italic instead of Fraktur for structures
+
+\DeclareMathAlphabet{\mathbi}{OT1}{pplx}{b}{it}
+
+% use the complex formula in induction cases rather
+
+\DeclareDocumentCommand \indcase { s t{!} m m +m }{%
+  \DeclareDocumentMacro \indfrm {#3}%
+  \DeclareDocumentMacro \indfrmp {#3}%
+  \DeclareDocumentMacro \indcomplex {#4}%
+  \IfBooleanTF{#1}
+     {$#3$ atomik: }{$#3 \ident #4$: }
+  \IfBooleanTF{#2}
+     {gladhèn.}
+     {#5}}
+
+% no Fraktur
+
+\DeclareDocumentCommand \Struct { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \mModel { m }{\applytofirst{\mathbi}{#1}}
+\DeclareDocumentCommand \pAssign { m }{\applytofirst{\mathbi}{#1}}
+
+% Rule names
+
+\DeclareDocumentMacro \FalseInt {\ensuremath{\mathrm{X}}}
+\DeclareDocumentMacro \FalseCl {\ensuremath{\mathrm{IP}}}
+
+\DeclareDocumentCommand \Intro { m o } {\ensuremath{{#1}\mathrm{I}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentCommand \Elim { m o } {\ensuremath{{#1}\mathrm{E}\IfNoValueTF{#2}{}{_{#2}}}}
+
+\DeclareDocumentMacro \TAss {AS}
+
+% I think I like ``countable'' and ``uncountable'' better?
+
+\settexttoken{enumerable}{bisa diétung}{bisa diétung}[Bisa diétung][Bisa diétung]\definetoken{a}{enumerable}{}\definetoken{A}{enumerable}{}
+
+\settexttoken{nonenumerable}{ora bisa diétung}{ora bisa diétung}[Ora bisa diétung][Ora bisa diétung]\definetoken{a}{nonenumerable}{}\definetoken{A}{nonenumerable}{}
+
+\settexttoken{denumerable}{tanpa wates kang bisa diétung}{tanpa wates kang bisa diétung}[Tanpa wates kang bisa diétung][Tanpa wates kang bisa diétung]\definetoken{a}{denumerable}{}\definetoken{A}{denumerable}{}
+
+% proof theory - so say "proof", "provable", etc.
+
+% - `derivation`: derivation in a calculus, proof
+
+\settexttoken{derivation}{bukti}{bukti}[Bukti][Bukti]\definetoken{a}{derivation}{salah siji}\definetoken{A}{derivation}{Salah siji}
+
+% - `derive`: derive in a calculus, prove
+
+\settexttoken{derive}{mbuktèkaké}{mbuktèkaké}[Mbuktèkaké][Mbuktèkaké]\definetoken{a}{derive}{}\definetoken{A}{derive}{}\definetoken{d}{derive}{dibuktèkaké}\definetoken{D}{derive}{Dibuktèkaké}
+
+% - `derivable`: derivable in a calculus, provable
+
+\settexttoken{derivable}{bisa dibuktèkaké}{bisa dibuktèkaké}[Bisa dibuktèkaké][Bisa dibuktèkaké]\definetoken{a}{derivable}{}\definetoken{A}{derivable}{}
+
+% - `derivability`: derivability in a calculus, provability
+
+\settexttoken{derivability}{kahanan bisa dibuktèkaké}{kahanan bisa dibuktèkaké}[Kahanan bisa dibuktèkaké][Kahanan bisa dibuktèkaké]\definetoken{a}{derivability}{}\definetoken{A}{derivability}{}
+
+% - `nonderivability`: derivability in a calculus, unprovability
+
+\settexttoken{nonderivability}{kahanan ora bisa dibuktèkaké}{kahanan ora bisa dibuktèkaké}[Kahanan ora bisa dibuktèkaké][Kahanan ora bisa dibuktèkaké]\definetoken{a}{nonderivability}{}\definetoken{A}{nonderivability}{}
+
+
+% Biconditional, verum are defined symbols
+
+\tagtrue{defIff,defTrue}
+\tagfalse{prvIff,prvTrue}
+
+% I'll leave cases for conditional, universal quantifier as exercises
+
+\tagtrue{probAnd,probIf,probAll}
+
+% Proof theory, so "proof" instead of "derivation"
+
+\settexttoken{proof}{bukti}{bukti}[Bukti][Bukti]\definetoken{a}{proof}{salah siji}\definetoken{A}{proof}{Salah siji}
+\settexttoken{prove}{mbuktèkaké}{mbuktèkaké}[Mbuktèkaké][Mbuktèkaké]\definetoken{a}{prove}{}\definetoken{A}{prove}{}\definetoken{d}{prove}{dibuktèkaké}\definetoken{D}{prove}{Dibuktèkaké}
+\settexttoken{proving}{mbuktèkaké}{mbuktèkaké}[Mbuktèkaké][Mbuktèkaké]\definetoken{a}{proving}{}\definetoken{A}{proving}{}
+\settexttoken{provable}{bisa dibuktèkaké}{bisa dibuktèkaké}[Bisa dibuktèkaké][Bisa dibuktèkaké]\definetoken{a}{provable}{}\definetoken{A}{provable}{}
+\settexttoken{provability}{kahanan bisa dibuktèkaké}{kahanan bisa dibuktèkaké}[Kahanan bisa dibuktèkaké][Kahanan bisa dibuktèkaké]\definetoken{a}{provability}{}\definetoken{A}{provability}{}
+\settexttoken{nonprovability}{kahanan ora bisa dibuktèkaké}{kahanan ora bisa dibuktèkaké}[Kahanan ora bisa dibuktèkaké][Kahanan ora bisa dibuktèkaké]\definetoken{a}{nonprovability}{}\definetoken{A}{nonprovability}{}
+

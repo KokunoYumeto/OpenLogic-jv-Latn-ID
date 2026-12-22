@@ -7,21 +7,21 @@
 \begin{document}
 
 \olfileid[jv]{inc}{req}{und}
-\olsection{Ora Bisa Diputusake}
+\olsection{Ora Bisa Diputusaké}
 
-Teori $\Th{T}$ diarani \emph{ora bisa diputusake} yen ora ana
+Teori $\Th{T}$ diarani \emph{ora bisa diputusaké} yèn ora ana
 prosedur komputasi kang, sawisé langkah winates lan tanpa gagal,
-menehi wangsulan bener marang pitakonan ``apa $\Th{T}$
-mbuktekake~$!A$?'' kanggo saben ukara~$!A$ ing basa~$\Th{T}$.
-Dadi $\Th{Q}$ bisa diputusake yen lan mung yen ana prosedur komputasi
-kang, yen diwenehi ukara~$!A$ ing basa aritmetika, mutusake apa
-$\Th{Q} \Proves !A$ utawa ora. Iki bisa digawe luwih persis kanthi
+mènèhi wangsulan bener marang pitakonan ``apa $\Th{T}$
+mbuktèkaké~$!A$?'' kanggo saben ukara~$!A$ ing basa~$\Th{T}$.
+Dadi $\Th{Q}$ bisa diputusaké yèn lan mung yèn ana prosedur komputasi
+kang, yèn diwènèhi ukara~$!A$ ing basa aritmetika, mutusaké apa
+$\Th{Q} \Proves !A$ utawa ora. Iki bisa digawé luwih persis kanthi
 pitakonan: Apa relasi~$\Prov[\Th{Q}](y)$, kang lumaku kanggo~$y$
-yen lan mung yen $y$ iku wilangan G\"odel saka ukara kang bisa
-dibuktekake ing~$\Th{Q}$, rekursif? Wangsulane: ora.
+yèn lan mung yèn $y$ iku wilangan G\"odel saka ukara kang bisa
+dibuktèkaké ing~$\Th{Q}$, rekursif? Wangsulané: ora.
 
 \begin{thm}
-$\Th{Q}$ ora bisa diputusake, yaiku relasi
+$\Th{Q}$ ora bisa diputusaké, yaiku relasi
 \[
 \Prov[\Th{Q}](y) \defiff \fn{Sent}(y) \land
 \lexists[x][\Prf[\Th{Q}](x, y)]
@@ -30,51 +30,51 @@ ora rekursif.
 \end{thm}
 
 \begin{proof}
-Upamana relasi iku rekursif. Mula kita bisa ngrampungake masalah
-mandheg kaya mangkene: Yen diwenehi $e$ lan $n$, kita ngerti yen
-$\cfind{e}(n) \fdefined$ yen lan mung yen ana~$s$ saengga $T(e, n, s)$,
+Upamana relasi iku rekursif. Mula kita bisa ngrampungaké masalah
+mandheg kaya mangkéné: Yèn diwènèhi $e$ lan $n$, kita ngerti yèn
+$\cfind{e}(n) \fdefined$ yèn lan mung yèn ana~$s$ saéngga $T(e, n, s)$,
 ing ngendi $T$ iku predikat Kleene saka
 \olref[cmp][rec][nft]{thm:kleene-nf}. Amarga $T$ rekursif primitif,
-relasi iku representabel ing~$\Th{Q}$ dening formula $!B_T$, yaiku
-$\Th{Q} \Proves !B_T(\num{e}, \num{n}, \num{s})$ yen lan mung yen
-$T(e, n, s)$. Yen $\Th{Q} \Proves !B_T(\num{e}, \num{n}, \num{s})$,
+relasi iku representabèl ing~$\Th{Q}$ déning formula $!B_T$, yaiku
+$\Th{Q} \Proves !B_T(\num{e}, \num{n}, \num{s})$ yèn lan mung yèn
+$T(e, n, s)$. Yèn $\Th{Q} \Proves !B_T(\num{e}, \num{n}, \num{s})$,
 mula uga $ \Th{Q} \Proves
-\lexists[y][!B_T(\num{e}, \num{n}, y)]$. Yen ora ana $s$ kaya
+\lexists[y][!B_T(\num{e}, \num{n}, y)]$. Yèn ora ana $s$ kaya
 mangkono, mula $\Th{Q} \Proves \lnot !B_T(\num{e}, \num{n}, \num{s})$
-kanggo saben~$s$. Nanging $\Th{Q}$ iku $\omega$-konsisten, yaiku yen
+kanggo saben~$s$. Nanging $\Th{Q}$ iku $\omega$-konsistèn, yaiku yèn
 $\Th{Q} \Proves \lnot !A(\num{n})$ kanggo saben~$n \in \Nat$, mula
 $\Th{Q} \Proves/ \lexists[y][!A(y)]$. Kita ngerti iki amarga
-aksioma-aksioma $\Th{Q}$ bener ing model baku~$\Struct{N}$.
+aksioma-aksioma $\Th{Q}$ bener ing modèl standar~$\Struct{N}$.
 Mula $\Th{Q} \Proves/
 \lexists[y][!B_T(\num{e}, \num{n}, y)]$. Kanthi tembung liya,
-$\Th{Q} \Proves \lexists[y][!B_T(\num{e}, \num{n}, y)]$ yen lan mung yen
-ana $s$ saengga $T(e, n, s)$, yaiku yen lan mung yen
+$\Th{Q} \Proves \lexists[y][!B_T(\num{e}, \num{n}, y)]$ yèn lan mung yèn
+ana $s$ saéngga $T(e, n, s)$, yaiku yèn lan mung yèn
 $\cfind{e}(n) \fdefined$. Saka $e$ lan~$n$ kita bisa ngitung
 $\Gn{\lexists[y][!B_T(\num{e},
     \num{n}, y)]}$; tetepna $g(e, n)$ minangka fungsi rekursif
-primitif kang nindakake iku. Mula
+primitif kang nindakaké iku. Mula
 \[
 h(e, n) =
 \begin{cases}
-1 & \text{yen $\Prov[\Th{Q}](g(e, n))$}\\
-0 & \text{yen ora}.
+1 & \text{yèn $\Prov[\Th{Q}](g(e, n))$}\\
+0 & \text{yèn ora}.
 \end{cases}
 \]
-Iki bakal nuduhake yen $h$ rekursif yen $\Prov[\Th{Q}]$ rekursif.
+Iki bakal nuduhaké yèn $h$ rekursif yèn $\Prov[\Th{Q}]$ rekursif.
 Nanging~$h$ ora rekursif miturut
 \olref[cmp][rec][hlt]{thm:halting-problem}, mula
 $\Prov[\Th{Q}]$ uga ora bisa rekursif.
 \end{proof}
 
 \begin{cor}
-Logika orde kapisan ora bisa diputusake.
+Logika tataran kapisan ora bisa diputusaké.
 \end{cor}
 
 \begin{proof}
-Yen logika orde kapisan bisa diputusake, provabilitas ing~$\Th{Q}$
-uga bisa diputusake, amarga $\Th{Q} \Proves !A$ yen lan mung yen
+Yèn logika tataran kapisan bisa diputusaké, provabilitas ing~$\Th{Q}$
+uga bisa diputusaké, amarga $\Th{Q} \Proves !A$ yèn lan mung yèn
 $\Proves !T \lif !A$, ing ngendi $!T$ iku konjungsi aksioma-aksioma
-~$\Th{Q}$.
+$\Th{Q}$.
 \end{proof}
 
 \end{document}

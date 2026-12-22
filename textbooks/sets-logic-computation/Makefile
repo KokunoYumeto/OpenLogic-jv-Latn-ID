@@ -1,21 +1,25 @@
-.PHONY: all screen print cover FORCE
-.NOTPARALLEL:
-all: screen print cover
+# Himpunan, Logika, Komputasi
+# Makefile
 
-screen: slc-screen-jv.pdf
-slc-screen-jv.pdf: slc-screen.tex FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
+# YOU DO NOT HAVE TO USE THIS MAKEFILE
+# Just run latexmk -r ../../latexmkrc on whichever tex file you want to compile
 
-print: slc-print-jv.pdf
-slc-print-jv.pdf: slc-print.tex FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
+.PHONY: FORCE_MAKE all print clean
 
-cover: slc-print-cover-jv.pdf
-slc-print-cover-jv.pdf: slc-print-cover.tex slc-print-jv.pdf FORCE
-	latexmk -r ../../latexmkrc -halt-on-error -file-line-error $<
-FORCE:
+all: slc-screen-jv.pdf slc-print-jv.pdf slc-print-cover-jv.pdf index.html
 
-PANDOC ?= pandoc
-INDEX_TEMPLATE ?= ../../../../misc/index-template.html
-index.html: README.md $(wildcard $(INDEX_TEMPLATE)) FORCE
-	$(PANDOC) $< -f markdown -t html --standalone $(if $(wildcard $(INDEX_TEMPLATE)),--template $(INDEX_TEMPLATE),) -o $@
+print: slc-print-jv.pdf slc-print-cover-jv.pdf
+
+# the cover reads the number of pages of the print version
+slc-print-cover-jv.pdf: slc-print-jv.pdf
+
+%-jv.pdf: %.tex FORCE_MAKE
+	latexmk -r ../../latexmkrc $<
+
+# the page of the book on builds.openlogicproject.org, made from README.md
+index.html: README.md ../../../../misc/index-template.html slc-screen-jv.pdf
+	convert slc-screen-jv.pdf[0] slc.png
+	pandoc --template ../../../../misc/index-template.html -f markdown -t html -o index.html README.md
+
+clean:
+	latexmk -r ../../latexmkrc -c slc-screen.tex slc-print.tex slc-print-cover.tex

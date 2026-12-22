@@ -10,31 +10,31 @@
 \olsection{Konfigurasi lan Komputasi}
 
 \begin{explain}
-Elinga nalika kita nelusuri konfigurasi mesin genep
-ing bagean sadurunge. Mekanisme khayalan kang dumadi
+Élinga nalika kita nelusuri konfigurasi mesin genep
+ing bagéyan sadurungé. Mekanisme khayalan kang dumadi
 saka pita, sirah maca-nulis, lan program mesin Turing
-sejatine mung cara intuisi kanggo nggambarake
+sejatiné mung cara intuisi kanggo nggambaraké
 komputasi mesin Turing. Sacara formal, kita bisa
-netepake komputasi mesin Turing kanthi masukan tartamtu
-minangka rerangken \emph{konfigurasi}---lan konfigurasi
-iku dhewe dumadi saka rerangken simbol (kang cocog
+netepaké komputasi mesin Turing kanthi masukan tartamtu
+minangka rerangkèn \emph{konfigurasi}---lan konfigurasi
+iku dhéwé dumadi saka rerangkèn simbol (kang cocog
 karo isi pita ing sawijining wektu komputasi),
-wilangan kang nuduhake panggonan sirah maca-nulis,
+wilangan kang nuduhaké panggonan sirah maca-nulis,
 lan sawijining kahanan. Kanthi iki, kita bisa
-netepake apa kang diitung mesin Turing~$M$
-nalika diwenehi masukan tartamtu.
+netepaké apa kang diitung mesin Turing~$M$
+nalika diwènèhi masukan tartamtu.
 \end{explain}
 
 \begin{defn}[Konfigurasi]
 \emph{Konfigurasi} mesin Turing $M = \tuple{Q, \Sigma, q_0,
 \delta}$ yaiku tripel $\tuple{C, m, q}$ kanthi
 \begin{enumerate}
-\item $C \in \Sigma^*$ rerangken winates simbol saka $\Sigma$,
+\item $C \in \Sigma^*$ rerangkèn winates simbol saka $\Sigma$,
 \item $m \in \Nat$ wilangan $< \len{C}$, lan
 \item $q \in Q$
 \end{enumerate}
-Miturut intuisi, rerangken~$C$ yaiku isi pita
-(simbol kabeh kothak saka kothak paling kiwa
+Miturut intuisi, rerangkèn~$C$ yaiku isi pita
+(simbol kabèh kothak saka kothak paling kiwa
 nganti kothak pungkasan kang ora kosong utawa
 wis tau ditekani), $m$~yaiku nomer kothak
 kang lagi diwaca sirah maca-nulis (diwiwiti
@@ -43,18 +43,18 @@ lan $q$ kahanan mesin saiki.
 \end{defn}
 
 \begin{explain}
-Masukan kang bisa diwenehake marang mesin Turing
-yaiku rerangken simbol, lumrahe rerangken kang
+Masukan kang bisa diwènèhaké marang mesin Turing
+yaiku rerangkèn simbol, lumrahé rerangkèn kang
 ngode sawijining wilangan kanthi cara tartamtu.
 Konfigurasi wiwitan mesin Turing yaiku konfigurasi
 nalika kita miwiti mesin Turing kanggo ngolah
 masukan iku: pita ngemot panandha pucuk pita
 kang langsung disusul masukan ing kothak-kothak
-sisih tengene, sirah maca-nulis lagi maca
+sisih tengené, sirah maca-nulis lagi maca
 kothak paling kiwa saka masukan (yaiku kothak
 ing sisih tengen panandha pucuk kiwa), lan
 mekanisme ana ing kahanan wiwitan~$q_0$
-kang wis ditemtokake.
+kang wis ditemtokaké.
 \end{explain}
 
 \begin{defn}[Konfigurasi wiwitan]
@@ -67,56 +67,56 @@ $I \in \Sigma^*$ yaiku
 
 \begin{explain}
 %
- Simbol~$\frown$ nuduhake \emph{pangandhengan
-rerangken}---rerangken masukan diwiwiti langsung
-ing jejere panandha pucuk kiwa.
+ Simbol~$\frown$ nuduhaké \emph{pangandhèngan
+rerangkèn}---rerangkèn masukan diwiwiti langsung
+ing jèjèré panandha pucuk kiwa.
 \end{explain}
 
 \begin{defn}
-Kita nyebut yen konfigurasi $\tuple{C, m, q}$
-\emph{ngasilake konfigurasi $\tuple{C', m', q'}$
-ing siji langkah} (miturut~$M$), yen lan mung yen
+Kita nyebut yèn konfigurasi $\tuple{C, m, q}$
+\emph{ngasilaké konfigurasi $\tuple{C', m', q'}$
+ing siji langkah} (miturut~$M$), yèn lan mung yèn
 \begin{enumerate}
 \item simbol kapangka-$m$ ing $C$ yaiku $\sigma$,
-\item himpunan instruksi $M$ nemtokake $\delta(q, \sigma) =
+\item himpunan instruksi $M$ nemtokaké $\delta(q, \sigma) =
   \tuple{q', \sigma', D}$,
 \item simbol kapangka-$m$ ing $C'$ yaiku $\sigma'$, lan
 \item
 \begin{enumerate}
-\item $D = L$ lan $m' = m - 1$ yen $m>0$, yen ora $m'=0$, utawa
+\item $D = L$ lan $m' = m - 1$ yèn $m>0$, yèn ora $m'=0$, utawa
 \item $D = R$ lan $m' = m + 1$, utawa
 \item $D = N$ lan $m' = m$,
 \end{enumerate}
-\item yen $m' = \len{C}$, mula $\len{C'} = \len{C} + 1$ lan simbol
-  kapangka-$m'$ ing $C'$ yaiku~$\TMblank$. Yen ora, $\len{C'}=\len{C}$.
-\item kanggo saben $i$ saengga $i < \len{C}$ lan $i \neq m$, $C'(i) = C(i)$,
+\item yèn $m' = \len{C}$, mula $\len{C'} = \len{C} + 1$ lan simbol
+  kapangka-$m'$ ing $C'$ yaiku~$\TMblank$. Yèn ora, $\len{C'}=\len{C}$.
+\item kanggo saben $i$ saéngga $i < \len{C}$ lan $i \neq m$, $C'(i) = C(i)$,
 \end{enumerate}
 \end{defn}
 
 \begin{defn}\ollabel{defn:run-output}
-\emph{Lumakune $M$ kanthi masukan~$I$}
-yaiku rerangken konfigurasi $C_i$ saka $M$,
+\emph{Lumakuné $M$ kanthi masukan~$I$}
+yaiku rerangkèn konfigurasi $C_i$ saka $M$,
 kanthi $C_0$ konfigurasi wiwitan $M$
 kanggo masukan~$I$, lan saben $C_i$ ngasilaké $C_{i+1}$ ing siji langkah.
 
 Kita nyebut $M$ \emph{mandheg nalika nampa masukan $I$
-sawise $k$ langkah} yen $C_k =
+sawisé $k$ langkah} yèn $C_k =
 \tuple{C, m, q}$, simbol kapangka-$m$
 ing~$C$ yaiku~$\sigma$, lan $\delta(q,
 \sigma)$ ora ditegesi. Ing kahanan iku,
 \emph{asil}~$M$ kanggo masukan~$I$ yaiku~$O$,
-ing ngendi $O$ rerangken simbol kang ora dipungkasi
-dening~$\TMblank$ lan $C = \TMendtape \concat O \concat \TMblank^j$
+ing ngendi $O$ rerangkèn simbol kang ora dipungkasi
+déning~$\TMblank$ lan $C = \TMendtape \concat O \concat \TMblank^j$
 kanggo sawijining~$j \in \Nat$. ($\TMblank^j$
-yaiku rerangken $j$ simbol $\TMblank$.)
+yaiku rerangkèn $j$ simbol $\TMblank$.)
 \end{defn}
 
 \begin{explain}
 Miturut definisi iki, asil~$O$ saka~$M$
-mesthi dipungkasi simbol saliyane~$\TMblank$,
-utawa, yen ing wektu~$k$ kabeh pita diisi
+mesthi dipungkasi simbol saliyané~$\TMblank$,
+utawa, yèn ing wektu~$k$ kabèh pita diisi
 simbol~$\TMblank$ (kajaba simbol~$\TMendtape$
-paling kiwa), $O$~minangka rerangken kosong.
+paling kiwa), $O$~minangka rerangkèn kosong.
 \end{explain}
 
 \end{document}
