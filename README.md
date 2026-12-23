@@ -37,7 +37,7 @@ Rong larik pungkasan ngompilasi siji bab. Pérangan liyané dikompilasi kanthi c
 
 ## Mbeneraké
 
-Kirimna koreksi tèks minangka *pull request* kanggo berkas ing `content/`. Yèn ana tetembungan kang becik diterjemahaké dadi tembung liya, bukaken *issue*: “tetembungan X becik diterjemahaké dadi Y”. Istilah-istilahé ana ing `open-logic-config.sty` lan [TERMS.tsv](TERMS.tsv).
+Kirimna koreksi tèks minangka *pull request* kanggo berkas ing `content/`. Yèn ana tetembungan kang becik diterjemahaké dadi tembung liya, bukaken *issue*: “tetembungan X becik diterjemahaké dadi Y”. Istilah-istilahé ana ing `open-logic-config.sty` lan [TERMS.tsv](TERMS.tsv). Ing [TERMS.tsv](TERMS.tsv) kacathet asalé saben istilah: saka tulisan basa Jawa, saka buku lan bahan kuliah basa Indonesia (kanggo tembung silihan), utawa gawéané dhéwé.
 
 ## Krédit lan lisènsi
 
