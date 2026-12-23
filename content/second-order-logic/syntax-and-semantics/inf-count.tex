@@ -67,15 +67,15 @@ Himpunan $M$ iku !!{enumerable} yèn ana enumerasi
 m_0, m_1, m_2, \dots
 \]
 saka kabèh !!{element}s ing himpunan iku (tanpa pangulangan nanging bisa
-winates). Enumerasi kaya mangkono
+winates). Kanggo~$M$ kang ora kosong, enumerasi kaya mangkono
 ana yèn lan mung yèn ana !!a{element} $z \in M$ lan fungsi
 $f\colon M \to M$ saéngga $z$, $f(z)$, $f(f(z))$, \dots,
 iku kabèh !!{element}s saka~$M$. Amarga yèn enumerasi kasebut ana,
 $z = m_0$ lan $f(m_k) = m_{k+1}$ (utawa $f(m_k) = m_k$
 yèn $m_k$ iku !!{element} pungkasan enumerasi) iku
 !!{element} lan fungsi kang dibutuhaké. Ing sisih liya, yèn
-$z$ lan $f$ kaya mangkono ana, mula $z$, $f(z)$,
-$f(f(z))$, \dots, iku enumerasi saka~$M$, lan $M$
+$z$ lan $f$ kaya mangkono ana, mula yèn pangulangan ing $z$, $f(z)$,
+$f(f(z))$, \dots, dibusak, asilé enumerasi saka~$M$, lan $M$
 !!{enumerable}. Anané $z$ lan~$f$ bisa
 dinyatakaké ing logika tataran kapindho kanggo ngasilaké
 !!{sentence} kang bener ing !!a{structure} yèn lan mung
@@ -92,17 +92,18 @@ $\Sat{M}{\fn{Count}}$ yèn lan mung yèn $\Domain{M}$
 \end{prop}
 
 \begin{proof}
-Upamana $\Domain{M}$ iku !!{enumerable}, lan upamana
+Upamakna $\Domain{M}$ iku !!{enumerable}, lan upamakna
 $m_0$, $m_1$, \dots, sawijining enumerasi. Kanthi
 mbusak pangulangan, kita bisa njamin yèn ora ana $m_k$
 kang katon kaping pindho. Tetepna $f(m_k) = m_{k+1}$
+(utawa $f(m_k) = m_k$ yèn $m_k$ iku !!{element} pungkasan enumerasi)
 lan $s(z) = m_0$ sarta $s(u) = f$. Kita bakal
 nuduhaké yèn
 \[
 \Sat{M}{\lforall[X][((X(z) \land \lforall[x][(X(x) \lif X(u(x)))])
     \lif \lforall[x][X(x)])]}[s]
 \]
-Upamana $M \subseteq \Domain{M}$ sembarang. Upamana uga
+Upamakna $M \subseteq \Domain{M}$ sembarang. Upamakna uga
 $\Sat{M}{(X(z) \land \lforall[x][(X(x) \lif
 X(u(x)))])}[\Subst{s}{M}{X}]$. Mula
 $\Subst{s}{M}{X}(z) \in M$, lan yèn $x \in M$, uga
@@ -117,12 +118,12 @@ Amarga $M \subseteq \Domain{M}$ dipilih sembarang, bukti
 iki rampung:
 $\Sat{M}{\fn{Count}}$.
 
-Saiki upamana $\Sat{M}{\fn{Count}}$, yaiku
+Saiki upamakna $\Sat{M}{\fn{Count}}$, yaiku
 \[
 \Sat{M}{\lforall[X][((X(z) \land \lforall[x][(X(x) \lif X(u(x)))])
     \lif \lforall[x][X(x)])]}[s]
 \]
-kanggo sawijining~$s$. Upamana $m = s(z)$ lan
+kanggo sawijining~$s$. Upamakna $m = s(z)$ lan
 $f = s(u)$, banjur gatèkna $M = \{m, f(m), f(f(m)), \dots\}$.
 $M$ kang ditetepaké mangkéné cetha !!{enumerable}.
 Mula

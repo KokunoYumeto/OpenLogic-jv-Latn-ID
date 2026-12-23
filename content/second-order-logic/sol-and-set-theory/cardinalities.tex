@@ -20,9 +20,9 @@ utawa tanpa wates, !!{enumerable} utawa !!{nonenumerable}.
 \begin{prop}
 Formula $\fn{Inf}(X) \ident$
 \begin{multline*}
-\lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif 
+\lexists[u][(\lforall[x][(X(x) \lif X(u(x)))] \land {} \\\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif
       \eq[x][y])]] \land {} \\\lexists[y][(X(y) \land \lforall[x][(X(x)
-      \lif \eq/[y][u(x)])]])]
+      \lif \eq/[y][u(x)])])])]
 \end{multline*}
 dicukupi tumrap pangaji variabèl~$s$ yèn lan mung yèn
 $s(X)$ tanpa wates.
@@ -31,9 +31,10 @@ $s(X)$ tanpa wates.
 \begin{prop}
 Formula $\fn{Count}(X) \ident $
 \begin{multline*}
-\lexists[z][\lexists[u][(X(z) \land 
+\lforall[x][\lnot X(x)] \lor {} \\
+\lexists[z][\lexists[u][(X(z) \land
     \lforall[x][(X(x) \lif X(u(x)))] \land {} \\ \lforall[Y][((Y(z) \land
-      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X = Y])]])
+      \lforall[x][(Y(x) \lif Y(u(x)))]) \lif X \subseteq Y)])]]
 \end{multline*}
 dicukupi tumrap pangaji variabèl~$s$ yèn lan mung yèn
 $s(X)$ iku !!{enumerable}.
@@ -54,12 +55,12 @@ diduwèni sawijining himpunan kang ora kaitung
 (yaiku, kang ukurané dudu~$\aleph_0$). Kita bisa netepaké
 ``$X$ ukurané $\aleph_0$'' kanthi
 $\fn{Aleph}_0(X) \liff \fn{Inf}(X) \land \fn{Count}(X)$.
-$X$ ukurané $\aleph_1$ yèn lan mung yèn saben subhimpunané
-winates utawa ukurané~$\aleph_0$, nanging himpunan iku dhéwé
-ukurané dudu~$\aleph_0$. Mula iki bisa dinyatakaké kanthi formula
-$\fn{Aleph_1}(X) \ident \lforall[Y][(Y \subseteq X \lif
-(\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))] \land \lnot
-\fn{Aleph}_0(X)$. Ukuran~$\aleph_2$ ditetepaké kanthi cara kang
+$X$ ukurané $\aleph_1$ yèn lan mung yèn himpunan iku tanpa wates,
+ukurané dudu~$\aleph_0$, lan saben subhimpunané kang ora padha cacahé karo
+himpunan iku winates utawa ukurané~$\aleph_0$. Mula iki bisa dinyatakaké kanthi formula
+$\fn{Aleph_1}(X) \ident \fn{Inf}(X) \land \lnot\fn{Aleph}_0(X) \land
+\lforall[Y][((Y \subseteq X \land \lnot\cardeq{X}{Y}) \lif
+  (\lnot\fn{Inf}(Y) \lor \fn{Aleph}_0(Y)))]$. Ukuran~$\aleph_2$ ditetepaké kanthi cara kang
 mèmper, lan saterusé.
 
 Ana siji ukuran kang narik kawigatèn khusus, yaiku kang diarani kardinalitas kontinum. Iki ukurané

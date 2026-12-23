@@ -14,7 +14,7 @@
 Salah siji tantangan nalika mbuktèkaké teorema kelengkapan yaiku modèl
 kang dibangun saka himpunan konsistèn jangkep~$\Gamma$ kudu ndadèkaké
 kabèh !!{formula}s kang dikuantifikasi ing~$\Gamma$ bener. Kanggo
-njamin iki, kita nggunakaké siasat saka Leon Henkin. Intiné, siasat
+njamin iki, kita nggunakaké trik saka Leon Henkin. Intiné, trik
 iki njembaraké basa nganggo !!{constant}s kang tanpa wates cacahé lan
 nambah, kanggo saben !!{formula} $!A(x)$ kang nduwèni
 siji !!{variable} bébas, formula awujud
@@ -51,19 +51,19 @@ Definisi ing ngisor iki bakal digunakaké ing bukti teorema sabanjuré.
 
 \begin{defn}
 \ollabel{defn:henkin-exp}
-Upamana $\Lang L'$ kaya ing \olref{prop:lang-exp}. Tetepna enumerasi
+Upamakna $\Lang L'$ kaya ing \olref{prop:lang-exp}. Tetepna enumerasi
 $!A_0(x_0)$, $!A_1(x_1)$, \dots saka kabèh !!{formula}~$!A_i(x_i)$
 ing~$\Lang L'$ kang ngemot siji variabèl bébas ($x_i$). Kita
 nemtokaké !!{sentence}s~$!D_n$ kanthi induksi marang~$n$.
 
-Upamana $c_0$ minangka !!{constant} kapisan ing antarané $\Obj d_i$
+Upamakna $c_0$ minangka !!{constant} kapisan ing antarané $\Obj d_i$
 kang ditambahaké marang~$\Lang{L}$ lan ora muncul ing~$!A_0(x_0)$.
-Kanthi nganggep $!D_0$, \dots,~$!D_{n-1}$ wis ditemtokaké, upamana
+Kanthi nganggep $!D_0$, \dots,~$!D_{n-1}$ wis ditemtokaké, upamakna
 $c_n$ minangka kang kapisan ing antarané !!{constant}s anyar~$\Obj
 d_i$ kang ora muncul ing $!D_0$, \dots,~$!D_{n-1}$ lan uga ora muncul
 ing~$!A_n(x_n)$.
 
-Saiki upamana $!D_{n}$ minangka !!{formula} \iftag{prvEx}
+Saiki upamakna $!D_{n}$ minangka !!{formula} \iftag{prvEx}
 {$\lexists[x_{n}][!A_{n}(x_{n})] \lif
   !A_{n}(c_{n})$}{$\lnot\lforall[x_{n}][!A_{n}(x_{n})] \lif \lnot
   !A_{n}(c_{n})$}.
@@ -81,7 +81,7 @@ Saka himpunan ukara konsistèn~$\Gamma$ ing basa~$\Lang{L}$,
 jembarna basané kanthi nambah himpunan kang !!a{denumerable} saka
 !!{constant}s anyar kanggo mbentuk~$\Lang{L'}$. Miturut
 \olref{prop:lang-exp}, $\Gamma$ isih konsistèn ing basa kang luwih
-sugih iki. Sabanjuré, upamana $!D_i$ kaya ing
+sugih iki. Sabanjuré, upamakna $!D_i$ kaya ing
 \olref{defn:henkin-exp}. Tetepna
 \begin{align*}
 \Gamma_0 & = \Gamma \\
@@ -96,7 +96,7 @@ $\Gamma'$ konsistèn, cukup dituduhaké kanthi induksi marang~$n$ yèn
 saben himpunan~$\Gamma_n$ konsistèn.
 
 Dhasar induksiné mung pratélan yèn $\Gamma_0 = \Gamma$ konsistèn, kang
-minangka hipotesis teorema. Kanggo langkah induksi, upamana
+minangka hipotesis teorema. Kanggo langkah induksi, upamakna
 $\Gamma_{n}$ konsistèn nanging $\Gamma_{n+1} = \Gamma_n \cup
 \{!D_n\}$ ora konsistèn. Élinga yèn $!D_n$~yaiku
 \iftag{prvEx}
@@ -163,7 +163,7 @@ kabèh ukara kang dikuantifikasi ing himpunan kasebut bener.
 \end{explain}
 
 \begin{prop}\ollabel{prop:saturated-instances}
-Upamana $\Gamma$ iku jangkep, konsistèn, lan jenuh.
+Upamakna $\Gamma$ iku jangkep, konsistèn, lan jenuh.
 \begin{tagenumerate}{prvEx,prvAll}
 \tagitem{prvEx}{$\lexists[x][!A(x)] \in \Gamma$ yèn lan mung yèn
   $!A(t) \in \Gamma$ kanggo paling ora siji terma katutup~$t$.}{}
@@ -175,7 +175,7 @@ Upamana $\Gamma$ iku jangkep, konsistèn, lan jenuh.
 \begin{proof}
   \begin{tagenumerate}{prvEx,prvAll}
   \tagitem{prvEx}{%
-    \iftag{probEx}{Gladhèn.}{Kaping pisan, upamana
+    \iftag{probEx}{Gladhèn.}{Kaping pisan, upamakna
       $\lexists[x][!A(x)] \in \Gamma$. Amarga $\Gamma$ jenuh,
       $(\lexists[x][!A(x)] \lif !A(c)) \in \Gamma$ kanggo sawijining
       !!{constant}~$c$. Miturut
@@ -183,15 +183,15 @@ Upamana $\Gamma$ iku jangkep, konsistèn, lan jenuh.
       lan \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in}, $!A(c)
       \in \Gamma$.
 
-    Kanggo arah liyané, sipat jenuh ora dibutuhaké: upamana
+    Kanggo arah liyané, sipat jenuh ora dibutuhaké: upamakna
     $!A(t) \in \Gamma$. Banjur $\Gamma \Proves
     \lexists[x][!A(x)]$ miturut
       \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}}, butir~(1). Miturut
     \olref[ccs]{prop:ccs}\olref[ccs]{prop:ccs-prov-in},
     $\lexists[x][!A(x)] \in \Gamma$.}}{}
   \tagitem{prvAll}{%
-    \iftag{probAll}{Gladhèn.}{Upamana $!A(t) \in \Gamma$ kanggo
-      kabèh terma katutup~$t$. Kanggo entuk kontradiksi, upamana
+    \iftag{probAll}{Gladhèn.}{Upamakna $!A(t) \in \Gamma$ kanggo
+      kabèh terma katutup~$t$. Kanggo entuk kontradiksi, upamakna
       $\lforall[x][!A(x)] \notin \Gamma$. Amarga $\Gamma$ jangkep,
       $\lnot\lforall[x][!A(x)] \in \Gamma$.
       Amarga jenuh,
@@ -209,7 +209,7 @@ Upamana $\Gamma$ iku jangkep, konsistèn, lan jenuh.
       \]
       ora konsistèn.)
 
-      Kanggo arah kosok baliné, kita ora mbutuhaké sipat jenuh: upamana
+      Kanggo arah kosok baliné, kita ora mbutuhaké sipat jenuh: upamakna
       $\lforall[x][!A(x)] \in \Gamma$. Banjur $\Gamma \Proves !A(t)$
       miturut
       \tagrefs{prfAX/{fol:axd:qpr:prop:provability-quantifiers},prfSC/{fol:seq:qpr:prop:provability-quantifiers},prfND/{fol:ntd:qpr:prop:provability-quantifiers},prfTab/{fol:tab:qpr:prop:provability-quantifiers}},

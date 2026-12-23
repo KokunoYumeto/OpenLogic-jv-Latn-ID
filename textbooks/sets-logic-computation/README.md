@@ -14,6 +14,7 @@ _[forall x](https://forallx.openlogicproject.org)_.
 
 - [Vèrsi kanggo layar (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-screen-jv.pdf)
 - [Vèrsi kanggo dicithak (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-print-jv.pdf)
+- [EPUB](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-jv.epub)
 - [Sampul (PDF)](https://github.com/KokunoYumeto/OpenLogic-jv-Latn-ID/releases/latest/download/slc-print-cover-jv.pdf)
 
 Terjemahan iki diprodhuksi déning AI lan durung dipriksa déning manungsa.

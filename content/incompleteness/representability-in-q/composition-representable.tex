@@ -9,20 +9,20 @@
 \olfileid[jv]{inc}{req}{cmp}
 \olsection{Komposisi Representabèl ing $\Th{Q}$}
 
-Upamana $h$ ditetepaké déning
+Upamakna $h$ ditetepaké déning
 \[
 h(x_0,\dots,x_{l-1}) = f(g_0(x_0,\dots,x_{l-1}), \dots,
 g_{k-1}(x_0,\dots,x_{l-1})).
 \]
 lan kita wis nemokaké !!{formula}s $!A_f, !A_{g_0}, \dots,
-!A_{g_{k-1}}$ kang merepresentasikaké fungsi $f$, lan $g_0$,
+!A_{g_{k-1}}$ kang ngrepresentasikaké fungsi $f$, lan $g_0$,
 \dots,~$g_{k-1}$ miturut urutané. Kita kudu nemokaké !!a{formula}~$!A_h$
-kang merepresentasikaké $h$.
+kang ngrepresentasikaké $h$.
 
 Ayo kita wiwiti saka kasus prasaja, kang kabèh fungsiné $1$-panggonan,
-yaiku gatèkna $h(x) = f(g(x))$. Yèn $!A_f(y, z)$ merepresentasikaké~$f$, lan
-$!A_g(x, y)$ merepresentasikaké~$g$, kita mbutuhaké !!a{formula}~$!A_h(x, z)$
-kang merepresentasikaké~$h$. Gatèkna yèn $h(x) = z$ yèn lan mung yèn ana~$y$
+yaiku gatèkna $h(x) = f(g(x))$. Yèn $!A_f(y, z)$ ngrepresentasikaké~$f$, lan
+$!A_g(x, y)$ ngrepresentasikaké~$g$, kita mbutuhaké !!a{formula}~$!A_h(x, z)$
+kang ngrepresentasikaké~$h$. Gatèkna yèn $h(x) = z$ yèn lan mung yèn ana~$y$
 saéngga $z = f(y)$ lan uga $y = g(x)$. (Yèn $h(x) = z$, mula $g(x)$ iku
 $y$ kaya mangkono; yèn $y$ kaya mangkono ana, mula amarga $y = g(x)$
 lan $z = f(y)$, kita nduwèni $z = f(g(x))$.) Iki mènèhi pratandha yèn
@@ -36,12 +36,12 @@ Yèn $h(n) = m$, mula $\Th{Q} \Proves !A_h(\num{n}, \num{m})$.
 \end{prop}
 
 \begin{proof}
-Upamana $h(n) = m$, yaiku $f(g(n)) = m$. Tetepna $k = g(n)$. Mula
+Upamakna $h(n) = m$, yaiku $f(g(n)) = m$. Tetepna $k = g(n)$. Mula
 \begin{align*}
   \Th{Q} & \Proves !A_g(\num{n}, \num{k})
-  \intertext{amarga $!A_g$ merepresentasikaké~$g$, lan}
+  \intertext{amarga $!A_g$ ngrepresentasikaké~$g$, lan}
   \Th{Q} & \Proves !A_f(\num{k}, \num{m})
-  \intertext{amarga $!A_f$ merepresentasikaké~$f$. Dadi,}
+  \intertext{amarga $!A_f$ ngrepresentasikaké~$f$. Dadi,}
   \Th{Q} & \Proves !A_g(\num{n}, \num{k}) \land !A_f(\num{k}, \num{m})
   \intertext{lan mula uga}
   \Th{Q} & \Proves \lexists[y][(!A_g(\num{n}, y) \land !A_f(y, \num{m}))],
@@ -56,12 +56,12 @@ Yèn $h(n) = m$, mula $\Th{Q} \Proves \lforall[z][(!A_h(\num{n}, z) \lif
 \end{prop}
 
 \begin{proof}
-Upamana $h(n) = m$, yaiku $f(g(n)) = m$. Tetepna $k = g(n)$. Mula
+Upamakna $h(n) = m$, yaiku $f(g(n)) = m$. Tetepna $k = g(n)$. Mula
 \begin{align*}
   \Th{Q} & \Proves \lforall[y][(!A_g(\num{n}, y) \lif \eq[y][\num{k}])]
-  \intertext{amarga $!A_g$ merepresentasikaké~$g$, lan}
+  \intertext{amarga $!A_g$ ngrepresentasikaké~$g$, lan}
   \Th{Q} & \Proves \lforall[z][(!A_f(\num{k}, z) \lif \eq[z][\num{m}])]
-  \intertext{amarga $!A_f$ merepresentasikaké~$f$. Kanthi logika
+  \intertext{amarga $!A_f$ ngrepresentasikaké~$f$. Kanthi logika
     sithik waé, kita uga bisa nuduhaké}
   \Th{Q} & \Proves \lforall[z][(\lexists[y][(!A_g(\num{n}, y) \land
       !A_f(y, z))] \lif \eq[z][\num{m}])].
@@ -74,15 +74,15 @@ nduwèni luwih saka~$1$ argumèn.
 
 \begin{prop}
 \ollabel{prop:rep-composition}
-Yèn $!A_f(y_0, \dots, y_{k-1}, z)$ merepresentasikaké $f(y_0, \dots, y_{k-1})$
-ing~$\Th{Q}$, lan $!A_{g_i}(x_0, \dots, x_{l-1}, y)$ merepresentasikaké
+Yèn $!A_f(y_0, \dots, y_{k-1}, z)$ ngrepresentasikaké $f(y_0, \dots, y_{k-1})$
+ing~$\Th{Q}$, lan $!A_{g_i}(x_0, \dots, x_{l-1}, y)$ ngrepresentasikaké
 $g_i(x_0, \dots, x_{l-1})$ ing~$\Th{Q}$, mula
 \begin{multline*}
   \lexists[y_0\dots][\lexists[y_{k-1}][(!A_{g_0}(x_0,\dots,x_{l-1},y_0) \land
       \dots \land {}]]\\
   !A_{g_{k-1}}(x_0,\dots,x_{l-1},y_{k-1}) \land !A_f(y_0,\dots,y_{k-1},z))
 \end{multline*}
-merepresentasikaké
+ngrepresentasikaké
 \[
 h(x_0, \dots, x_{l-1}) = f(g_0(x_0, \dots, x_{l-1}), \dots, g_{k-1}(x_0,
 \dots, x_{l-1})).

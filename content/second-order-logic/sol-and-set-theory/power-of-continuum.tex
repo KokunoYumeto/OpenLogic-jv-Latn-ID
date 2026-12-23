@@ -79,7 +79,7 @@ himpunan~$s(Z)$. !!^{formula}
   \fn{Pow}(Y, R, X) \ident \\
   \lforall[Z][(Z \subseteq X \lif \lexists[x][(Y(x) \land
     \fn{Codes}(x, R, Z))])] \land {} \\ \lforall[x][(Y(x) \lif
-  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)]]
+  \lforall[Z][(\fn{Codes}(x, R, Z) \lif Z \subseteq X)])]
 \end{multline*}
 nyatakaké yèn $s(Y)$ ngode miturut~$s(R)$
 himpunan pangkat saka~$s(X)$, yaiku
@@ -88,7 +88,7 @@ kabèh subhimpunan saka $s(X)$.
 \end{prop}
 
 \begin{explain}
-Kanthi akal iki kita bisa nyatakaké pratélan ngenani
+Kanthi trik iki kita bisa nyatakaké pratélan ngenani
 himpunan pangkat kanthi nguantifikasi kode
 subhimpunan, dudu subhimpunan iku dhéwé. Upamané,
 Teorema Cantor saiki bisa dinyatakaké kanthi nyebut
@@ -121,8 +121,9 @@ saka himpunan kang !!a{denumerable}, kita bisa
 nyatakaké yèn sawijining himpunan ukurané
 kontinum kanthi nyebut yèn himpunan iku
 padha cacahé karo sembarang himpunan~$Y$
-kang ngode himpunan pangkat saka himpunan~$X$
-kang ukurané~$\aleph_0$. (Yèn ranahé ora
+kang ngode himpunan pangkat saka sawijining himpunan~$X$
+kang ukurané~$\aleph_0$ lan ora ngemot rong !!{element}
+kang ngode himpunan kang padha. (Yèn ranahé ora
 cukup gedhé, yaiku ora ngemot subhimpunan
 kang padha cacahé karo~$\Real$, mula uga
 ora ana relasi kang ngode~$\Pow{X}$.)
@@ -151,15 +152,15 @@ nyatakaké yèn $\cardeq{s(Y)}{\Real}$.
   subhimpunan saka~$X$ kang padha.
   Kahanan iki dicegah déning konjung pungkasan,
   kang nuntut supaya sesambungan antarané anggota
-  $s(Y)$ lan subhimpunan saka $s(Z)$ lumantar
+  $s(Y)$ lan subhimpunan saka $s(X)$ lumantar
   $s(R)$ iku !!{injective}.
 \end{proof}
 
 \begin{prop}
  $\cardeq{\Domain{M}}{\Real}$ yèn lan mung yèn
 \begin{multline*}
-  \Sat{M}{\lexists[X][\lexists[Y][\lexists[R][(\fn{Aleph}_0(X) \land \fn{Pow}(Y, R, X) \land \\
-          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land {} \\\lforall[y][(Y(y) \lif \lexists[x][\eq[y][u(x)]])])])]]]}.
+  \Sat{M}{\lexists[Y][(\fn{Cont}(Y) \land {} \\
+          \lexists[u][(\lforall[x][\lforall[y][(\eq[u(x)][u(y)] \lif \eq[x][y])]] \land \lforall[x][Y(u(x))])])]}.
         \end{multline*}
 \end{prop}
 
