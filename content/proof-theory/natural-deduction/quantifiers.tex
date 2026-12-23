@@ -10,51 +10,50 @@
 
 \olsection{\usetoken{P}{proof} Regulèr lan Substitusi}
 
-Aturan kuantor njalari sawetara keruwetan amarga
+Aturan-aturan kanggo kuantor njalari sawetara karuwetan amarga
 ``syarat eigenvariabèl'' kang lumaku kanggo aturan
 \Elim{\lexists} lan~\Intro{\lforall}.
-Akèh-akèhé keruwetan iki bisa dirampungaké kanthi njamin
+Akèh-akèhé karuwetan iki bisa diatasi kanthi njamin
 yèn !!{constant}~$c$ ing inferènsi mau ora tau dienggo
-manèh. Kita tetepaké definisi iki.
+manèh. Ayo kita kenalaké definisi iki.
 
 \begin{defn}
 !!{proof}~$\delta$ ing deduksi alami diarani
 \emph{regulèr} yèn
 \begin{enumerate}
-  \item ora ana eigenvariabèl~$a$ kang dienggo ing
+  \item ora ana eigenvariabèl~$a$ kang dienggo minangka eigenvariabèl saka
   luwih saka siji inferènsi \Elim{\lexists}
   utawa~\Intro{\lforall}, lan
-  \item yèn $a$ eigenvariabèl ing inferènsi
+  \item yèn $a$ iku eigenvariabèl saka inferènsi
   \Elim{\lexists} utawa~\Intro{\lforall},
   variabèl iku mung ana ing sub-!!{proof} langsung
-  kang nuju premis cilik, utawa premis tunggal,
+  kang nuju premis minor, utawa premis,
   miturut urutané.
 \end{enumerate}
 \end{defn}
 
 \begin{lem}\ollabel{lem:subst-regular}
-Yèn $\delta$ regulèr lan pungkasané ana ing~$!C$,
-$c$ iku !!a{constant} kang ora dadi eigenvariabèl
-ing~$\delta$, sarta $t$~terma kang ora ngemot eigenvariabèl saka~$\delta$, banjur
-$\Subst{\delta}{t}{c}$, kang diolèhaké saka~$\delta$
+Yèn $\delta$ iku regulèr lan pungkasané ana ing~$!C$,
+$c$ iku !!a{constant} kang ora dienggo minangka eigenvariabèl
+ing~$\delta$, sarta $t$~iku terma kang ora ngemot eigenvariabèl saka~$\delta$, mula $\Subst{\delta}{t}{c}$, kang diolèhaké saka~$\delta$
 kanthi ngganti saben munculé~$c$ nganggo~$t$,
 iku !!{proof} regulèr. !!{formula} pungkasan saka
 $\Subst{\delta}{t}{c}$ yaiku $\Subst{!C}{t}{c}$.
-Yèn $!A^x$ asumsi kabuka ing~$\delta$, banjur
-$\Subst{!A}{t}{c}^x$ asumsi kabuka ing
+Yèn $!A^x$ iku asumsi kabuka saka~$\delta$, mula
+$\Subst{!A}{t}{c}^x$ iku asumsi kabuka saka
 $\Subst{\delta}{t}{c}$.
 \end{lem}
 
 \begin{proof}
   Buktiné nganggo induksi tumrap $\pheight{\delta}$.
   Yèn $\pheight{\delta} = 0$, isiné mung asumsi~$!A^x$.
-  Banjur $\Subst{\delta}{t}{c}$ padha karo
+  Mula $\Subst{\delta}{t}{c}$ iku
   $\Subst{!A}{t}{c}^x$.
 
-  Yèn $\pheight{\delta} > 0$, kita bédakaké manut
-  inferènsi pungkasan ing~$\delta$. Kahanan aturan
-  konektif proposisional gampang lan dipasrahaké
-  dadi gladhèn. Kita ngrembug nalika $\delta$
+  Yèn $\pheight{\delta} > 0$, kita mbédakaké kasus-kasus miturut
+  inferènsi pungkasan ing~$\delta$. Kasus-kasus kanggo aturan
+  konektif proposisional gampang lan kita tinggal
+  minangka gladhèn. Kita nggatèkaké kasus nalika $\delta$
   pungkasané nganggo inferènsi kuantor.
   \begin{enumerate}
     \item Yèn inferènsi pungkasan yaiku $\Intro{\lforall}$,
@@ -69,7 +68,7 @@ $\Subst{\delta}{t}{c}$.
     \]
     Miturut hipotesis induksi, $\Subst{\delta'}{t}{c}$
     iku !!{proof} regulèr kanggo $!A(a,t)$.
-    Amarga $a$ eigenvariabèl ing~$\delta$,
+    Amarga $a$ iku eigenvariabèl saka~$\delta$,
     $a$~ora ana ing~$t$. Mula inferènsi pungkasan ing
     $\Subst{\delta}{t}{c}$,
     \[
@@ -80,8 +79,8 @@ $\Subst{\delta}{t}{c}$.
     \UnaryInfC{$\lforall[x][!A(x,t)]$}
     \DisplayProof
     \]
-    iku bener: amarga $t$ ora ngemot~$a$, kesimpulan
-    lan kabèh asumsi kabuka uga ora ngemot~$a$.
+    iku bener: amarga $t$ ora ngemot~$a$, kesimpulané
+    lan uga asumsi kabuka endi waé ora ngemot~$a$.
     \item Yèn inferènsi pungkasan yaiku
     $\Elim{\lforall}$, $\delta$ wujudé
     \[
@@ -107,7 +106,7 @@ $\Subst{\delta}{t}{c}$.
     \]
     iku bener, lan
     $!A(s(t),t) \ident \Subst{!A(s(c),c)}{t}{c}$.
-    Kahanan \Intro{\lexists} padha polané.
+    Kasus \Intro{\lexists} mèmper.
   \item Yèn inferènsi pungkasan yaiku
     $\Elim{\lexists}$, $\delta$ wujudé
     \[
@@ -144,8 +143,8 @@ kabèh asumsi kabuka ora ngemot~$a$.
 
 \begin{prop}\ollabel{prop:regular}
 Yèn $\delta$ iku !!a{proof} ing \Log{N1c} utawa
-\Log{N1i}, banjur ana !!{proof} regulèr~$\delta'$
-kanthi struktur kang padha (mliginé !!{height} kang
+\Log{N1i}, mula ana !!{proof} regulèr~$\delta'$
+kanthi struktur kang padha (mliginé, dhuwur kang
 padha), kang béda saka $\delta$ mung amarga ngganti
 eigenvariabèl.
 \end{prop}
@@ -153,11 +152,11 @@ eigenvariabèl.
 \begin{proof}
 Kanggo bukti iki waé, sebut inferènsi eigenvariabèl
 ing~$\delta$ \emph{resik} yèn eigenvariabèlé ora dadi
-eigenvariabèl inferènsi liya lan ora ana ing pérangan
-liya saka~$\delta$ saliyané sub-!!{proof} langsung
+eigenvariabèl inferènsi liya lan ora ana ing panggonan
+liya ing~$\delta$ saliyané sub-!!{proof} langsung
 saka inferènsi iku. Yèn ora, sebut \emph{reged}.
-Upama $n$ cacah inferènsi eigenvariabèl reged
-ing~$\delta$. Kita tuduhaké kanthi induksi tumrap~$n$
+Upama $n$ iku cacahé inferènsi eigenvariabèl reged
+ing~$\delta$. Kita nuduhaké kanthi induksi tumrap~$n$
 yèn $\delta$~bisa diowahi dadi !!{proof} regulèr~$\delta'$
 kang dikarepaké. Yèn $n=0$, kabèh inferènsi eigenvariabèl ing~$\delta$ resik, mula $\delta$ wis regulèr
 lan ora ana kang perlu dibuktèkaké. Yèn ora, pilihen
@@ -173,9 +172,9 @@ wujudé
     \UnaryInfC{$\lforall[x][!A(x)]$}
     \DisplayProof
     \]
-Amarga $c$ eigenvariabèl, ora ana ing
-$\lforall[x][!A(x)]$ utawa asumsi kabuka.
-Bukti $\delta_2$ regulèr amarga ing kono babar pisan ora ana
+Gatèkna yèn, amarga $c$ iku eigenvariabèl, konstanta iku ora ana ing
+$\lforall[x][!A(x)]$ utawa ing asumsi kabuka.
+Bukti $\delta_2$ iku regulèr amarga ing kono babar pisan ora ana
 inferènsi eigenvariabèl.
 Upama $a$ iku
 !!a{constant} kang ora ana ing~$\delta$.
@@ -195,26 +194,26 @@ Yèn $\delta_1$ ing~$\delta$ diganti bukti $\delta_1'$,
     \UnaryInfC{$\lforall[x][!A(x)]$}
     \DisplayProof
     \]
-kita wis ngganti inferènsi eigenvariabèl reged dadi
-resik, lan bédané mung eigenvariabèl $c$ diganti
+kita wis ngganti inferènsi eigenvariabèl kang reged nganggo
+kang resik, lan bédané mung eigenvariabèl $c$ diganti
 nganggo~$a$. Bukti asilé nduwèni kurang saka $n$
-inferènsi eigenvariabèl reged, mula asilé ndhèrèk saka
+inferènsi eigenvariabèl reged, mula asilé kadudut saka
 hipotesis induksi.
 \end{proof}
 
 \begin{prob}
-Jlèntrèhna kahanan ing bukti \olref{prop:regular}
+Jlèntrèhna kasus ing bukti \olref{prop:regular}
 nalika inferènsi eigenvariabèl kang paling
 dhuwur yaiku~\Elim{\lexists}.
 \end{prob}
 
-Kita ora bakal kanthi èksplisit ngrujuk proposisi kang
-lagi dibuktèkaké, nanging bakal nganggep kabèh
-!!{proof}s kang dirembug regulèr---yèn durung,
-eigenvariabèl mesthi bisa diganti supaya regulèr.
+Kita ora bakal ngrujuk kanthi èksplisit marang proposisi kang
+lagi waé dibuktèkaké, nanging kita bakal nganggep yèn kabèh
+!!{proof}s kang dirembug iku regulèr---yèn ora,
+kita tansah bisa ngganti eigenvariabèl supaya dadi regulèr.
 
 \Olref{lem:subst-regular} lan \olref{prop:regular}
 uga bener kanggo \Log{N2c} lan~\Log{N2i}.
-Buktiné dipasrahaké dadi gladhèn.
+Buktiné kita tinggal minangka gladhèn.
 
 \end{document}

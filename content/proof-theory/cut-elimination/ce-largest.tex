@@ -10,46 +10,46 @@
 
 \olsection{Ngilangi Cut kang Pangkaté Paling Gedhé}
 
-Bukti \olref[seq][inv]{lem:G3c-invert} nuduhaké yèn
-\Log{G3c} !!{prove}s kesimpulan aturan logis
+Bukti \olref[seq][inv]{lem:G3c-invert} nuduhaké yèn manawa
+\Log{G3c} !!{prove}s kesimpulan saka aturan logis
 (saliyané \RightR{\lexists} lan \LeftR{\lforall}),
-saben premis aturan mau uga bisa !!{prove}s tanpa nambah
-!!{height} buktiné. Kita bisa nuduhaké pratélan kang luwih
-kuwat: iki uga bener kanggo $\Log{G3c} + \CutCS$.
+mula \Log{G3c} uga !!{prove}s saben premis saka aturan mau tanpa nambah
+dhuwuré bukti. Kita bisa olèh kang luwih
+apik, lan nuduhaké yèn iki uga bener kanggo $\Log{G3c} + \CutCS$.
 
 Kaya sadurungé, \emph{pangkat cut} saka inferènsi
-\CutCS{} kita netepaké minangka jeroné !!{formula}
+\CutCS{} kita tetepaké minangka jeroné !!{formula}
 kang di-cut.
 
 \begin{lem}\ollabel{lem:inv-G3c-cut}
 Yèn $\Log{G3c} + \CutCS$ !!{prove}s kesimpulan aturan logis
 $R$ saliyané \RightR{\lexists} utawa \LeftR{\lforall}
-nganggo !!a{proof}~$\pi$, saben premisé uga bisa
-!!{prove}s nganggo !!{proof}~$\pi'$
-(utawa !!{proof}s~$\pi'$, $\pi''$ yèn aturané
-nduwèni rong premis). Kajaba iku,
+nganggo !!a{proof}~$\pi$, mula sistem iku uga
+!!{prove}s saben premisé nganggo !!{proof}~$\pi'$
+(utawa !!{proof}s~$\pi'$, $\pi''$, gumantung apa aturané
+nduwèni siji utawa rong premis). Kajaba iku,
 (a)~$\pheight{\pi'}\le\pheight{\pi}$
 (lan $\pheight{\pi''}\le\pheight{\pi}$), sarta
-(b)~cacah inferènsi \CutCS{} lan pangkaté ing~$\pi'$
+(b)~cacahé inferènsi \CutCS{} lan uga pangkaté ing~$\pi'$
 (lan ing~$\pi''$) padha karo ing~$\pi$.
 \end{lem}
 
 \begin{proof}
-Kanthi mriksa bukti-bukti \zcref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}.
+Kabukti kanthi mriksa bukti-bukti saka \zcref{pt:seq:inv:lem:G3c-invert,pt:seq:inv:lem:invert-quant}.
 Bukti mau nganggo induksi tumrap~$\pheight{\pi}$.
 Ing kasus dhasar, sawijining aksioma diganti aksioma liya;
 mula syarat (a) lan~(b) kacukupan kanthi sepélé.
 Yèn aturan pungkasané~$\pi$ yaiku~$R$,
 sub-!!{proof}s langsungé yaiku !!{proof}s~$\pi_i$
 kang dikarepaké, lan (a) sarta~(b) loro-loroné kacukupan.
-Ing kahanan liya, hipotesis induksi ditrapaké marang
+Ing kasus liya, hipotesis induksi ditrapaké marang
 sub-!!{proof}s langsung saka~$\pi$, yaiku kang nuju
 premis utawa premis-premis inferènsi pungkasan~$R$; banjur aturan
 $R$ kang padha ditrapaké marang asilé.
 Syarat (a) lan~(b) bener kanggo sub-!!{proof}s langsung
-saka bukti anyar, mula uga bener kanggo sakabèhé bukti.
-Isih kudu dipriksa kahanan nalika inferènsi pungkasané
-yaiku~\CutCS. Iki manèh kita tindakaké mung kanggo siji tuladha: anggepen
+saka bukti anyar, mula (a) lan~(b) uga bener kanggo sakabèhé bukti.
+Kang isih kudu dipriksa yaiku kasus nalika inferènsi pungkasané
+iku~\CutCS. Iki uga mung kita tindakaké kanggo siji tuladha: upamakna
 $\pi$ iku !!a{proof} kanggo kesimpulan
 $!B \land !C, \Gamma \Sequent \Delta$ saka
 \LeftR{\land}, lan pungkasané nganggo~\CutCS:
@@ -65,12 +65,12 @@ $!B \land !C, \Gamma \Sequent \Delta$ saka
 \DisplayProof
 \]
 Hipotesis induksi ditrapaké marang $\pi_1$ lan~$\pi_2$
-(kang uga !!{proof}s kanggo tuladha kesimpulan
+(kang uga !!{proof}s kanggo instansi saka kesimpulan
 $\LeftR{\land}$), lan ngasilaké !!{proof}s
 $\pi_1'$ lan~$\pi_2'$ kanggo
 $!B, !C, \Gamma \fCenter \Delta, !A$ lan
 $!A, !B, !C, \Gamma \fCenter \Delta$ miturut
-urutané. Kaloroné digandhèng nganggo \CutCS{}
+urutané. Loro-loroné digandhèng nganggo \CutCS{}
 kanggo ngolèhaké~$\pi'$:
 \[
 \AxiomC{}
@@ -86,34 +86,34 @@ kanggo ngolèhaké~$\pi'$:
 Cetha yèn (a) lan~(b) kacukupan.
 \end{proof}
 
-Élinga yèn iki ora bakal lumaku yèn kita nganggo
+Gatèkna yèn iki ora bakal kasil yèn kita nganggo
 \Cut{} tinimbang \CutCS, amarga kesimpulan !!{proof}
 pungkasan bakal nduwèni rong salinan
 $!B, !C, \Gamma$ ing antesèden lan rong salinan
-$\Delta$ ing suksèden. Kita kudu migunakaké
+$\Delta$ ing suksèden. Kita bakal kudu nggunakaké
 admisibilitas kontraksi, nanging bukti
-\olref[seq][inv]{prop:G3c-cont-adm} migunakaké lema
-inversibilitas. Iki bakal dadi argumèn mbunder.
+\olref[seq][inv]{prop:G3c-cont-adm} nggunakaké lema
+inversibilitas. Kanthi mangkono argumèn kita bakal mbunder.
 
-Lema \zcref{pt:cut:inv:lem:inv-G3c-cut} bisa digunakaké
-kanggo bukti alternatif eliminasi cut. Ing bukti iki,
+\zcref{pt:cut:inv:lem:inv-G3c-cut} bisa kita gunakaké
+kanggo mènèhi bukti alternatif eliminasi cut. Ing bukti iki,
 kita ora ngilangi inferènsi \CutCS{} paling dhuwur
 siji-siji, nanging ngilangi inferènsi \CutCS{}
 kang pangkaté maksimal. Tegesé, kita miwiti saka !!a{proof}~$\pi$
 ing $\Log{G3c} + \CutCS$; sawijining cut ing endi waé
 dibusak (bisa uga diganti cut kang pangkaté luwih cilik),
-lan iki diulang nganti ora ana cut. Syaraté mung siji:
+lan iki terus diulang nganti ora ana cut kang isih kari. Syaraté mung siji:
 ing sandhuwuré cut kang digarap, ora ana cut kang
 pangkaté padha utawa luwih gedhé.
 
 \begin{lem}\ollabel{lem:max-cut-red-G3c} Yèn $\pi$
 iku !!a{proof} ing $\Log{G3c}+\CutCS$ kang pungkasané
-nganggo inferènsi \CutCS{} pangkat~$n$, lan saliyané
+nganggo inferènsi \CutCS{} pangkat~$n$, lan saliyané iku
 mung nganggo aturan~$\Log{G3c}$ sarta inferènsi
 \CutCS{} pangkat $<n$, mula ana bukti~$\pi'$
 kanggo sekuen pungkasan kang padha ing
-$\Log{G3c} + \CutCS$, kanthi saben inferènsi
-\CutCS{} pangkaté~$<n$.
+$\Log{G3c} + \CutCS$, kang saben inferènsi
+\CutCS{} ing njeroné pangkaté~$<n$.
 \end{lem}
 
 \begin{proof}
@@ -129,45 +129,45 @@ $\Log{G3c} + \CutCS$, kanthi saben inferènsi
 \BinaryInf$\Gamma \fCenter \Delta$
 \DisplayProof
 \]
-Kita bédakaké kahanané manut wujudé~$!A$.
+Kita mbédakaké kasus-kasus miturut wujudé~$!A$.
 
-Anggepen $!A$ atomik. Gatèkna yèn miturut syarat manawa kabèh inferènsi
+Upamakna $!A$ atomik. Gatèkna yèn, miturut syarat yèn kabèh inferènsi
 \CutCS{} ing~$\pi_1$ lan $\pi_2$ kudu pangkaté $<
 \depth{!A} = 0$, ora bisa ana inferènsi \CutCS{} ing~$\pi_1$
 utawa~$\pi_2$. Kita nuduhaké yèn
 $\Gamma \Sequent \Delta$ nduwèni bukti tanpa cut
 kanthi induksi tumrap $\pheight{\pi_2}$.
-Yèn $\pheight{\pi_2} = 0$, banjur $!A,
+Yèn $\pheight{\pi_2} = 0$, mula $!A,
 \Gamma \Sequent \Delta$ iku aksioma. Yèn $!A$ dudu
-formula utama, ana $!C$ atomik kang dadi !!a{element}
-ing~$\Gamma$ lan $\Delta$, mula $\Gamma \Sequent \Delta$
-dhéwé iku aksioma. Yèn $!A$ dadi formula utama, banjur
-$\Delta = \Delta, !A$. Ing kahanan iki, $\pi_1$ pungkasané
+formula utama, ana sawijining $!C$ atomik kang dadi !!{element}
+saka~$\Gamma$ lan uga saka $\Delta$, mula $\Gamma \Sequent \Delta$
+iku dhéwé wis aksioma. Yèn $!A$ dadi formula utama, mula
+$\Delta = \Delta, !A$. Ing kasus iki, $\pi_1$ pungkasané ana ing
 $\Gamma \Sequent \Delta', !A, !A$. Kita ngolèhaké
 bukti tanpa cut kanggo $\Gamma \Sequent \Delta', !A$
 kanthi ngetrapaké \olref[seq][inv]{prop:G3c-cont-adm}
 (admisibilitas kontraksi). Yèn $\pheight{\pi_2} > 0$,
-bukti iki pungkasané nganggo aturan~$R$. Jupuken salah siji
-premis aturan mau: wujudé $!A, \Gamma',
-\Pi \Sequent \Delta', \Lambda$, ing ngendi $\Pi$ lan $\Lambda$
+bukti iki pungkasané nganggo aturan~$R$. Jupuken sawijining
+premis saka aturan mau: wujudé $!A, \Gamma',
+\Pi \Sequent \Delta', \Lambda$, kanthi $\Pi$ lan $\Lambda$
 iku !!{formula}s aktif saka~$R$. Kanthi ngetrapaké
 \olref[seq][adm]{prop:weak-G3c-adm}
 marang~$\pi_1$ lan $\pi_2$, kita ngolèhaké !!{proof}s
 kanggo $\Gamma, \Gamma',
 \Pi \Sequent \Delta, \Delta', \Lambda, !A$ lan $!A, \Gamma, \Gamma',
 \Pi \Sequent \Delta, \Delta', \Lambda$; hipotesis induksi
-ditrapaké marang kaloroné. Mula kita ngolèhaké
+bisa ditrapaké marang loro-loroné. Mula kita ngolèhaké
 !!a{proof} kanggo $\Gamma, \Gamma', \Pi
 \Sequent \Delta, \Delta', \Lambda$ kanggo saben premis~$R$.
 Ngetrapaké $R$ ngasilaké $\Gamma, \Gamma \Sequent \Delta, \Delta$,
 lan \olref[seq][inv]{prop:G3c-cont-adm} mènèhi bukti tanpa cut
 kanggo $\Gamma \Sequent \Delta$.
 
-Yèn $!A$ ora atomik, kita bédakaké kahanané manut !!{main
-operator} saka~$!A$. Ing saben kahanan, kita ngetrapaké
+Yèn $!A$ ora atomik, kita mbédakaké kasus-kasus miturut !!{main
+operator} saka~$!A$. Ing saben kasus, kita ngetrapaké
 \olref{lem:inv-G3c-cut} kanggo ngolèhaké !!{proof}s
-premis-premis aturan kiwa lan tengen kanthi $!A$ minangka
-formula utama. Banjur kita nerusaké kaya ing kahanan~E
+kanggo premis-premis saka aturan kiwa lan aturan tengen kanthi $!A$ minangka
+formula utama. Banjur kita nerusaké kaya ing kasus~E
 saka bukti \olref[top]{lem:cut-adm-G3c}.
 \begin{enumerate}
   \item $!A \ident \lnot !B$. !!{proof}s $\pi_1$ lan $\pi_2$
@@ -259,8 +259,8 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   $\Gamma \Sequent \Delta, !B(c)$.
 
   Saiki gatèkna !!{proof}~$\pi_2$. Bukti iki pungkasané ana ing
-  $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Saka sekuen
-  pungkasan ing~$\pi_2$, lumakua munggah lan tandhanana
+  $\lforall[x][!B(x)], \Gamma \Sequent \Delta$. Lumakua munggah saka sekuen
+  pungkasan~$\pi_2$, lan tandhanana
   saben munculé $\lforall[x][!B(x)]$ ing sisih kiwa sekuen kang
   ``nuju'' menyang munculé $\lforall[x][!B(x)]$ ing sekuen
   pungkasan~$\pi_2$, yaiku:
@@ -276,18 +276,18 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   Saiki gatèkna kabèh munculé $\lforall[x][!B(x)]$ kang
   ditandhani. Ora ana kang aktif ing aturan saliyané
   \LeftR{\lforall} (mung !!{formula}s aktif saka
-  \LeftR{\lforall} kang kena tandha). Busaken kabèh
+  \LeftR{\lforall} kang olèh tandha). Busaken kabèh
   munculé $\lforall[x][!B(x)]$ kang ditandhani saka $\pi_2$.
   Yèn iki !!{proof} kang bener, munculé $\lforall[x][!B(x)]$
   kang ditandhani ora tau aktif. Kabèh mau asalé langsung saka
   aksioma. !!{proof} iki pungkasané ana ing~$\Gamma \Sequent \Delta$
-  lan bisa kita enggo ngganti $\pi$. Mangkono siji cut kang
-  pangkaté maksimal wis kabusak.
+  lan bisa kita enggo ngganti $\pi$. Kanthi mangkono kita wis mbusak siji cut kang
+  pangkaté maksimal.
 
   Yèn ora, asilé dudu bukti kang bener amarga kita wis
   mbusak !!{formula}s $\lforall[x][!B(x)]$ kang aktif ing
   sawetara inferènsi \LeftR{\lforall}. Inferènsi-inferènsi
-  mau dadi ``inferènsi'' kanthi wujud
+  mau wis kita owahi dadi ``inferènsi'' kang wujudé
   \[
   \AxiomC{}
   \RightLabel{$\pi_t$}
@@ -296,7 +296,7 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \UnaryInf$\Pi \fCenter \Lambda$
   \DisplayProof
   \]
-  Saben ``inferènsi'' mangkono kang paling dhuwur diganti karo
+  Gantènana saben ``inferènsi'' mangkono kang paling dhuwur nganggo
   \[
   \AxiomC{}
   \RightLabel{$\Subst{\pi_1'}{t}{c}[\Pi \Sequent \Lambda]$}
@@ -310,23 +310,23 @@ saka bukti \olref[top]{lem:cut-adm-G3c}.
   \]
   banjur tambahna $\Gamma$ ing sisih kiwa lan $\Delta$ ing sisih
   tengen saben sekuen ing sangisoré. Balènana nganti kabèh
-  ``inferènsi'' \LeftR{\lforall} kang premisé ngandhut
-  $!B(t)$ kang ditandhani diganti inferènsi \CutCS{} tumrap
+  ``inferènsi'' \LeftR{\lforall} kang premisé ngemot
+  $!B(t)$ kang ditandhani wis diganti inferènsi \CutCS{} tumrap
   sawijining~$!B(t)$. Sekuen pungkasan saka !!{proof} asilé
   (kang saiki dadi !!{proof} kang bener) wujudé
   $\Gamma, \dots, \Gamma \Sequent \Delta, \dots, \Delta$.
-  Trapna admisibilitas kontraksi supaya dadi !!a{proof} kanggo
+  Trapna admisibilitas kontraksi kanggo ngowahi !!{proof} iku dadi !!a{proof} kanggo
   $\Gamma \Sequent \Delta$, banjur gantènana $\pi$ nganggo bukti
   iku. Siji cut tumrap $\lforall[x][!B(x)]$ wis diganti
-  (mbokmenawa akèh) cut tumrap $!B(t)$, nanging pangkaté
+  cut (mbokmenawa akèh) tumrap $!B(t)$, nanging pangkaté
   kabèh luwih cilik. Cut kang wis ana ing $\pi_1$ utawa
   $\pi_2$ tetep ana, nanging pangkaté uga kabèh luwih cilik.
 \end{enumerate}
 \end{proof}
 
 \begin{prob}
-Priksanen kahanan $!A \ident (!B \land !C)$ ing bukti
-\olref{lem:max-cut-red-G3c}. Tegesé, tuduhna yèn ana
+Priksanen kasus $!A \ident (!B \land !C)$ ing bukti
+\olref{lem:max-cut-red-G3c}. Tegesé, tuduhna yèn manawa ana
 !!a{proof}~$\pi$ kang pungkasané kaya mangkéné:
 \[
 \AxiomC{}
@@ -340,7 +340,7 @@ Priksanen kahanan $!A \ident (!B \land !C)$ ing bukti
 \DisplayProof
 \]
 lan $\pi_1$ sarta $\pi_2$ mung ngemot cut kang pangkaté
-$<\depth{!B \land !C}$, banjur ana !!a{proof}~$\pi'$ kanggo
+$<\depth{!B \land !C}$, mula ana !!a{proof}~$\pi'$ kanggo
 $\Gamma \Sequent \Delta$ kang mung ngemot cut kang pangkaté
 $<\depth{!B \land !C}$.
 \end{prob}
@@ -351,12 +351,12 @@ $<\depth{!B \land !C}$.
 % \end{prob}
 
 
-\olref{lem:max-cut-red-G3c} nuduhaké yèn inferènsi \CutCS{}
+\olref{lem:max-cut-red-G3c} mbuktèkaké yèn sawijining inferènsi \CutCS{}
 kang pangkaté paling gedhé ing !!a{proof} bisa diganti
 inferènsi-inferènsi \CutCS{} kang pangkaté luwih cilik.
 Lema iki bisa digunakaké manèh kanggo nuduhaké yèn
-pirang-pirang inferènsi \CutCS{} ing !!a{proof} bisa
-diilangi kanthi ngetrapaké lema mau kanthi urut marang
+inferènsi \CutCS{} pira waé cacahé bisa
+diilangi saka !!a{proof} kanthi ngetrapaké lema mau saka siji menyang sijiné marang
 sub-!!{proof}s paling dhuwur kang pungkasané ana ing
 \CutCS{} pangkat maksimal.
 
@@ -366,12 +366,12 @@ bisa diowahi dadi bukti ing~\Log{G3c}.
 \end{thm}
 
 \begin{proof}
-  Sepisan, kita buktèkaké yèn kabèh cut kang pangkaté maksimal
+  Luwih dhisik kita mbuktèkaké yèn kabèh cut kang pangkaté maksimal
   ing~$\pi$ bisa diilangi. Upama $d$ iku pangkat maksimal cut
-  kang ana ing~$\pi$, lan $n$ cacah cut pangkat~$d$.
+  kang ana ing~$\pi$, lan $n$ iku cacahé cut pangkat~$d$.
   Buktiné nganggo induksi tumrap~$n$. Yèn $n=0$, ora ana
   kang perlu dibuktèkaké. Yèn $n>0$, pilihen cut pangkat~$d$
-  kang paling dhuwur, lan upama $\pi_1$ sub-!!{proof} kang
+  kang paling dhuwur, lan upama $\pi_1$ iku sub-!!{proof} kang
   pungkasané ana ing cut iku. Miturut
   \olref{lem:max-cut-red-G3c}, ana !!a{proof}~$\pi_1'$
   kanggo sekuen pungkasan kang padha kanthi kabèh cut
@@ -379,9 +379,9 @@ bisa diowahi dadi bukti ing~\Log{G3c}.
   Asilé !!a{proof} kang ngemot $n-1$ cut pangkat~$d$,
   mula hipotesis induksi bisa ditrapaké.
 
-  Saiki asilé kabuktèkaké kanthi induksi tumrap~$d$. Yèn $d=0$,
+  Saiki asilé kadudut kanthi induksi tumrap~$d$. Yèn $d=0$,
   kabèh cut atomik, lan miturut asil sadurungé kabèh bisa
-  diilangi. Yèn $d>0$, asil sadurungé mènèhi bukti kang
+  diilangi. Yèn $d>0$, asil sadurungé mènèhi bukti kang ing njeroné
   kabèh cut pangkat $d$ wis diganti cut pangkat~$<d$.
   Amarga $d$ iku pangkat maksimal cut ing~$\pi$, saiki
   kita nduwèni bukti kang pangkat maksimal cuté $<d$,

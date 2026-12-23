@@ -10,12 +10,12 @@
 \olsection{Lema Fungsi Beta}
 
 
-Kanggo nuduhaké yèn kita bisa nindakaké rekursi primitif nalika
+Kanggo nuduhaké yèn kita bisa nindakaké rekursi primitif yèn
 panambahan, ping-pingan, lan $\Char{=}$ kasedhiya, kita kudu
 ngembangaké fungsi kang nggarap rerangkèn. (Yèn pangkat uga
-kasedhiya, tugas iki luwih gampang.) Nalika kita nduwèni rekursi
-primitif, kita bisa netepaké perkara kaya ``prima kaping-$n$,'' lan
-milih pangodean kang cukup langsung. Nanging ing kéné kita ora
+kasedhiya, tugas iki bakal luwih gampang.) Nalika mau kita nduwèni rekursi
+primitif, kita bisa netepaké perkara kaya ``prima kaping $n$,'' lan
+milih pangodean kang cukup prasaja. Nanging ing kéné kita ora
 nduwèni rekursi primitif---malah kita arep nuduhaké yèn rekursi
 primitif bisa ditindakaké nganggo minimisasi---mula kita kudu
 nganggo cara kang luwih cerdik.
@@ -29,22 +29,22 @@ dhasar mung nganggo komposisi lan minimisasi regulèr.
 \end{lem}
 
 Anggepen $d$ minangka kode rerangkèn $\tuple{a_0, \dots, a_n}$, lan
-$\beta(d,i)$ mbalèkaké unsur kaping-$i$. (Gatèkna yèn ``pangodean'' iki
+$\beta(d,i)$ mbalèkaké anggota kaping $i$. (Gatèkna yèn ``pangodean'' iki
 \emph{ora} nggunakaké pangodean pangkat prima kang wis kita kenal!)
 Lema iki rada minimal; ora nyatakaké yèn kita bisa nyambungaké
-rerangkèn utawa nambah unsur ing pungkasané, utawa malah bisa
+rerangkèn utawa nambah anggota ing pungkasané, utawa malah bisa
 \emph{ngitung}~$d$ saka $a_0$, \dots,~$a_n$ nganggo fungsi kang bisa
 didefinisikaké liwat komposisi lan minimisasi regulèr. Lema
 iki mung nyatakaké yèn ana fungsi ``dekode'' saéngga saben rerangkèn
 nduwèni ``kode.''
 
-Notasi $\beta$ iki saka G\"odel. Manèh, bab kang angèl nalika mbuktèkaké
+Notasi $\beta$ iki saka G\"odel. Mbalèni kang mau, bab kang angèl nalika mbuktèkaké
 lema iki yaiku netepaké~$\beta$ kang cocog nganggo sarana kang katoné
 winates, yaiku mung komposisi lan minimisasi---nanging kita olèh
 nggunakaké panambahan, ping-pingan, lan~$\Char{=}$. Ana manéka cara
-mbuktèkaké lema iki, nanging salah siji kang paling cetha isih cara
+mbuktèkaké lema iki, nanging salah siji kang paling rapi isih cara
 asliné G\"odel, kang nggunakaké fakta teori wilangan aran Teorema
-Sunzi (lumrahé diarani ``Teorema Sisa Cina'').
+Sunzi (sacara tradhisional diarani ``Teorema Sisa Cina'').
 
 \begin{defn}
 Rong wilangan asli $a$ lan $b$ \emph{relatif prima} yèn lan mung yèn
@@ -74,9 +74,9 @@ Kita bakal nggunakaké Teorema Sunzi kaya mangkéné: yèn $x_0$,
 \dots,~$x_n$ luwih gedhé tinimbang $y_0$, \dots,~$y_n$ miturut
 urutané, $z$ bisa dadi kode rerangkèn $\tuple{y_0, \dots,y_n}$. Kanggo
 nemokaké manèh~$y_i$, cukup $z$ dibagi karo~$x_i$ banjur dijupuk sisané. Supaya bisa nggunakaké pangodean iki, kita kudu nemokaké
-biji kang cocog kanggo $x_0$, \dots,~$x_n$.
+nilai kang cocog kanggo $x_0$, \dots,~$x_n$.
 
-Sawetara pangamatan bakal mbantu kita. Yèn diwènèhi
+Sawetara pangamatan bakal mbantu kita ing bab iki. Yèn diwènèhi
 $y_0$, \dots,~$y_n$, tetepna
 \begin{align*}
 j &= \max(n, y_0 + 1, \dots, y_n + 1), \\
@@ -95,7 +95,7 @@ Mula rong pratélan iki bener:
 \item\ollabel{rel-prime} $x_0,\dots,x_n$ relatif prima.
 \item\ollabel{less} Kanggo saben $i$, $y_i < x_i$.
 \end{enumerate}
-Kanggo ndeleng yèn \olref{rel-prime} bener, gatèkna yèn $p$ wilangan prima
+Kanggo ndeleng yèn \olref{rel-prime} bener, gatèkna yèn manawa $p$ wilangan prima
 lan $p \mid x_i$ sarta $p \mid x_k$, mula $p \mid 1 + (i+1) m$ lan
 $p \mid 1 + (k+1) m$. Nanging banjur $p$ mbagi selisihé,
 \[
@@ -104,12 +104,12 @@ $p \mid 1 + (k+1) m$. Nanging banjur $p$ mbagi selisihé,
 Amarga $p$ mbagi $1 + (i+1)m$, wilangan iku ora bisa uga mbagi $m$
 (yèn iya, pambagian kang kapisan bakal mènèhi sisa~$1$). Mula $p$
 mbagi $i-k$, amarga $p$ mbagi $(i-k)m$. Nanging $\left|i-k\right|$ paling
-gedhé~$n$, lan kita milih $j \geq n$, mula iki njalari
+gedhé~$n$, lan kita milih $j \geq n$, mula iki ngakibataké
 $p \mid m$, kang manèh dadi kontradiksi. Dadi ora ana wilangan prima kang
 mbagi loro-loroné $x_i$ lan $x_k$. Klausa~\olref{less} gampang:
 kita nduwèni $y_i < j \leq m < x_i$.
 
-Saiki ayo mbuktèkaké lema fungsi $\beta$. Élinga yèn kita bisa nggunakaké
+Saiki ayo kita buktèkaké lema fungsi $\beta$. Élinga yèn kita bisa nggunakaké
 $0$, fungsi panerus, panambahan, ping-pingan, $\Char{=}$, proyèksi, lan
 saben fungsi kang ditetepaké saka fungsi mau liwat komposisi lan
 minimisasi kang ditrapaké marang fungsi regulèr. Kita uga bisa
@@ -154,7 +154,7 @@ j = \max(n,a_0+1,\dots,a_n+1),
 \]
 lan tetepna $d_1 = \lcm(1,\dots,j)$. Miturut \olref{rel-prime} ing ndhuwur,
 kita ngerti yèn $1+d_1$, $1+2 d_1$, \dots, $1+(n+1) d_1$ relatif prima,
-lan miturut~\olref{less} kabèh luwih gedhé tinimbang $a_0,\dots,a_n$. Miturut Teorema Sunzi ana biji~$d_0$
+lan miturut~\olref{less} kabèh luwih gedhé tinimbang $a_0,\dots,a_n$. Miturut Teorema Sunzi ana nilai~$d_0$
 saéngga kanggo saben~$i$,
 \[
 d_0 \equiv a_i \mod (1+(i+1)d_1)

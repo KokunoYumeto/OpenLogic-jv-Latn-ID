@@ -15,27 +15,27 @@ Kita nemtokaké gagasan-gagasan semantis iki:
 \begin{defn} 
 \begin{enumerate}
 \item !!^a{formula}~$!A$ \emph{bisa dicukupi} yèn ana
-  $\pAssign{v}$ kanthi $\pSat{v}{!A}$; formula iku
+  $\pAssign{v}$ saéngga $\pSat{v}{!A}$; formula iku
   \emph{ora bisa dicukupi} yèn ora ana $\pAssign{v}$
-  kanthi $\pSat{v}{!A}$;
+  saéngga $\pSat{v}{!A}$;
 \item !!^a{formula}~$!A$ iku \emph{tautologi} yèn $\pSat{v}{!A}$ kanggo
   kabèh !!{valuation}s~$\pAssign{v}$;
 \item !!^a{formula}~$!A$ iku \emph{kontingèn} yèn bisa dicukupi nanging
   dudu tautologi;
 \item Yèn $\Gamma$ iku himpunan !!{formula}s, $\Gamma \Entails !A$
-  (``saka $\Gamma$, $!A$ minangka akibat semantis'') yèn lan mung yèn
+  (``$\Gamma$ ngakibataké $!A$'') yèn lan mung yèn
   $\pSat{v}{!A}$ kanggo saben !!{valuation}~$\pAssign{v}$ kanthi
   $\pSat{v}{\Gamma}$.
 \item Yèn $\Gamma$ iku himpunan !!{formula}s, $\Gamma$
   \emph{bisa dicukupi} yèn ana
-  !!a{valuation}~$\pAssign{v}$ kanthi $\pSat{v}{\Gamma}$, lan yèn ora,
+  !!a{valuation}~$\pAssign{v}$ saéngga $\pSat{v}{\Gamma}$, lan yèn ora,
   $\Gamma$ \emph{ora bisa dicukupi}.
 \end{enumerate}
 \end{defn}
 
 \begin{prob} 
  Kanggo saben formula saka papat !!{formula}s ing ngisor iki, temtokna
- apa formula iku (a)~bisa dicukupi déning valuasi, (b)~tautologi, lan
+ apa formula iku (a)~bisa dicukupi, (b)~tautologi, lan
  (c)~kontingèn.
 \begin{enumerate}
   \item \( ( \Obj p_0 \lif ( \lnot \Obj p_1 \lif \lnot \Obj p_0 ) ) \).
@@ -52,8 +52,8 @@ Kita nemtokaké gagasan-gagasan semantis iki:
   $\emptyset \Entails !A$; 
 \item Yèn $\Gamma \Entails !A$ lan $\Gamma \Entails !A \lif !B$, mula
   $\Gamma \Entails !B$;
-\item Yèn $\Gamma$ bisa dicukupi déning valuasi, saben subhimpunan winates saka
-  $\Gamma$ uga bisa dicukupi déning valuasi; 
+\item Yèn $\Gamma$ bisa dicukupi, saben subhimpunan winates saka
+  $\Gamma$ uga bisa dicukupi; 
 \item \ollabel{def:monotonicity} Monotonisitas: yèn $\Gamma \subseteq \Delta$
   lan $\Gamma \Entails !A$, mula uga $\Delta \Entails !A$;
 \item \ollabel{def:Cut} Transitivitas: yèn $\Gamma \Entails !A$ lan
@@ -72,7 +72,7 @@ Buktèkna \olref[pl][syn][sem]{prop:semanticalfacts}
 
 \begin{prop}\ollabel{prop:entails-unsat}
   $\Gamma \Entails !A$ yèn lan mung yèn $\Gamma \cup \{\lnot !A\}$
-  ora bisa dicukupi déning valuasi.
+  ora bisa dicukupi.
 \end{prop}
 
 \begin{proof}

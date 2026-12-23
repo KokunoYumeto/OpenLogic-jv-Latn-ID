@@ -8,7 +8,7 @@
 
 \olfileid[jv]{mvl}{thr}{mul}
 
-\olsection{Milih nilai saliyané mung $\True$}
+\olsection{Nilai Pinilih Ora Mung $\True$}
 
 Nganti saiki, kabèh logika kang wis kita deleng nduwèni himpunan
 nilai kabeneran pinilih $V^+ = \{\True\}$: sawijining pratélan
@@ -20,7 +20,7 @@ netepaké ing matriks, upamané, $V^+ = \{\True, \Undef\}$.
 \begin{defn}
 \emph{Logika paradoks}~$\LogLP$ ditetepaké nganggo matriks iki:
 \begin{enumerate}
-  \item Basa proposisional baku $\Lang L_0$ kang ngemot
+  \item Basa proposisional standar $\Lang L_0$ kang ngemot
     $\lnot$, $\land$, $\lor$, $\lif$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
@@ -31,8 +31,8 @@ netepaké ing matriks, upamané, $V^+ = \{\True, \Undef\}$.
 \begin{defn}
 \emph{Logika tanpa makna}~$\LogHal$ saka Halld\'en ditetepaké nganggo matriks iki:
 \begin{enumerate}
-  \item Basa proposisional baku $\Lang L_0$ kang ngemot
-    $\lnot$, $\land$, $\lor$, $\lif$ lan konektif $1$-argumèn~$+$.
+  \item Basa proposisional standar $\Lang L_0$ kang ngemot
+    $\lnot$, $\land$, $\lor$, $\lif$ lan konektif kanthi $1$ panggonan~$+$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
   \item Fungsi kabenerané padha karo logika Kleene kang ringkih,
@@ -65,11 +65,11 @@ padha, logika loro iki \emph{nduwèni} tautologi.
   \{\False, \True\}$ kang nyukupi $\pValue {v'}(!A)[\LogCL] =
   \False$. Iki mbuktèkaké asil kanggo $\LogLP$, amarga $\LogKs$
   lan $\LogLP$ nduwèni fungsi kabeneran khas kang padha, lan mung
-  $\False$ kang ora dadi nilai pinilih ing $\LogLP$ (iki mung
+  $\False$ kang ora dadi nilai pinilih ing $\LogLP$ (iki siji-sijiné
   bédané $\LogLP$ karo~$\LogKs$). Dadi, yèn $\Entails/[\LogLP]
   !A$, ana !!{valuation}~$\pAssign v$ kang nyukupi $\pValue
   v(!A)[\LogLP] = \pValue v[\LogKs](!A) = \False$. Miturut klaim
-  kang bakal dibuktèkaké, $\pValue{v'}[\LogCL](!A) = \False$,
+  kang lagi kita buktèkaké, $\pValue{v'}[\LogCL](!A) = \False$,
   yaiku $\Entails/[\LogCL] !A$.
 
 Kanggo mbuktèkaké klaim kasebut, luwih dhisik kita tetepaké
@@ -81,14 +81,14 @@ Kanggo mbuktèkaké klaim kasebut, luwih dhisik kita tetepaké
     \False & \text{yèn ora}
   \end{cases}
   \]
-  Saiki kita buktèkaké kanthi induksi tumrap $!A$ yèn (a)~yèn
+  Saiki kita tuduhaké kanthi induksi tumrap $!A$ manawa (a)~yèn
   $\pValue v(!A)[\LogKs] = \False$, mula $\pValue {v'}(!A)[\LogCL]
   = \False$; lan (b)~yèn $\pValue v(!A)[\LogKs] = \True$, mula
   $\pValue {v'}(!A)[\LogCL] = \True$.
   \begin{enumerate}
   \item Dhasar induksi: $!A \ident p$. Miturut \olref[syn][val]{defn:pValue},
     $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$;
-    iki negesaké (a) lan~(b).
+    iki ngakibataké (a) lan uga~(b).
 
 Kanggo langkah induksi, gatèkna kasus-kasus iki:
     \item $!A \ident \lnot !B$.
@@ -108,12 +108,12 @@ Kanggo langkah induksi, gatèkna kasus-kasus iki:
 \item $!A \ident (!B \land !C)$.
     \begin{enumerate}
       \item Upamakna $\pValue v(!B \land !C)[\LogKs] = \False$.
-      Miturut definisi $\tf{\land}[\LogKs]$, salah siji saka
+      Miturut definisi $\tf{\land}[\LogKs]$, kita olèh
       $\pValue v(!B)[\LogKs] = \False$ utawa
-      $\pValue v(!B)[\LogKs] = \False$ kudu lumaku. Miturut
-      hipotesis induksi, kasus~(a), salah siji saka
+      $\pValue v(!B)[\LogKs] = \False$. Miturut
+      hipotesis induksi, kasus~(a), kita olèh
       $\pValue {v'}(!B)[\LogCL] = \False$ utawa
-      $\pValue {v'}(!C)[\LogCL] = \False$ lumaku; mula
+      $\pValue {v'}(!C)[\LogCL] = \False$; mula
       $\pValue {v'}(!B \land !C)[\LogCL] = \False$.
       \item Upamakna $\pValue v(!B \land !C)[\LogKs] = \True$.
       Miturut definisi $\tf{\land}[\LogKs]$,
@@ -125,10 +125,10 @@ Kanggo langkah induksi, gatèkna kasus-kasus iki:
     \end{enumerate}
   \end{enumerate}
 
-Rong kasus liyané mèmper lan dadi gladhèn. Utawa,
+Rong kasus liyané mèmper lan ditinggal dadi gladhèn. Cara liya:
   bukti ing ndhuwur wis mbuktèkaké asil kanggo kabèh !!{formula}s
   kang mung ngemot $\lnot$ lan~$\land$. Sabanjuré kita bisa
-  nggunakaké kasunyatan yèn ing $\LogKs$ lan $\LogCL$, kanggo
+  nggunakaké kasunyatan yèn ing $\LogKs$ lan uga ing $\LogCL$, kanggo
   saben $\pAssign v$, $\pValue v(!B \lor !C) = \pValue
   v(\lnot(\lnot!B \land \lnot !C))$ lan $\pValue v(!B \lif !C)
   = \pValue v(\lnot(!B \land \lnot !C))$.
@@ -170,7 +170,7 @@ Kepriyé yèn $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
 \begin{defn}
   Logika \emph{R-Mingle telung nilai}~$\LogRM[3]$ ditetepaké nganggo matriks iki:
   \begin{enumerate}
-    \item Basa proposisional baku $\Lang L_0$ kang ngemot
+    \item Basa proposisional standar $\Lang L_0$ kang ngemot
     $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
     \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
     \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
@@ -189,7 +189,7 @@ Kepriyé yèn $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
 \end{prob}
 
 Tabèl kabeneran kang béda kadhangkala bisa ngasilaké logika
-(relasi akibat semantis) kang padha mung kanthi ngganti nilai
+(relasi akibat logis) kang padha mung kanthi ngganti nilai
 pinilih. Upamané, iki kedadéyan yèn ing logika G\"odel kita
 milih $V^+ = \{\True, \Undef\}$ tinimbang~$\{\True\}$.
 
@@ -206,7 +206,7 @@ milih $V^+ = \{\True, \Undef\}$ tinimbang~$\{\True\}$.
 \begin{prob}
   Buktèkna \olref[mvl][thr][mul]{prop:gl-udes} kanthi nuduhaké yèn
   kanggo logika~$\Log L$ kang ditetepaké kaya logika G\"odel nanging
-  nganggo $V^+=\{\True,\Undef\}$, yèn $\Gamma \Entails/[\Log L]
+  nganggo $V^+=\{\True,\Undef\}$, manawa $\Gamma \Entails/[\Log L]
   !B$ mula $\Gamma \Entails/[\LogCL] !B$. Gunakna gagasan saka
   \olref[mvl][thr][mul]{prop:LP-taut-CL}, nanging tinimbang mbuktèkaké
   sipat (a) lan~(b), tuduhna yèn $\pValue v(!A)[\LogGod] = \False$

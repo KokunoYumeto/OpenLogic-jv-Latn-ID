@@ -23,7 +23,7 @@ komposisi lan minimisasi regulèr (kayata~$\beta$).
 
 \begin{lem}
 \ollabel{lem:prim-rec}
-Yèn $h$ bisa ditetepaké saka $f$ lan $g$ nganggo rekursi primitif, iku
+Yèn $h$ bisa ditetepaké saka $f$ lan $g$ nganggo rekursi primitif, mula fungsi iku
 bisa ditetepaké saka $f$, $g$, lan fungsi $\Zero$, $\Succ$,
 $\Proj{n}{i}$, $\Add$, $\Mult$, $\Char{=}$, nganggo komposisi lan
 minimisasi regulèr.
@@ -31,20 +31,20 @@ minimisasi regulèr.
 
 \begin{proof}
 Luwih dhisik, tetepna fungsi bantu $\hat h(\vec x, y)$ kang mbalèkaké
-wilangan paling cilik~$d$ saéngga $d$ ngodeaké rerangkèn kang nyukupi
+wilangan paling cilik~$d$ saéngga $d$ ngode rerangkèn kang nyukupi
 \begin{enumerate}
 \item $(d)_0 = f(\vec x)$, lan
 \item kanggo saben $i < y$, $(d)_{i+1} = g(\vec x, i, (d)_i)$,
 \end{enumerate}
 ing kéné $(d)_i$ iku cekakan saka $\beta(d,i)$. Kanthi tembung liya, $\hat h$
 mbalèkaké rerangkèn $\tuple{h(\vec x, 0), h(\vec x, 1), \dots, h(\vec
-x, y)}$. Kita bisa nulis $\hat h$ dadi
+x, y)}$. Kita bisa nulis $\hat h$ minangka
 \[
 \hat h(\vec x, y) = \umin{d}{(\beta(d,0) = f(\vec x) \land \bforall{i <
   y}{\beta(d,i+1) = g(\vec x, i,\beta(d,i))})}.
 \]
 Gatèkna: ing kéné ora perlu rekursi primitif, mung minimisasi. Fungsi
-kang digolèki iku regulèr amarga lema fungsi beta
+kang diminimisasi iku regulèr amarga lema fungsi beta
 \olref[bet]{lem:beta}.
 
 Nanging saiki kita nduwèni

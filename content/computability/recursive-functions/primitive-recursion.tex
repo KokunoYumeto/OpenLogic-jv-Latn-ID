@@ -14,10 +14,10 @@ kanthi ngetrapaké operasi panerus~$+1$ kaping winates---saben
 wilangan asli iku~$0$ utawa panerusé \dots{} panerusé~$0$.
 Salah siji cara nemtokaké fungsi~$h\colon\Nat \to \Nat$
 kang migunakaké kasunyatan iki kaya mangkéné: (a)~tetepna
-biji $h$ kanggo argumèn~$0$, lan (b)~tetepna, yèn biji
-$h(x)$ wis dingertèni, carané ngitung biji $h(x+1)$.
+nilai $h$ kanggo argumèn~$0$, lan (b)~tetepna, yèn nilai
+$h(x)$ wis dingertèni, carané ngitung nilai $h(x+1)$.
 Amarga (a)
-langsung mènèhi biji $h(0)$, mula $h$~ditetepaké kanggo~$0$.
+langsung mènèhi nilai $h(0)$, mula $h$~ditetepaké kanggo~$0$.
 Saiki, nganggo pituduh saka (b) kanggo $x=0$, kita bisa ngitung
 $h(1) = h(0+1)$ saka~$h(0)$. Nganggo pituduh kang padha kanggo
 $x=1$, kita ngitung $h(2) = h(1+1)$ saka~$h(1)$, lan saterusé.
@@ -49,7 +49,7 @@ kang nyukupi rong syarat iki. Sapasang persamaan kaya mangkéné
 diarani \emph{definisi kanthi rekursi primitif} kanggo
 fungsi~$h$. Diarani mangkono amarga kita netepaké~$h$ sacara ``rekursif,'' yaiku definisiné, mliginé persamaan kapindho, ngemot $h$ dhéwé ing sisih tengen. Iki diarani ``primitif''
 amarga kanggo netepaké $h(x+1)$ kita mung nggunakaké
-biji~$h(x)$, yaiku biji sadurungé kang langsung.
+nilai~$h(x)$, yaiku nilai kang persis sadurungé.
 Iki cara paling prasaja kanggo netepaké fungsi ing~$\Nat$
 kanthi rekursif.
 
@@ -58,7 +58,7 @@ panambahan lan ping-pingan, kanthi rekursi primitif. Nanging
 ing kéné fungsi kang dirembug nduwèni $2$ panggonan.
 Kita njaga salah siji panggonan argumèn tetep, lan nggunakaké
 liyané kanggo rekursi. Upamané, kanggo netepaké
-$\Add(x, y)$, kita bisa njaga~$x$ tetep lan nemtokaké biji
+$\Add(x, y)$, kita bisa njaga~$x$ tetep lan nemtokaké nilai
 dhisik kanggo $y=0$, banjur kanggo $y+1$ adhedhasar~$y$.
 Amarga $x$ tetep, argumèn kasebut bakal katon ing sisih kiwa lan tengen
 persamaan definisiné.
@@ -66,7 +66,7 @@ persamaan definisiné.
 \Add(x,0) & =  x\\
 \Add(x,y+1) & =  \Add(x,y)+1
 \end{align*}
-Persamaan iki nemtokaké biji $\Add$ kanggo kabèh $x$
+Persamaan iki nemtokaké nilai $\Add$ kanggo kabèh $x$
 \emph{lan}~$y$. Kanggo nemokaké $\Add(2,3)$, upamané,
 kita ngetrapaké persamaan definisi kanggo $x = 2$,
 nganggo persamaan kapisan kanggo nemokaké
@@ -78,19 +78,19 @@ $\Add(2, 2) = 3 + 1 = 4$, $\Add(2,
 Ing definisi $\Add$ kita nggunakaké $+$ ing sisih tengen
 persamaan kapindho, nanging mung kanggo nambah~$1$.
 Tegesé, kita nggunakaké fungsi panerus $\Succ(z) = z+1$
-lan ngetrapaké marang biji sadurungé $\Add(x,y)$
+lan ngetrapaké marang nilai sadurungé $\Add(x,y)$
 kanggo netepaké $\Add(x,y+1)$. Mula kita bisa nganggep
 definisi rekursif iku diwènèhi liwat siji fungsi kang
-ditrapaké marang biji sadurungé. Nanging ora apa-apa---lan
+ditrapaké marang nilai sadurungé. Nanging ora apa-apa---lan
 kadhangkala perlu---ngidini fungsi kasebut gumantung ora
-mung marang biji sadurungé, nanging uga marang $x$ lan~$y$.
+mung marang nilai sadurungé, nanging uga marang $x$ lan~$y$.
 Coba delengen:
 \begin{align*}
   \Mult(x,0) & =  0 \\
   \Mult(x,y+1) & =  \Add(\Mult(x,y),x)
 \end{align*}
 Iki definisi rekursif primitif fungsi $\Mult$ kanthi
-ngetrapaké fungsi $\Add$ marang biji sadurungé
+ngetrapaké fungsi $\Add$ marang nilai sadurungé
 $\Mult(x,y)$ lan argumèn kapisan~$x$. Iki uga nemtokaké
 fungsi~$\Mult(x,y)$ kanggo saben argumèn $x$ lan~$y$.
 Upamané, $\Mult(2,3)$ ditemtokaké kanthi mbaka siji
@@ -108,12 +108,12 @@ lan~$\Mult(2,3)$:
 
 Mula pola umumé kaya mangkéné: kanggo mènèhi definisi rekursif
 primitif fungsi~$h(x_0, \dots, x_{k-1}, y)$, kita nyedhiyakaké
-rong persamaan. Persamaan kapisan netepaké biji
+rong persamaan. Persamaan kapisan netepaké nilai
 $h(x_0, \dots, x_{k-1}, 0)$ tanpa ngrujuk marang~$h$.
-Persamaan kapindho netepaké biji $h(x_0,
+Persamaan kapindho netepaké nilai $h(x_0,
 \dots, x_{k-1}, y+1)$ adhedhasar $h(x_0, \dots, x_{k-1}, y)$,
 argumèn liyané $x_0$, \dots,~$x_{k-1}$, lan~$y$.
-Mung biji~$h$ kang persis sadurungé kang olèh digunakaké
+Mung nilai~$h$ kang persis sadurungé kang olèh digunakaké
 ing persamaan kapindho. Yèn operasi ing sisih tengen rong
 persamaan kasebut dianggep minangka fungsi $f$ lan~$g$,
 mula pola umum kanggo netepaké fungsi anyar~$h$ kanthi

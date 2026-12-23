@@ -12,17 +12,17 @@
 
 \begin{thm}[Teorema Interpolasi Craig]
 \ollabel{thm:interpol}
-Yèn $\Entails !A \lif !B$, ana !!a{sentence} $!C$ kang
+Yèn $\Entails !A \lif !B$, ana !!a{sentence} $!C$ saéngga
 $\Entails !A \lif !C$ lan $\Entails !C \lif !B$, lan saben
 !!{constant}, !!{function}, lan !!{predicate} (saliyané $\eq$) ing
-$!C$ uga katon ing $!A$ lan~$!B$. !!{sentence} $!C$ iki diarani
+$!C$ ana ing $!A$ lan uga ing~$!B$. !!{sentence} $!C$ iki diarani
 \emph{interpolan} kanggo $!A$ lan~$!B$.
 \end{thm}
 
 \begin{proof}
 Upamané $\Lang{L}_1$ iku basa saka $!A$ lan $\Lang{L}_2$ iku
 basa saka $!B$. Tetepna $\Lang{L}_0 = \Lang{L}_1 \cap \Lang{L}_2$.
-Kanggo saben $i \in \{0, 1, 2 \}$, upamakna $\Lang{L}'_i$ dipikolèhi saka $\Lang{L}_i$ kanthi nambah tanpa wates akèhé !!{constant}s anyar
+Kanggo saben $i \in \{0, 1, 2 \}$, upamakna $\Lang{L}'_i$ dipikolèhi saka $\Lang{L}_i$ kanthi nambah !!{constant}s anyar kang cacahé tanpa wates,
 $\Obj c_0, \Obj c_1, \Obj c_2, \dots$.
 
 Yèn $!A$ ora bisa dicukupi, $\lexists[x][\eq/[x][x]]$ iku
@@ -48,17 +48,17 @@ Yèn $(\Gamma_n, \Delta_n)$ wis ditetepaké, tetepna
 $\Gamma_{n+1}$ lan $\Delta_{n+1}$ mangkéné:
 \begin{enumerate}
 \item Yèn $\Gamma_n \cup \{!A_n \}$ lan $\Delta_n$ ora bisa dipisahaké
-  ing $\Lang{L}'_0$, lebokaké $!A_n$ menyang $\Gamma_{n+1}$.
+  ing $\Lang{L}'_0$, lebokna $!A_n$ menyang $\Gamma_{n+1}$.
   Kajaba iku, yèn $!A_n$ iku !!{formula} èksistènsial
   $\lexists[x][!S]$, pilih !!{constant} anyar $c$ kang ora katon
-  ing $\Gamma_n$, $\Delta_n$, $!A_n$ utawa $!B_n$, lan lebokaké
+  ing $\Gamma_n$, $\Delta_n$, $!A_n$ utawa $!B_n$, lan lebokna
   $\Subst{!S}{c}{x}$ menyang $\Gamma_{n+1}$.
 \item Yèn $\Gamma_{n+1}$ lan $\Delta_n \cup \{!B_n \}$ ora bisa
-  dipisahaké ing $\Lang{L}'_0$, lebokaké $!B_n$ menyang
+  dipisahaké ing $\Lang{L}'_0$, lebokna $!B_n$ menyang
   $\Delta_{n+1}$. Kajaba iku, yèn $!B_n$ iku !!{formula}
   èksistènsial $\lexists[x][!S]$, pilih !!{constant} anyar $c$
   kang ora katon ing $\Gamma_{n+1}$, $\Delta_n$, $!A_n$
-  utawa $!B_n$, lan lebokaké $\Subst{!S}{c}{x}$ menyang
+  utawa $!B_n$, lan lebokna $\Subst{!S}{c}{x}$ menyang
   $\Delta_{n+1}$.
 \end{enumerate}
 Pungkasané, tetepna:
@@ -66,7 +66,7 @@ Pungkasané, tetepna:
   \Gamma^* & = \bigcup_{n\ge 0} \Gamma_n, &
   \Delta^* & = \bigcup_{n\ge 0} \Delta_n.
 \end{align*}
-Kanthi induksi bebarengan marang $n$, saiki kita bisa mbuktèkaké:
+Kanthi induksi bebarengan tumrap $n$, saiki kita bisa mbuktèkaké:
 \begin{enumerate}
 \item\ollabel{part-a} $\Gamma_n$ lan $\Delta_n$ ora bisa dipisahaké
   ing $\Lang{L}'_0$;
@@ -103,12 +103,12 @@ $\Gamma_{n+2}$ lan $\Delta_{n+1}$ ora bisa dipisahaké
 miturut konstruksi (sanajan $!A_{n+1}$ èksistènsial,
 miturut \olref[sep]{lem:sep2}); yèn
 $\Gamma_{n+2} = \Gamma_{n+1}$, kita gunakaké kasus induksi
-kanggo \olref{part-a} kang lagi dibuktèkaké. Iki ngrampungaké
+kanggo \olref{part-a} kang lagi waé dibuktèkaké. Iki ngrampungaké
 induksi kanggo \olref{part-a} lan \olref{part-b}.
 
 Mula $\Gamma^*$ lan $\Delta^*$ ora bisa dipisahaké; yèn bisa,
 miturut kekompakan ana $n \ge 0$ kang misahaké
-$\Gamma_n$ lan $\Delta_n$, nalisir \olref{part-a}.
+$\Gamma_n$ lan $\Delta_n$, cengkah karo \olref{part-a}.
 Mliginé, $\Gamma^*$ lan $\Delta^*$ konsistèn:
 yèn kang kapisan utawa kapindho ora konsistèn,
 loro-loroné bisa dipisahaké déning
@@ -118,16 +118,16 @@ $\lforall[x][\eq[x][x]]$, manut kasusé.
 Saiki kita tuduhaké yèn $\Gamma^*$ konsistèn maksimal ing
 $\Lang{L}'_1$, lan semono uga $\Delta^*$ ing $\Lang{L}'_2$.
 Kanggo kang kapisan, upamané $!A_n \notin \Gamma^*$ lan
-$\lnot !A_n \notin \Gamma^*$ kanggo sawenèhing $n \ge 0$.
+$\lnot !A_n \notin \Gamma^*$ kanggo sawijining $n \ge 0$.
 Yèn $!A_n \notin \Gamma^*$, mula $\Gamma_n \cup \{!A_n \}$
 bisa dipisahaké saka $\Delta_n$, dadi ana $!C \in
-\Lang{L}'_0$ saéngga loro pratélan iki bener:
+\Lang{L}'_0$ saéngga pratélan loro iki bener:
 \begin{align*}
   \Gamma^* & \Entails !A_n \lif !C, &
   \Delta^* & \Entails \lnot !C.
 \end{align*}
 Semono uga, yèn $\lnot !A_n \notin \Gamma^*$, ana $!C' \in
-\Lang{L}'_0$ saéngga loro pratélan iki bener:
+\Lang{L}'_0$ saéngga pratélan loro iki bener:
 \begin{align*}
   \Gamma^* & \Entails \lnot !A_n \lif !C', &
   \Delta^* & \Entails \lnot !C'.
@@ -143,8 +143,8 @@ Kanggo nuduhaké maksimalitas, pilih $!S \in \Lang{L}'_0$.
 Saiki, $\Gamma^*$ maksimal ing $\Lang{L'_1}
 \supseteq \Lang{L'_0}$, lan semono uga $\Delta^*$
 maksimal ing $\Lang{L'_2} \supseteq \Lang{L'_0}$.
-Mula $!S \in \Gamma^*$ utawa $\lnot !S \in \Gamma^*$,
-lan $!S \in \Delta^*$ utawa $\lnot !S \in \Delta^*$.
+Mula mesthi $!S \in \Gamma^*$ utawa $\lnot !S \in \Gamma^*$,
+lan mesthi $!S \in \Delta^*$ utawa $\lnot !S \in \Delta^*$.
 Yèn $!S \in \Gamma^*$ lan $\lnot !S \in \Delta^*$,
 $!S$ bakal misahaké $\Gamma^*$ lan $\Delta^*$;
 yèn $\lnot !S \in \Gamma^*$ lan $!S \in \Delta^*$,
@@ -156,12 +156,12 @@ lan $\Gamma^* \cap \Delta^*$ maksimal.
 
 Amarga $\Gamma^*$ konsistèn maksimal, himpunan iki nduwèni
 modèl $\Struct{M}'_1$ kang !!{domain} $\Domain{M'_1}$
-dumadi saka, lan mung saka, unsur-unsur $\Assign{c}{M'_1}$
+dumadi saka, lan mung saka, anggota $\Assign{c}{M'_1}$
 kang dadi interpretasi !!{constant}s---kaya ing bukti
 teorema kelengkapan
 (\olref[fol][com][cth]{thm:completeness}).
 Semono uga, $\Delta^*$ nduwèni modèl $\Struct{M}'_2$
-kang !!{domain} $\Domain{M'_2}$ diwènèhi déning
+kang !!{domain} $\Domain{M'_2}$ diwènèhaké déning
 interpretasi $\Assign{c}{M'_2}$ saka !!{constant}s.
 
 Wangun $\Struct{M_1}$ saka $\Struct{M'_1}$ kanthi
@@ -180,13 +180,13 @@ $\Assign{c}{M'_1} \in \Assign{P}{M'_1}$ yèn lan
 mung yèn $\Atom{P}{c} \in \Gamma^*$, yèn lan mung yèn
 $\Atom{P}{c} \in \Delta^*$, yèn lan mung yèn
 $\Assign{c}{M'_2} \in \Assign{P}{M'_2}$.
-Syarat isomorfisme liyané bisa dibuktèkaké kanthi cara padha.
+Syarat isomorfisme liyané bisa dibuktèkaké kanthi cara kang mèmper.
 
 Saiki tetepna modèl $\Struct{M}$ kanggo !!{language}
 $\Lang{L_1} \cup \Lang{L_2}$ kaya mangkéné:
 \begin{enumerate}
 \item !!{domain} $\Domain{M}$ yaiku $\Domain{M_2}$,
-  tegesé himpunan kabèh unsur $\Assign{c}{M'_2}$;
+  tegesé himpunan kabèh anggota $\Assign{c}{M'_2}$;
 \item Yèn !!a{predicate}~$P$ ana ing $\Lang{L_2} \setminus
   \Lang{L_1}$, mula $\Assign{P}{M} = \Assign{P}{M'_2}$;
 \item Yèn predikat $P$ ana ing $\Lang{L}_1\setminus \Lang{L}_2$,
@@ -199,10 +199,10 @@ $\Lang{L_1} \cup \Lang{L_2}$ kaya mangkéné:
   mula $\Assign{P}{M} = \Assign{P}{M'_2} =
   h(\Assign{P}{M'_1})$.
 \item !!^{function}s saka $\Lang{L}_1 \cup \Lang{L}_2$,
-  kalebu !!{constant}s, ditangani kanthi cara padha.
+  kalebu !!{constant}s, ditangani kanthi cara kang mèmper.
 \end{enumerate}
 
-Pungkasan, induksi marang !!{formula}s nuduhaké yèn
+Pungkasan, kanthi induksi tumrap !!{formula}s bisa dituduhaké yèn
 $\Struct{M}$ cocog karo $\Struct{M'_1}$ kanggo kabèh
 !!{formula}s saka $\Lang{L'_1}$,
 lan cocog karo $\Struct{M'_2}$ kanggo kabèh

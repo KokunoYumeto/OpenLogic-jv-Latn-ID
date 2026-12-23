@@ -10,11 +10,10 @@
 
 \olsection{Logika-logika Kleene}
 
-Stephen Kleene ngenalaké rong logika telung nilai kang adhedhasar
-pamikiran yèn nilai kabeneran iku asil saka prosedur komputasi:
+Stephen Kleene ngenalaké rong logika telung nilai kang motivasiné yaiku
+logika kang nganggep nilai kabeneran minangka asil saka prosedur komputasi:
 sawijining prosedur bisa ngasilaké $\True$ utawa $\False$, nanging
-uga bisa ora mandheg. Yèn mangkono, nilai kabeneran kang cocog ora
-ditegesi, diwakili déning nilai~$\Undef$.
+uga bisa ora mandheg. Yèn mangkono, nilai kabeneran kang cocog ora ditetepaké, diwakili déning nilai~$\Undef$.
 
 Kanggo ngitung negasi proposisi~$!A$, kita luwih dhisik ngitung
 nilainé~$!A$, banjur ngasilaké kosok baliné. Yèn komputasi $!A$
@@ -25,20 +24,20 @@ Kanggo ngitung konjungsi $!A \land !B$, ana rong cara. Cara kapisan,
 kita bisa ngitung~$!A$ luwih dhisik, banjur $!B$; asilé $\True$
 yèn asil loro-loroné~$\True$, lan $\False$ yèn ora mangkono.
 Yèn salah siji komputasi ora mandheg, sakabèhé prosedur uga ora
-mandheg. Mula ing cara iki, yèn salah siji konjung
-ora ditegesi, konjungsiné uga ora ditegesi. Semono uga
+mandheg. Mula ing kasus iki, yèn salah siji konjung
+ora ditetepaké, konjungsiné uga ora ditetepaké. Semono uga
 kanggo disjungsi.
 
 Nanging yèn kita bisa ngitung $!A$ lan $!B$ bebarengan,
 kita bisa nindakaké luwih becik. Yèn salah siji prosedur mandheg
-lan ngasilaké $\False$, kita bisa mandheg, amarga konjungsiné
-mesthi salah. Mula konjungsi kang nduwèni siji konjung salah
-iku salah, sanajan konjung liyané ora ditegesi. Semono uga,
+lan ngasilaké $\False$, kita bisa mandheg, amarga jawabané
+mesthi salah. Mula ing kasus iku konjungsi kang nduwèni siji konjung salah
+iku salah, sanajan konjung liyané ora ditetepaké. Semono uga,
 nalika ngitung disjungsi bebarengan, kita bisa mandheg sawisé
 salah siji prosedur ngasilaké nilai bener: disjungsiné mesthi
-bener. Dadi ing interpretasi iki kita bisa ngerti asil pratélan majemuk,
-sanajan salah siji komponèné ora ditegesi. Ing kéné $\Undef$
-bisa diwaca ``ora dingertèni'', dudu ``ora ditegesi''.
+bener. Dadi ing kasus iki kita bisa ngerti asil pratélan majemuk,
+sanajan salah siji komponèné ora ditetepaké. Miturut interpretasi iki, $\Undef$
+bisa diwaca ``ora dingertèni'', dudu ``ora ditetepaké''.
 
 Rong interpretasi iki ngasilaké logika Kleene kang kuwat lan kang
 ringkih. Kondisional ditetepaké ekuivalèn karo $\lnot !A \lor !B$.
@@ -46,10 +45,10 @@ ringkih. Kondisional ditetepaké ekuivalèn karo $\lnot !A \lor !B$.
 \begin{defn}
 \emph{Logika Kleene kang kuwat}~$\LogKs$ ditetepaké nganggo matriks iki:
 \begin{enumerate}
-  \item Basa proposisional baku
+  \item Basa proposisional standar
   $\Lang L_0$ kang ngemot $\lnot$, $\land$, $\lor$, $\lif$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
-  \item $\True$ mung siji-sijiné nilai pinilih, yaiku $V^+ = \{\True\}$.
+  \item $\True$ iku siji-sijiné nilai pinilih, yaiku $V^+ = \{\True\}$.
   \item Fungsi kabeneran diwènèhaké déning tabèl iki:
   \begin{center}
     \begin{tabular}{c|c} 
@@ -90,10 +89,10 @@ ringkih. Kondisional ditetepaké ekuivalèn karo $\lnot !A \lor !B$.
 \begin{defn}
 \emph{Logika Kleene kang ringkih}~$\LogKw$ ditetepaké nganggo matriks iki:
 \begin{enumerate}
-  \item Basa proposisional baku
+  \item Basa proposisional standar
   $\Lang L_0$ kang ngemot $\lnot$, $\land$, $\lor$, $\lif$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
-  \item $\True$ mung siji-sijiné nilai pinilih, yaiku $V^+ = \{\True\}$.
+  \item $\True$ iku siji-sijiné nilai pinilih, yaiku $V^+ = \{\True\}$.
   \item Fungsi kabeneran diwènèhaké déning tabèl iki:
   \begin{center}
     \begin{tabular}{c|c} 
@@ -143,11 +142,11 @@ ringkih. Kondisional ditetepaké ekuivalèn karo $\lnot !A \lor !B$.
     \tf{\lnot}(\Undef) = \tf{\lor}(\Undef, \Undef) = \tf{\land}(\Undef,
   \Undef) = \tf{\lif}(\Undef, \Undef) = \Undef
   \]
-  ing loro logika. Amarga $\Undef \notin V^+$ ing $\LogKs$ lan
+  ing loro-loroné logika. Amarga $\Undef \notin V^+$ ing $\LogKs$ lan
   $\LogKw$, miturut !!{valuation} iki $!A$ ora olèh nilai pinilih.
 \end{proof}
 
-Sanajan logika Kleene kang ringkih lan kang kuwat ora nduwèni
+Sanajan logika Kleene kang ringkih lan kang kuwat loro-loroné ora nduwèni
 tautologi, relasi akibaté ora sepélé.
 
 \begin{prob}
@@ -164,11 +163,11 @@ tautologi, relasi akibaté ora sepélé.
 \end{prob}
 
 Dmitry Bochvar nafsiraké $\Undef$ minangka ``tanpa makna'' lan nyoba
-nggunakaké kanggo ngrampungaké paradoks kayata paradoks Pembohong,
+nggunakaké kanggo ngrampungaké paradoks kayata paradoks tukang ngapusi,
 kanthi netepaké ukara paradoks nduwèni nilai~$\Undef$. Dhèwèké
-ngenalaké logika kang pokoké logika Kleene kang ringkih, nanging
+ngenalaké logika kang intiné logika Kleene kang ringkih, nanging
 ditambahi konektif liyané. Loro ing antarané yaiku ``negasi njaba''
-lan operator ``ora ditegesi'':
+lan operator ``ora ditetepaké'':
 \begin{center}
   \begin{tabular}{c|c} 
     $\tf{\sim}$ & \\ 
@@ -193,7 +192,7 @@ lan operator ``ora ditegesi'':
   !!{propositional
   variable}~$p$ lan ora ngemot $\sim$, nanging
   mesthi nduwèni nilai kabeneran padha karo~$\mathord{\sim}p$.
-  Wènèhana tabèl kabeneran kanggo mbuktèkaké jawaban sampeyan.
+  Wènèhana tabèl kabeneran kanggo nuduhaké yèn sampeyan bener.
 \end{prob}
 
 \end{document}

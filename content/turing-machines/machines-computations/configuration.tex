@@ -11,9 +11,9 @@
 
 \begin{explain}
 Élinga nalika kita nelusuri konfigurasi mesin genep
-ing bagéyan sadurungé. Mekanisme khayalan kang dumadi
+sadurungé. Mekanisme khayalan kang dumadi
 saka pita, sirah maca-nulis, lan program mesin Turing
-sejatiné mung cara intuisi kanggo nggambaraké
+sejatiné mung cara intuitif kanggo nggambaraké
 komputasi mesin Turing. Sacara formal, kita bisa
 netepaké komputasi mesin Turing kanthi masukan tartamtu
 minangka rerangkèn \emph{konfigurasi}---lan konfigurasi
@@ -33,7 +33,7 @@ nalika diwènèhi masukan tartamtu.
 \item $m \in \Nat$ wilangan $< \len{C}$, lan
 \item $q \in Q$
 \end{enumerate}
-Miturut intuisi, rerangkèn~$C$ yaiku isi pita
+Miturut pangertèn intuitif, rerangkèn~$C$ yaiku isi pita
 (simbol kabèh kothak saka kothak paling kiwa
 nganti kothak pungkasan kang ora kosong utawa
 wis tau ditekani), $m$~yaiku nomer kothak
@@ -77,10 +77,10 @@ Kita nyebut yèn konfigurasi $\tuple{C, m, q}$
 \emph{ngasilaké konfigurasi $\tuple{C', m', q'}$
 ing siji langkah} (miturut~$M$), yèn lan mung yèn
 \begin{enumerate}
-\item simbol kapangka-$m$ ing $C$ yaiku $\sigma$,
+\item simbol kaping $m$ ing $C$ yaiku $\sigma$,
 \item himpunan instruksi $M$ nemtokaké $\delta(q, \sigma) =
   \tuple{q', \sigma', D}$,
-\item simbol kapangka-$m$ ing $C'$ yaiku $\sigma'$, lan
+\item simbol kaping $m$ ing $C'$ yaiku $\sigma'$, lan
 \item
 \begin{enumerate}
 \item $D = L$ lan $m' = m - 1$ yèn $m>0$, yèn ora $m'=0$, utawa
@@ -88,7 +88,7 @@ ing siji langkah} (miturut~$M$), yèn lan mung yèn
 \item $D = N$ lan $m' = m$,
 \end{enumerate}
 \item yèn $m' = \len{C}$, mula $\len{C'} = \len{C} + 1$ lan simbol
-  kapangka-$m'$ ing $C'$ yaiku~$\TMblank$. Yèn ora, $\len{C'}=\len{C}$.
+  kaping $m'$ ing $C'$ yaiku~$\TMblank$. Yèn ora, $\len{C'}=\len{C}$.
 \item kanggo saben $i$ saéngga $i < \len{C}$ lan $i \neq m$, $C'(i) = C(i)$,
 \end{enumerate}
 \end{defn}
@@ -101,9 +101,9 @@ kanggo masukan~$I$, lan saben $C_i$ ngasilaké $C_{i+1}$ ing siji langkah.
 
 Kita nyebut $M$ \emph{mandheg nalika nampa masukan $I$
 sawisé $k$ langkah} yèn $C_k =
-\tuple{C, m, q}$, simbol kapangka-$m$
+\tuple{C, m, q}$, simbol kaping $m$
 ing~$C$ yaiku~$\sigma$, lan $\delta(q,
-\sigma)$ ora ditegesi. Ing kahanan iku,
+\sigma)$ ora ditetepaké. Ing kasus iku,
 \emph{asil}~$M$ kanggo masukan~$I$ yaiku~$O$,
 ing ngendi $O$ rerangkèn simbol kang ora dipungkasi
 déning~$\TMblank$ lan $C = \TMendtape \concat O \concat \TMblank^j$

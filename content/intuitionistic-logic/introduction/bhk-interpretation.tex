@@ -18,18 +18,18 @@ Ana interpretasi konstruktif informal kanggo konektif intuisionistik,
 kang lumrahé diarani interpretasi Brouwer--Heyting--Kolmogorov.
 Interpretasi iki nggunakaké gagasan ``konstruksi,'' kang bisa dianggep
 minangka bukti konstruktif. (Ing interpretasi BHK kita ora nggunakaké
-tembung ``bukti'' supaya ora kacampur karo !!a{derivation} ing sistem
-!!{derivation} formal.) Adhedhasar gagasan intuisi iki, interpretasi
+tembung ``bukti'' supaya ora kacampur karo gagasan !!a{derivation} ing sistem
+!!{derivation} formal.) Adhedhasar gagasan intuitif iki, interpretasi
 BHK njlèntrèhaké teges konektif intuisionistik.
 
 \begin{enumerate}
 \item Kita nganggep wis ngerti apa kang diarani konstruksi kanggo
   pratélan atomik.
 \item Konstruksi kanggo $!A_1 \land !A_2$ yaiku pasangan $\tuple{M_1, M_2}$
-  kang $M_1$ iku konstruksi kanggo~$!A_1$ lan $M_2$ iku konstruksi
+  kanthi $M_1$ iku konstruksi kanggo~$!A_1$ lan $M_2$ iku konstruksi
   kanggo~$!A_2$.
 \item Konstruksi kanggo $!A_1 \lor !A_2$ yaiku pasangan $\tuple{s, M}$
-  kang $s$ iku~$1$ lan $M$ iku konstruksi kanggo~$!A_1$, utawa $s$ iku~$2$
+  kanthi $s$ iku~$1$ lan $M$ iku konstruksi kanggo~$!A_1$, utawa $s$ iku~$2$
   lan $M$ iku konstruksi kanggo~$!A_2$.
 \item Konstruksi kanggo $!A \lif !B$ yaiku fungsi kang ngowahi
   konstruksi kanggo~$!A$ dadi konstruksi kanggo~$!B$.
@@ -40,18 +40,18 @@ BHK njlèntrèhaké teges konektif intuisionistik.
 \end{enumerate}
 
 \begin{ex}
-Tuladhané $\lnot \lfalse$. Konstruksi kanggo formula iki yaiku fungsi
+Gatèkna $\lnot \lfalse$ minangka tuladha. Konstruksi kanggo formula iki yaiku fungsi
 kang nampa sembarang konstruksi kanggo $\lfalse$ minangka masukan lan
-mènèhi konstruksi kanggo~$\lfalse$ minangka asil. Temenan, fungsi
+mènèhi konstruksi kanggo~$\lfalse$ minangka asil. Cetha yèn fungsi
 identitas~$\Id{}$ iku konstruksi kaya mangkono: yèn diwènèhi
 konstruksi~$M$ kanggo~$\lfalse$, $\Id{}(M) = M$ ngasilaké
 konstruksi kanggo~$\lfalse$.
 \end{ex}
 
-Sacara umum, $\lnot !A$ ateges ``Konstruksi kanggo $!A$ iku mokal''.
+Umumé, $\lnot !A$ ateges ``Konstruksi kanggo $!A$ iku mokal''.
 
 \begin{ex}
-Saiki ayo buktèkaké $!A \lif \lnot \lnot !A$ kanggo saben
+Saiki ayo kita buktèkaké $!A \lif \lnot \lnot !A$ kanggo saben
 proposisi~$!A$, yaiku $!A \lif ((!A \lif \lfalse) \lif \lfalse)$.
 Konstruksiné kudu awujud fungsi~$f$ kang, yèn diwènèhi konstruksi~$M$
 kanggo $!A$, ngasilaké konstruksi~$f(M)$ kanggo
@@ -72,7 +72,7 @@ yaiku $(!A
 \land (!A \lif \lfalse)) \lif \lfalse$. Iki fungsi~$f$ kang,
 yèn nampa konstruksi~$M$ kanggo $!A \land (!A \lif \lfalse)$,
 ngasilaké konstruksi kanggo~$\lfalse$. Konstruksi kanggo konjungsi
-$!B_1 \land !B_2$ yaiku pasangan $\tuple{N_1, N_2}$ kang $N_1$
+$!B_1 \land !B_2$ yaiku pasangan $\tuple{N_1, N_2}$ kanthi $N_1$
 iku konstruksi kanggo~$!B_1$ lan $N_2$ iku konstruksi kanggo~$!B_2$.
 Kita bisa netepaké fungsi $p_1$ lan $p_2$ kang njupuk saka konstruksi
 kanggo $!B_1 \land !B_2$ konstruksi kanggo $!B_1$ lan $!B_2$
@@ -92,7 +92,7 @@ $f(M) = p_2(M)(p_1(M))$.
 \end{ex}
 
 \begin{ex}
-Ayo mènèhi konstruksi kanggo $((!A \land !B) \lif !C) \lif (!A \lif
+Ayo kita wènèhaké konstruksi kanggo $((!A \land !B) \lif !C) \lif (!A \lif
 (!B \lif !C))$, yaiku fungsi $f$ kang ngowahi konstruksi~$g$ kanggo
 $(!A \land !B) \lif !C$ dadi konstruksi kanggo $(!A \lif (!B \lif
 !C))$. Konstruksi $g$ iku dhéwé fungsi saka konstruksi kanggo
@@ -100,20 +100,20 @@ $!A \land !B$ menyang konstruksi kanggo~$!C$. Asil $f(g)$ yaiku
 fungsi~$h_g$ saka konstruksi kanggo $!A$ menyang fungsi kang ngowahi
 konstruksi kanggo~$!B$ dadi konstruksi kanggo~$!C$.
 
-Ya, iki pancèn mbingungaké. Kita kudu mbangun fungsi $h_g$ kang dadi
+Ya, iki pancèn mbingungaké. Kita kudu mbangun sawijining fungsi $h_g$ kang bakal dadi
 asil saka $f$ kanggo masukan~$g$. Masukan kanggo~$h_g$ yaiku
 konstruksi~$M$ kanggo~$!A$. Asil $h_g(M)$ kudu awujud fungsi~$k_M$
 kang ngowahi konstruksi~$N$ kanggo~$!B$ dadi konstruksi kanggo~$!C$.
-Netepna $k_{g,M}(N) = g(\tuple{M, N})$. Élinga yèn $\tuple{M,
+Tetepna $k_{g,M}(N) = g(\tuple{M, N})$. Élinga yèn $\tuple{M,
   N}$ iku konstruksi kanggo~$!A \land !B$. Dadi $k_{g,M}$ iku
 konstruksi kanggo $!B \lif !C$: fungsi iki ngowahi konstruksi~$N$
-kanggo~$!B$ dadi konstruksi kanggo~$!C$. Saiki netepna
+kanggo~$!B$ dadi konstruksi kanggo~$!C$. Saiki tetepna
 $h_g(M) = k_{g,M}$. Iki fungsi kang ngowahi konstruksi~$M$ kanggo~$!A$
 dadi konstruksi $k_{g,M}$ kanggo $!B
-\lif !C$. Banjur netepna $f(g) = h_g$. Iki fungsi kang ngowahi
+\lif !C$. Banjur tetepna $f(g) = h_g$. Iki fungsi kang ngowahi
 konstruksi $g$ kanggo $(!A \land !B) \lif !C$ dadi konstruksi kanggo
 $!A
-\lif (!B \lif !C)$. Rampung!{}
+\lif (!B \lif !C)$. Huh!{}
 \end{ex}
 
 Pratélan $!A \lor \lnot !A$ diarani Hukum Tengah kang Disingkiraké.
@@ -130,30 +130,30 @@ Kanggo mbuktèkaké $\lnot \lnot (!A \lor \lnot !A)$, kita perlu
 fungsi~$f$ kang ngowahi konstruksi kanggo $\lnot(!A \lor \lnot !A)$,
 yaiku kanggo $(!A
 \lor (!A \lif \lfalse)) \lif \lfalse$, dadi konstruksi
-kanggo~$\lfalse$. Kanthi tembung liya, kita perlu fungsi $f$ kang
+kanggo~$\lfalse$. Kanthi tembung liya, kita perlu fungsi $f$ saéngga
 $f(g)$ iku konstruksi kanggo~$\lfalse$ yèn $g$ iku konstruksi kanggo
 $\lnot(!A
 \lor \lnot !A)$.
 
-Upamané $g$ iku konstruksi kanggo $\lnot(!A \lor \lnot !A)$, yaiku
+Upamana $g$ iku konstruksi kanggo $\lnot(!A \lor \lnot !A)$, yaiku
 fungsi kang ngowahi konstruksi kanggo $!A \lor \lnot !A$ dadi
 konstruksi kanggo~$\lfalse$. Konstruksi kanggo $!A \lor \lnot !A$
-iku pasangan $\tuple{s, M}$ kang $s = 1$ lan $M$ iku konstruksi kanggo
+iku pasangan $\tuple{s, M}$ kanthi $s = 1$ lan $M$ iku konstruksi kanggo
 $!A$, utawa $s = 2$ lan $M$ iku konstruksi kanggo $\lnot !A$.
-Upamané $h_1$ iku fungsi kang nggawa konstruksi~$M_1$ kanggo $!A$
+Upamana $h_1$ iku fungsi kang nggawa konstruksi~$M_1$ kanggo $!A$
 menyang konstruksi kanggo $!A \lor \lnot !A$: fungsi iku nggawa
 $M_1$ menyang $\tuple{1, M_1}$. Déné $h_2$ iku fungsi kang nggawa
 konstruksi~$M_2$ kanggo $\lnot !A$ menyang konstruksi kanggo
 $!A \lor \lnot !A$: fungsi iku nggawa $M_2$ menyang $\tuple{2, M_2}$.
 
-Upamané $k$ iku $\comp{h_1}{g}$: fungsi iki, yèn diwènèhi konstruksi
+Upamana $k$ iku $\comp{h_1}{g}$: fungsi iki, yèn diwènèhi konstruksi
 kanggo~$!A$, ngasilaké konstruksi kanggo~$\lfalse$. Dadi, iki
-konstruksi kanggo~$!A \lif \lfalse$ utawa $\lnot !A$. Saiki upamané
+konstruksi kanggo~$!A \lif \lfalse$ utawa $\lnot !A$. Saiki upamana
 $l$ iku $\comp{h_2}{g}$. Fungsi iki, yèn diwènèhi konstruksi kanggo
 $\lnot !A$, ngasilaké konstruksi kanggo~$\lfalse$. Amarga $k$ iku
 konstruksi kanggo $\lnot !A$, $l(k)$ iku konstruksi kanggo~$\lfalse$.
 
-Kanthi mangkono, kita wis nerangaké carané ngowahi konstruksi~$g$
+Yèn digabung, kang wis kita tindakaké yaiku nerangaké carané ngowahi konstruksi~$g$
 kanggo $\lnot(!A \lor \lnot !A)$ dadi konstruksi kanggo~$\lfalse$.
 Tegesé, fungsi $f$ kang nggawa konstruksi~$g$ kanggo
 $\lnot(!A \lor \lnot !A)$ menyang konstruksi $l(k)$ kanggo~$\lfalse$
@@ -163,5 +163,5 @@ iku konstruksi kanggo $\lnot\lnot(!A \lor \lnot !A)$.
 Kaya kang katon, nggunakaké interpretasi BHK kanggo nuduhaké
 validitas intuisionistik !!{formula}s énggal dadi ruwet lan
 mbingungaké. Untungé, ana sistem !!{derivation} kang luwih becik
-kanggo logika intuisionistik, uga interpretasi semantik kang luwih tliti.
+kanggo logika intuisionistik, uga interpretasi semantik kang luwih presisi.
 \end{document}

@@ -50,6 +50,7 @@ Terjemahan, panyuntingan, lan tata letaké digarap déning kacerdhasan gawéan (
 - Panggabungan bahan lan pamriksan: Claude Opus 5.5 (Anthropic, effort max)
 - Terjemahan, panyuntingan, lan tata letak miturut tèks Inggris revisi `0c87d6b9`: OpenAI Codex (GPT-6.3 Astra, reasoning effort max)
 - Pambandhingan karo tèks Inggris, sarta mbusak koreksi lan tambahané kita dhéwé supaya terjemahan mung manut tèks Inggris: Claude Opus 5.6 (Anthropic, effort high)
+- Maca sakabèhé terjemahan saka wiwitan nganti pungkasan, mbandhingaké saben ukara karo tèks Inggris, lan mbeneraké kang kliru (23 Desèmber 2026): Claude Opus 5.6 (Anthropic, effort high); nglarasaké istilah ing kabèh tèks: Claude Opus 5.6 (Anthropic, effort max)
 - Tèks khusus *Sets, Logic, Computation*: OpenAI Codex (GPT-6.1 Sol lan GPT-6 Astra, reasoning effort ultra; GPT-6.3 Astra, reasoning effort max), dibandhingaké karo tèks Inggris saiki déning Claude Opus 5.6 (Anthropic, effort high); tèks khusus enem buku ajar liyané: Claude Opus 5.6 (Anthropic, effort max), saka draf gawéané Gemini 4 Neon (Google, effort extra high)
 - Tata letak saiki, kompilasi, lan pamriksan: Claude Opus 5.6 (Anthropic, effort max)
 - Terbitan sadurungé, 21 Desember 2026: Gemini 4 Neon (Google, effort extra high)

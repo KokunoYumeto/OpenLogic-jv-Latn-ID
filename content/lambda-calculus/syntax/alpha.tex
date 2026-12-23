@@ -11,10 +11,10 @@
 
 Apa sesambungané $\lambd[x][x]$ lan
 $\lambd[y][y]$? Loro-loroné makili
-fungsi identitas. Mesthi waé, minangka
-terma, sintaksisé béda. Bédané mung
-jeneng variabèl kaiket; terma siji bisa
-dipikolèhi kanthi ``ngganti jeneng''
+fungsi identitas. Mesthi waé, saka sisih sintaksis
+loro iku terma kang béda. Bédané mung
+jeneng variabèl kaiket, lan terma siji iku
+asil saka ``ngganti jeneng''
 variabèl kaiket ing terma sijiné.
 Iki diarani \emph{konversi-$\alpha$}.
 
@@ -22,12 +22,12 @@ Iki diarani \emph{konversi-$\alpha$}.
   Yèn terma $M$ ngemot munculé
   $\lambd[x][N]$,
   $y \notin \FV{N}$, lan
-  $\Subst{N}{y}{x}$ katetepaké,
+  $\Subst{N}{y}{x}$ ditetepaké,
   mula ngganti munculé iku nganggo
   \begin{equation*}
     \lambd[y][\Subst{N}{y}{x}]
   \end{equation*}
-  nganti ngasilaké $M'$ diarani
+  saéngga ngasilaké $M'$ diarani
   \emph{owah-owahan variabèl kaiket},
   ditulis $M \redone[\alpha] M'$.
 \end{defn}
@@ -54,7 +54,7 @@ dinyatakaké manèh:
   \begin{align*}
     &\lambd[x][N] \redone[\alpha] \lambd[y][\Subst{N}{y}{x}] && \text{yèn
       $x \neq y$, $y \notin \FV{N}$} \\
-    & &&\text{lan $\Subst{N}{y}{x}$ katetepaké}
+    & &&\text{lan $\Subst{N}{y}{x}$ ditetepaké}
   \end{align*}
 \end{defn}
 
@@ -76,7 +76,7 @@ ditetepaké kaya mangkéné:
   \item Yèn $Q \aconvone Q'$, mula
     $(PQ) \aconvone (PQ')$. \ollabel{defn:aconvone3}
   \item Yèn $x \neq y$, $y \notin \FV{N}$,
-    lan $\Subst{N}{y}{x}$ katetepaké,
+    lan $\Subst{N}{y}{x}$ ditetepaké,
     mula $\lambd[x][N] \redone[\alpha]
     \lambd[y][\Subst{N}{y}{x}]$.
     \ollabel{defn:aconvone4}
@@ -84,8 +84,8 @@ ditetepaké kaya mangkéné:
 \end{defn}
 
 Definisi-definisi iki ekuivalèn,
-nanging buktiné dadi gladhèn.
-Sabanjuré kita nggunakaké
+nanging buktiné kita tinggal minangka gladhèn.
+Wiwit saiki kita bakal nggunakaké
 definisi induktif.
 
 \begin{defn}[Konversi-$\alpha$, $\aconv$]
@@ -117,18 +117,18 @@ Mula kita olèh definisi ekuivalèn iki:
 \begin{ex}
   $\lambd[x][f x]$ bisa dikonversi-$\alpha$
   dadi $\lambd[y][f y]$, lan uga
-  kosok baliné. Kanthi cara informal, loro-loroné fungsi kang nampa
+  kosok baliné. Kanthi cara informal, loro-loroné iku fungsi kang nampa
   argumèn lan mbalèkaké asil $f$
   ing argumèn iku, kanthi $f$
   ngrujuk marang variabèl lingkungan.
 
   $\lambd[x][f x]$ ora bisa
   dikonversi-$\alpha$ dadi
-  $\lambd[x][g x]$. Kanthi cara informal, suku-suku iku ngrujuk marang
+  $\lambd[x][g x]$. Kanthi cara informal, terma-terma iku ngrujuk marang
   variabèl lingkungan $f$ lan~$g$
-  kanthi urut. Mula fungsiné béda:
+  miturut urutané, lan iki ndadèkaké loro iku fungsi kang béda:
   tumindaké béda ing lingkungan
-kang biji $f$ lan $g$ béda.
+nalika $f$ lan $g$ béda.
 \end{ex}
 
 \begin{prob}
@@ -157,7 +157,7 @@ kang biji $f$ lan $g$ béda.
     $\lambd[y][\Subst{N}{y}{x}]$,
     kanthi $x \neq y$,
     $y \notin \FV{N}$ lan
-    $\Subst{N}{y}{x}$ katetepaké.
+    $\Subst{N}{y}{x}$ ditetepaké.
     Kita mbédakaké kasus manut
     apa $x \in \FV{N}$:
     \begin{enumerate}
@@ -203,13 +203,13 @@ kang biji $f$ lan $g$ béda.
     $\lambd[y][\Subst{N}{y}{x}]$,
     kanthi $x \neq y$,
     $y \notin \FV{N}$ lan
-    $\Subst{N}{y}{x}$ katetepaké.
-    Kapisan, $y \notin
+    $\Subst{N}{y}{x}$ ditetepaké.
+    Kapisan, kita nduwèni $y \notin
     \FV{\Subst{N}{y}{x}}$ miturut
     \olref[sub]{thm:clr}. Miturut
     \olref[sub]{thm:inv},
     $\Subst{\Subst{N}{y}{x}}{x}{y}$
-    katetepaké lan padha karo~$N$.
+    ora mung ditetepaké, nanging uga padha karo~$N$.
     Dadi, miturut
     \olref{defn:aconvone4},
     $\lambd[y][\Subst{N}{y}{x}]
@@ -237,26 +237,26 @@ kang biji $f$ lan $g$ béda.
     variabèl kaiket.
   \item Yèn $P$ dikonversi-$\alpha$
     dadi $Q$ kanthi runtutan owah-owahan
-    variabèl kaiket, saka $Q$ kita
-    bisa mbalikaké owah-owahan mau
+    variabèl kaiket, mula saka $Q$ kita
+    mung kari mbalikaké owah-owahan mau
     miturut \olref{lem:inv}
     kanthi urutan kosok balèn kanggo
     ngasilaké~$P$.
   \item Yèn $P$ dikonversi-$\alpha$
-    dadi $Q$ kanthi sawijining runtutan,
-    lan $Q$ dadi $R$ kanthi runtutan liyané,
+    dadi $Q$ kanthi sawijining runtutan owah-owahan
+    variabèl kaiket, lan $Q$ dadi $R$ kanthi runtutan liyané,
     kita bisa ngowahi $P$ dadi $R$
     kanthi nindakaké runtutan kapisan
     banjur runtutan kapindho.
   \end{enumerate}
 \end{proof}
 
-Sabanjuré, $M$ lan $N$ diarani
+Wiwit saiki, $M$ lan $N$ diarani
 \emph{ekuivalèn-$\alpha$}, $M
 \aeq N$, yèn lan mung yèn $M$
 bisa dikonversi-$\alpha$ dadi $N$.
-Miturut asil ing ndhuwur, iki
-ekuivalèn karo $N$ bisa
+Kaya kang mentas kita tuduhaké, iki
+lumaku yèn lan mung yèn $N$ bisa
 dikonversi-$\alpha$ dadi~$M$.
 
 \begin{thm}\ollabel{thm:fv}
@@ -270,9 +270,9 @@ Langsung saka \olref{lem:fv-one}.
 
 \begin{lem}\ollabel{lem:sub:R}
   Yèn $R \aeq R'$ lan
-  $\Subst{M}{R}{y}$ katetepaké,
+  $\Subst{M}{R}{y}$ ditetepaké,
   mula $\Subst{M}{R'}{y}$
-  katetepaké lan ekuivalèn-$\alpha$
+  ditetepaké lan ekuivalèn-$\alpha$
   karo $\Subst{M}{R}{y}$.
 \end{lem}
 
@@ -285,21 +285,21 @@ Langsung saka \olref{lem:fv-one}.
 \end{prob}
 
 Élinga yèn ing \olref[sub]{sec},
-substitusi ora ditegesi ing sawetara
+substitusi ora ditetepaké ing sawetara
 kasus. Nanging kanthi konversi-$\alpha$
 ing terma, kita bisa ngganti jeneng
 variabèl kaiket supaya substitusi
-tansah ditegesi. Asilé njaga
+tansah ditetepaké. Asilé njaga
 ekuivalènsi-$\alpha$, kaya kang
 dituduhaké teorema iki:
 
 \begin{thm}\ollabel{thm:sub}
   Kanggo sembarang $M$, $R$, lan~$y$,
   ana $M'$ saéngga $M \aeq M'$
-  lan $\Subst{M'}{R}{y}$ katetepaké.
+  lan $\Subst{M'}{R}{y}$ ditetepaké.
   Saliyané iku, yèn ana pasangan liya
-  $M'' \aeq M$ lan $R''$ kang
-  $\Subst{M''}{R''}{y}$ katetepaké
+  $M'' \aeq M$ lan $R''$ saéngga
+  $\Subst{M''}{R''}{y}$ ditetepaké
   sarta $R'' \aeq R$, mula
   $\Subst{M'}{R}{y} \aeq
   \Subst{M''}{R''}{y}$.
@@ -312,14 +312,14 @@ Kanthi induksi tumrap pambentukan $M$:
   \item Upamakna $M$ awujud $\lambd[x][N]$. Pilihen variabèl
     $z$ kang béda saka $x$ lan $y$ lan nyukupi $z \notin \FV{N}$ lan
     $z \notin \FV{R}$. Miturut hipotesis induksi, ana $N'$ kang
-    nyukupi $N' \aeq N$ lan $\Subst{N'}{z}{x}$ katetepaké. Mula
+    nyukupi $N' \aeq N$ lan $\Subst{N'}{z}{x}$ ditetepaké. Mula
     $\lambd[x][N] \aeq \lambd[x][N']$ uga, miturut
     \olref{defn:aconvone}\olref{defn:aconvone1}. Saiki $\lambd[x][N']
     \aeq \lambd[z][\Subst{N'}{z}{x}]$ miturut
     \olref{defn:aconvone}\olref{defn:aconvone4}. Iki bisa ditindakaké
     amarga $z \ne x$, $z \notin FV(N')$ lan $\Subst{N'}{z}{x}$
-    katetepaké. Pungkasan, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$
-    katetepaké amarga $z \neq y$ lan $z \notin FV(R)$.
+    ditetepaké. Pungkasan, $\Subst{\lambd[z][\Subst{N'}{z}{x}]}{R}{y}$
+    ditetepaké amarga $z \neq y$ lan $z \notin FV(R)$.
 
     Saliyané iku, yèn ana $N''$ lan $R''$ liyané kang nyukupi
     syarat kang padha,
@@ -347,10 +347,10 @@ Kanthi induksi tumrap pambentukan $M$:
   ana pasangan $M'$ lan $R'$
   saéngga $M' \aeq M$, $R \aeq R'$,
   lan $\Subst{M'}{R'}{y}$
-  katetepaké. Saliyané iku, yèn ana pasangan liya
+  ditetepaké. Saliyané iku, yèn ana pasangan liya
   $M'' \aeq M$ lan $R''$
   kanthi $\Subst{M'}{R'}{y}$
-  katetepaké, mula
+  ditetepaké, mula
   $\Subst{M'}{R'}{y} \aeq
   \Subst{M''}{R''}{y}$.
 \end{cor}

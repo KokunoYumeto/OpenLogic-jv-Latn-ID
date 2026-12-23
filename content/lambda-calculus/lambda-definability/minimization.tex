@@ -15,7 +15,7 @@ rekursi primitif, lan minimisasi regulèr. Kanggo nuduhaké yèn kabèh
 fungsi rekursif umum iku !!{lambda definable}, kita kudu nuduhaké
 yèn saben fungsi kang ditetepaké kanthi minimisasi regulèr saka
 fungsi kang !!a{lambda
-  definable} uga !!{lambda definable}.
+  definable} iku dhéwé uga !!{lambda definable}.
 
 \begin{lem}
   \ollabel{lem:min} Yèn $f(x_1, \dots, x_k, y)$ regulèr lan
@@ -28,21 +28,21 @@ fungsi kang !!a{lambda
 
 \begin{proof}
   Upamakna terma lambda~$F$ netepaké-$\lambda$ fungsi regulèr $f(\vec x, y)$. Kanggo !!{lambda define}~$h$,
-  kita nggunakaké fungsi panelusuran lan kombinator titik tetep:
+  kita nggunakaké fungsi panggolèkan lan kombinator titik tetep:
   \begin{align*}
     \fn{Search} & \ident \lambd[g][\lambd[f\,\vec{x}\,y][
         \fn{IsZero} (f\, \vec{x}\, y)\, y\, (g\, f\, \vec{x} (\fn{Succ}\, y))]]\\
     H & \ident \lambd[\vec x][(Y \, \fn{Search}) F\, \vec{x}\, \num{0}],
   \end{align*}
 kanthi $Y$ minangka sembarang kombinator titik tetep. Kanthi
-cara ora resmi, $\fn{Search}$ iku fungsi kang ngrujuk marang awaké dhéwé:
+cara informal, $\fn{Search}$ iku fungsi kang ngrujuk marang dhiriné dhéwé:
 wiwit saka~$y$, priksa apa $f\,\vec x\,y$ iku nol. Yèn iya,
-balèkaké~$y$; yèn ora, céluk awaké dhéwé nganggo $\fn{Succ}\,y$.
+balèkaké~$y$; yèn ora, fungsi iku nyeluk dhiriné dhéwé nganggo $\fn{Succ}\,y$.
 Mula $(Y \, \fn{Search}) F
   \num{n_1}\dots\num{n_k}\,\num{0}$ ngasilaké $m$~paling cilik
   kang nyukupi $f(n_1, \dots, n_k, m) = 0$.
   
-  Kanthi luwih cetha, gatèkna yèn
+  Kanthi mligi, gatèkna yèn
   \begin{align*}
     (Y \, \fn{Search}) F \num{n_1}
     \dots\num{n_k}\, \num{m} & \red \num{m}

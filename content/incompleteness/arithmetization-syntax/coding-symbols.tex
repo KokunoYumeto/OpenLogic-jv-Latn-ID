@@ -15,26 +15,26 @@ nggunakaké simbol-simbol
 \lfalse \quad \lnot \quad \lor \quad \land \quad \lif \quad \lforall
 \quad \lexists \quad \eq \quad ( \quad ) \quad ,
 \]
-bebarengan karo himpunan !!{enumerable}
-variabèl lan !!{constant}s, sarta himpunan
-!!{enumerable} !!{function}s lan
-!!{predicate}s kanthi aritas sembarang.
+bebarengan karo himpunan variabèl lan
+himpunan !!{constant}s kang !!{enumerable}, sarta himpunan
+!!{function}s lan himpunan !!{predicate}s kanthi aritas
+sembarang kang !!{enumerable}.
 Kita bisa mènèhi \emph{kode} marang saben
 simbol iki saéngga saben simbol nduwé siji
 wilangan khas minangka kodené, lan ora ana
 rong simbol béda kang diwènèhi wilangan
-kang padha. Iki mungkin amarga himpunan
+kang padha. Kita ngerti yèn iki mungkin amarga himpunan
 kabèh simbol iku !!{enumerable}, mula ana
 !!a{bijection} antarané himpunan iku lan
-himpunan wilangan asli. Nanging kita uga
-kepéngin bisa nemokaké manèh simbol kasebut
-(bebarengan karo sawetara katrangan, upamané
+himpunan wilangan asli. Nanging kita
+kepéngin mesthèkaké yèn kita bisa nemokaké manèh simbol kasebut
+(bebarengan karo sawetara katrangan ngenani simbol iku, upamané
 aritas !!a{function}) saka kodené kanthi
 cara komputabèl. Mesthi ana akèh cara kanggo
 nindakaké iku. Ing ngisor iki salah siji cara
 kang nggunakaké fungsi rekursif primitif.
 (Élinga yèn $\tuple{n_0, \dots, n_k}$ iku
-wilangan kang ngodeaké rerangkèn wilangan
+wilangan kang ngode rerangkèn wilangan
 $n_0$, \dots, $n_k$.)
 
 \begin{defn}
@@ -43,7 +43,7 @@ tetepna \emph{kode simbol}~$\scode s$
 kaya mangkéné:
 \begin{enumerate}
 \item Yèn $s$ kalebu simbol logis,
-  $\scode s$ diwènèhi déning tabèl iki:
+  $\scode s$ diwènèhaké déning tabèl iki:
 \[
 \begin{array}{cccccccccc}
   \lfalse & \lnot & \lor & \land & \lif & \lforall \\
@@ -54,14 +54,14 @@ kaya mangkéné:
 \tuple{0, 8} & \tuple{0, 9} & \tuple{0, 10}
 \end{array}
 \]
-\item Yèn $s$ iku variabèl kapangka-$i$
+\item Yèn $s$ iku variabèl kaping $i$
   $\Obj v_i$, mula $\scode s = \tuple{1, i}$.
-\item Yèn $s$ iku !!{constant} kapangka-$i$
+\item Yèn $s$ iku !!{constant} kaping $i$
   $\Obj c_i$, mula $\scode s = \tuple{2, i}$.
-\item Yèn $s$ iku !!{function} kapangka-$i$
+\item Yèn $s$ iku !!{function} kaping $i$
   kanthi aritas~$n$ $\Obj f_i^n$, mula
   $\scode s = \tuple{3, n, i}$.
-\item Yèn $s$ iku !!{predicate} kapangka-$i$
+\item Yèn $s$ iku !!{predicate} kaping $i$
   kanthi aritas~$n$ $\Obj P_i^n$, mula
   $\scode s = \tuple{4, n, i}$.
 \end{enumerate}
@@ -100,14 +100,14 @@ $\tuple{\scode{\Obj v_5}} = 2^{\scode{\Obj
 \end{explain}
 
 \begin{ex}
-Élinga yèn $k_0$, \dots, $k_{n-1}$ iku
-rerangkèn wilangan. Kode rerangkèn
+Élinga yèn manawa $k_0$, \dots, $k_{n-1}$ iku
+rerangkèn wilangan, mula kode rerangkèn
 $\tuple{k_0, \dots, k_{n-1}}$ ing
 pangodean pangkat wilangan prima yaiku
 \[
 2^{k_0+1}\cdot3^{k_1+1}\cdot \dots \cdot p_{n-1}^{k_{n-1}+1},
 \]
-ing ngendi $p_i$ iku wilangan prima kapangka-$i$
+kanthi $p_i$ iku wilangan prima kaping $i$
 (diwiwiti saka $p_0 = 2$). Mula, upamané,
 formula $\eq[\Obj v_0][\Obj 0]$, utawa
 kanthi luwih cetha, ${\eq}(\Obj v_0,\Obj c_0)$,

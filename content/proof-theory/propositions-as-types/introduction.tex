@@ -11,62 +11,61 @@
 \olsection{Pambuka}
 
 Kalkulus lambda iku modèl komputasi kang prasaja.
-Kalkulus iki ngolah terma kang dibangun saka variabèl.
-Yèn $N$ lan $M$ iku terma, $(NM)$ uga terma
+Kalkulus iki makarya ing terma kang dibangun saka variabèl.
+Yèn $N$ lan $M$ iku terma, mula $(NM)$ uga terma
 (``$N$ ditrapaké marang~$M$''). Yèn $N$ iku terma,
-$\lambd[x][N]$ uga terma. Yèn $N$ ngemot variabèl~$x$,
-munculé~$x$ kang cocog ing $\lambd[x][N]$ kaiket
+mula $\lambd[x][N]$ iku terma. Yèn $N$ ngemot variabèl~$x$,
+mula munculé~$x$ kang cocog ing $\lambd[x][N]$ kaiket
 déning operator $\lambd[x]$, mula ora bébas manèh.
-Terma awujud $(\lambd[x][N]M)$ diarani ngalami
+Terma kang wujudé $(\lambd[x][N]M)$ diarani ngalami
 kontraksi~$\beta$ dadi $\Subst{N}{M}{x}$
 (asil ngganti saben munculé bébas $x$ ing~$N$
 nganggo $M$). Terma $N$ ngalami konversi~$\beta$
 dadi~$N'$ yèn $N'$ diasilaké saka $N$ kanthi
-kontraksi~$\beta$ ing sub-terma; kita nulis
+kontraksi~$\beta$ ing sawijining subterma, lan kita nulis
 $N \redone N'$. Komputasi ing kalkulus~$\lambd$
 iku rerangkèn $N \redone N_1 \redone N_2 \redone \dots$.
 Yèn rerangkèn iki pungkasané ing terma $N_k$
-kang ora nduwèni sub-terma kang bisa ngalami
+kang ora nduwèni subterma kang bisa ngalami
 kontraksi~$\beta$, terma mau diarani \emph{normal}
-utawa wujud normal saka~$N$. Komputasi ing
-kalkulus~$\lambd$ bisa dianggep rerangkèn kaya
+utawa wujud normal saka~$N$. Bayangna komputasi ing
+kalkulus~$\lambd$ minangka rerangkèn kaya
 mangkono. Komputasi mandheg yèn ngasilaké wujud
 normal, lan wujud normal iku asil komputasiné.
 Modèl prasaja iki jebul jangkep miturut Turing:
-saben fungsi rekursif parsial bisa dikomputasi
-nganggo terma ing kalkulus~$\lambd$.
+saben fungsi rekursif parsial bisa diétung
+nganggo sawijining terma ing kalkulus~$\lambd$.
 
-Haskell Curry lan William Howard kanthi mandhiri
-nemokaké pepadhan kang raket antarané deduksi alami
+Haskell Curry lan William Howard dhéwé-dhéwé
+nemokaké kamèmperan kang raket antarané deduksi alami
 lan kalkulus~$\lambd$. Miturut intuisi, terma
-$\lambd[x][N]$ iku fungsi: $x$ argumèné, lan $N$
-nuduhaké cara ngitung bijiné yèn diwènèhi~$x$.
-Terma $(\lambd[x][N]M)$ banjur ngetrapaké fungsi
-$\lambd[x][N]$ marang argumèn~$M$; kontraksi~$\beta$
-nuduhaké cara évaluasi: ganti $x$ ing $N$ nganggo~$M$
-(banjur terus évaluasi terma asilé). Saiki anggep
-iki fungsi kanthi ranah lan jangkauan tetep.
-Yèn ranah $\lambd[x][N]$ iku $A$ lan jangkauané~$B$,
-variabèl~$x$ mung nampa argumèn saka~$A$, lan $N$
-ngasilaké biji saka~$B$. Mula $(\lambd[x][N]M)$ mung
-nduwèni teges yèn $\lambd[x][N]$ fungsi $A \to B$
-lan $M \in A$. Kanthi nambah katrangan iki ing
-kalkulus~$\lambd$, kita olèh kalkulus \emph{mawa tipe}
-$\lambd$. Ing kalkulus~$\lambd$ mawa tipe,
+$\lambd[x][N]$ iku fungsi: $x$ iku argumèné; $N$
+ngandhani kita carané ngétung nilainé yèn diwènèhi~$x$.
+Mula terma $(\lambd[x][N]M)$ iku panrapan fungsi
+$\lambd[x][N]$ marang sawijining argumèn~$M$, lan kontraksi~$\beta$
+ngandhani kita carané ngévaluasi terma iku: gantinen $x$ ing $N$ nganggo~$M$
+(lan terusna ngévaluasi terma asilé). Saiki bayangna
+iki minangka fungsi kanthi ranah lan jangkauan tetep.
+Yèn ranah $\lambd[x][N]$ iku $A$ lan jangkauané~$B$, mula
+variabèl~$x$ kudu kita anggep mung nampa argumèn saka~$A$, lan $N$
+ngasilaké nilai saka~$B$. Akibaté, $(\lambd[x][N]M)$ kuduné mung
+nduwèni teges yèn $\lambd[x][N]$ iku fungsi $A \to B$,
+lan $M \in A$. Yèn kita arep nambahaké katrangan iki marang
+kalkulus~$\lambd$, kita olèh kalkulus~$\lambd$ \emph{mawa tipe}. Ing kalkulus~$\lambd$ mawa tipe,
 ora saben èksprèsi $(\lambd[x][N]M)$ diidinaké,
-nanging mung yèn ``tipe'' saka $\lambd[x][N]$
-lan $M$ cocog: $\lambd[x][N]$ nduwèni tipe
-$A \lif B$, lan $M$ nduwèni tipe~$A$.
+nanging mung kang ``tipe'' saka $\lambd[x][N]$
+lan $M$ cocog siji lan sijiné, yaiku $\lambd[x][N]$ nduwèni tipe
+$A \lif B$ lan $M$ nduwèni tipe~$A$.
 Tipe $\lambd[x][N]$ iku $A \to B$ mung yèn
 tipe $x$ iku $A$ lan tipe $N$ iku~$B$.
 Umumé, ora saben èksprèsi $(M_1M_2)$ diidinaké.
-Mung terma $(M_1M_2)$ kang $M_1$ nduwèni tipe
-$A \to B$ lan $M_2$ nduwèni tipe~$A$ kang
-diidinaké; ing kéné $(M_1M_2)$ nduwèni tipe~$B$.
+Kang diidinaké mung terma $(M_1M_2)$ kanthi $M_1$ nduwèni tipe
+$A \to B$ lan $M_2$ nduwèni tipe~$A$;
+yèn mangkono, $(M_1M_2)$ nduwèni tipe~$B$.
 
-Aturan tipe iki cetha cocog karo !!{derivation}s
-ing deduksi alami: tipe diwakili !!{formula}s,
-lan !!{derivation}s cocog karo terma~$\lambd$.
+Aturan-aturan tipe iki saiki kanthi cetha cocog karo !!{derivation}s
+ing deduksi alami, kanthi tipe diwakili déning !!{formula}s,
+lan !!{derivation}s iku dhéwé cocog karo terma~$\lambd$.
 Tuladhané, !!a{derivation} tumrap $!A \lif !B$
 cocog karo terma $\lambd[\typeof{x}{!A}][N]$,
 kang nduwèni tipe fungsi $!A \lif !B$.
@@ -82,7 +81,7 @@ tipe ing kalkulus lambda mawa tipe, kayata:
   \Axiom$x: !A \fCenter N: !B$
   \UnaryInf$ \fCenter \lambd[\typeof{x}{!A}][N] : !A \lif !B$
 \end{prooftree}
-Aturan ing sisih tengen ateges yèn $x$ nduwèni
+kanthi aturan ing sisih tengen tegesé yaiku yèn manawa $x$ nduwèni
 tipe~$!A$ lan $N$ nduwèni tipe~$!B$,
 mula $\lambd[\typeof{x}{!A}][N]$ nduwèni
 tipe~$!A \lif !B$.
@@ -102,7 +101,7 @@ terma komposisi, yaiku:
   \DisplayProof
 \]
 Yèn aturan \Intro\lif{} langsung disusul aturan
-\Elim\lif{}, !!{derivation} bisa diprasajakaké:
+\Elim\lif{}, mula !!{derivation} iku bisa diprasajakaké:
 \begin{gather*}
   \AxiomC{$\Discharge{!A}{x}$}
   \DeduceC{$!B$}
@@ -125,17 +124,17 @@ kang cocog karo kontraksi~$\beta$ ing terma lambda:
 \Subst{N}{M}{x}.
 \]
 
-Pepadhan kang padha uga lumaku antarané aturan
-$\land$ lan tipe ``produk'', sarta antarané
-aturan $\lor$ lan tipe ``gunggung''.
+Kacocogan kang mèmper uga lumaku antarané aturan kanggo
+$\land$ lan tipe ``produk'', lan antarané
+aturan kanggo $\lor$ lan tipe ``gunggung''.
 
-Sesambungan antarané terma ing kalkulus lambda
+Kacocogan antarané terma ing kalkulus lambda
 mawa tipe prasaja lan !!{derivation}s deduksi
-alami iki diarani sesambungan ``Curry--Howard'',
+alami iki diarani kacocogan ``Curry--Howard'',
 ``bukti minangka program'', utawa ``proposisi
 minangka tipe''. Saliyané !!{formula}s (proposisi)
-kang cocog karo tipe lan bukti kang cocog karo
-terma, sesambungan-sesambungan iki bisa diringkes
+cocog karo tipe, lan bukti cocog karo
+terma, kacocogan-kacocogan iki bisa kita ringkes
 mangkéné:
 \begin{center}
   \begin{tabular}{c c c}
@@ -154,9 +153,9 @@ mangkéné:
   \end{tabular}
 \end{center}
 
-Sesambungan Curry--Howard dadi salah siji dhasar
-asistèn bukti otomatis lan pamriksa tipe program,
-amarga mriksa bukti kang nyeksèni proposisi
-(kaya ing ndhuwur) padha karo mriksa apa program
-(terma) nduwèni tipe kang diumumaké.
+Kacocogan Curry--Howard iku salah siji watu dhasar saka
+asistèn bukti otomatis lan pamriksa tipe kanggo program,
+amarga mriksa bukti kang dadi saksi sawijining proposisi
+(kaya kang kita tindakaké ing ndhuwur) padha karo mriksa apa sawijining program
+(terma) nduwèni tipe kang didhèklarasikaké.
 \end{document}

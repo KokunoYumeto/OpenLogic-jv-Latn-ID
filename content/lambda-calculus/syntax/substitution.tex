@@ -11,8 +11,8 @@
 
 \begin{explain}
 Variabèl bébas iku rujukan marang variabèl
-ing lingkungan, mula ana gunané yèn kita temenan nggunakaké biji tartamtu kanggo ngganti
-variabèl bébas. Upamané, kita bisa
+ing lingkungan, mula mlebu akal yèn kita temenan nggunakaké nilai tartamtu kanggo ngganti
+variabèl bébas. Upamané, kita bisa uga kepéngin
 ngganti $f$ ing $\lambd[x][f x]$
 nganggo terma tartamtu, kayata fungsi
 identitas $\lambd[y][y]$. Asilé
@@ -32,7 +32,7 @@ terma lambda diarani substitusi.
     \item $\Subst{PQ}{N}{x}  = (\Subst{P}{N}{x}) (\Subst{Q}{N}{x})$.
       \ollabel{def:substitution-3}
     \item $\Subst{(\lambd[y][P])}{N}{x} = \lambd[y][\Subst{P}{N}{x}]$,
-      yèn $x \neq y$ lan $y \notin \FV{N}$; saliyané iku ora ditegesi.
+      yèn $x \neq y$ lan $y \notin \FV{N}$; saliyané iku ora ditetepaké.
       \ollabel{defn:substitution-4}
   \end{enumerate}
 \end{defn}
@@ -43,10 +43,10 @@ syarat $x \neq y$ njaga supaya
 munculé variabèl~$x$ kang \emph{kaiket}
 ing~$M$ ora diganti déning~$N$.
 Upamané, yèn kita ngitung substitusi $\Subst{\lambd[x][x]}{y}{x}$, asilé kuduné dudu $\lambd[x][y]$,
-nanging tetep $\lambd[x][x]$.
+nanging mung $\lambd[x][x]$.
 
 Nalika nyubstitusi $N$ kanggo~$x$ ing
-$\lambd[y][P]$, kita uga mbutuhaké
+$\lambd[y][P]$, kita uga masang syarat
 $y \notin \FV{N}$. Upamané,
 kita ora bisa nyubstitusi $y$ kanggo $x$
 ing $\lambd[y][x]$, yaiku
@@ -128,9 +128,9 @@ variabèl~$y$ kang kaiket.
     $\Subst{(PQ)}{N}{y}$ katetepaké,
     asilé mesthi
     $(\Subst{P}{N}{x})(\Subst{Q}{N}{x})$,
-    lan substitusi ing loro-loroné
-    subsuku katetepaké. Saka
-    $x \in \FV{PQ}$, olèh
+    lan loro-loroné substitusi
+    katetepaké. Kajaba iku, amarga
+    $x \in \FV{PQ}$, mesthi
     $x \in \FV{P}$ utawa
     $x \in \FV{Q}$, utawa loro-loroné.
     Sisa buktiné dadi gladhèn.
@@ -141,7 +141,7 @@ variabèl~$y$ kang kaiket.
     kanthi $\Subst{P}{N}{x}$ katetepaké,
     $x \neq y$ lan $y \notin \FV{N}$.
     Kajaba iku, amarga $y \in \FV{\lambd[x][P]}$,
-    uga olèh $y \in \FV{P}$.
+    kita uga olèh $y \in \FV{P}$.
     Mula:
     \begin{multline*}
       \FV{\Subst{(\lambd[y][P])}{N}{x}} \\
@@ -184,7 +184,7 @@ variabèl~$y$ kang kaiket.
 \end{thm}
 
 \begin{proof}
-  Gunakaké induksi tumrap pambentukan $M$.
+  Kanthi induksi tumrap pambentukan $M$.
   \begin{enumerate}
   \item $M$ iku variabèl $z$: gladhèn.
   \item $M$ awujud $(PQ)$. Mula:

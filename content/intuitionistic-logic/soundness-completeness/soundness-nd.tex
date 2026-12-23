@@ -8,10 +8,10 @@
 
 \olfileid[jv]{int}{sc}{snd}
 
-\olsection{Kasahihan Deduksi Natural}
+\olsection{Kasahihan Deduksi Alami}
 
 Saiki kita bakal mbuktèkaké kasahihan deduksi alami tumrap
-semantik relasional. Tegesé, nuduhaké manawa yèn !!a{formula} iku !!{derivable}
+semantik relasional. Tegesé, nuduhaké yèn manawa !!a{formula} iku !!{derivable}
 saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
 !!{formula}.
 
@@ -21,50 +21,49 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
 \end{thm}
 
 \begin{proof}
-  Kita mbuktèkaké yèn $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
+  Kita mbuktèkaké yèn manawa $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
   Bukti iki nganggo induksi tumrap !!{derivation} kanggo~$!A$
   saka~$\Gamma$.
   
   \begin{enumerate}
   \item Yèn !!{derivation} mung dumadi saka asumsi~$!A$, kita nduwèni
     $!A \Proves !A$, lan arep nuduhaké yèn $!A \Entails !A$.
-    Upamané $\mSat{M}{!A}[w]$. Mula kanthi langsung $\mSat{M}{!A}[w]$.
+    Upamana $\mSat{M}{!A}[w]$. Mula, kanthi cara kang sepélé, $\mSat{M}{!A}[w]$.
 
-  \item !!{derivation} pungkasan ing $\Intro{\land}$:
+  \item !!{derivation} pungkasané $\Intro{\land}$:
     \iftag{probAnd}{Gladhèn.}{!!{derivation}s kanggo premis
       $!B$ saka asumsi kang !!{undischarged}~$\Gamma$ lan kanggo~$!C$
       saka asumsi kang !!{undischarged}~$\Delta$ nuduhaké yèn
       $\Gamma \Proves !B$ lan $\Delta \Proves !C$. Miturut hipotesis
       induksi, kita nduwèni $\Gamma \Entails !B$ lan $\Delta \Entails !C$.
       Kita kudu nuduhaké yèn $\Gamma \cup \Delta \Entails !A \land !B$,
-      amarga asumsi kang !!{undischarged} saka kabèh !!{derivation}
-      iku $\Gamma$ bebarengan karo $\Delta$. Mula upamané
-      $\mSat{M}{\Gamma \cup \Delta}[w]$. Uga $\mSat{M}{\Gamma}[w]$.
-      Amarga $\Gamma \Entails !B$, $\mSat{M}{!B}[w]$. Kanthi cara
-      kang padha, $\mSat{M}{!C}[w]$. Mula $\mSat{M}{!B \land !C}[w]$.}
+      amarga asumsi kang !!{undischarged} saka sakabèhé !!{derivation}
+      iku $\Gamma$ bebarengan karo $\Delta$. Mula upamana
+      $\mSat{M}{\Gamma \cup \Delta}[w]$. Mula uga $\mSat{M}{\Gamma}[w]$.
+      Amarga $\Gamma \Entails !B$, $\mSat{M}{!B}[w]$. Semono uga, $\mSat{M}{!C}[w]$. Mula $\mSat{M}{!B \land !C}[w]$.}
 
-  \item !!{derivation} pungkasan ing $\Elim{\land}$:
+  \item !!{derivation} pungkasané $\Elim{\land}$:
     \iftag{probAnd}{Gladhèn.}{!!{derivation} kanggo premis $!B \land !C$
         saka asumsi kang !!{undischarged} $\Gamma$ nuduhaké yèn
         $\Gamma \Proves !B \land !C$. Miturut hipotesis induksi,
         $\Gamma \Entails !B \land !C$. Kita kudu nuduhaké yèn
-        $\Gamma \Entails !B$. Mula upamané $\mSat{M}{\Gamma}[w]$.
+        $\Gamma \Entails !B$. Mula upamana $\mSat{M}{\Gamma}[w]$.
         Amarga $\Gamma \Entails !B \land !C$, $\mSat{M}{!B \land !C}[w]$.
-        Uga $\mSat{M}{!B}[w]$. Kanthi cara kang padha, yèn
-        $\Elim\land$ pungkasan ing~$!C$, mula $\Gamma \Entails !C$.}
+        Mula uga $\mSat{M}{!B}[w]$. Semono uga, yèn
+        $\Elim\land$ pungkasané~$!C$, mula $\Gamma \Entails !C$.}
 
-  \item !!{derivation} pungkasan ing $\Intro{\lor}$:
-    \iftag{probOr}{Gladhèn.}{Upamané premisé $!B$, lan asumsi kang
-      !!{undischarged} saka !!{derivation} kang pungkasan ing~$!B$
+  \item !!{derivation} pungkasané $\Intro{\lor}$:
+    \iftag{probOr}{Gladhèn.}{Upamana premisé $!B$, lan asumsi kang
+      !!{undischarged} saka !!{derivation} kang pungkasané~$!B$
       iku $\Gamma$. Mula $\Gamma \Proves !B$ lan miturut hipotesis
       induksi, $\Gamma \Entails !B$. Kita kudu nuduhaké yèn
-      $\Gamma \Entails !B \lor !C$. Upamané $\mSat{M}{\Gamma}[w]$.
+      $\Gamma \Entails !B \lor !C$. Upamana $\mSat{M}{\Gamma}[w]$.
       Amarga $\Gamma \Entails !B$, $\mSat{M}{!B}[w]$. Nanging uga
-      $\mSat{M}{!B \lor !C}[w]$. Kanthi cara kang padha, yèn premisé~$!C$,
+      $\mSat{M}{!B \lor !C}[w]$. Semono uga, yèn premisé~$!C$,
       kita nduwèni $\Gamma \Entails !C$.}
     
-  \item !!{derivation} pungkasan ing~$\Elim{\lor}$:
-    \iftag{probOr}{Gladhèn.}{!!{derivation}s kang pungkasan ing
+  \item !!{derivation} pungkasané~$\Elim{\lor}$:
+    \iftag{probOr}{Gladhèn.}{!!{derivation}s kang pungkasané
       premis iku kanggo $!B \lor !C$ saka asumsi kang !!{undischarged}
       $\Gamma$, kanggo $!D$ saka asumsi kang !!{undischarged}
       $\Delta_1 \cup \{!B\}$, lan kanggo $!D$ saka asumsi kang
@@ -75,31 +74,31 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
       lan $\Delta_2 \cup \{!C\} \Entails !D$. Kita kudu mbuktèkaké yèn
       $\Gamma \cup \Delta_1 \cup \Delta_2 \Entails !D$.
 
-    Upamané $\mSat{M}{\Gamma \cup \Delta_1 \cup \Delta_2}[w]$. Mula
+    Upamana $\mSat{M}{\Gamma \cup \Delta_1 \cup \Delta_2}[w]$. Mula
     $\mSat{M}{\Gamma}[w]$ lan amarga $\Gamma \Entails !B \lor !C$,
-    $\mSat{M}{!B \lor !C}[w]$. Miturut definisi $\mSat{M}{}$, salah siji
+    $\mSat{M}{!B \lor !C}[w]$. Miturut definisi $\mSat{M}{}$, mesthi
     $\mSat{M}{!B}[w]$ utawa $\mSat{M}{!C}[w]$. Mula kita mbédakaké kasus:
     (a)~$\mSat{M}{!B}[w]$. Mula $\mSat{M}{\Delta_1 \cup \{!B\}}[w]$.
     Amarga $\Delta_1 \cup \{!B\} \Entails !D$, kita entuk $\mSat{M}{!D}[w]$.
     (b)~$\mSat{M}{!C}[w]$. Mula $\mSat{M}{\Delta_2 \cup \{!C\}}[w]$.
     Amarga $\Delta_2 \cup !C \Entails !D$, kita entuk $\mSat{M}{!D}[w]$.
-    Dadi ing loro kasus, $\mSat{M}{!D}[w]$, kaya kang arep dituduhaké.}
+    Dadi ing kasus endi waé, $\mSat{M}{!D}[w]$, kaya kang arep dituduhaké.}
 
-  \item !!{derivation} pungkasan nganggo $\Intro{\lif}$ kanthi
+  \item !!{derivation} pungkasané $\Intro{\lif}$ kanthi
     kesimpulan~$!B\lif !C$. Premisé yaiku~$!C$, lan !!{derivation}
-    kang pungkasan ing premis iku nduwèni asumsi kang !!{undischarged}
+    kang pungkasané premis iku nduwèni asumsi kang !!{undischarged}
     $\Gamma \cup \{!B\}$. Mula $\Gamma \cup \{!B\} \Proves !C$,
     lan miturut hipotesis induksi, $\Gamma \cup \{!B\} \Entails !C$.
     Kita kudu nuduhaké yèn $\Gamma \Entails !B \lif !C$.
 
-    Upamané $\mSat{M}{\Gamma}[w]$. Kita arep nuduhaké yèn kanggo kabèh
+    Upamana $\mSat{M}{\Gamma}[w]$. Kita arep nuduhaké yèn kanggo kabèh
     $w'$ kanthi $Rww'$, yèn $\mSat{M}{!B}[w']$, mula
-    $\mSat{M}{!C}[w']$. Mula upamané $Rww'$ lan
+    $\mSat{M}{!C}[w']$. Mula upamana $Rww'$ lan
     $\mSat{M}{!B}[w']$. Miturut \olref[sem][rel]{prop:true-monotonic},
     $\mSat{M}{\Gamma}[w']$. Amarga $\Gamma \cup \{!B\} \Entails !C$,
     $\mSat{M}{!C}[w']$, kaya kang arep dituduhaké.
 
-  \item !!{derivation} pungkasan ing $\Elim{\lif}$ kanthi
+  \item !!{derivation} pungkasané $\Elim{\lif}$ kanthi
     kesimpulan~$!C$. Premis-premisé yaiku $!B \lif !C$ lan $!B$,
     kanthi !!{derivation}s saka asumsi kang !!{undischarged} $\Gamma$,
     $\Delta$. Mula $\Gamma \Proves !B \lif !C$ lan $\Delta \Proves !B$.
@@ -107,17 +106,17 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     $\Delta \Entails !B$. Kita kudu nuduhaké yèn
     $\Gamma \cup \Delta \Entails !C$.
 
-    Upamané $\mSat{M}{\Gamma \cup \Delta}[w]$. Amarga
+    Upamana $\mSat{M}{\Gamma \cup \Delta}[w]$. Amarga
     $\mSat{M}{\Gamma}[w]$ lan $\Gamma \Entails !B \lif !C$,
     $\mSat{M}{!B \lif !C}[w]$. Miturut definisi, tegesé kanggo kabèh
     $w'$ kanthi $Rww'$, yèn $\mSat{M}{!B}[w']$, mula
-    $\mSat{M}{!C}[w']$. Amarga $R$ refleksif, $w$ kalebu $w'$
-    kanthi $Rww'$. Tegesé, yèn $\mSat{M}{!B}[w]$, mula
+    $\mSat{M}{!C}[w']$. Amarga $R$ refleksif, $w$ kalebu ing antarané $w'$
+    kanthi $Rww'$. Tegesé, kita nduwèni: yèn $\mSat{M}{!B}[w]$, mula
     $\mSat{M}{!C}[w]$. Amarga $\mSat{M}{\Delta}[w]$ lan
     $\Delta \Entails !B$, $\mSat{M}{!B}[w]$. Mula $\mSat{M}{!C}[w]$,
     kaya kang arep dituduhaké.
 
-  \item !!{derivation} pungkasan ing $\FalseInt$ kanthi kesimpulan~$!A$.
+  \item !!{derivation} pungkasané $\FalseInt$ kanthi kesimpulan~$!A$.
     Premisé $\lfalse$ lan asumsi kang !!{undischarged} saka
     !!{derivation} kanggo premis iku yaiku~$\Gamma$. Mula
     $\Gamma \Proves \lfalse$. Miturut hipotesis induksi,
@@ -128,8 +127,8 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     lan $\mSat/{M}{!A}[w]$. Amarga $\Gamma \Entails \lfalse$,
     $\mSat{M}{\lfalse}[w]$. Nanging iki mokal, amarga miturut
     definisi, $\mSat/{M}{\lfalse}[w]$. Mula $\Gamma \Entails !A$.
-  \item !!{derivation} pungkasan ing $\Intro\lnot$: Gladhèn.
-  \item !!{derivation} pungkasan ing $\Elim\lnot$: Gladhèn.
+  \item !!{derivation} pungkasané $\Intro\lnot$: Gladhèn.
+  \item !!{derivation} pungkasané $\Elim\lnot$: Gladhèn.
   \end{enumerate}
 \end{proof}
 

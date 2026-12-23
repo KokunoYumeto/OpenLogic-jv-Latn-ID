@@ -11,15 +11,15 @@
 
 Kalkulus lambda ngrembug fungsi, lan
 abstraksi lambda iku cara mbentuk fungsi.
-Miturut intuisi, $\lambd[x][M]$ iku
-fungsi kang bijiné diwènèhaké déning~$M$
+Miturut pangertèn intuitif, $\lambd[x][M]$ iku
+fungsi kang nilainé diwènèhaké déning~$M$
 nalika argumèn fungsi iku diwènèhaké
 marang~$x$. Nanging ora saben munculé~$x$
-ing~$M$ nduwèni peran kanggo abstraksi iki:
+ing~$M$ iku relevan:
 yèn $M$ ngemot abstraksi liyané
 $\lambd[x][N]$, mula munculé $x$ ing~$N$
-duwèni peran kanggo $\lambd[x][N]$
-nanging ora kanggo $\lambd[x][M]$.
+relevan tumrap $\lambd[x][N]$
+nanging ora tumrap $\lambd[x][M]$.
 Dadi, abstraksi lambda $\lambd[x]$ ing
 $\lambd[x][M]$ \emph{ngiket} munculé
 $x$ ing~$M$ kang durung diiket déning
@@ -50,9 +50,9 @@ mula munculé~$N$ kang cocog iku
   loro-loroné ana ing cakupan
   $\lambd[x]$, mula $x$ diiket
   déning $\lambd[x]$. Amarga $y$
-  ora ana ing cakupan sembarang
-  $\lambd[y]$, variabèl iku bébas.
-  Ing $\lambd[x][x x]$, loro
+  ora ana ing cakupan
+  $\lambd[y]$ endi waé, variabèl iku bébas.
+  Ing $\lambd[x][x x]$, loro-loroné
   munculé $x$ diiket déning~$\lambd[x]$,
   amarga loro-loroné bébas ing $xx$.
   Ing $((\lambd[x][xx])x)$,
@@ -80,7 +80,7 @@ kabèh munculé variabèl ing njero
 lan nemtokaké himpunan variabèl
 bébas. Himpunan iki dilambangaké
 $\FV{P}$ lan nduwèni definisi
-lumrah kaya mangkéné:
+alami kaya mangkéné:
 
 \begin{defn}[Variabèl bébas ing sawijining terma] \ollabel{def:fv}
   Himpunan \emph{variabèl bébas}
@@ -96,7 +96,7 @@ lumrah kaya mangkéné:
 \begin{prob}
   \begin{enumerate}
   \item Temtokna cakupan $\lambd[g]$
-    lan loro $\lambd[x]$ ing terma
+    lan rong $\lambd[x]$ ing terma
     iki: $\lambd[g][(\lambd[x][g (x x)]) \lambd[x][g (x x)]]$.
   \item Ing $\lambd[g][(\lambd[x][g (x x)]) \lambd[x][g (x x)]]$,
     apa kabèh munculé variabèl kaiket?
@@ -121,11 +121,11 @@ ing terma $\lambd[x][f x]$,
 kang nampa argumèn~$x$ lan
 ngasilaké asil $f$ ing argumèn
 iku, variabèl~$f$ bébas.
-Biji terma iki gumantung marang
-lingkungan, mliginé biji $f$
+Nilai terma iki gumantung marang
+lingkungan, mliginé nilai $f$
 ing lingkungan kasebut.
 
-Yèn terma iki diabstraksi manèh,
+Yèn abstraksi ditrapaké marang terma iki,
 kita olèh $\lambd[f][\lambd[x][f
     x]]$. Terma iki ora gumantung
 manèh marang variabèl lingkungan
@@ -137,7 +137,7 @@ Ngganti $f$ ing lingkungan
 ora bakal ngowahi tumindaké
 terma iki, amarga terma mung
 nggunakaké apa kang diwènèhaké
-minangka argumèn, dudu biji
+minangka argumèn, dudu nilai
 $f$ ing lingkungan.
 \end{explain}
 

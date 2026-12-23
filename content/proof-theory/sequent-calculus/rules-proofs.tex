@@ -12,7 +12,7 @@
 
 Kita miwiti kanthi mènèhi sawetara definisi lan netepaké tetembungan.
 
-Tuladhané, gatèkna loro aturan ing \Log{G3c} kang ngidini !!{proving}
+Tuladhané, gatèkna rong aturan ing \Log{G3c} kang ngidini !!{proving}
 sekuen kang ngemot $!A \land !B$ saka sekuen kang ngemot $!A$
 lan~$!B$:
 \[
@@ -51,9 +51,9 @@ Ing aturan \LeftR{\lforall}, !!{formula} aktif yaiku~$!A(t)$,
 kanthi $t$~minangka terma katutup, yaiku terma tanpa variabèl.
 Inferènsi kaya mangkono bener---tegesé cocog karo aturan skematis
 \LeftR{\lforall}---yèn ana !!{formula}~$!A$,
-variabèl~$x$, lan terma katutup~$t$ kang ndadèkaké
-!!{formula} utama ing kesimpulan minangka $\lforall[x][!A]$ lan
-!!{formula} aktif ing premis minangka~$\Subst{!A}{t}{x}$.
+variabèl~$x$, lan terma katutup~$t$ saéngga
+!!{formula} utama ing kesimpulan iku $\lforall[x][!A]$ lan
+!!{formula} aktif ing premis iku~$\Subst{!A}{t}{x}$.
 Aturan \RightR{\lforall} lumaku kanthi cara kang padha, nanging
 !!{formula} aktif ing premis ora nggunakaké sembarang terma~$t$;
 formula kasebut kudu awujud~$\Subst{!A}{a}{x}$,
@@ -68,7 +68,7 @@ aturan kang ditemtokaké kanthi skematis kaya mangkono, bebarengan karo
 sawetara sekuen kang dianggep aksioma lan uga ditemtokaké kanthi skematis.
 !!^{proof}s ing sistem kasebut minangka wit sekuen winates kang
 dibangun kanthi induktif saka aksioma nganggo aturan inferènsi.
-Saben godhong minangka aksioma, lan saben sekuen liyané asalé saka
+Saben godhong minangka aksioma, lan saben sekuen liyané kadudut saka
 sekuen kang ana langsung ing ndhuwuré kanthi salah siji aturan inferènsi
 ing sistem kasebut.
 
@@ -79,7 +79,7 @@ kang dibangun kanthi induktif kaya mangkéné:
   \item\ollabel{defn:prf:axiom} Saben aksioma minangka !!a{proof}.
   \item\ollabel{defn:prf:one-prem} Yèn $\pi_1$ minangka !!a{proof}
   kang dipungkasi déning sekuen~$S_1$, lan $S$ minangka sekuen
-  kang asalé saka~$S_1$ nganggo aturan~$R$ kanthi siji premis, mula
+  kang kadudut saka~$S_1$ nganggo aturan~$R$ kanthi siji premis, mula
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -91,8 +91,8 @@ kang dibangun kanthi induktif kaya mangkéné:
   minangka !!a{proof}.
   \item\ollabel{defn:prf:two-prem} Yèn $\pi_1$ lan $\pi_2$ minangka
   !!{proof}s kang dipungkasi déning sekuen~$S_1$ lan~$S_2$, lan
-  $S$ minangka sekuen kang asalé saka~$S_1$ lan $S_2$ nganggo
-  aturan~$R$ kanthi loro premis, mula
+  $S$ minangka sekuen kang kadudut saka~$S_1$ lan $S_2$ nganggo
+  aturan~$R$ kanthi rong premis, mula
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -124,9 +124,9 @@ ing !!a{proof} (yaiku simpul ing sandhuwuré langsung) diarani \emph{premis}
 saka inferènsi kasebut.
 
 !!{proof}s kang digunakaké ing konstruksi induktif sawijining
-!!a{proof} diarani \emph{!!{proof}s bagéyan} saka bukti kasebut.
-!!{proof}s bagéyan kang dipungkasi ing premis sawijining inferènsi
-diarani \emph{!!{proof}s bagéyan langsung} saka inferènsi kasebut.
+!!a{proof} diarani \emph{sub-!!{proof}s} saka bukti kasebut.
+Sub-!!{proof}s kang dipungkasi ing premis sawijining inferènsi
+diarani \emph{sub-!!{proof}s langsung} saka inferènsi kasebut.
 
 Asring perlu ngukur kerumitan !!{proof}s nganggo wilangan asli.
 Kita bisa mung ngitung cacah sekuen ing !!a{proof}, nanging ukuran
@@ -141,10 +141,10 @@ ditemtokaké kanthi induktif kaya mangkéné.
 \begin{enumerate}
   \item Yèn $\pi$ mung dumadi saka siji aksioma, $\pheight{\pi} = 0$.
   \item Yèn $\pi$ dipungkasi déning inferènsi kanthi siji premis lan
-  !!{proof} bagéyan langsung~$\pi_1$, mula
+  sub-!!{proof} langsung~$\pi_1$, mula
   $\pheight{\pi} = \pheight{\pi_1} + 1$.
-  \item Yèn $\pi$ dipungkasi déning inferènsi kanthi loro premis lan
-  !!{proof}s bagéyan langsung~$\pi_1$ lan~$\pi_2$, mula
+  \item Yèn $\pi$ dipungkasi déning inferènsi kanthi rong premis lan
+  sub-!!{proof}s langsung~$\pi_1$ lan~$\pi_2$, mula
   $\pheight{\pi} = \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1$.
 \end{enumerate}
 Yèn sekuen~$S$ nduwèni !!a{proof} kanthi dhuwur $\le n$,
@@ -158,18 +158,18 @@ minangka ukara atomik. Mula $!D, !E \Sequent !D$ lan
 $!D, !E \Sequent !E$ minangka instansi saka aksioma
 $!C, \Gamma \Sequent \Delta, !C$. Tuladhané, yèn kita milih
 $!C \ident !E$, $\Gamma = \{!D\}$ lan $\Delta = \emptyset$ ing
-$!C, \Gamma \Sequent \Delta, !C$, kita olèh sekuen
-$!D, !E \Sequent !E$ kanthi pas. (Élinga yèn kita nggunakaké
+$!C, \Gamma \Sequent \Delta, !C$, kita olèh persis sekuen
+$!D, !E \Sequent !E$. (Élinga yèn kita nggunakaké
 multi\emph{set}, mula $!D, !E \Sequent !E$ lan
 $!E, !D \Sequent !D$ minangka sekuen kang padha.)
 
 Amarga $!D, !E \Sequent !D$ minangka instansi saka aksioma
-ing~\Log{G3c}, sekuen kasebut dhéwé dianggep !!a{proof}
+ing~\Log{G3c}, sekuen iku dhéwé wis kalebu !!a{proof}
 ing~\Log{G3c}. Semono uga $!D, !E \Sequent !E$, miturut
-\olref{defn:proof}\olref{defn:prf:axiom}. Ayo diarani
+\olref{defn:proof}\olref{defn:prf:axiom}. Loro-loroné kita arani
 $\pi_1$ lan~$\pi_2$. Miturut \olref{defn:prf:two-prem}, kita bisa
-njupuk loro !!{proof}s kasebut lan mbangun bukti anyar ($\pi_3$)
-nganggo aturan~$\RightR{\land}$ kanthi loro premis:
+njupuk rong !!{proof}s kasebut lan mbangun bukti anyar ($\pi_3$)
+nganggo aturan~$\RightR{\land}$ kanthi rong premis:
 \[
 \Axiom$!D, !E \fCenter !D$
 \Axiom$!D, !E \fCenter !E$
@@ -192,11 +192,11 @@ Saka $\pi_3$, sabanjuré kita olèh !!{proof}~$\pi_4$
 \]
 nganggo aturan~$\LeftR{\land}$ kanthi siji premis (nggunakaké
 \olref{defn:proof}\olref{defn:prf:one-prem}).
-!!{proof} bagéyan langsung saka inferènsi pungkasan ing~$\pi_4$
-yaiku~$\pi_3$. !!{proof}s bagéyan langsung saka inferènsi
+Sub-!!{proof} langsung saka inferènsi pungkasan ing~$\pi_4$
+yaiku~$\pi_3$. Sub-!!{proof}s langsung saka inferènsi
 $\RightR{\land}$ yaiku $\pi_1$ lan~$\pi_2$.
-!!{proof}s bagéyan saka $\pi_4$ yaiku kabèh $\pi_1$, $\pi_2$,
-$\pi_3$, lan $\pi_4$ dhéwé. Kita nduwèni $\pheight{\pi_1} =
+Sub-!!{proof}s saka $\pi_4$ yaiku kabèh $\pi_1$, $\pi_2$,
+$\pi_3$, lan $\pi_4$ iku dhéwé. Kita nduwèni $\pheight{\pi_1} =
 \pheight{\pi_2} = 0$, $\pheight{\pi_3} = 1$ lan $\pheight{\pi_4} = 2$.
 Kita wis nuduhaké yèn $\Log{G3c} \Proves[4] !D \land !E  \fCenter !D
 \land !E$ kanggo sembarang $!D$ lan~$!E$ atomik.

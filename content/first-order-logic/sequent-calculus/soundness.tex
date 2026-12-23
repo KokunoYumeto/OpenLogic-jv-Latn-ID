@@ -27,7 +27,7 @@ kita arep ngerti, tuladhané, yèn
 \end{enumerate}
 Iki sipat-sipat wigati saka sawijining sistem !!{derivation}. Yèn ana salah siji
 kang ora lumaku, sistem !!{derivation} iku cacat---sistem kasebut bakal
-!!{derive} kakakèhan. Mula, netepaké kasahihan sawijining sistem
+!!{derive} kakèhan. Mula, mbuktèkaké kasahihan sawijining sistem
 !!{derivation} iku wigati banget.
 
 Amarga kabèh sipat teoretis-bukti iki ditemtokaké liwat
@@ -43,8 +43,8 @@ iki.
 \iftag{FOL}{!!^a{structure}~$\Struct
   M$}{!!^a{valuation}~$\pAssign{v}$} \emph{nyukupi} sekuen
 $\Gamma \Sequent \Delta$ yèn lan mung yèn
-$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ kanggo sawetara $!A \in \Gamma$
-utawa $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ kanggo sawetara $!A \in
+$\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ kanggo sawijining $!A \in \Gamma$
+utawa $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ kanggo sawijining $!A \in
 \Delta$.
 
 Sekuen iku \emph{valid} yèn lan mung yèn saben
@@ -63,7 +63,7 @@ mbuktèkaké teorema iki kanthi induksi marang cacah inferènsi~$n$ ing~$\pi$.
 
 Yèn cacah inferènsiné~$0$, mula $\pi$ mung dumadi saka sekuen
 wiwitan. Saben sekuen wiwitan $!A \Sequent !A$ cetha valid, amarga
-kanggo saben \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, salah siji
+kanggo saben \iftag{FOL}{$\Struct M$}{$\pAssign{v}$}, mesthi
 $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$ utawa
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 
@@ -72,14 +72,14 @@ inferènsi kang paling ngisor. Miturut hipotesis induksi, kita bisa
 nganggep premis-premis inferènsi kasebut valid, amarga cacah inferènsi
 ing !!{derivation} saben premis luwih cilik tinimbang~$n$.
 
-Kaping pisan, kita nimbang inferènsi-inferènsi kang mung duwé siji
-premis.
+Kaping pisan, kita nimbang inferènsi-inferènsi kang bisa kelakon kanthi siji
+premis waé.
 \begin{enumerate}
 \item Inferènsi pungkasan iku pelemahan. Banjur $\Theta \Sequent \Xi$
   iku $!A, \Gamma \Sequent \Delta$ (yèn inferènsi pungkasan
   \LeftR{\Weakening}) utawa $\Gamma \Sequent \Delta, !A$ (yèn
   inferènsi pungkasan \RightR{\Weakening}), lan !!{derivation} kasebut
-  mungkasi nganggo salah siji
+  pungkasané salah siji
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta$
@@ -94,21 +94,21 @@ premis.
   Miturut hipotesis induksi, $\Gamma \Sequent \Delta$ iku valid, yaiku
   kanggo saben
   \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$},
-  salah siji ana $!C \in \Gamma$ saéngga
+  mesthi ana $!C \in \Gamma$ saéngga
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ utawa ana $!C \in \Delta$
   saéngga $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$.
   
-  Yèn $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijiné $!C \in \Gamma$,
+  Yèn $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijining $!C \in \Gamma$,
   mula $!C \in \Theta$ uga, amarga $\Theta = !A, \Gamma$. Dadi
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijiné $!C \in \Theta$.
-  Semono uga, yèn $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijiné
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijining $!C \in \Theta$.
+  Semono uga, yèn $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijining
   $!C \in \Delta$, amarga $!C \in \Xi$, mula
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijiné $!C \in \Xi$.
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijining $!C \in \Xi$.
   Mulané $\Theta \Sequent \Xi$ iku valid.
 \item Inferènsi pungkasan iku \LeftR{\lnot}: Banjur premis inferènsi
   pungkasan iku $\Gamma \Sequent \Delta, !A$ lan kesimpulané
   $\lnot !A, \Gamma \Sequent \Delta$, yaiku !!{derivation} kasebut
-  mungkasi nganggo
+  pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
@@ -119,8 +119,8 @@ premis.
 
   Hipotesis induksi ngandhani yèn $\Gamma \Sequent \Delta, !A$ iku
   valid, yaiku kanggo saben \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$},
-  salah siji (a) kanggo sawetara $!C \in \Gamma$,
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, utawa (b) kanggo sawetara
+  mesthi (a) kanggo sawijining $!C \in \Gamma$,
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$, utawa (b) kanggo sawijining
   $!C \in \Delta$, $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$, utawa (c)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Kita arep nuduhaké yèn $\Theta
   \Sequent \Xi$ uga valid. Upamana \iftag{FOL}{$\Struct{M}$ iku
@@ -137,21 +137,20 @@ premis.
 \item Inferènsi pungkasan iku \RightR{\lnot}: Gladhèn.
 \item Inferènsi pungkasan iku \LeftR{\land}: Ana rong varian: $!A
   \land !B$ bisa diinferènsi ing sisih kiwa saka $!A$ utawa saka $!B$
-  ing sisih kiwa premis. Ing kasus kapisan, $\pi$ mungkasi nganggo
+  ing sisih kiwa premis. Ing kasus kapisan, $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$!A, \Gamma \fCenter \Delta$
     \RightLabel{\LeftR{\land}}
     \UnaryInf$!A \land !B, \Gamma \fCenter \Delta$
   \end{prooftree}
-  lan $\Theta = !A \land !B, \Gamma$, déné $\Xi = \Delta$. Nimbang
+  lan $\Theta = !A \land !B, \Gamma$, déné $\Xi = \Delta$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct
     M$}{!!a{valuation}~$\pAssign{v}$}. Amarga miturut hipotesis
   induksi, $!A, \Gamma \Sequent \Delta$ iku valid, mula (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawetara $!C \in
-  \Gamma$, utawa (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo
-  sawetara $!C \in \Delta$. Ing kasus (a),
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijining $!C \in
+  \Gamma$, utawa (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijining $!C \in \Delta$. Ing kasus (a),
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \land !B}$, mula ana $!C \in
   \Theta$ (yaiku $!A \land !B$) saéngga
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Ing kasus (b), ana $!C \in
@@ -161,38 +160,36 @@ premis.
   $\Xi = \Delta$. Dadi ing saben kasus,
   \iftag{FOL}{$\Struct M$}{$\pAssign{v}$} nyukupi $!A \land !B,
   \Gamma \Sequent \Delta$, yaiku $\Theta \Sequent \Xi$. Amarga
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih sawenang-wenang,
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih kanthi sembarang,
   $\Theta \Sequent \Xi$ iku valid. Kasus nalika
   $!A \land !B$ diinferènsi saka $!B$ ditangani kanthi cara padha,
   kanthi ngganti $!A$ dadi $!B$.
 \item Inferènsi pungkasan iku \RightR{\lor}: Ana rong varian: $!A
   \lor !B$ bisa diinferènsi ing sisih tengen saka $!A$ utawa saka $!B$
-  ing sisih tengen premis. Ing kasus kapisan, $\pi$ mungkasi nganggo
+  ing sisih tengen premis. Ing kasus kapisan, $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
     \RightLabel{\RightR{\lor}}
     \UnaryInf$\Gamma \fCenter \Delta, !A \lor !B$
   \end{prooftree}
-  Saiki $\Theta = \Gamma$ lan $\Xi = \Delta, !A \lor !B$. Nimbang
+  Saiki $\Theta = \Gamma$ lan $\Xi = \Delta, !A \lor !B$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
   Amarga $\Gamma \Sequent \Delta, !A$ iku valid, mula (a)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, (b)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawetara $!C \in
-  \Gamma$, utawa (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo
-  sawetara $!C \in \Delta$. Ing kasus (a),
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijining $!C \in
+  \Gamma$, utawa (c)~$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijining $!C \in \Delta$. Ing kasus (a),
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$. Ing kasus (b), ana
   $!C \in \Gamma$ saéngga
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Ing kasus (c), ana $!C \in
   \Delta$ saéngga $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Dadi ing saben
   kasus, \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi $\Gamma
   \Sequent \Delta, !A \lor !B$, yaiku $\Theta \Sequent \Xi$. Amarga
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih sawenang-wenang,
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih kanthi sembarang,
   $\Theta \Sequent \Xi$ iku valid. Kasus nalika $!A \lor !B$
   diinferènsi saka $!B$ ditangani kanthi cara padha, kanthi ngganti
   $!A$ dadi $!B$.
-\item Inferènsi pungkasan iku \RightR{\lif}: Banjur $\pi$ mungkasi
-  nganggo
+\item Inferènsi pungkasan iku \RightR{\lif}: Banjur $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$!A, \Gamma \fCenter \Delta, !B$
@@ -201,27 +198,25 @@ premis.
   \end{prooftree}
   Manèh, hipotesis induksi nyebut yèn premis iku valid; kita arep
   nuduhaké yèn kesimpulané uga valid. Upamana
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih sawenang-wenang.
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih kanthi sembarang.
   Amarga $!A, \Gamma \Sequent \Delta, !B$ iku valid, paling ora salah
   siji kasus iki lumaku: (a)
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$, (b)
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$, (c)
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawetara~$~!C \in
-  \Gamma$, utawa (d) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo
-  sawetara $!C \in \Delta$. Ing kasus (a) lan~(b),
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$ kanggo sawijining~$~!C \in
+  \Gamma$, utawa (d) $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$ kanggo sawijining $!C \in \Delta$. Ing kasus (a) lan~(b),
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$, mula ana $!C \in
   \Delta, !A \lif !B$ saéngga
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Ing kasus (c), kanggo sawetara
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Ing kasus (c), kanggo sawijining
   $!C \in \Gamma$, $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!C}$. Ing kasus
-  (d), kanggo sawetara $!C \in \Delta$,
+  (d), kanggo sawijining $!C \in \Delta$,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!C}$. Ing saben kasus,
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi $\Gamma \Sequent
   \Delta, !A \lif !B$, yaiku $\Theta \Sequent \Xi$. Amarga
-  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih sawenang-wenang,
+  \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} dipilih kanthi sembarang,
   $\Theta \Sequent \Xi$ iku valid. \iftag{FOL}{%
 \item Inferènsi pungkasan iku \LeftR{\lforall}: Banjur ana
-  !!a{formula}~$!A(x)$ lan terma katutup~$t$ saéngga $\pi$ mungkasi
-  nganggo
+  !!a{formula}~$!A(x)$ lan terma katutup~$t$ saéngga $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$!A(t), \Gamma \fCenter \Delta$
@@ -229,45 +224,43 @@ premis.
     \UnaryInf$\lforall[x][!A(x)], \Gamma \fCenter \Delta$
   \end{prooftree}
   Kita arep nuduhaké yèn kesimpulan $\lforall[x][!A(x)], \Gamma
-  \Sequent \Delta$ iku valid. Nimbang !!a{structure}~$\Struct M$.
+  \Sequent \Delta$ iku valid. Gatèkna !!a{structure}~$\Struct M$.
   Amarga premis $!A(t), \Gamma \Sequent \Delta$ iku valid, mula (a)
-  $\Sat/{M}{!A(t)}$, (b) $\Sat/{M}{!C}$ kanggo sawetara $!C \in
-  \Gamma$, utawa (c)~$\Sat{M}{!C}$ kanggo sawetara $!C \in \Delta$.
+  $\Sat/{M}{!A(t)}$, (b) $\Sat/{M}{!C}$ kanggo sawijining $!C \in
+  \Gamma$, utawa (c)~$\Sat{M}{!C}$ kanggo sawijining $!C \in \Delta$.
   Ing kasus (a), miturut
   \olref[syn][sem]{prop:quant-terms}, yèn
   $\Sat{M}{\lforall[x][!A(x)]}$, mula $\Sat{M}{!A(t)}$. Amarga
   $\Sat/{M}{!A(t)}$, mula $\Sat/{M}{\lforall[x][!A(x)]}$. Ing kasus
   (b) lan (c), $\Struct{M}$ uga nyukupi $\lforall[x][!A(x)], \Gamma
-  \Sequent \Delta$. Amarga $\Struct M$ dipilih sawenang-wenang,
+  \Sequent \Delta$. Amarga $\Struct M$ dipilih kanthi sembarang,
   $\lforall[x][!A(x)], \Gamma \Sequent \Delta$, yaiku $\Theta \Sequent \Xi$, iku valid.
 \item Inferènsi pungkasan iku \RightR{\lexists}: Gladhèn.
 \item Inferènsi pungkasan iku \RightR{\lforall}: Banjur ana
-  !!a{formula}~$!A(x)$ lan !!a{constant}~$a$ saéngga $\pi$ mungkasi
-  nganggo
+  !!a{formula}~$!A(x)$ lan !!a{constant}~$a$ saéngga $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A(a)$
     \RightLabel{\RightR{\lforall}}
     \UnaryInf$\Gamma \fCenter \Delta, \lforall[x][!A(x)]$
   \end{prooftree}
-  ing ngendi syarat eigenvariabèl dicukupi, yaiku $a$ ora muncul ing
+  kanthi syarat eigenvariabèl dicukupi, yaiku $a$ ora muncul ing
   $!A(x)$, $\Gamma$, utawa $\Delta$. Miturut hipotesis induksi,
   premis inferènsi pungkasan iku valid. Kita kudu nuduhaké yèn
   kesimpulané uga valid, yaiku kanggo saben
   !!{structure}~$\Struct M$, (a)
-  $\Sat{M}{\lforall[x][!A(x)]}$, (b) $\Sat/{M}{!C}$ kanggo sawetara
-  $!C \in \Gamma$, utawa (c)~$\Sat{M}{!C}$ kanggo sawetara $!C \in
+  $\Sat{M}{\lforall[x][!A(x)]}$, (b) $\Sat/{M}{!C}$ kanggo sawijining
+  $!C \in \Gamma$, utawa (c)~$\Sat{M}{!C}$ kanggo sawijining $!C \in
   \Delta$.
 
-  Upamana $\Struct{M}$ sawijining !!{structure} kang dipilih
-  sawenang-wenang. Yèn (b) utawa (c) lumaku, bukti kita rampung, mula
+  Upamana $\Struct{M}$ sawijining !!{structure} kang dipilih kanthi sembarang. Yèn (b) utawa (c) lumaku, bukti kita rampung, mula
   upamana loro-loroné ora lumaku: kanggo kabèh $!C \in \Gamma$,
   $\Sat{M}{!C}$, lan kanggo kabèh $!C \in \Delta$,
   $\Sat/{M}{!C}$. Kita kudu nuduhaké yèn (a) lumaku, yaiku
   $\Sat{M}{\lforall[x][!A(x)]}$. Miturut
-  \olref[syn][ass]{prop:sat-quant}, cukup kanggo nuduhaké yèn
+  \olref[syn][ass]{prop:sat-quant}, cukup nuduhaké yèn
   $\Sat{M}{!A(x)}[s]$ kanggo kabèh pangaji variabèl~$s$. Mula upamana
-  $s$ iku pangaji variabèl kang dipilih sawenang-wenang. Nimbang
+  $s$ iku pangaji variabèl kang dipilih kanthi sembarang. Gatèkna
   struktur~$\Struct{M'}$ kang padha karo~$\Struct{M}$ kajaba
   $\Assign{a}{M'} = s(x)$. Miturut
   \olref[syn][ext]{cor:extensionality-sent}, kanggo saben $!C \in
@@ -280,14 +273,14 @@ premis.
   kita nemtokaké $\Struct{M'}$.
   Mula \olref[syn][ext]{prop:ext-formulas} mènèhi $\Sat{M'}{!A(x)}[s]$. Amarga $a$ ora muncul ing~$!A(x)$, miturut
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Amarga
-  $s$ dipilih sawenang-wenang, kita wis ngrampungaké bukti yèn
+  $s$ dipilih kanthi sembarang, kita wis ngrampungaké bukti yèn
   $\Sat{M}{!A(x)}[s]$ kanggo kabèh pangaji variabèl.
 \item Inferènsi pungkasan iku \LeftR{\lexists}: Gladhèn.
 }{}
 \end{enumerate}
 Saiki kita nimbang inferènsi-inferènsi kang bisa kelakon kanthi rong premis.
 \begin{enumerate}
-\item Inferènsi pungkasan iku potong: banjur $\pi$ mungkasi nganggo
+\item Inferènsi pungkasan iku cut: banjur $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
@@ -308,8 +301,7 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa kelakon kanthi rong premis.
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi premis tengen, kudu
   nyukupi $\Pi \Sequent \Lambda$. Manèh,
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi kesimpulané.
-\item Inferènsi pungkasan iku \RightR{\land}. Banjur $\pi$ mungkasi
-  nganggo
+\item Inferènsi pungkasan iku \RightR{\land}. Banjur $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
@@ -318,7 +310,7 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa kelakon kanthi rong premis.
     \RightLabel{\RightR{\land}}
     \BinaryInf$\Gamma \fCenter \Delta, !A \land !B$
   \end{prooftree}
-  Nimbang \iftag{FOL}{!!a{structure}~$\Struct
+  Gatèkna \iftag{FOL}{!!a{structure}~$\Struct
     M$}{!!a{valuation}~$\pAssign{v}$}. Yèn
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} nyukupi $\Gamma \Sequent
   \Delta$, bukti kita rampung. Mula upamana ora nyukupi sekuen
@@ -328,8 +320,7 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa kelakon kanthi rong premis.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. Nanging banjur
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$.
 \item Inferènsi pungkasan iku \LeftR{\lor}: Gladhèn.
-\item Inferènsi pungkasan iku \LeftR{\lif}. Banjur $\pi$ mungkasi
-  nganggo
+\item Inferènsi pungkasan iku \LeftR{\lif}. Banjur $\pi$ pungkasané
   \begin{prooftree}
     \AxiomC{}
     \Deduce$\Gamma \fCenter \Delta, !A$
@@ -338,13 +329,13 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa kelakon kanthi rong premis.
     \RightLabel{\LeftR{\lif}}
     \BinaryInf$!A \lif !B, \Gamma, \Pi \fCenter \Delta, \Lambda$
   \end{prooftree}
-  Manèh, nimbang
+  Manèh, gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   lan upamana \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ora nyukupi
   $\Gamma, \Pi \Sequent \Delta, \Lambda$. Kita kudu nuduhaké yèn
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$. Yèn
   \iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$} ora nyukupi $\Gamma, \Pi
-  \Sequent \Delta, \Lambda$, struktur utawa valuasi kasebut ora
+  \Sequent \Delta, \Lambda$, mula uga ora
   nyukupi $\Gamma \Sequent \Delta$ lan uga ora nyukupi $\Pi \Sequent
   \Lambda$.
   Amarga $\Gamma \Sequent \Delta, !A$ iku valid, kita duwé
@@ -379,11 +370,11 @@ Yèn $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
 \end{cor}
 
 \begin{proof}
-Yèn $\Gamma \Proves !A$, mula kanggo sawetara subhimpunan winates
+Yèn $\Gamma \Proves !A$, mula kanggo sawijining subhimpunan winates
 $\Gamma_0 \subseteq \Gamma$, ana !!a{derivation} saka $\Gamma_0
 \Sequent !A$. Miturut \olref{thm:sequent-soundness}, saben
 \iftag{FOL}{!!{structure}~$\Struct{M}$}{!!{valuation}~$\pAssign{v}$}
-nggawé sawetara $!B \in \Gamma_0$ salah utawa nggawé $!A$ bener. Mula,
+nggawé sawijining $!B \in \Gamma_0$ salah utawa nggawé $!A$ bener. Mula,
 yèn $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, banjur uga
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$.
 \end{proof}

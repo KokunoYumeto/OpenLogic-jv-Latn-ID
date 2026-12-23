@@ -12,15 +12,15 @@
 
 !!^{proof}s ing \Log{N1c} lan~\Log{N1i} iku !!{proof}s
 kanggo !!{formula}s~$!A$ saka asumsi~$!B$.
-Anggepen $!B$ dhéwé nduwèni !!a{proof}.
-Kepriyé nggabungaké !!{proof} kanggo~$!B$ karo
-!!{proof} kanggo $!A$ saka~$!B$, supaya ngolèhaké
-!!a{proof} kanggo~$!A$ tanpa nganggo asumsi~$!B$?
+Upamakna $!B$ iku dhéwé nduwèni !!a{proof}.
+Kepriyé carané kita nggabungaké !!{proof} kanggo~$!B$ karo
+!!{proof} kanggo $!A$ saka~$!B$, supaya olèh
+!!a{proof} kanggo~$!A$ kang ora nganggo asumsi~$!B$?
 
 Salah siji cara yaiku mbusak asumsi~$!B$ saka
 !!{proof} kanggo~$!A$ kanthi ngetrapaké~\Intro{\lif}.
 Banjur !!{proof} kang diasilaké kanggo~$!B \lif !A$
-bisa digandhèng karo !!{proof} kanggo~$!B$ saéngga dadi
+bisa kita gandhèng karo !!{proof} kanggo~$!B$ saéngga dadi
 \[
 \AxiomC{$\Discharge{!B}{x}$}
 \DeduceC{$!A$}
@@ -32,36 +32,34 @@ bisa digandhèng karo !!{proof} kanggo~$!B$ saéngga dadi
 \BinaryInfC{$!A$}
 \DisplayProof
 \]
-Cara iki gampang, nanging rada ora éndah: kena apa
-nglebokaké $\lif$ mung kanggo langsung ngilangaké?
-``Liku-liku'' kaya iki, liwat $!B \lif !A$, kuduné bisa diéndhani.
-(Yèn liku-liku mangkono mesthi bisa diéndhani, sejatiné
-iku isi teorema normalisasi.)
+Cara iki prasaja, nanging rada èlèk: kena apa
+nglebokaké $\lif$ mung kanggo langsung ngilangaké manèh?
+``Liku-liku'' kaya iki, liwat $!B \lif !A$, mesthiné bisa diéndhani.
+(Yèn liku-liku mangkono tansah bisa diéndhani, satemené
+iku isiné teorema normalisasi.)
 
-Ing \Log{N1c} lan~\Log{N1i}, liku-liku iki ing kasus iki
-sejatiné bisa diéndhani kanthi cukup gampang: asumsi~$!B^x$
-cukup diganti sakabèhé !!{proof} kanggo~$!B$.
-``Nyambung'' !!{proof}s ing papan asumsi bukti liya
-iki cukup migunani, mula kita cathet minangka definisi.
+Ing \Log{N1c} lan~\Log{N1i}, liku-liku mau ing kasus iki
+satemené bisa kita éndhani kanthi cukup gampang: asumsi~$!B^x$
+kari kita ganti nganggo sakabèhé !!{proof} kanggo~$!B$.
+``Nyambung'' !!{proof}s menyang asumsi-asumsi saka bukti liya
+kaya iki migunani banget, mula kita cathet minangka definisi.
 
 \begin{defn}
 Yèn $\delta_1$ iku \Log{N1c}-!!{proof} (utawa
 \Log{N1i}-!!{proof}) kanggo~$!A$ saka asumsi
 kabuka~$!B^x$, lan $\delta_2$ iku \Log{N1c}-!!{proof}
-(\Log{N1i}-!!{proof}) kanggo~$!B$, banjur
-$\Subst{\delta_1}{\delta_2}{!B^x}$ yaiku asil saka
+(\Log{N1i}-!!{proof}) kanggo~$!B$, mula $\Subst{\delta_1}{\delta_2}{!B^x}$ yaiku asil saka
 ngganti saben munculé~$!B^x$ kang durung dibubaraké
 ing~$\delta_1$ nganggo~$\delta_2$.
 \end{defn}
 
-Yèn ora ana !!{formula}s asumsi kang béda ing $\delta_1$ lan
-$\delta_2$ kang diwènèhi labèl padha, lan ora ana asumsi kabuka
-ing~$\delta_2$ kang ngemot eigenvariabèl saka~$\delta_1$,
-banjur $\Subst{\delta_1}{\delta_2}{!B^x}$ kang diasilaké iku
+Anggeré ing $\delta_1$ lan
+$\delta_2$ ora ana !!{formula}s asumsi béda kang diwènèhi labèl kang padha, lan ora ana asumsi kabuka
+ing~$\delta_2$ kang ngemot eigenvariabèl saka~$\delta_1$, mula $\Subst{\delta_1}{\delta_2}{!B^x}$ kang diasilaké iku
 !!{proof} kang bener. Asumsi kabukané yaiku asumsi kabuka
 saka $\delta_1$ bebarengan karo asumsi kabuka saka~$\delta_2$.
 Nalika nyambung !!{proof}s, syarat-syarat iki lumrahé
-kacukupan. Syarat kapisan mesthi kacukupan yèn $\delta_1$
+kacukupan. Syarat kapisan kacukupan saben $\delta_1$
 lan $\delta_2$ iku subbukti saka !!{proof} kang luwih gedhé.
 Yèn syarat kapindho durung kacukupan, kita bisa ngganti
 jeneng eigenvariabèl ing~$\delta_1$ supaya syarat mau kacukupan.
@@ -72,8 +70,7 @@ Definisi kang cocog uga lumaku kanggo \Log{N2c} lan~\Log{N2i}.
 Yèn $\delta_1$ iku \Log{N2c}-!!{proof} (utawa
 \Log{N2i}-!!{proof}) kanggo~$x:!B, \Gamma_1 \Sequent !A$,
 lan $\delta_2$ iku \Log{N1c}-!!{proof}
-(\Log{N1i}-!!{proof}) kanggo~$\Gamma_2 \Sequent !B$,
-banjur $\Subst{\delta_1}{\delta_2}{x:!B}$ iku asil
+(\Log{N1i}-!!{proof}) kanggo~$\Gamma_2 \Sequent !B$, mula $\Subst{\delta_1}{\delta_2}{x:!B}$ iku asil
 saka ngganti saben aksioma $x:!B \Sequent !B$
 ing~$\delta_1$ nganggo~$\delta_2$, lan nambah $\Gamma_2$
 ing kontèks saben sekuen ing sangisoré aksioma mau.
@@ -81,8 +78,7 @@ ing kontèks saben sekuen ing sangisoré aksioma mau.
 
 \begin{prop}
 Yèn $\delta_1 \Proves x:!B, \Gamma_1 \Sequent !A$
-lan $\delta_2 \Proves \Gamma_2 \Sequent !B$,
-banjur $\Subst{\delta_1}{\delta_2}{x:!B}
+lan $\delta_2 \Proves \Gamma_2 \Sequent !B$, mula $\Subst{\delta_1}{\delta_2}{x:!B}
 \Proves \Gamma_1, \Gamma_2 \Sequent !A$,
 angger ora ana eigenvariabèl saka~$\delta_1$
 ing~$\Gamma_2$.

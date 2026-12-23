@@ -14,28 +14,27 @@ Wiwitané, malah durung cetha kepriyé ukara iki
 kudu dimangertèni. Kanggo ngrembug komputabilitas
 ing wilangan asli, kita perlu nemokaké representasi
 kang trep kanggo wilangan-wilangan iku. Ing ngisor
-iki salah siji representasi kang bisa digunakaké
-kanthi becik, luwih becik tinimbang kang bisa
-dikira sadurungé.
+iki sawijining representasi kang kasilé becik
+nganti nggumunaké.
 
 \begin{defn}
 Kanggo saben wilangan asli~$n$, tetepna
 \emph{numeral Church} $\num{n}$ minangka
 terma lambda $\lambd[x][\lambd[y][(x(x(x(\dots
-x(y)))))]]$, ing kono $x$ cacahé kabèh ana $n$.
+x(y)))))]]$, kanthi cacah $x$ kabèhé ana $n$.
 \end{defn}
 
 Terma-terma $\num{n}$ iku ``iterator'': yèn
 diwènèhi masukan $f$, $\num{n}$ ngasilaké
 fungsi kang masangaké $y$ karo $f^n(y)$.
-Gatèkna yèn saben numeral iku wis normal.
+Gatèkna yèn saben numeral iku normal.
 Saiki kita bisa nerangaké apa tegesé sawijining
 terma lambda ``ngitung'' fungsi ing wilangan asli.
 
 \begin{defn}
 Upamana $f(x_0, \dots, x_{k-1})$ sawijining fungsi
-parsial kanthi $n$ argumèn saka $\Nat$ lan
-asil ing $\Nat$. Kita nyebut terma-$\lambd$~$F$
+parsial $n$-panggonan saka $\Nat$ menyang
+$\Nat$. Kita nyebut terma-$\lambd$~$F$
 \emph{!!{lambda define}s}~$f$ yèn lan mung yèn
 kanggo saben rerangkèn wilangan asli $n_0$,
 \dots,~$n_{k-1}$,
@@ -43,11 +42,10 @@ kanggo saben rerangkèn wilangan asli $n_0$,
 F\, \num{n_0}\, \num{n_1} \dots \num{n_{k-1}} \red \num{f(n_0, n_1, \dots,
   n_{k-1})}
 \]
-yèn $f(n_0, \dots, n_{k-1})$ nduwèni nilai,
+yèn $f(n_0, \dots, n_{k-1})$ ditetepaké,
 déné $F\, \num{n_0}\, \num{n_1}
 \dots \num{n_{k-1}}$ ora nduwèni wujud
-normal yèn fungsi iku ora nduwèni nilai
-ing masukan kasebut.
+normal yèn ora.
 \end{defn}
 
 \begin{thm}

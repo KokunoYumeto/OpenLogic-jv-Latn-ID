@@ -11,86 +11,85 @@
 \olsection{Algoritma Panelusuran kanggo \Log{G3c}}
 
 Kita njlèntrèhaké algoritma panelusuran kanggo
-\Log{G3c}. Algoritma iki dudu siji-sijiné kang bisa ditindakaké,
-lan uga dudu kang paling éfisièn. Nanging algoritma iki
+\Log{G3c}. Algoritma iki dudu siji-sijiné kang bisa ana,
+lan malah dudu kang paling éfisièn. Nanging algoritma iki
 bener: yèn sekuen $\Gamma \Sequent \Delta$ nduwèni
 !!a{proof}, pungkasané algoritma mandheg lan nemokaké
-!!a{proof}. Algoritma iki uga bisa dipercaya: yèn
+!!a{proof}. Algoritma iki uga mesthi kasil: yèn
 mandheg tanpa nemokaké !!a{proof}, utawa ora tau
-mandheg, $\Gamma \Sequent \Delta$ pancèn ora valid
-saka wiwitan.
+mandheg, mula $\Gamma \Sequent \Delta$ pancèn ora valid
+wiwit wiwitané.
 
-Sipat wigati kang kudu diduwèni algoritma iki yaiku
-jaminan yèn saben !!{formula} ing $\Gamma \Sequent \Delta$,
+Sipat pokok kang perlu saka algoritma iki yaiku yèn algoritma njamin yèn saben !!{formula} ing $\Gamma \Sequent \Delta$,
 utawa ing sekuen kang diasilaké sajroné panelusuran bukti,
 ``direduksi'', yaiku
-dianggep formula utama ing aturan inferènsi kang
-ditrapaké mundur, lan iki kelakon sakèhing kaping kang
-dibutuhaké. Sipat iki diarani \emph{kaadilan giliran}.
+dianggep minangka formula utama saka aturan inferènsi kang
+ditrapaké mundur, lan yèn iki kelakon kaping pira waé
+kang dibutuhaké. Sipat iki kita sebut \emph{kaadilan}.
 
-Algoritma lumaku tahap demi tahap. Asil saben
-tahap iku wit sekuen; asil tahap sabanjuré
+Algoritma lumaku tahap demi tahap. Asil saka saben
+tahap iku wit sekuen, lan asil saka tahap sabanjuré
 diasilaké kanthi ngreduksi !!a{formula} ing saben
 sekuen paling dhuwur kang durung dadi aksioma.
 
 Ing tahap~$0$, kita miwiti saka
 $\Gamma \Sequent \Delta$. Kanggo njamin kaadilan,
-kita mènèhi indèks angka marang !!{formula}s ing
-$\Gamma$ lan $\Delta$, kanthi !!{formula}s kang béda
-nampa angka kang béda. Tuladhané, kita bisa
-ngitung !!{formula}s saka kiwa menyang tengen.
-Angka mau ditulis minangka superskrip. Tuladhané, yèn kita nggolèki !!a{proof} tumrap $!A, !B \Sequent !C$,
+kita mènèhi angka minangka indèks marang !!{formula}s ing
+$\Gamma$ lan $\Delta$ saéngga !!{formula}s kang béda
+nampa angka kang béda. Tuladhané, bayangna yèn
+!!{formula}s mau diétung siji-siji saka kiwa menyang tengen.
+Angka mau kita tulis minangka superskrip. Tuladhané, yèn kita nggolèki !!a{proof} tumrap $!A, !B \Sequent !C$,
 asil tahap~$0$ yaiku
 $!A^1, !B^2 \Sequent !C^3$. Angka~$n$ paling gedhé
 kang katon minangka superskrip ing sekuen mawa indèks
 iki diarani \emph{indèks maksimal} ($3$ ing tuladha iki).
 
-Yèn sekuen ngemot kuantor, kita uga kudu ngerti terma
-kang digunakaké nalika ngreduksi
+Yèn sekuen ngemot kuantor, kita uga bakal kudu ngerti terma endi
+kang dienggo nalika ngreduksi
 $\lexists[x][!A(x)]$ ing sisih tengen utawa
-$\lforall[x][!A(x)]$ ing sisih kiwa. Kita mung perlu
+$\lforall[x][!A(x)]$ ing sisih kiwa. Kita mung bakal perlu
 terma kang dibangun saka !!{constant}s $\Obj c_0$,
-$\Obj c_1$, $\Obj c_2$, \dots, nganggo simbol fungsi
-kang katon ing~$\Gamma$ lan $\Delta$. Kita nganggep
-himpunan kabèh terma iki wis dienumerasi kanthi urutan
-tetep, mula bisa nyebut, tuladhané, ``!!{constant}
-kapisan kang ora katon ing $\Gamma \Sequent \Delta$.''
+$\Obj c_1$, $\Obj c_2$, \dots, nganggo simbol fungsi endi waé
+kang ana ing~$\Gamma$ lan $\Delta$. Kita nganggep yèn
+himpunan kabèh terma iki diwènèhaké ing sawijining enumerasi
+tetep, saéngga kita bisa ngomongaké, tuladhané, ``!!{constant}
+kapisan kang ora ana ing $\Gamma \Sequent \Delta$.''
 Saben sekuen mawa indèks ing wit asil algoritma
 nduwèni himpunan !!{constant}s kang gegandhèngan.
-Himpunan !!{constant}s kanggo sekuen ing tahap~$0$
-iku kabèh !!{constant}s kang katon ing sekuen iku
-(yèn ana), utawa $\{\Obj c_0\}$ yèn ora ana
+Himpunan !!{constant}s kang digandhèngaké karo sekuen ing tahap~$0$
+iku himpunan kabèh !!{constant}s kang ana ing sekuen iku
+(yèn ana), lan $\{\Obj c_0\}$ yèn sekuen iku ora ngemot
 !!{constant}s.
 
-Anggep ing tahap~$n$ algoritma wis ngasilaké wit
+Upamakna ing tahap~$n$ algoritma wis ngasilaké wit
 sekuen mawa indèks lan himpunan !!{constant}s kang
-gegandhèngan. Ing tahap~$n+1$, tumrap saben
-sekuen paling dhuwur kita tindakaké langkah iki.
+gegandhèngan. Ing tahap~$n+1$, kita nindakaké prakara iki
+tumrap saben sekuen paling dhuwur.
 
-Yèn ana !!a{formula} atomik~$!A$ kang katon ing sisih kiwa
-lan tengen sekuen, utawa sisih kiwa ngemot~$\lfalse$,
+Yèn ana !!a{formula} atomik~$!A$ kang ana ing sisih kiwa
+lan uga ing sisih tengen sekuen, utawa sisih kiwa ngemot~$\lfalse$,
 kita ora nindakaké apa-apa: sekuen kaya mangkono
-nduwèni !!{proof}s ing~\Log{G3c}, mula sekuen paling
-dhuwur iki ora perlu diolah manèh.
+nduwèni !!{proof}s ing~\Log{G3c}, lan tumrap sekuen paling
+dhuwur iki wis ora ana manèh kang kudu ditindakaké.
 
 Yèn ora ana !!{formula} nonatomik ing sekuen,
-algoritma mandheg tanpa asil. Ora ana bukti tumrap
+mula wentèkna algoritma tanpa asil. Ora ana bukti tumrap
 $\Gamma \Sequent \Delta$.
 
 Yèn ora mangkono, pilih !!{formula} nonatomik~$!A$
-kang indèksé paling cilik, yaiku~$i$. Dadi, sekuen
-paling dhuwur iku awujud $!A^i, \Pi \Sequent \Lambda$
-utawa $\Pi \Sequent \Lambda, !A^i$. Anggep $k$
-indèks maksimal sekuen iku, lan $C$ himpunan
-!!{constant}s kang gegandhèngan karo sekuen mau.
+kang indèksé paling cilik, yaiku~$i$. Mula, sekuen
+paling dhuwur kang dimaksud iku mesthi $!A^i, \Pi \Sequent \Lambda$
+utawa $\Pi \Sequent \Lambda, !A^i$. Upamakna $k$ iku
+indèks maksimal sekuen iku, lan $C$ iku himpunan
+!!{constant}s kang digandhèngaké karo sekuen mau.
 
 Kita ``ngreduksi'' $!A^i$, yaiku ngasilaké sekuen
 paling dhuwur anyar miturut aturan inferènsi kang
-ditetepaké déning !!{main operator} saka~$!A$ lan
-miturut panggonané $!A^i$ ing sisih kiwa utawa tengen.
+ditemtokaké déning !!{main operator} saka~$!A$ lan
+miturut apa $!A^i$ ana ing sisih kiwa utawa tengen.
 
 \begin{enumerate}
-  \item $!A \ident !B \land !C$ lan katon ing sisih
+  \item $!A \ident !B \land !C$ lan ana ing sisih
   kiwa: tambahana siji sekuen paling dhuwur anyar ing
   sandhuwuré $(!B \land !C)^i, \Pi \Sequent \Lambda$:
   \[
@@ -99,9 +98,9 @@ miturut panggonané $!A^i$ ing sisih kiwa utawa tengen.
   \UnaryInf$(!B \land !C)^i, \Pi \fCenter \Lambda$
   \DisplayProof
   \]
-  Himpunan !!{constant}s kang gegandhèngan karo
+  Himpunan !!{constant}s kang digandhèngaké karo
   sekuen anyar iku~$C$.
-  \item $!A \ident !B \land !C$ lan katon ing sisih
+  \item $!A \ident !B \land !C$ lan ana ing sisih
   tengen: tambahana loro sekuen paling dhuwur anyar ing
   sandhuwuré $\Pi \Sequent \Lambda, (!B \land !C)^i$:
   \[
@@ -111,15 +110,15 @@ miturut panggonané $!A^i$ ing sisih kiwa utawa tengen.
   \BinaryInf$\Pi \fCenter \Lambda, (!B \land !C)^i$
   \DisplayProof
   \]
-  Himpunan !!{constant}s kang gegandhèngan karo
+  Himpunan !!{constant}s kang digandhèngaké karo
   sekuen anyar iku~$C$.
 
-  \item Kasus $!A \ident \lnot !B$,
+  \item Kasus nalika $!A \ident \lnot !B$,
   $!A \ident !B \lor !C$, lan
-  $!A \ident !B \lif !C$ padha carané lan
-  dipasrahaké dadi gladhèn.
+  $!A \ident !B \lif !C$ mèmper lan
+  kita tinggal minangka gladhèn.
 
-  \item $!A \ident \lexists[x][!B(x)]$ lan katon ing
+  \item $!A \ident \lexists[x][!B(x)]$ lan ana ing
   sisih kiwa: tambahana siji sekuen paling dhuwur anyar
   ing sandhuwuré
   $\lexists[x][!B(x)]^i, \Pi \Sequent \Lambda$:
@@ -129,10 +128,10 @@ miturut panggonané $!A^i$ ing sisih kiwa utawa tengen.
   \UnaryInf$\lexists[x][!B(x)]^i, \Pi \fCenter \Lambda$
   \DisplayProof
   \]
-  Ing kéné $c$ iku !!{constant} kapisan kang ora ana
-  ing~$C$. Himpunan !!{constant}s kanggo sekuen anyar
+  kanthi $c$ iku !!{constant} kapisan kang ora ana
+  ing~$C$. Himpunan !!{constant}s kang digandhèngaké karo sekuen anyar
   iku $C \cup \{c\}$.
-  \item $!A \ident \lexists[x][!B(x)]$ lan katon ing
+  \item $!A \ident \lexists[x][!B(x)]$ lan ana ing
   sisih tengen: tambahana siji sekuen paling dhuwur
   anyar ing sandhuwuré
   $\Pi \Sequent \Lambda, \lexists[x][!B(x)]$:
@@ -142,38 +141,37 @@ miturut panggonané $!A^i$ ing sisih kiwa utawa tengen.
   \UnaryInf$\Pi \fCenter \Lambda, \lexists[x][!B(x)]^i$
   \DisplayProof
   \]
-  Ing kéné $t$ terma kapisan kang mung ngemot
-  !!{constant}s ing~$C$ lan durung digunakaké kanggo
-  reduksi tengen $\lexists[x][!B(x)]$ ing sangisoré
+  kanthi $t$ iku terma kapisan kang mung ngemot
+  !!{constant}s ing~$C$ kang durung dienggo ing
+  reduksi $\lexists[x][!B(x)]$ ing sisih tengen ing sangisoré
 sekuen iki (utawa !!{constant} kapisan ing~$C$ yèn kabèh
 terma kaya mangkono wis dienggo). Himpunan !!{constant}s
-  kanggo sekuen anyar iku~$C$.
-  \item Kasus $!A \ident \lforall[x][!B(x)]$
-  padha carané lan dipasrahaké dadi gladhèn.
+  kang digandhèngaké karo sekuen anyar iku~$C$.
+  \item Kasus nalika $!A \ident \lforall[x][!B(x)]$
+  mèmper lan kita tinggal minangka gladhèn.
 \end{enumerate}
 
-Yèn ing tahap~$n+1$ ora ana sekuen anyar kang
-ditambahaké ing sandhuwuré sekuen paling dhuwur
-endi waé, algoritma mandheg kanthi kasil. Ing kéné
+Yèn ing tahap~$n+1$ kita ora nambahaké sekuen anyar
+marang sekuen paling dhuwur
+endi waé, algoritma mandheg kanthi kasil. Ing kasus iki
 kita wis nemokaké !!a{proof} tumrap
-$\Gamma \Sequent \Delta$ saka wit ing tahap~$n+1$
+$\Gamma \Sequent \Delta$, kang diolèhaké saka wit ing tahap~$n+1$
 kanthi mbusak kabèh indèks. Kabèh sekuen paling
-dhuwur awujud $!A, \Pi \Sequent \Lambda, !A$ kanthi $!A$ atomik, utawa
+dhuwur wujudé $!A, \Pi \Sequent \Lambda, !A$ kanthi $!A$ atomik, utawa wujudé
 $\lfalse, \Pi \Sequent \Lambda$. Kabèh inferènsi
-iku inferènsi \Log{G3c} kang bener. Tumrap
-inferènsi proposisional iki cetha. Gatèkna yèn ing
-saben langkah, himpunan~$C$ saka !!{constant}s kang
-gegandhèngan karo sekuen ngemot kabèh !!{constant}s
-kang katon ing sekuen. Mula, ing reduksi kang nganggo
+iku inferènsi \Log{G3c} kang bener. Iki cetha tumrap
+inferènsi proposisional. Gatèkna yèn ing
+saben langkah, himpunan~$C$ saka !!{constant}s kang digandhèngaké karo sekuen ngemot kabèh !!{constant}s
+kang ana ing sekuen. Mula, ing reduksi kang nganggo
 \LeftR{\lexists} lan \RightR{\lforall}, syarat
-eigenvariabèl dicukupi: eigenvariabèl~$c$ minangka
-!!a{constant} kang ora ana ing himpunan~$C$ kanggo
-kesimpulan, mula $c$ uga ora katon ing kesimpulan.
+eigenvariabèl dicukupi: amarga eigenvariabèl~$c$ iku
+!!a{constant} kang ora ana ing himpunan~$C$ kang digandhèngaké karo
+kesimpulan, $c$ uga ora ana ing kesimpulan.
 Kita olèh:
 
 \begin{prop}
-Algoritma panelusuran bukti kanggo \Log{G3c} bener:
-yèn mandheg kanthi kasil, sekuen wiwitan
+Algoritma panelusuran bukti kanggo \Log{G3c} iku bener:
+yèn mandheg kanthi kasil, mula sekuen wiwitan
 $\Gamma \Sequent \Delta$ nduwèni !!a{proof}.
 \end{prop}
 

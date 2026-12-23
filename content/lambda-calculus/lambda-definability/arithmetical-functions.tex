@@ -26,8 +26,8 @@ fungsi panerus yaiku
     sawijining wilangan~$a$ minangka argumèn,
     banjur ngasilaké fungsi liya,
     $\lambd[fx][f ({a} f x)]$.
-    Fungsi iki dhéwé dudu numeral Church.
-    Nanging yèn argumèn $a$ numeral Church,
+    Fungsi iku dhéwé dudu numeral Church.
+    Nanging yèn argumèn $a$ iku numeral Church,
     asilé direduksi dadi numeral Church.
     Gatèkna:}
    (\lambd[a][\lambd[fx][f ({a} f x)]])\,\num{n} & \redone
@@ -42,7 +42,7 @@ yaiku $\num{n+1}$.
 \end{proof}
 
 \begin{ex}
-  Gatèkna apa kang kelakon yèn
+  Ayo kita deleng apa kang kelakon yèn
   $\fn{Succ}$ ditrapaké
   marang~$\num{0}$, yaiku
   $\lambd[fx][x]$.
@@ -83,22 +83,22 @@ déning terma-terma iki:
   $\fn{Add}$ nampa dhisik rong wilangan,
   ${a}$ lan ${b}$. Asilé sawijining fungsi
   kang nampa $f$ lan $x$ banjur
-  ngasilaké $af(bfx)$. Yèn $a$ lan $b$
+  ngasilaké $af(bfx)$. Yèn $a$ lan $b$ iku
   numeral Church $\num{n}$ lan
   $\num{m}$, asil iki direduksi dadi
-  $f^{n+m}(x)$, kang padha karo
+  $f^{n+m}(x)$, kang identik karo
   $f^{n}(f^{m}(x))$. Utawa, alon-alon:}
   (\lambd[{a}{b}][\lambd[fx][{a} f ({b} f x)]])\num n\,\num m & \redone
   \lambd[fx][\num{n}\, f (\num {m}\, f x)] \\
   & \redone \lambd[fx][\num{n}\, f (f^m x)] \\
   & \redone \lambd[fx][f^n (f^m x)] \ident \num {n+m}.
-\intertext{Perwakilan panambahan kapindho,
+\intertext{Representasi panambahan kapindho,
   $\fn{Add'}$, lumaku kanthi cara liya:
   yèn ditrapaké marang rong numeral Church,
   $\num{n}$ lan $\num{m}$,}
 \fn{Add}' \num n \,\num m
 & \redone \num{n}\, \fn{Succ}\, \num{m}.
-\intertext{Nanging $\num{n} f x$ mesthi
+\intertext{Nanging $\num{n} f x$ tansah
   direduksi dadi $f^n(x)$. Mula,}
   \num{n}\,  \fn{Succ}\, \num{m} & \red \fn{Succ}^n(\num{m}).
 \end{align*}
@@ -122,8 +122,8 @@ direduksi dadi~$\num{n+m}$.
 \end{prop}
 
 \begin{proof}
-  Kanggo ndeleng carané kerjané,
-  upamané $\fn{Mult}$
+  Kanggo ndeleng kepriyé iki makarya,
+  upamana $\fn{Mult}$
   ditrapaké marang numeral Church
   $\num{n}$ lan $\num{m}$:
   $\fn{Mult} \, \num{n} \, \num{m}$
@@ -140,8 +140,8 @@ iku dhéwé ping $n$
   Kanthi tembung liya,
   $f$ ditrapaké marang
   $x$ ping $n\cdot m$.
-  Terma normal asilé
-  ora liya numeral Church
+  Nanging terma normal asilé
+  iku ora liya numeral Church
   $\num{nm}$.
 \end{proof}
 
@@ -185,14 +185,14 @@ Argumèn kapisan $b$
 yaiku basis, déné
 argumèn kapindho~$e$
 yaiku èksponèn.
-Miturut intuisi,
+Miturut pangertèn intuitif,
 $e b$ iku $b^e$
 miturut pangodean
 wilangan kita.
 Nanging tanpa reduksi-$\eta$, iki ora makarya kanggo èksponèn~$0$.
 \end{editorial}
 
-Fungsi sadurungé lan
+Fungsi pandhisik lan
 pangurangan ing numeral
 Church ora gampang ditetepaké kaya kang dikira: perlu
 pangodean pasangan.

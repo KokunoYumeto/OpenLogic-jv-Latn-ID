@@ -40,8 +40,8 @@ Ana modèl nonstandar kang !!{enumerable} kanggo aritmetika bener.
 \end{thm}
 
 \begin{proof}
-Jembarna $\Lang{L_N}$ kanthi nambah !!{constant} anyar~$c$,
-banjur delengen teori
+Ambakna $\Lang{L_N}$ kanthi nambah !!{constant} anyar~$c$,
+banjur gatèkna teori
 \[
 \Theory{N} \cup \Setabs{\num{n} < c}{n \in \Nat}.
 \]
@@ -57,19 +57,19 @@ $* = \Assign{\prime}{M} \colon \Domain{M} \to \Domain{M}$,
 lan $\oplus = \Assign{+}{M}, \otimes =
 \Assign{\times}{M} \colon \Domain{M}^2 \to \Domain{M}$.
 Kanggo saben $x \in \Domain{M}$, tulis $x^*$ kanggo
-unsur $\Domain{M}$ kang diasilaké saka $x$ kanthi
+anggota $\Domain{M}$ kang diasilaké saka $x$ kanthi
 ngetrapaké~$*$.
 
 
-Saiki, yèn $h$ isomorfisme antarané $\Struct{N}$ lan
-$\Struct{M}$, mesthi ana $n \in \Nat$ saéngga
-$h(n) = \Assign{c}{M}$. Anggepen $s$ sawijining pangaji
+Saiki, upama $h$ iku isomorfisme antarané $\Struct{N}$ lan
+$\Struct{M}$, mesthi bakal ana $n \in \Nat$ saéngga
+$h(n) = \Assign{c}{M}$. Anggepen $s$ iku sembarang pangaji
 ing $\Struct{N}$ kang nyukupi $s(x) = n$. Mula
 $\Sat{N}{\eq[\num{n}][x]}[s]$; miturut bukti
 \olref[iso]{thm:isom}, uga
 $\Sat{M}{\eq[\num{n}][x]}[h \circ s]$, saéngga
 $\Assign{c}{M} = \mathbf{z}^{*\cdots *}$
-(kanthi $*$ diulang $n$ kaping). Nanging iki ora bisa,
+(kanthi $*$ diulang $n$ kaping). Nanging iki ora mungkin,
 amarga miturut asumsi $\Sat{M}{\num{n} < c}$
 lan $\prec$ iku irrefleksif. Mula $\Struct{M}$ nonstandar.
 \end{proof}
@@ -86,46 +86,46 @@ $\dots x_2 \in x_1 \in x_0$.
 \end{prob}
 
 Amarga modèl nonstandar $\Struct{M}$ saka \olref{thm:non-std}
-ekuivalèn kanthi elemèntèr karo modèl standar,
+ekuivalèn elemèntèr karo modèl standar,
 sawetara sipat $\Struct{M}$ bisa diturunaké.
-Sisané pérangan iki dienggo nindakaké bab iku, kang bakal ngolèhaké karakterisasi kang pas tumrap modèl nonstandar
+Sisané pérangan iki dienggo nindakaké bab iku, kang bakal mènèhi kita karakterisasi kang persis tumrap modèl nonstandar
 $\Theory{N}$ kang !!{enumerable}.
 
 \begin{enumerate}
-\item Ora ana unsur $\Domain{M}$ kang $\prec$-kurang saka
-  awaké dhéwé: ukara $\lforall[x][\lnot x < x]$ bener
+\item Ora ana anggota $\Domain{M}$ kang $\prec$-luwih cilik tinimbang
+  anggota iku dhéwé: ukara $\lforall[x][\lnot x < x]$ bener
   ing $\Struct{N}$ lan mula uga ing $\Struct{M}$.
-\item Kanthi argumèn kang padha, $\prec$ dadi
+\item Kanthi panalaran kang mèmper, kita olèh yèn $\prec$ iku
   \emph{urutan linear} ing $\Domain{M}$,
   yaiku relasi total, irrefleksif, lan transitif
   ing $\Domain{M}$.
-\item Unsur $\mathbf{z}$ iku unsur paling cilik
+\item Anggota $\mathbf{z}$ iku anggota paling cilik
   miturut $\prec$ ing $\Domain{M}$.
-\item Saben unsur $\Domain{M}$ luwih cilik miturut
+\item Saben anggota $\Domain{M}$ luwih cilik miturut
   $\prec$ tinimbang panerus-$*$-é, lan $x^*$ iku
-  unsur paling cilik miturut $\prec$ ing $\Domain{M}$ kang luwih gedhé
+  anggota paling cilik miturut $\prec$ ing $\Domain{M}$ kang luwih gedhé
   tinimbang $x$.
 \item $\Struct{M}$ ngemot pérangan wiwitan miturut
   $\prec$ kang isomorfis karo $\Nat$:
   $\mathbf{z}, \mathbf{z}^*, \mathbf{z}^{**}, \dots$.
   Iki diarani \emph{pérangan standar} saka $\Domain{M}$.
-  Saben unsur liyané ing $\Domain{M}$ diarani
-  \emph{nonstandar}. Mesthi ana unsur nonstandar ing
+  Saben anggota liyané ing $\Domain{M}$ diarani
+  \emph{nonstandar}. Mesthi ana anggota nonstandar ing
   $\Domain{M}$, amarga yèn ora, fungsi $h$ saka
   bukti \olref{thm:non-std} bakal dadi isomorfisme.
   Kita migunakaké $n, m, \dots$ minangka !!{variable}s
-  kang ngliwati pérangan standar $\Struct{M}$ iki.
-\item Saben unsur nonstandar luwih gedhé tinimbang
-  unsur standar endi waé; amarga kanggo saben $n \in \Nat$,
+  kang nilainé ana ing pérangan standar $\Struct{M}$ iki.
+\item Saben anggota nonstandar luwih gedhé tinimbang
+  anggota standar endi waé; amarga kanggo saben $n \in \Nat$,
   \[
   \Sat{N}{\lforall[z][(\lnot(\eq[z][\Obj{0}] \lor
   \dots \lor \eq[z][\num{n}]) \lif \num{n} < z)]},
   \]
-  mula yèn $z \in \Domain{M}$ béda saka kabèh unsur
-  standar, unsur iki mesthi \emph{luwih gedhé} tinimbang
-  kabèh unsur standar mau.
-\item Saben unsur $\Domain{M}$ saliyané $\mathbf{z}$
-  iku panerus-$*$ saka siji unsur tunggal ing $\Domain{M}$,
+  mula yèn $z \in \Domain{M}$ béda saka kabèh anggota
+  standar, anggota iki mesthi \emph{luwih gedhé} tinimbang
+  kabèh anggota standar mau.
+\item Saben anggota $\Domain{M}$ saliyané $\mathbf{z}$
+  iku panerus-$*$ saka sawijining anggota tunggal ing $\Domain{M}$,
   kang dilambangaké $^*x$. Yèn $x = y^*$, mula
   $x$ lan $y$ padha-padha standar yèn salah sijiné
   standar (lan padha-padha nonstandar yèn salah sijiné
@@ -142,15 +142,15 @@ $\Theory{N}$ kang !!{enumerable}.
 \item Anggepen $x \prec y$ lan $x \not\approx y$.
   Amarga $\Sat{N}{\lforall[x][\lforall[y][(x < y \lif (x' < y \lor x' =
       y))]]}$, mula $x^* \prec y$ utawa $x^* = y$.
-  Pilihan kapindho ora bisa amarga ndadèkaké
+  Pilihan kapindho ora mungkin amarga ngakibataké
   $x \approx y$, mula $x \prec y$.
-  Kanthi argumèn kang padha, yèn $x \prec y$ lan
+  Semono uga, yèn $x \prec y$ lan
   $x \not\approx y$, mula $x \prec {^*y}$.
   Dadi yèn $x \prec y$ lan $x \not\approx y$,
   saben $w \approx x$ luwih cilik miturut $\prec$
   tinimbang saben $v \approx y$. Mula saben blok
   $[x]$ awujud ranté tanpa wates ing
-  loro arahé:
+  loro-loroné arah:
   \[
   \cdots \prec  {^{**}x} \prec {^*}x \prec x \prec x^* \prec x^{**}
   \prec \cdots
@@ -160,7 +160,7 @@ $\Theory{N}$ kang !!{enumerable}.
 \item Urutan $\prec$ bisa ditrapaké marang
 blok-blok: yèn $x \prec y$, mula blok $x$ luwih cilik
   tinimbang blok $y$. Blok diarani
-  \emph{nonstandar} yèn ngemot unsur nonstandar.
+  \emph{nonstandar} yèn ngemot anggota nonstandar.
   Blok standar iku blok paling cilik.
 \item Ora ana blok nonstandar paling cilik: yèn $y$
   nonstandar, ana $x \prec y$ kanthi $x$ uga nonstandar
@@ -172,44 +172,44 @@ blok-blok: yèn $x \prec y$, mula blok $x$ luwih cilik
   \Domain{M}$ ana $x \in \Domain{M}$ saéngga
   $x \oplus x = y$ utawa
   $x \oplus x \oplus \mathbf{z}^*= y$.
-  Yèn $x$ standar, $y$ uga standar; mula $x$
+  Upama $x$ standar, $y$ uga bakal standar; mula $x$
   nonstandar. Kajaba iku, $x$ lan $y$ mapan ing blok
   kang béda, yaiku $x \not\approx y$.
-  Kanggo mangertèni iki, anggepen kaloroné ing
+  Kanggo mangertèni iki, anggepen loro-loroné ing
   blok kang padha, yaiku $x \oplus n = y$
-  kanggo sawetara $n$ standar.
+  kanggo sawijining $n$ standar.
   Yèn $y = x \oplus x$, mula $x \oplus n = x
   \oplus x$, saéngga $x = n$ miturut hukum
   pambatalan kanggo panambahan
   (kang bener ing $\Struct{N}$ lan mula uga ing
-  $\Struct{M}$). Iki ndadèkaké $x$ standar.
-  Kahanan $y = x \oplus x \oplus \mathbf{z}^*$
-  padha carané.
-\item Kanthi argumèn kang padha, ora ana blok paling gedhé.
+  $\Struct{M}$). Dadi $x$ jebul bakal standar.
+  Kasus $y = x \oplus x \oplus \mathbf{z}^*$
+  mèmper.
+\item Kanthi argumèn kang mèmper, ora ana blok paling gedhé.
 \item Urutan blok-blok iku rapet: yèn $[x]$ luwih
   cilik tinimbang $[y]$ (kanthi $x \not\approx y$),
-  ana blok $[z]$ kang béda saka kaloroné lan mapan
+  ana blok $[z]$ kang béda saka loro-loroné lan mapan
   ing antarané. Anggepen $x \prec y$.
   Kaya mau, $x \oplus y$ bisa dipérang loro
   (bisa uga kanthi sisa), mula ana $u
   \in \Domain{M}$ saéngga
   $x \oplus y = u \oplus u$ utawa
   $x \oplus y = u \oplus u \oplus \mathbf{z}^*$.
-  Unsur $u$ iku rata-rata saka $x$ lan $y$, mula
+  Anggota $u$ iku rata-rata saka $x$ lan $y$, mula
   mapan ing antarané. Anggepen $x \oplus y =
-  u \oplus u$ (kahanan sijiné padha carané):
-  yèn $u \approx x$, kanggo sawetara $n$ standar,
+  u \oplus u$ (kasus liyané mèmper):
+  yèn $u \approx x$, mula kanggo sawijining $n$ standar,
   \[
   x \oplus y = x \oplus n \oplus x \oplus n,
   \]
   mula $y = x \oplus n \oplus n$ lan kita bakal
-  olèh $x \approx y$, kang mbantah asumsi.
-  Dadi $u \not\approx x$. Argumèn kang padha
+  olèh $x \approx y$, kang cengkah karo asumsi.
+  Dadi $u \not\approx x$. Argumèn kang mèmper
   ngasilaké $u \not\approx y$.
 \end{enumerate}
 Mula blok-blok nonstandar urutané kaya wilangan rasional:
 mbentuk urutan linear kang !!a{enumerable}
-lan tanpa pucuk. Akibaté, kanggo saben rong modèl
+lan tanpa titik ujung. Kadudut yèn, kanggo saben rong modèl
 nonstandar !!{enumerable} $\Struct{M}_1$ lan
 $\Struct{M_2}$ saka aritmetika bener,
 redukté menyang basa kang mung ngemot $<$ lan $=$
@@ -221,16 +221,16 @@ pérangan nonstandar uga urutané kaya wilangan rasional,
 mula miturut \olref[dlo]{thm:cantorQ} padha isomorfis.
 Isomorfisme blok iki bisa diambakaké dadi isomorfisme
 \emph{ing sajroning} saben blok kanthi nyocogaké
-unsur sembarang ing saben pasangan blok, banjur
+anggota sembarang ing saben pasangan blok, banjur
 nyocogaké panerus saka $x$ ing $\Struct{M_1}$
-karo panerus saka gambaré $x$ ing $\Struct{M_2}$.
+karo panerus saka citrané $x$ ing $\Struct{M_2}$.
 Nanging iki \emph{ora} ateges $\mathfrak{M}_1$
 lan $\mathfrak{M}_2$ isomorfis ing basa aritmetika
-jangkep (isomorfisme tansah gumantung marang tandha
-basa), amarga panambahan lan ping-pingan ing
+kang jangkep (pancèn, isomorfisme tansah gumantung marang
+signatur), amarga panambahan lan ping-pingan ing
 $\Domain{M_1}$ lan $\Domain{M_2}$ bisa ditetepaké
-kanthi cara kang ora isomorfis. (Iki uga manut teorema
-misuwur saka Vaught: cacah modèl kaitung saka
+kanthi cara kang ora isomorfis. (Iki uga kadudut saka teorema
+misuwur anggitané Vaught: cacah modèl kaitung saka
 teori jangkep ora bisa persis~2.)
 
 
@@ -241,14 +241,14 @@ blok paling gedhé.
 
 \begin{prob} 
 Anggepen $\Lang{L}$ sawijining !!{language} tataran kapisan
-kang mung ngemot $<$ minangka !!{predicate}
+kang ngemot $<$ minangka siji-sijiné !!{predicate}
 (saliyané $\eq$), lan anggepen $\Struct{N} = (\Nat, <)$.
-Kabèh subhimpunan winates utawa kang komplemèné
-winates ing $\Struct{N}$ bisa didefinisikaké.
-Tuduhna yèn \emph{mung} himpunan mau kang bisa didefinisikaké
+Kabèh subhimpunan winates utawa kowinates
+ing $\Struct{N}$ bisa didefinisikaké.
+Tuduhna yèn \emph{mung} iku subhimpunan kang bisa didefinisikaké
 ing $\Struct{N}$.
  
-(Pituduh: Dhisik, anggepen $\Obj{prc}(x,y)$ minangka
+(Pituduh: Luwih dhisik, anggepen $\Obj{prc}(x,y)$ minangka
 cekakan formula $\Lang{L}$ kang ateges ``$x$ iku
 pandhisik langsung saka $y$:''
 \[
@@ -256,17 +256,17 @@ x<y \land \lnot \lexists[z][(x<z \land z < y)].
 \]
 Saiki, saben subhimpunan $\Struct{N}$ kang bisa
 didefinisikaké cocog karo formula $!A(x)$ ing $\Lang{L}$.
-Kanggo saben $!A$ kaya mangkono, delengen ukara $!D$:
+Kanggo saben $!A$ kaya mangkono, gatèkna ukara $!D$:
 \[
 \lexists[x][\lforall[y][\lforall[z][((x<y \land x<z \land \Obj{prc}(y,z)
   \land !A(y)) \lif !A(z))]]].
 \]
 Tuduhna yèn $\Sat{N}{!D}$ yèn lan mung yèn
-subhimpunan $\Struct{N}$ kang ditetepaké déning
-$!A$ iku winates utawa komplemèné winates.
+subhimpunan $\Struct{N}$ kang didefinisikaké déning
+$!A$ iku winates utawa kowinates.
 
 Saiki, anggepen $\Struct{M}$ modèl nonstandar kang
-ekuivalèn kanthi elemèntèr karo $\Struct{N}$.
+ekuivalèn elemèntèr karo $\Struct{N}$.
 Yèn $a \in \Domain{M}$ nonstandar, pilih
 $b, c \in \Domain{M}$ kang luwih gedhé tinimbang $a$,
 lan anggepen $b$ pandhisik langsung saka~$c$.
@@ -275,9 +275,9 @@ saéngga $h(b)=c$ (yagéné?).
 Dadi, yèn $b$ nyukupi $!A$, $c$ uga mangkono
 (yagéné?). Akibaté, $!D$ bener ing
 $\Struct{M}$ lan mula uga ing $\Struct{N}$.
-Iki nuduhaké yèn subhimpunan $\Struct{N}$
-kang ditetepaké déning $!A$ iku winates utawa
-komplemèné winates.)
+Nanging iki ngakibataké yèn subhimpunan $\Struct{N}$
+kang didefinisikaké déning $!A$ iku winates utawa
+kowinates.)
 \end{prob}
 
 \end{document}

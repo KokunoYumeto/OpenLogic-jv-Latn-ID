@@ -1,8 +1,8 @@
 \newglossaryentry{dtheorem}{
   name={teorema deduksi},
   sort={teorema deduksi},
-  description={Nggandhèngaké akibat semantis lan provabilitas sawijining
-  ukara saka asumsi karo akibat semantis lan provabilitas kondisional kang
+  description={Nggandhèngaké akibat logis lan provabilitas sawijining
+  ukara saka asumsi karo akibat logis lan provabilitas kondisional kang
   cocog. Ing wujud semantis (\olref[fol][syn][sem]{thm:sem-deduction}),
   teorema iki nyatakaké yèn $\Gamma\cup\{!A\}\Entails !B$ yèn lan mung yèn
   $\Gamma\Entails !A\lif !B$. Ing wujud teori bukti, teorema iki nyatakaké
@@ -12,7 +12,7 @@
 \newglossaryentry{set-extensionality}{
   name={ekstensionalitas (himpunan)},
   sort={ekstensionalitas himpunan},
-  description={Himpunan $A$ lan~$B$ iku padha, $A=B$, yèn lan mung yèn saben
+  description={Himpunan $A$ lan~$B$ iku identik, $A=B$, yèn lan mung yèn saben
   anggota~$A$ uga anggota~$B$, lan kosok baliné
   (delengen \olref[sfr][set][bas]{sec})}}
 
@@ -26,14 +26,14 @@
 \newglossaryentry{set}{
   name={himpunan},
   sort={himpunan},
-  description={Kumpulan objèk, kang ditimbang tanpa gumantung marang cara
+  description={Kumpulan objèk, kang dianggep tanpa gumantung marang cara
   nemtokaké, marang urutan objèk ing himpunan iku, lan marang
   multiplisitasé (delengen \olref[sfr][set][bas]{sec})}}
 
 \newglossaryentry{symmetric}{
   name={simètris},
   sort={simètris},
-  description={$R$ iku simètris yèn lan mung yèn, manawa $Rxy$ mula uga $Ryx$
+  description={$R$ iku simètris yèn lan mung yèn, kapan waé $Rxy$ mula uga $Ryx$
   (delengen \olref[sfr][rel][prp]{sec})}}
 
 \newglossaryentry{cp}{
@@ -122,8 +122,8 @@
   name={ranah (fungsi)},
   symbol={\ensuremath{\dom{f}}},
   sort={ranah fungsi},
-  description={Himpunan objèk kang kanggo objèk mau sawijining fungsi
-  (parsial) ditegesi (delengen \olref[sfr][fun][bas]{sec})}}
+  description={Himpunan objèk kang ing objèk-objèk iku sawijining fungsi
+  (parsial) ditetepaké (delengen \olref[sfr][fun][bas]{sec})}}
 
 \newglossaryentry{range}{
   name={jangkauan},
@@ -153,8 +153,8 @@
   sort={fungsi parsial},
   description={Fungsi parsial iku pemetaan kang masangaké saben anggota~$A$
   karo paling akèh siji anggota~$B$. Yèn $f$ masangaké sawijining
-  anggota~$B$ marang $x\in A$, $f(x)$ iku ditegesi, lan yèn ora, ora
-  ditegesi (delengen \olref[sfr][fun][par]{sec})}}
+  anggota~$B$ marang $x\in A$, $f(x)$ iku ditetepaké, lan yèn ora, ora
+  ditetepaké (delengen \olref[sfr][fun][par]{sec})}}
 
 \newglossaryentry{tc}{
   name={tutupan transitif},
@@ -233,13 +233,13 @@
 \newglossaryentry{transitive}{
   name={transitif},
   sort={transitif},
-  description={$R$ iku transitif yèn lan mung yèn, manawa $Rxy$ lan $Ryz$,
+  description={$R$ iku transitif yèn lan mung yèn, kapan waé $Rxy$ lan $Ryz$,
   mula uga $Rxz$ (delengen \olref[sfr][rel][prp]{sec})}}
 
 \newglossaryentry{anti-symmetric}{
   name={antisimètris},
   sort={antisimètris},
-  description={$R$ iku antisimètris yèn lan mung yèn, manawa $Rxy$ lan uga
+  description={$R$ iku antisimètris yèn lan mung yèn, kapan waé $Rxy$ lan uga
   $Ryx$, mula $x=y$; kanthi tembung liya: yèn $x\neq y$ mula ora $Rxy$
   utawa ora $Ryx$ (delengen \olref[sfr][rel][prp]{sec})}}
 
@@ -247,7 +247,7 @@
   name={koneks},
   sort={koneks},
   description={$R$ iku koneks yèn kanggo kabèh $x,y\in A$ kanthi $x\neq y$,
-  mula $Rxy$ utawa~$Ryx$ (delengen \olref[sfr][rel][prp]{sec})}}
+  mula mesthi $Rxy$ utawa~$Ryx$ (delengen \olref[sfr][rel][prp]{sec})}}
 
 \newglossaryentry{er}{
   name={relasi ekuivalènsi},
@@ -267,7 +267,7 @@
   sort={injektif},
   description={$f\colon A\to B$ iku injektif yèn lan mung yèn kanggo saben
   $y\in B$ ana paling akèh siji $x\in A$ kang nyukupi~$f(x)=y$; kanthi
-  ekuivalèn, yèn saben-saben $x\neq x'$ mula $f(x)\neq f(x')$
+  ekuivalèn, yèn kapan waé $x\neq x'$, mula $f(x)\neq f(x')$
   (delengen \olref[sfr][fun][kin]{sec})}}
 
 \newglossaryentry{bijection}{
@@ -279,7 +279,7 @@
 \newglossaryentry{enumeration}{
   name={enumerasi},
   sort={enumerasi},
-  description={Dhaptar (kang bisa tanpa wates) kabèh anggota
+  description={Dhaptar (kang bisa uga tanpa wates) kabèh anggota
   himpunan~$A$; sacara formal, fungsi surjektif $f\colon\Nat\to A$
   (delengen \olref[sfr][siz][enm]{sec})}}
 
@@ -300,7 +300,7 @@
   name={himpunan jangkep lan konsistèn},
   sort={himpunan jangkep lan konsistèn},
   description={Himpunan ukara iku jangkep lan konsistèn yèn lan mung yèn
-  himpunan iku konsistèn, lan kanggo saben ukara~$!A$, $!A$ utawa
+  himpunan iku konsistèn, lan kanggo saben ukara~$!A$, mesthi $!A$ utawa
   $\lnot !A$ ana ing himpunan iku (delengen \olref[fol][com][ccs]{sec})}}
 
 \newglossaryentry{mos}{
@@ -312,7 +312,7 @@
 \newglossaryentry{closed}{
   name={katutup},
   sort={katutup},
-  description={Himpunan ukara~$\Gamma$ iku katutup yèn lan mung yèn, manawa
+  description={Himpunan ukara~$\Gamma$ iku katutup yèn lan mung yèn, kapan waé
   $\Gamma\Entails !A$ mula $!A\in\Gamma$. Himpunan
   $\Setabs{!A}{\Gamma\Entails !A}$ iku tutupan saka~$\Gamma$
   (delengen \olref[fol][mat][int]{sec})}}
@@ -326,7 +326,7 @@
   $\Gamma_0\subseteq\Gamma$ iku rerangkèn winates saka ukara-ukara ing~$\Gamma$
   (delengen \olref[fol][seq][ptn]{sec}). Ing deduksi alami, $!A$ bisa
   diderivasi saka~$\Gamma$ yèn ana derivasi kanthi formula pungkasan~$!A$
-  kang saben asumsiné dibubaraké utawa ana ing~$\Gamma$
+  kang saben asumsiné mesthi dibubaraké utawa ana ing~$\Gamma$
   (delengen \olref[fol][ntd][ptn]{sec})}}
 
 \newglossaryentry{theorem}{
@@ -359,11 +359,11 @@
 \newglossaryentry{derivation}{
   name={derivasi},
   sort={derivasi},
-  description={Ing kalkulus sekuen, wit sekuen kang ing kono saben sekuen iku
-  sekuen wiwitan utawa ndhèrèk saka sekuen-sekuen kang persis ana ing
+  description={Ing kalkulus sekuen, wit sekuen kang ing kono saben sekuen iku mesthi
+  sekuen wiwitan utawa kadudut saka sekuen-sekuen kang persis ana ing
   sandhuwuré miturut aturan inferènsi (delengen \olref[fol][seq][rul]{sec}).
-  Ing deduksi alami, wit formula kang ing kono saben formula iku asumsi
-  utawa ndhèrèk saka formula-formula kang persis ana ing sandhuwuré miturut
+  Ing deduksi alami, wit formula kang ing kono saben formula iku mesthi asumsi
+  utawa kadudut saka formula-formula kang persis ana ing sandhuwuré miturut
   aturan inferènsi (delengen \olref[fol][ntd][rul]{sec})}}
 
 \newglossaryentry{eigenvariable}{
@@ -380,7 +380,7 @@
 \newglossaryentry{discharged}{
   name={dibubaraké},
   sort={dibubaraké},
-  description={Sawijining \gls{assumption} ing !!a{derivation} kena dibubaraké
+  description={Sawijining \gls{assumption} ing !!a{derivation} bisa dibubaraké
   déning aturan inferènsi ing sangisoré (aturan lan asumsi iku banjur
   diwènèhi labèl kang cocog, upamané, $[!A]^2$). Yèn ora dibubaraké, asumsi
   iku diarani durung dibubaraké (delengen \olref[fol][ntd][rul]{sec})}}
@@ -401,13 +401,13 @@
   name={kasahihan},
   sort={kasahihan},
   description={Sipat saka sistem !!{derivation}: sistem iku sahih yèn
-  saben-saben $\Gamma\Proves !A$ mula $\Gamma\Entails !A$
+  kapan waé $\Gamma\Proves !A$ mula $\Gamma\Entails !A$
   (delengen \olref[fol][seq][sou]{sec} lan \olref[fol][ntd][sou]{sec})}}
 
 \newglossaryentry{sequent}{
   name={sekuen},
   sort={sekuen},
-  description={Ungkapan kanthi wujud $\Gamma\Sequent\Delta$ kanthi $\Gamma$
+  description={Èksprèsi kanthi wujud $\Gamma\Sequent\Delta$ kanthi $\Gamma$
   lan $\Delta$ iku rerangkèn winates saka ukara
   (delengen \olref[fol][seq][rul]{sec})}}
 
@@ -438,9 +438,9 @@
   saben \gls{structure}~$\Struct M$ (delengen \olref[fol][syn][sem]{sec})}}
 
 \newglossaryentry{entailment}{
-  name={akibat semantis},
+  name={akibat logis},
   symbol={\ensuremath{\Gamma\Entails !A}},
-  sort={akibat semantis},
+  sort={akibat logis},
   description={Himpunan ukara~$\Gamma$ ngakibataké ukara~$!A$ yèn lan mung yèn
   kanggo saben \gls{structure}~$\Struct M$ kanthi $\Sat{M}{\Gamma}$,
   $\Sat{M}{!A}$ (delengen \olref[fol][syn][sem]{sec})}}
@@ -461,7 +461,7 @@
 \newglossaryentry{subformula}{
   name={subformula},
   sort={subformula},
-  description={Pérangan formula kang dhéwé uga formula
+  description={Pérangan formula kang iku dhéwé uga formula
   (delengen \olref[fol][syn][sbf]{sec})}}
 
 \newglossaryentry{free for}{
@@ -482,7 +482,7 @@
   name={kelengkapan},
   sort={kelengkapan},
   description={Sipat saka sistem !!{derivation}; sistem iku jangkep yèn,
-  saben-saben $\Gamma$ ngakibataké $!A$, mula uga ana derivasi kang netepaké
+  kapan waé $\Gamma$ ngakibataké $!A$, mula uga ana derivasi kang mbuktèkaké
   $\Gamma\Proves !A$; kanthi ekuivalèn, yèn lan mung yèn saben himpunan
   ukara kang \gls{consistent} iku \gls{satisfiable}
   (delengen \olref[fol][com][int]{sec})}}
@@ -490,7 +490,7 @@
 \newglossaryentry{formula}{
   name={formula},
   sort={formula},
-  description={Ungkapan basa tataran kapisan~$\Lang L$ kang nyatakaké relasi
+  description={Èksprèsi basa tataran kapisan~$\Lang L$ kang nyatakaké relasi
   utawa sipat, utawa bener utawa salah
   (delengen \olref[fol][syn][frm]{sec})}}
 

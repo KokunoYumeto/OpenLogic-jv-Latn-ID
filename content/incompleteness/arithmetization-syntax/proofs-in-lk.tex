@@ -83,7 +83,7 @@ inferènsi pungkasan, mula $\Gn{\pi}$ yaiku
     \tuple{1, p_0, \Gn{!A \land !B \Sequent !A}, 9}$ ($1$ amarga
     $\LeftR{\land}$ nduwèni siji premis, banjur wilangan G\"odel
     saka kesimpulan~$!A \land !B \Sequent !A$, lan $9$ iku wilangan
-    kang ngodeaké $\LeftR{\land}$). Mula wilangan G\"odel saka
+    kang ngode $\LeftR{\land}$). Mula wilangan G\"odel saka
     sakabèhé !!{derivation} yaiku
     $\tuple{1, p_1, \Gn{\Sequent (!A \land !B) \lif !A}, 14}$, yaiku
   \[
@@ -115,7 +115,7 @@ iku relasi rekursif primitif saka wilangan G\"odel $\pi$ lan~$!A$.
 \begin{prop}\ollabel{prop:followsby}
   Sipat $\fn{Correct}(p)$, kang bener yèn lan mung yèn inferènsi
   pungkasan ing !!{derivation}~$\pi$ kanthi wilangan G\"odel~$p$
-  iku bener, yaiku rekursif primitif.
+  iku bener, iku rekursif primitif.
 \end{prop}
 
 \begin{proof}
@@ -123,7 +123,7 @@ iku relasi rekursif primitif saka wilangan G\"odel $\pi$ lan~$!A$.
   !!a{sentence}~$!A$ saéngga $\Gamma \Sequent \Delta$ padha karo
   $!A \Sequent !A$, utawa ana terma~$t$ saéngga $\Gamma \Sequent
   \Delta$ padha karo $\emptyset \Sequent \eq[t][t]$.
-  Ing babagan wilangan G\"odel, $\fn{InitSeq}(s)$ bener yèn lan mung yèn
+  Yèn diandharaké nganggo wilangan G\"odel, $\fn{InitSeq}(s)$ bener yèn lan mung yèn
   \begin{align*}
   \bexists{x < s}{} (\fn{Sent}(x) & \land
   s = \tuple{\tuple{x},\tuple{x}})
@@ -136,7 +136,7 @@ iku relasi rekursif primitif saka wilangan G\"odel $\pi$ lan~$!A$.
   relasi $\fn{FollowsBy}_R(p)$ iku rekursif primitif.
   $\fn{FollowsBy}_R(p)$ bener yèn lan mung yèn $p$ iku wilangan
   G\"odel saka !!{derivation}~$\pi$, lan sekuen pungkasané~$\pi$
-  ndhèrèk kanthi panrapan~$R$ kang bener saka sub-!!{derivation}s langsung saka~$\pi$.
+  kadudut kanthi panrapan~$R$ kang bener saka sub-!!{derivation}s langsung saka~$\pi$.
 
   Kasus kang prasaja yaiku aturan \RightR{\land}. Yèn $\pi$
   dipungkasi inferènsi $\RightR{\land}$ kang bener, wujudé kaya iki:
@@ -154,7 +154,7 @@ iku relasi rekursif primitif saka wilangan G\"odel $\pi$ lan~$!A$.
   \end{prooftree}
   Mula inferènsi pungkasan ing !!{derivation} $\pi$ iku
   panrapan $\RightR{\land}$ kang bener yèn lan mung yèn ana
-  rerangkèn !!{sentence}s $\Gamma$ lan $\Delta$, uga loro
+  rerangkèn !!{sentence}s $\Gamma$ lan $\Delta$, uga rong
   !!{sentence}s $!A$ lan~$!B$, saéngga sekuen pungkasané $\pi_1$
   yaiku $\Gamma \Sequent \Delta, !A$, sekuen pungkasané $\pi_2$
   yaiku $\Gamma \Sequent \Delta, !B$, lan sekuen pungkasané $\pi$
@@ -178,7 +178,7 @@ kanthi wilangan G\"odel~$a$, lan !!a{formula}~($!B$) kanthi
 wilangan G\"odel~$b$,'' saéngga ``sekuen pungkasané $\pi$ yaiku
 $\Gamma \Sequent \Delta, !A \land !B$,'' ``sekuen pungkasané $\pi_1$
 yaiku $\Gamma \Sequent \Delta, !A$,'' ``sekuen pungkasané $\pi_2$
-yaiku $\Gamma \Sequent \Delta, !B$,'' lan ``$\pi$ nduwèni loro
+yaiku $\Gamma \Sequent \Delta, !B$,'' lan ``$\pi$ nduwèni rong
 subderivasi langsung lan aturan inferènsi pungkasané yaiku
 $\RightR\land$ (kanthi nomer~$10$).''
 
@@ -187,7 +187,7 @@ kang bener yèn lan mung yèn ana rerangkèn $\Gamma$ lan $\Delta$,
 !!a{formula}~$!A$, variabèl~$x$, lan terma~$t$, saéngga sekuen
 pungkasané $\pi$ yaiku $\Gamma \Sequent \Delta, \lexists[x][!A]$
 lan sekuen pungkasané $\pi_1$ yaiku $\Gamma \Sequent \Delta,
-\Subst{!A}{t}{x}$. Dadi, ing babagan wilangan G\"odel,
+\Subst{!A}{t}{x}$. Dadi, yèn diandharaké nganggo wilangan G\"odel,
 $\fn{FollowsBy}_{\RightR\lexists}(p)$ bener yèn lan mung yèn
 \begin{align*}
   & \bexists{g<p}{\bexists{d<p}{\bexists{a<p}{\bexists{x<p}{\bexists{t<p}{\quad}}}}}\\
@@ -242,7 +242,7 @@ kasus nalika $p$ mung sekuen wiwitan.
 \begin{proof}
   !!^a{derivation}~$\pi$ iku bener yèn saben inferènsiné
   ngetrapaké aturan kanthi bener, yaiku yèn saben
-  sub-!!{derivation}s-é dipungkasi inferènsi kang bener.
+  subderivasiné dipungkasi inferènsi kang bener.
   Mula $\fn{Deriv}(d)$ bener yèn lan mung yèn
   \[
   \bforall{i<\len{\fn{SubtreeSeq}(p)}}{\fn{Correct}((\fn{SubtreeSeq}(p))_i)}.
@@ -276,7 +276,7 @@ pungkasan lan $(\fn{EndSequent}(x))_1$ kode sisih tengené.
 Mula ``sisih tengen sekuen pungkasané~$\pi$ yaiku~$!A$'' bisa
 dinyatakaké minangka
 $\len{(\fn{EndSequent}(x))_1} = 1 \land ((\fn{EndSequent}(x))_1)_0 =
-x$. Sisih kiwa sekuen pungkasané $\pi$ mesthi winates;
+x$. Sisih kiwa sekuen pungkasané $\pi$ mesthi waé kanthi otomatis winates;
 kita mung kudu nyatakaké yèn saben ukara ing kono dadi anggota
 ing~$\Gamma$. Mula $\Prf[\Gamma](x, y)$ bisa ditetepaké déning
 \begin{align*}

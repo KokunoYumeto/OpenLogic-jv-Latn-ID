@@ -8,15 +8,15 @@
 
 \olfileid[jv]{pt}{seq}{adm}
 
-\olsection{Aturan Admisibèl lan Aturan kang Bisa Diturunaké}
+\olsection{Aturan Admisibèl lan Aturan kang Bisa Diderivasi}
 
-Akèh asil teori bukti ngenani---utawa nggunakaké---asil bab apa
-kabèh kang bisa !!{prove} nganggo aturan tartamtu uga bisa
-!!{prove} tanpa aturan kasebut. Teorema eliminasi potongan minangka
+Akèh asil teori bukti iku ngenani---utawa nggunakaké---asil ngenani apa
+kabèh kang bisa dibuktèkaké nganggo aturan tartamtu uga bisa
+dibuktèkaké tanpa aturan kasebut. Teorema eliminasi cut iku
 tuladha kang paling kondhang. Teorema iki nuduhaké yèn saben sekuen kang
-bisa !!{prove} nganggo aturan sistem sekuen kanthi~\Cut{} uga bisa
-!!{prove} tanpa~\Cut. Amarga sipat iki wigati banget, sipat kasebut
-diwènèhi jeneng.
+bisa dibuktèkaké nganggo aturan-aturan saka sistem sekuen kanthi~\Cut{} uga bisa
+dibuktèkaké tanpa~\Cut. Amarga jinis sipat iki wigati banget, sipat iki
+nduwèni jeneng.
 
 \begin{defn}
 Aturan~$R$ diarani \emph{admisibèl} ing sistem sekuen yèn saben sekuen
@@ -47,10 +47,10 @@ Déné \Log{G3c} mung duwé siji aturan:
 \UnaryInf$ !A \land !B, \Gamma \fCenter \Delta$
 \DisplayProof
 \]
-Saiki kita bisa takon, ``Apa aturan saka \Log{G3c}, yaiku
-$\LeftR{\land}_3$, admisibèl ing \Log{G1c}?'' Wangsulané iya: saben inferènsi nganggo
-$\LeftR{\land}_3$ bisa disimulasi langsung mung nganggo aturan~\Log{G1c}.
-Saliyané $\LeftR{\land}_1$ lan $\LeftR{\land}_2$, kita uga mbutuhaké
+Saiki kita bisa uga takon, ``Apa aturan saka \Log{G3c}, yaiku
+$\LeftR{\land}_3$, iku admisibèl ing \Log{G1c}?'' Wangsulané iya: saben inferènsi kang nganggo
+$\LeftR{\land}_3$ bisa langsung kita simulasi mung nganggo aturan-aturan~\Log{G1c}.
+Saliyané $\LeftR{\land}_1$ lan $\LeftR{\land}_2$, kita uga bakal mbutuhaké
 aturan struktural~$\LeftR{\Contraction}$:
 \[
 \Axiom$!A, !B, \Gamma \fCenter \Delta$
@@ -64,10 +64,10 @@ aturan struktural~$\LeftR{\Contraction}$:
 \]
 \end{ex}
 
-Nyimulasi inferènsi saka siji aturan nganggo aturan liyané minangka siji
-cara nuduhaké yèn aturan kasebut admisibèl. Nanging ana cara liyané,
-lan sawetara aturan admisibèl ora bisa disimulasi kaya mangkono.
-Aturan kang bisa disimulasi diarani aturan kang \emph{bisa diturunaké}.
+Nyimulasi inferènsi saka siji aturan nganggo aturan-aturan liyané iku salah siji
+cara kanggo nuduhaké yèn sawijining aturan iku admisibèl. Nanging iku dudu siji-sijiné cara,
+lan sawetara aturan iku admisibèl nanging ora bisa disimulasi kaya mangkono.
+Aturan kang bisa disimulasi diarani \emph{bisa diderivasi}.
 
 \begin{defn}
 Aturan~$R$,
@@ -79,36 +79,34 @@ Aturan~$R$,
 \TrinaryInfC{$S$}
 \DisplayProof
 \]
-diarani \emph{bisa diturunaké} ing sistem yèn ana !!{proof} skematis
+diarani \emph{bisa diderivasi} ing sawijining sistem yèn ana !!{proof} skematis
 kanggo sekuen~$S$ nganggo aturan lan aksioma sistem kasebut bebarengan
-karo sekuen awal tambahan kang wujudé~$S_1$, \dots,~$S_n$.
+karo sekuen wiwitan tambahan kang wujudé~$S_1$, \dots,~$S_n$.
 \end{defn}
 
-!!{proof} ing \olref{ex:land-deriv} nuduhaké yèn
-$\LeftR{\land}_3$ minangka aturan kang bisa diturunaké ing~\Log{G1c},
-amarga !!{proof} kasebut minangka !!{proof} skematis kanggo kesimpulan
-$\LeftR{\land}_3$ saka premis-premis $\LeftR{\land}_3$ minangka sekuen
-awal, mung nganggo aturan \Log{G1c}. (Ora ana aksioma \Log{G1c} kang
-digunakaké.)
+!!^{proof} kang diwènèhaké ing \olref{ex:land-deriv} nuduhaké yèn
+$\LeftR{\land}_3$ iku aturan kang bisa diderivasi ing~\Log{G1c},
+amarga !!{proof} kasebut iku !!{proof} skematis kanggo kesimpulan saka
+$\LeftR{\land}_3$ saka premis-premis $\LeftR{\land}_3$ minangka sekuen wiwitan, mung nganggo aturan-aturan \Log{G1c}. (Bukti iku ora nggunakaké aksioma \Log{G1c}
+siji waé.)
 
 \begin{prop}\ollabel{prop:lor-G3-adm}
-Aturan $\LeftR{\land}$ lan $\RightR{\lor}$ saka~\Log{G3c} bisa
-diturunaké ing~\Log{G1c}.
+Aturan $\LeftR{\land}$ lan $\RightR{\lor}$ saka~\Log{G3c} bisa diderivasi ing~\Log{G1c}.
 \end{prop}
 
 \begin{proof}
-  Bukti kanggo $\LeftR{\land}$ ana ing \olref{ex:land-deriv}.
-  Bukti kanggo $\RightR{\lor}$ ditinggal minangka gladhèn.
+  Bukti kanggo $\LeftR{\land}$ diwènèhaké ing \olref{ex:land-deriv}.
+  Bukti kanggo $\RightR{\lor}$ kita tinggal minangka gladhèn.
 \end{proof}
 
 \begin{prob}
-Tuduhaké yèn aturan $\RightR{\lor}$ saka \Log{G3c} bisa diturunaké
+Tuduhaké yèn aturan $\RightR{\lor}$ saka \Log{G3c} bisa diderivasi
 ing~\Log{G1c}.
 \end{prob}
 
 \begin{prob}
-Upamané $\liff$ minangka !!{operator} kang didefinisikaké:
-$!A \liff !B$ minangka cekakan kanggo $(!A \lif !B) \land (!B \lif !A)$.
+Upamakna $\liff$ iku !!{operator} kang ditetepaké:
+$!A \liff !B$ iku cekakan saka $(!A \lif !B) \land (!B \lif !A)$.
 Tuduhaké yèn aturan
 \begin{enumerate}
 \item \Axiom$\Gamma, !A, !B \fCenter \Delta$
@@ -123,7 +121,7 @@ Tuduhaké yèn aturan
 \BinaryInf$\Gamma \fCenter \Delta, !A \liff !B$
 \DisplayProof
 \end{enumerate}
-bisa diturunaké ing (a)~\Log{G1c} lan (b)~\Log{G3c}.
+bisa diderivasi ing (a)~\Log{G1c} lan (b)~\Log{G3c}.
 \end{prob}
 
 \begin{ex}\ollabel{ex:weak-adm}
@@ -134,42 +132,42 @@ Aturan $\RightR{\Weakening}$ saka \Log{G1c},
 \UnaryInf$ \Gamma \fCenter \Delta, !A$
 \DisplayProof
 \]
-admisibèl ing~\Log{G3c}. Gagasan buktiné prasaja: upamané ana
+admisibèl ing~\Log{G3c}. Gagasan buktiné prasaja: upamakna ana
 !!a{proof}~$\pi$ kanggo premis $\Gamma \Sequent \Delta$ ing~\Log{G3c}.
-Tambahaké !!{formula}~$!A$
+Tambahna !!{formula}~$!A$
 ing suksèden saben sekuen ing~$\pi$. Aksioma tetep dadi aksioma;
-inferènsi kang bener tetep bener. !!{formula} pungkasan saka !!{proof}
+inferènsi kang bener tetep dadi inferènsi kang bener. !!{formula} pungkasan saka !!{proof}
 anyar yaiku $\Gamma \Sequent \Delta, !A$.
 
-Nanging aturan $\RightR{\Weakening}$ ora bisa diturunaké ing~\Log{G3c}.
-Upamané aturan iki bisa diturunaké, yaiku upamané bisa ditemokaké
+Nanging aturan $\RightR{\Weakening}$ ora bisa diderivasi ing~\Log{G3c}.
+Sebabé, upamakna aturan iki bisa diderivasi, yaiku upamakna wong bisa nemokaké
 !!a{proof} kanggo $\Gamma \Sequent \Delta, !A$ mung nganggo aksioma lan
-aturan~\Log{G3c}, bisa uga kanthi sekuen awal tambahan~$\Gamma \Sequent
+aturan~\Log{G3c}, bisa uga kanthi sekuen wiwitan tambahan~$\Gamma \Sequent
 \Delta$. Yèn !!{proof} iki murni skematis, kaya kang disyarataké supaya
-$\RightR{\Weakening}$ bisa diturunaké, kita bisa ngowahi dadi !!a{proof}
-kanggo~$\Sequent !A$ kanthi mbusak $\Gamma$ lan~$\Delta$. Iki ngowahi
-sekuen awal tambahan~$\Gamma \Sequent \Delta$ dadi sekuen kosong~$\quad
+$\RightR{\Weakening}$ bisa diderivasi, mula bukti iku bisa kita owahi dadi !!a{proof}
+kanggo~$\Sequent !A$ kanthi mbusak $\Gamma$ lan~$\Delta$. Iki bakal ngowahi
+sekuen wiwitan tambahan~$\Gamma \Sequent \Delta$ dadi sekuen kosong~$\quad
 \Sequent \quad$. Amarga sekuen kosong ora ngemot !!{formula}s babar
-pisan, déné saben aturan~\Log{G3c} mbutuhaké paling ora siji !!{formula}
+pisan, nanging kabèh aturan~\Log{G3c} mbutuhaké paling ora siji !!{formula}
 aktif ing premis-premisé, sekuen kosong ora bisa dadi premis inferènsi
-apa waé ing !!{proof} skematis iki. Mula !!{proof} kasebut mung bisa
-skematis yèn ora nggunakaké sekuen tambahan $\Gamma \Sequent \Delta$
-minangka sekuen awal. Kanthi tembung liya, iki bakal dadi derivasi
+apa waé ing !!{proof} skematis iki. Akibaté, !!{proof} kasebut mung bisa
+skematis yèn satemené ora nggunakaké sekuen tambahan $\Gamma \Sequent \Delta$
+minangka sekuen wiwitan. Kanthi tembung liya, iki bakal dadi derivasi
 skematis kanggo $\Gamma \Sequent \Delta, !A$ mung nganggo aksioma lan
-aturan~\Log{G3c}, lan kita bakal wis nuduhaké yèn saben sekuen awujud
-iki duwé !!a{proof} ing~\Log{G3c}. Nanging iki mokal, amarga \Log{G3c}
-sahih lan mung bisa !!{prove} sekuen kang bener ing saben !!{structure}.
-Yèn $\Gamma = \Delta = \emptyset$ lan $!A \ident \lfalse$, \Log{G3c}
-kudu bisa !!{prove}, upamané, sekuen $\quad \Sequent \lfalse$, kamangka
-sekuen iki ora bisa dibuktèkaké ing sistem kasebut.
+aturan~\Log{G3c}, lan kita bakal wis nuduhaké yèn saben sekuen kang wujudé
+mangkéné duwé !!a{proof} ing~\Log{G3c}. Nanging iki mokal, amarga \Log{G3c}
+iku sahih lan mula mung bisa !!{prove} sekuen kang bener ing saben !!{structure}.
+Yèn kita njupuk $\Gamma = \Delta = \emptyset$ lan $!A \ident \lfalse$, \Log{G3c}
+mesthiné kudu !!{prove}, upamané, sekuen $\quad \Sequent \lfalse$, kamangka
+ora mbuktèkaké.
 \end{ex}
 
-Saiki kita mènèhi bukti induktif kang apik yèn pelemahan minangka aturan
-admisibèl ing~\Log{G3c}. Malah ana asil kang rada luwih kuwat, kaya
-kang dituduhaké argumèntasi intuisi mau: kanthi nambahaké $!A$ ing
+Ayo kita wènèhaké bukti induktif kang apik saka asil yèn pelemahan iku aturan kang
+admisibèl ing~\Log{G3c}. Satemené, asil kang rada luwih kuwat uga lumaku, kaya
+kang dituduhaké déning argumèn intuitif mau: kanthi nambahaké $!A$ ing
 sisih tengen saben sekuen ing~$\pi$, kita ora ngowahi struktur
-!!{proof}; mliginé, dhuwuré ora mundhak. Amarga iki wigati, kita
-mènèhi definisi dhéwé.
+!!{proof}; mliginé, kita ora nambah dhuwuré. Amarga iki wigati, iki
+pantes nduwèni definisi dhéwé.
 
 \begin{defn}
 Aturan~$R$,
@@ -182,19 +180,19 @@ Aturan~$R$,
 \DisplayProof
 \]
 diarani \emph{admisibèl kanthi njaga !!{height}} (utawa
-\emph{admisibèl-!!{hp}}) ing sistem yèn, saben $\Proves[h_i] S_i$
-kanggo $i = 1$, \dots,~$n$, uga $\Proves_m S$ kanthi
+\emph{admisibèl-!!{hp}}) ing sawijining sistem yèn, saben-saben $\Proves[h_i] S_i$
+kanggo $i = 1$, \dots,~$n$, mula $\Proves_m S$ kanthi
 $m = \max(h_1, \dots, h_n)$.
 \end{defn}
 
-Gatèkna yèn supaya aturan admisibèl kanthi njaga !!{height}, cukup
-yèn saben premis~$S_i$ duwé !!{proof}s~$\pi_i$ kanthi
-!!{height}~$h_i = \pheight{\pi_i}$, ana !!a{proof}~$\pi$ kanggo
+Gatèkna yèn supaya sawijining aturan iku admisibèl kanthi njaga !!{height}, cukup
+yèn, saben-saben premis-premis~$S_i$ duwé !!{proof}s~$\pi_i$ kanthi
+!!{height}~$h_i = \pheight{\pi_i}$, mula ana !!a{proof}~$\pi$ kanggo
 kesimpulan kanthi !!{height}~$\pheight{\pi}$ kang ora ngluwihi nilai
 paling gedhé saka~$h_i$. Mliginé, yèn mung ana siji premis~$S_1$,
-cukup yèn $\pheight{\pi} \le \pheight{\pi_1}$. Kanggo
-$\RightR{\Weakening}$ lan $\LeftR{\Weakening}$, malah
-$\pheight{\pi} = \pheight{\pi_1}$, nanging pepadhan iki ora wajib.
+cukup yèn $\pheight{\pi} \le \pheight{\pi_1}$. Ing kasus
+$\RightR{\Weakening}$ lan $\LeftR{\Weakening}$, satemené kita malah duwé
+$\pheight{\pi} = \pheight{\pi_1}$, nanging iku ora perlu.
 
 \begin{prop}\ollabel{prop:weak-G3c-adm}
 Aturan $\RightR{\Weakening}$ lan $\LeftR{\Weakening}$ saka \Log{G1c}
@@ -202,21 +200,21 @@ admisibèl kanthi njaga !!{height} ing~\Log{G3c}.
 \end{prop}
 
 \begin{proof}
-  Kita kudu nuduhaké manawa, yèn $\Log{G3c} \Proves \Gamma \Sequent \Delta$ kanthi !!{proof}~$\pi$ kang duwé !!{height}~$\pheight{\pi} = n$,
+  Kita kudu nuduhaké manawa, yèn $\Log{G3c} \Proves \Gamma \Sequent \Delta$ kanthi !!{proof}~$\pi$ kanthi !!{height}~$\pheight{\pi} = n$,
   mula ana \Log{G3c}-!!{proof} $\pi'$ kanggo $\Gamma \Sequent \Delta,
 !A$ kanthi $\pheight{\pi'} = n$. Kita mbuktèkaké iki kanthi induksi
-tumrap~$n$. Yèn $n=0$, $\pi$ mung aksioma $\Gamma \Sequent \Delta$
-(yaiku ana $!C$ atomik kang ana ing $\Gamma$ lan~$\Delta$),
+tumrap~$n$. Yèn $n=0$, mula $\pi$ ora liya aksioma $\Gamma \Sequent \Delta$
+(yaiku sawijining $!C$ atomik ana ing $\Gamma$ lan uga ing~$\Delta$),
 lan $\Gamma \Sequent \Delta, !A$ uga
   aksioma. Yèn $n = \pheight{\pi} >0$, !!{proof}~$\pi$ duwé inferènsi
   pungkasan.
-Kita mbédakaké kasus miturut aturan kang digunakaké.
-Kita mung mènèhi siji tuladha: upamané inferènsi pungkasan nggunakaké
+Kita mbédakaké kasus miturut aturan endi kang digunakaké.
+Kita mung mènèhi siji tuladha: upamakna inferènsi pungkasané
   $\RightR{\land}$. Mula $\Delta = \Delta', !B \land !C$, lan
   sub-!!{proof}s langsung $\pi_1$ lan~$\pi_2$ saka inferènsi pungkasan
   duwé sekuen pungkasan $\Gamma \Sequent \Delta', !B$ lan
-  $\Gamma \Sequent \Delta', !C$, manut urutané. Kanthi tembung liya,
-  $\pi$ duwé wujud iki:
+  $\Gamma \Sequent \Delta', !C$, miturut urutané. Kanthi tembung liya,
+  $\pi$ wujudé kaya mangkéné:
   \[
   \AxiomC{}
   \RightLabel{$\pi_1$}
@@ -249,12 +247,12 @@ Kita mung mènèhi siji tuladha: upamané inferènsi pungkasan nggunakaké
   + 1 = \max(\pheight{\pi_1}, \pheight{\pi_2}) + 1 = \pheight{\pi}$.
 \end{proof}
 
-\olref{prop:weak-G3c-adm} migunani banget. Kita ngenalaké notasi
-kanggo ngetrapaké asil iki bola-bali: yèn $\pi$ minangka !!a{proof}
+\olref{prop:weak-G3c-adm} iku migunani banget. Kita bakal ngenalaké notasi
+kanggo panrapan asil iki kang bola-bali: yèn $\pi$ iku !!a{proof}
 kanggo~$\Gamma \Sequent \Delta$, mula $\pi[\Pi \Sequent \Lambda]$
-minangka asil ngetrapaké admisibilitas pelemahan kiwa kanggo kabèh
-!!{formula}s ing~$\Pi$ lan admisibilitas pelemahan tengen kanggo kabèh
-!!{formula}s ing~$\Lambda$. Iki minangka !!a{proof} kanggo
+iku asil saka ngetrapaké admisibilitas pelemahan ing sisih kiwa nganggo kabèh
+!!{formula}s ing~$\Pi$ lan admisibilitas pelemahan ing sisih tengen nganggo kabèh
+!!{formula}s ing~$\Lambda$. Asilé iku !!a{proof} kanggo
 $\Gamma, \Pi \Sequent \Delta, \Lambda$.
 
 \end{document}

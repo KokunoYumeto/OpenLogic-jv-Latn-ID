@@ -10,30 +10,30 @@
 
 \olsection{Terma Bukti}
 
-Kita mènèhi labèl variabèl (tuladhané, $!A^x$) marang asumsi ing \Log{N1i}
+Kita mènèhi labèl marang asumsi ing \Log{N1i} nganggo variabèl (tuladhané, $!A^x$)
 minangka labèl pambubaran. Ing \Log{N2i}, saben sekuen $\Gamma \Sequent !A$
 nduwèni dhaptar pasangan variabèl--!!{formula} ing kontèks~$\Gamma$ ing
 sisih kiwa. Mula, ing \Log{N2i}, saben sekuen ing !!a{proof} ora mung
-ngandhut informasi ngenani apa kang !!{proof} kasebut wis !!{prove}
-nganti titik kasebut (yaiku $!A$), nanging uga asumsi endi kang isih
-kabuka ing saben titik (yaiku $\Gamma$). Kepriyé yèn kita uga nyakup
-informasi \emph{kepriyé} $!A$ !!{prove} ing saben sekuen? Kanggo iki,
-kita bisa netepaké sistem \emph{mawa labèl terma} \Log{tN2i}, kanthi
-sekuen awujud $\Gamma \Sequent N : !A$. $\Gamma$~lan $!A$ padha karo
-sadurungé: himpunan pasangan awujud $x: !B$ lan !!{formula} kang wis
-dituduhaké déning sub-!!{proof} kang pungkasané ing sekuen kasebut
-minangka akibat saka asumsi ing~$\Gamma$. $N$~bakal dadi sawijining
-terma kang ngode !!{proof} kang pungkasané ing sekuen kasebut.
+nggawa informasi ngenani apa kang nganti saiki wis dibuktèkaké déning bukti iku
+(yaiku $!A$), nanging uga asumsi endi kang
+kabuka ing saben titik (yaiku $\Gamma$). Kepriyé yèn ing saben sekuen kita uga nglebokaké
+informasi \emph{kepriyé carané} $!A$ dibuktèkaké? Kanggo iku,
+kita bisa netepaké sistem \emph{mawa labèl terma} \Log{tN2i}, kang
+sekuen-sekuené wujudé $\Gamma \Sequent N : !A$. $\Gamma$~lan $!A$ padha kaya
+sadurungé: himpunan pasangan kang wujudé $x: !B$, lan !!{formula} kang wis
+dituduhaké déning sub-!!{proof} kang pungkasané ana ing sekuen kasebut
+yèn kadudut saka asumsi ing~$\Gamma$. $N$~bakal dadi sawijining
+terma kang ngode !!{proof} kang pungkasané ana ing sekuen kasebut.
 
 Terma kang kita pasang ing saben sekuen digawé saka variabèl $x$, $y$,
-\dots, kanthi simbol fungsi kang ngode inferènsi kang wis ditindakaké.
-Kita mbutuhaké simbol fungsi dhéwé kanggo saben aturan inferènsi.
+\dots, nganggo simbol fungsi kang ngode inferènsi kang nganti saiki wis ditindakaké.
+Kita mbutuhaké simbol fungsi kapisah kanggo saben aturan inferènsi.
 Simbol fungsi kang cocog karo aturan !!{introduction} diarani
 ``konstruktor'', lan kang cocog karo aturan !!{elimination} diarani
 ``destruktor''. Saben simbol fungsi nampa argumèn kang cacahé padha
-karo cacah premis aturan kasebut. Tuladhané, simbol fungsi kanggo
-\Intro{\land} lan \Elim{\land}[1] bisa awujud $c^\land$ (rong panggonan)
-lan $d^\land_1$ (siji panggonan). Ing \Log{tN2i}, aturan iki dadi
+karo cacahé premis saka aturan kasebut. Tuladhané, simbol fungsi kanggo
+\Intro{\land} lan \Elim{\land}[1] bisa uga $c^\land$ (rong panggonan)
+lan $d^\land_1$ (siji panggonan). Mula ing \Log{tN2i} aturan-aturan iki dadi
 \[
 \Axiom$\Gamma_1 \fCenter N: !A$
 \Axiom$\Gamma_2 \fCenter M: !B$
@@ -46,12 +46,12 @@ lan $d^\land_1$ (siji panggonan). Ing \Log{tN2i}, aturan iki dadi
 \UnaryInf$\Gamma \fCenter d^\land_1(N) : !A$
 \DisplayProof
 \]
-Yèn sawijining aturan inferènsi mbubaraké asumsi, yaiku nduwèni premis
-kang nyebut !!{formula} mawa labèl~$x:!A$ kang ora ana ing kontèks
-kesimpulané, kita uga kudu mènèhi tandha iki ing terma bukti. Simbol
+Yèn sawijining aturan inferènsi mbubaraké asumsi, yaiku aturan iku nduwèni premis
+kang nuduhaké !!{formula} mawa labèl~$x:!A$ kang ora ana ing kontèks
+kesimpulané, kita uga kudu nuduhaké iki ing terma bukti. Simbol
 fungsi kang digandhèngaké karo aturan kaya mangkono \emph{ngiket}
-variabèl kang cocog. Tuladhané, aturan \Intro{\lif} ngowahi premis
-$x:!A, \Gamma \Sequent !B$ dadi $\Gamma \Sequent !A \lif !B$.
+variabèl kang cocog. Tuladhané, aturan \Intro{\lif} lumaku saka premis
+$x:!A, \Gamma \Sequent !B$ menyang $\Gamma \Sequent !A \lif !B$.
 Konstruktor $c^{\lif}$ nampa siji argumèn, nanging uga kudu mènèhi
 tandha yèn variabèl $x$ dadi kaiket. Iki carané terma bukti nyatakaké
 yèn asumsi mawa labèl~$x$ wis dibubaraké. Tuladhané, yèn terma bukti
@@ -65,11 +65,11 @@ minangka $c^{\lif}([x]N)$, lan aturané minangka
 \]
 
 Supaya bisa ngrakit manèh !!a{proof} kanthi jangkep, kita mbutuhaké
-informasi tambahan. Yèn !!{formula}s premis sawijining aturan ora
-nemtokaké !!{formula} kesimpulané kanthi jangkep, kita kudu nambahaké
-informasi kasebut ing terma. Iki dumadi ing \Intro{\lif}, mula kita
-bakal nulis $c^{\lif}([x:!A]N)$. Iki uga dumadi ing \Intro{\lor}
-lan~\FalseInt, mula kita nggunakaké simbol fungsi kang ngandhut
+informasi tambahan. Yèn !!{formula}s premis saka sawijining aturan ora
+nemtokaké kanthi pepak apa !!{formula} kesimpulané, kita kudu nambahaké
+informasi kasebut ing terma. Iki kasusé ing \Intro{\lif}, mula kita
+bakal nulis $c^{\lif}([x:!A]N)$. Iki uga kasusé ing \Intro{\lor}
+lan~\FalseInt, mula kita nggunakaké simbol fungsi kang nggawa
 informasi kasebut, tuladhané,
 \[
 \Axiom$\Gamma \fCenter N:!A$
@@ -83,12 +83,12 @@ informasi kasebut, tuladhané,
 \DisplayProof
 \]
 
-Kanthi gagasan iki kita bisa ngrakit sistem deduksi alami kanthi gaya
-sekuen, kanthi saben sekuen awujud $\Gamma \Sequent N : !A$, lan
-$N$~minangka \emph{terma bukti}.
+Kanthi gagasan-gagasan iki kita bisa mbangun sistem deduksi alami kanthi gaya
+sekuen kang saben sekuené wujudé $\Gamma \Sequent N : !A$, kanthi
+$N$~iku \emph{terma bukti}.
 
-Pranyata ana sesambungan raket antarané terma bukti kasebut lan terma ing apa kang diarani \emph{kalkulus lambda mawa tipe}. Kanggo njaga sesambungan iki, kita
-bakal nggunakaké simbol kang digunakaké ing literatur kalkulus lambda,
+Pranyata ana sesambungan raket antarané terma bukti kasebut lan terma ing apa kang diarani \emph{kalkulus lambda mawa tipe}. Kanggo ngajèni sesambungan iki, kita
+bakal nggunakaké simbol kang dienggo ing literatur ngenani kalkulus lambda,
 dudu simbol konstruktor lan destruktor umum ing ndhuwur. Tuladhané,
 tinimbang $c^{\lif}([x:!A]N)$ kita nulis $\lambd[\typeof{x}{!A}][N]$;
 tinimbang $d^{\lif}(N,M)$ kita nulis $(NM)$;
@@ -96,35 +96,35 @@ $\pair{N}{M}$ ngganti $c^\land(N,M)$, lan $\proj{i}{N}$ ngganti
 $d^\land_i(N)$.
 
 \begin{defn}
-  Terma bukti diasilaké kanthi induktif miturut aturan ing ngisor iki:
+  Terma bukti diasilaké kanthi induktif déning aturan-aturan ing ngisor iki:
   \begin{enumerate}
   \item Saben variabèl $x$ iku terma bukti (Aksioma).
   \item Yèn $x$ iku variabèl, $!A$ iku !!a{formula}, lan $N$ iku terma
-    bukti, $\lambd[\typeof{x}{!A}][N]$ uga terma bukti~(\Intro\lif).
-  \item Yèn $N$ lan $M$ iku terma bukti, $(NM)$ uga terma
+    bukti, mula $\lambd[\typeof{x}{!A}][N]$ uga terma bukti~(\Intro\lif).
+  \item Yèn $N$ lan $M$ iku terma bukti, mula $(NM)$ uga terma
     bukti~(\Elim\lif).
-  \item Yèn $N$ lan $M$ iku terma bukti, $\pair{N}{M}$ iku terma
+  \item Yèn $N$ lan $M$ iku terma bukti, mula $\pair{N}{M}$ iku terma
     bukti~(\Intro\land).
-  \item Yèn $N$ iku terma bukti, $\proj{i}{N}$ uga terma bukti,
-    kanthi $i$ minangka $1$ utawa~$2$~(\Elim\land[i]).
-  \item Yèn $N$ iku terma bukti, lan $!A$ iku formula,
-    $\inj[!A]{i}{!M}$ iku terma bukti, kanthi $i$ minangka $1$
+  \item Yèn $N$ iku terma bukti, mula $\proj{i}{N}$ uga terma bukti,
+    kanthi $i$ iku $1$ utawa~$2$~(\Elim\land[i]).
+  \item Yèn $N$ iku terma bukti, lan $!A$ iku formula, mula
+    $\inj[!A]{i}{!M}$ iku terma bukti, kanthi $i$ iku $1$
     utawa~$2$~(\Intro\lor[i]).
   \item Yèn $M$, $N_1$, $N_2$ iku terma bukti, lan $x_1$, $x_2$ iku
-    variabèl, $\dcase{M}{x_1}{N_1}{x_2}{N_2}$ iku terma
+    variabèl, mula $\dcase{M}{x_1}{N_1}{x_2}{N_2}$ iku terma
     bukti~(\Elim\lor).
-  \item Yèn $N$ iku terma bukti lan $!A$ iku !!a{formula},
+  \item Yèn $N$ iku terma bukti lan $!A$ iku !!a{formula}, mula
     $\abort{!A}{N}$ iku terma bukti~(\FalseInt).
   \end{enumerate}
 \end{defn}
 
 Ora saben terma bukti iku terma bukti saka !!a{proof}. Tuladhané,
-terma $\pair{N}{M}$ ngode bukti kang pungkasané kanthi inferènsi
+terma $\pair{N}{M}$ ngode bukti kang pungkasané nganggo inferènsi
 \Intro{\land}, mula !!{formula} pungkasané iku konjungsi~$!A \land !B$.
-Iki ora bisa dadi premis utama aturan \Elim{\lif}, mula
+Iki ora bisa dadi premis mayor aturan \Elim{\lif}, mula
 $(\pair{N}{M}P)$ ora bisa dadi terma bukti saka bukti kang bener.
-Mung terma bukti kang manut aturan \Log{tN2ip} kang dadi terma bukti
-\emph{bener}. Aturan kasebut diwènèhaké ing \olref{tab:tN2ip}.
+Mung terma bukti kang manut aturan \Log{tN2ip} kang iku terma bukti
+\emph{bener}. Aturan-aturan iku diwènèhaké ing \olref{tab:tN2ip}.
 
 \subfile{rules-tN2}
 

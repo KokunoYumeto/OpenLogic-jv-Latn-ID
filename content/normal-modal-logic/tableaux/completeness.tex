@@ -12,12 +12,12 @@
 
 \begin{explain}
   Kanggo nuduhaké yèn metodhe !!{tableau}s iku jangkep, kita kudu
-  nuduhaké yèn nalika ora ana !!{tableau} katutup kang nuduhaké
+  nuduhaké yèn saben-saben ora ana !!{tableau} katutup kang nuduhaké
   $\Gamma \Proves !A$, mula $\Gamma \Entails/ !A$, yaiku ana
   kontramodèl. Nanging ``ora ana !!{tableau} katutup'' ateges saben
-  cara nyoba mbangun tableau kasebut kudu gagal katutup. Triké yaiku weruh yèn, manawa kabèh cara mangkono gagal katutup, cara tartamtu kang
+  cara kang bisa dicoba kanggo mbangun tableau kasebut mesthi gagal katutup. Akalé yaiku nyumurupi yèn manawa saben cara mangkono gagal katutup, cara tartamtu kang
   \emph{sistematis lan tuntas} uga gagal katutup. Lan cara
-  sistematis lan tuntas iki bakal nutup yèn ana !!{tableau} katutup.
+  sistematis lan tuntas iki bakal katutup yèn ana !!{tableau} katutup.
   Tableau siji iki, ing antarané cabang-cabang kabuka, bakal ngemot kabèh informasi
   kang dibutuhaké kanggo netepaké kontramodèl. Kontramodèl kang diwènèhaké déning cabang kabuka ing tableau iki bakal ngemot kabèh prefiks kang digunakaké ing cabang iku
   minangka donya-donyané, lan !!a{propositional
@@ -26,15 +26,15 @@
 \end{explain}
 
 \begin{defn}
-  Cabang ing !!a{tableau} diarani jangkep yèn, saben cabang iku ngemot
+  Cabang ing !!a{tableau} diarani jangkep yèn, saben-saben cabang iku ngemot
   !!{formula} mawa prefiks $\sFmla{S}{!A}[\sigma]$ kang bisa dikenani
   aturan, cabang iku uga ngemot
   \begin{enumerate}
-    \item !!{formula}s mawa prefiks kang dadi kesimpulan cocog saka
+    \item !!{formula}s mawa prefiks kang dadi kesimpulan kang cocog saka
       aturan kasebut, kanggo aturan proposisional kang numpuk;
     \item salah siji !!{formula}s kesimpulan kang cocog kanggo aturan
       proposisional kang mecah cabang;
-    \item paling ora siji kesimpulan kang bisa ana kanggo aturan modal
+    \item paling ora siji kesimpulan kang mungkin kanggo aturan modal
       kang mbutuhaké prefiks anyar;
     \item kesimpulan kang cocog kanggo saben prefiks kang katon ing
       cabang, kanggo aturan modal kang mbutuhaké prefiks kang wis dienggo.
@@ -43,18 +43,18 @@
 
 \begin{explain}
 Upamané, cabang jangkep ngemot $\sFmla{\True}{!B}[\sigma]$ lan
-$\sFmla{\True}{!C}[\sigma]$ saben cabang iku ngemot $\sFmla{\True}{!B
+$\sFmla{\True}{!C}[\sigma]$ saben-saben cabang iku ngemot $\sFmla{\True}{!B
   \land !C}$. Yèn ngemot $\sFmla{\True}{!B \lor !C}[\sigma]$,
 cabang iku ngemot paling ora salah siji saka $\sFmla{\False}{!B}[\sigma]$
 lan $\sFmla{\True}{!C}[\sigma]$. Yèn ngemot \iftag{prvBox}
   {$\sFmla{\False}{\Box}[\sigma]$} {$\sFmla{\True}{\Diamond}[\sigma]$},
   cabang iku uga ngemot \iftag{prvBox} {$\sFmla{\False}{\Box}[\sigma.n]$}
   {$\sFmla{\True}{\Diamond}[\sigma.n]$} kanggo paling ora siji~$n$. Lan
-  saben ngemot \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
+  saben-saben ngemot \iftag{prvBox} {$\sFmla{\True}{\Box}[\sigma]$}
   {$\sFmla{\False}{\Diamond}[\sigma]$}, cabang iku uga ngemot \iftag{prvBox}
   {$\sFmla{\True}{\Box}[\sigma.n]$}
-  {$\sFmla{\False}{\Diamond}[\sigma.n]$} kanggo saben~$n$ kang ndadèkaké
-$\sigma.n$ wis dienggo ing cabang.
+  {$\sFmla{\False}{\Diamond}[\sigma.n]$} kanggo saben~$n$ saéngga
+$\sigma.n$ dienggo ing cabang kasebut.
 \end{explain}
 
 \begin{prop}\ollabel{prop:complete-tableau}
@@ -62,8 +62,8 @@ $\sigma.n$ wis dienggo ing cabang.
 \end{prop}
 
 \begin{proof}
-  Gatèkna cabang kabuka ing !!a{tableau} kanggo~$\Gamma$. Ana
-  !!{formula}s mawa prefiks kang winates cacahé ing cabang iku lan
+  Gatèkna cabang kabuka ing !!a{tableau} kanggo~$\Gamma$. Ing cabang iku ana
+  !!{formula}s mawa prefiks kang winates cacahé kang
   bisa dikenani aturan. Miturut urutan kang tetep (upamané saka
   ndhuwur menyang ngisor), kanggo saben !!{formula}s mawa prefiks
   kang durung nyukupi syarat (1)--(4), trapna aturan kang bisa
@@ -100,7 +100,7 @@ lan
 \[
 V(p) = \Setabs{\sigma}{\sFmla{\True}{p}[\sigma] \in \Delta}.
 \]
-Kita nuduhaké kanthi induksi miturut~$!A$ yèn
+Kita nuduhaké kanthi induksi marang~$!A$ yèn manawa
 $\sFmla{\True}{!A}[\sigma] \in \Delta$ mula
 $\mSat{M(\Delta)}{!A}[\sigma]$, lan yèn
 $\sFmla{\False}{!A}[\sigma] \in \Delta$ mula
@@ -130,7 +130,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
   \item \indcase{!A}{!B \land !C}{\iftag{probAnd}{Gladhèn.}{Yèn
       $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ lan
-      $\sFmla{\True}{!C}[\sigma] \in \Delta$ loro-loroné amarga
+      $\sFmla{\True}{!C}[\sigma] \in \Delta$ loro-loroné, amarga
       cabangé jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma]$ lan
       $\mSat{M(\Delta)}{!C}[\sigma]$. Mula
@@ -154,7 +154,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
       Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\False}{!B}[\sigma] \in \Delta$ lan
-      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-loroné amarga
+      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-loroné, amarga
       cabangé jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma]$ lan
       $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-loroné. Mula
@@ -170,7 +170,7 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
 
       Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula
       $\sFmla{\True}{!B}[\sigma] \in \Delta$ lan
-      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-loroné amarga
+      $\sFmla{\False}{!C}[\sigma] \in \Delta$ loro-loroné, amarga
       cabangé jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma]$ lan
       $\mSat/{M(\Delta)}{!B}[\sigma]$ loro-loroné. Mula
@@ -185,14 +185,14 @@ $\mSat/{M(\Delta)}{!A}[\sigma]$.
       $\mSat{M(\Delta)}{\indfrm}[\sigma]$.
 
       Yèn $\sFmla{\False}{\indfrm}[\sigma] \in \Delta$, mula kanggo
-      sawetara $\sigma.n$, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$
+      sawenèhing $\sigma.n$, $\sFmla{\False}{!B}[\sigma.n] \in \Delta$
       amarga cabangé jangkep. Miturut hipotesis induksi,
       $\mSat/{M(\Delta)}{!B}[\sigma.n]$. Amarga $R\sigma(\sigma.n)$,
       ana~$\sigma'$ kang nyukupi
       $\mSat/{M(\Delta)}{!B}[\sigma']$. Dadi
       $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}}
   \item \indcase{!A}{\Diamond !B}{\iftag{probDiamond}{Gladhèn.}{Yèn
-      $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula kanggo sawetara
+      $\sFmla{\True}{\indfrm}[\sigma] \in \Delta$, mula kanggo sawenèhing
       $\sigma.n$, $\sFmla{\True}{!B}[\sigma.n] \in \Delta$ amarga
       cabangé jangkep. Miturut hipotesis induksi,
       $\mSat{M(\Delta)}{!B}[\sigma.n]$. Amarga $R\sigma(\sigma.n)$,

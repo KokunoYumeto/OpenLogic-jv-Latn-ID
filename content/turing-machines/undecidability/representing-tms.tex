@@ -32,10 +32,10 @@ lan cacahé langkah kang wis ditindakaké,
 kita mbutuhaké cara kanggo nyatakaké wilangan.
 Kanggo iki kita nganggo !!a{constant}~$\Obj 0$
 lan fungsi $1$ panggonan~$\prime$, yaiku fungsi
-panerus. Miturut pranatan, fungsi iki ditulis
+panerus. Miturut konvensi, fungsi iki ditulis
 \emph{sawisé} argumèné (tanpa tandha kurung).
 
-Kanggo saben wilangan $n$ ana terma baku~$\num{n}$,
+Kanggo saben wilangan $n$ ana terma kanonik~$\num{n}$,
 yaiku \emph{numeral} kanggo~$n$, kang
 nggambaraké wilangan iku ing~$\Lang L_M$.
 $\num{0}$ yaiku $\Obj 0$, $\num{1}$
@@ -76,15 +76,15 @@ Kanggo mesin Turing $M = \tuple{Q, \Sigma, q_0, \delta}$,
 basa~$\Lang L_M$ dumadi saka:
 \begin{enumerate}
 \item !!{predicate} rong panggonan $\Obj Q_q(x, y)$
-  kanggo saben kahanan~$q \in Q$. Miturut intuisi,
+  kanggo saben kahanan~$q \in Q$. Miturut pangertèn intuitif,
   $\Obj Q_q(\num{m}, \num{n})$ nyatakaké
   ``sawisé $n$ langkah, $M$ ana ing kahanan~$q$
-  lan lagi maca kothak kapangka-$m$.''
+  lan lagi maca kothak kaping $m$.''
 \item !!{predicate} rong panggonan $\Obj S_\sigma(x, y)$
   kanggo saben simbol~$\sigma\in \Sigma$.
-  Miturut intuisi, $\Obj S_\sigma(\num{m},
+  Miturut pangertèn intuitif, $\Obj S_\sigma(\num{m},
   \num{n})$ nyatakaké ``sawisé $n$ langkah,
-  kothak kapangka-$m$ ngemot simbol~$\sigma$.''
+  kothak kaping $m$ ngemot simbol~$\sigma$.''
 \item !!{constant} $\Obj 0$
 \item !!{function} siji panggonan $\prime$
 \item !!{predicate} rong panggonan $<$
@@ -153,7 +153,7 @@ sawisé $n$ langkah.''
 &\qquad   (\Obj Q_{q_j}(x', y') \land \Obj S_{\sigma'}(x, y') \land
 !A(x, y)))
 \end{align*}
-Iki nyatakaké yèn sawisé~$y$ langkah, mesin ana
+Iki nyatakaké yèn manawa sawisé~$y$ langkah, mesin ana
 ing kahanan~$q_i$ lan lagi maca kothak~$x$
 kang ngemot simbol~$\sigma$, mula sawisé
 $y+1$ langkah mesin maca kothak~$x+1$,
@@ -173,22 +173,22 @@ ngemot simbol kang padha kaya sawisé~$y$ langkah.
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
   y') \land !A(\num{0}, y)))
 \end{align*}
-Gatèkna sedhéla carané iki lumaku: saiki kita
+Pikirna sedhéla carané iki lumaku: saiki kita
 ora miwiti nganggo ``yèn maca kothak~$x$ \dots'',
 nanging nganggo ``yèn maca kothak $x+1$ \dots''.
 Obah menyang kiwa ateges ing langkah sabanjuré
 mesin maca kothak~$x$. Nanging kothak kang
-ditulisi yaiku~$x+1$. Kita nindakaké iki
+ditulisi yaiku~$x+1$. Kita nindakaké kanthi cara iki
 amarga ora nduwé operasi pangurangan utawa
-fungsi kang mènèhi wilangan sadurungé.
+fungsi pandhisik.
 
-Élinga yèn wilangan kang wujudé $x+1$ yaiku
-$1$, $2$, \dots; mula iki durung nyakup
-kahanan nalika mesin maca kothak~$0$ lan
-kudu obah menyang kiwa (kang mesthi ora
+Gatèkna yèn wilangan kang wujudé $x+1$ yaiku
+$1$, $2$, \dots; mula iki ora nyakup
+kasus nalika mesin maca kothak~$0$ lan
+kuduné obah menyang kiwa (kang mesthi waé ora
 bisa---mesin mung tetep ing panggonané).
 Kasus mligi iki dicakup déning konjungsi
-kapindho: yèn sawisé $y$ langkah mesin
+kapindho: konjungsi iku nyatakaké yèn manawa sawisé $y$ langkah mesin
 maca kothak~$0$ ing kahanan $q_i$ lan
 kothak~$0$ ngemot simbol~$\sigma$,
 mula sawisé $y+1$ langkah mesin isih
@@ -214,9 +214,9 @@ lan masukan~$w$.
 Kanggo nyatakaké yèn~$M$ pungkasané mandheg,
 kita kudu nemokaké !!{sentence} kang nyatakaké
 ``sawisé sawetara langkah, fungsi transisi
-ora ditegesi.'' Tetepna $X$~minangka himpunan
+ora ditetepaké.'' Tetepna $X$~minangka himpunan
 kabèh pasangan $\tuple{q, \sigma}$ kang
-$\delta(q, \sigma)$ ora ditegesi.
+$\delta(q, \sigma)$ ora ditetepaké.
 Banjur $!E(M, w)$ yaiku !!{sentence}
 \[
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in

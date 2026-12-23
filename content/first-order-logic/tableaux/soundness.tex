@@ -14,7 +14,7 @@
 
 \begin{explain}
 Sawijining sistem !!{derivation}, kayata tableau, iku \emph{sahih} yèn ora bisa
-!!{derive} bab kang sejatiné ora lumaku. Mula kasahihan iku sawijining
+!!{derive} bab kang sejatiné ora lumaku. Mula kasahihan iku sawijining jinis
 sipat kaslametan kang dijamin kanggo sistem !!{derivation}. Gumantung marang
 sipat teoretis-bukti kang dirembug, kita kepéngin ngerti, upamané, yèn
 \begin{enumerate}
@@ -26,15 +26,15 @@ sipat teoretis-bukti kang dirembug, kita kepéngin ngerti, upamané, yèn
 \end{enumerate}
 Iki sipat-sipat wigati saka sawijining sistem !!{derivation}. Yèn salah sijiné
 ora lumaku, sistem !!{derivation} kasebut cacad---sistem iku bakal
-!!{derive} kakèhan. Mula, netepaké kasahihan sawijining sistem !!{derivation}
+!!{derive} kakèhan. Mula, mbuktèkaké kasahihan sawijining sistem !!{derivation}
 iku wigati banget.
 
-Amarga kabèh sipat teoretis-bukti iki ditemtokaké liwat !!{tableau}s
-katutup kanthi sawijining wujud, mbuktèkaké (1)--(3) ing ndhuwur
+Amarga kabèh sipat teoretis-bukti iki ditemtokaké liwat sawijining jinis !!{tableau}s
+katutup, mbuktèkaké (1)--(3) ing ndhuwur
 mbutuhaké bukti ngenani sipat semantis !!{tableau}s katutup. Kaping
 pisan kita nemtokaké apa tegesé !!a{signed formula} dicukupi ing
-sawijining struktur. Banjur kita mbuktèkaké yèn !!{tableau} katutup,
-ora ana struktur kang nyukupi kabèh asumsiné. (1)--(3) banjur ndhèrèk minangka korolari saka asil iki.
+sawijining struktur. Banjur kita nuduhaké yèn manawa sawijining !!{tableau} katutup,
+ora ana struktur kang nyukupi kabèh asumsiné. (1)--(3) banjur kadudut minangka korolari saka asil iki.
 \end{explain}
 
 \begin{defn}
@@ -88,7 +88,7 @@ karo kesimpulan aturan, isih bisa dicukupi. Yèn aturan mecah cabang,
 kita kudu nuduhaké yèn paling ora salah siji saka rong cabang asil
 bisa dicukupi.
   
-Kaping pisan, kita nimbang inferènsi-inferènsi kang ora mecah cabang.
+Kaping pisan, kita nimbang inferènsi-inferènsi kang mungkin kang ora mecah cabang.
 \begin{enumerate}
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lnot}$
   marang $\sFmla{\True}{\lnot !B} \in \Gamma$. Banjur cabang kang wis
@@ -135,8 +135,8 @@ Kaping pisan, kita nimbang inferènsi-inferènsi kang ora mecah cabang.
 
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lforall}$
   marang $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$: Iki
-  ngasilaké !!{signed formula} anyar~$\sFmla{\False}{!A(a)}$, ing
-  ngendi $a$ iku !!a{constant} kang ora muncul ing~$\Gamma$. Amarga
+  ngasilaké !!{signed formula} anyar~$\sFmla{\False}{!A(a)}$, kanthi
+  $a$ iku !!a{constant} kang ora muncul ing~$\Gamma$. Amarga
   $\Gamma$ bisa dicukupi, ana $\Struct{M}$ saéngga
   $\Sat{M}{\Gamma}$, mliginé
   $\Sat/{M}{\lforall[x][!B(x)]}$. Kita kudu nuduhaké yèn $\Gamma \cup
@@ -163,7 +163,7 @@ Kaping pisan, kita nimbang inferènsi-inferènsi kang ora mecah cabang.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lexists}$
   marang $\sFmla{\False}{\lexists[x][!B(x)]} \in \Gamma$: Gladhèn.}{}
 \end{enumerate}
-Saiki kita nimbang inferènsi-inferènsi kang mecah cabang.
+Saiki ayo nimbang inferènsi-inferènsi kang mungkin kang mecah cabang.
 \begin{enumerate}
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\land}$
   marang $\sFmla{\False}{!B \land !C} \in \Gamma$, kang ngasilaké
@@ -186,7 +186,7 @@ Saiki kita nimbang inferènsi-inferènsi kang mecah cabang.
 \item Cabang diambakaké nganggo \Cut: Iki ngasilaké rong cabang,
   siji ngemot $\sFmla{\True}{!B}$ lan sijiné ngemot
   $\sFmla{\False}{!B}$. Amarga
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ lan salah siji
+  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ lan mesthi
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ utawa
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$,
   $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ nyukupi cabang kiwa utawa
@@ -240,7 +240,7 @@ $\{\sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}$. Miturut
 \olref{thm:tableau-soundness}, ora ana
 $\iftag{FOL}{\Struct{M}}{\pAssign{v}}$ saéngga
 $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B_i}$ kanggo kabèh $i=1$, \dots,~$n$.
-Mula $\Gamma$ ora bisa dicukupi.
+Nanging yèn mangkono, $\Gamma$ ora bisa dicukupi.
 \end{proof}
 
 \end{document}

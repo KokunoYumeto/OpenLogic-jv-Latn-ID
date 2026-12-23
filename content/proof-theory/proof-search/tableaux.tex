@@ -11,53 +11,53 @@
 \olsection{Tableau}
 
 Sistem tableau yaiku sistem !!{proof} kang raket
-sesambungané karo kalkulus sekuen lan mligi cocog
-kanggo panelusuran bukti, kanthi tangan utawa piranti
-lunak. Ing tableau, !!a{proof} awujud wit !!{formula}s,
-dudu wit sekuen. Nanging, béda karo deduksi alamiah,
-aturan tableau ngibarataké aturan kalkulus sekuen.
-!!{proof} tableau sejatiné panelusuran modèl kang
-cetha katon. Mula tableau sok diarani tableau
+sesambungané karo kalkulus sekuen lan mligi cocog banget
+kanggo panelusuran bukti, becik kanthi tangan becik kang diwujudaké ing piranti
+lunak. Ing tableau, kita ora mbangun wit sekuen, nanging !!a{proof} iku wit !!{formula}s.
+Nanging, béda karo deduksi alami,
+aturan tableau niru aturan kalkulus sekuen.
+!!{proof} tableau satemené iku panelusuran modèl kang
+èksplisit. Mula tableau sok diarani tableau
 \emph{semantis} utawa \emph{wit kabeneran}.
 
 Tableau \emph{mawa tandha} iku wit !!{formula}s mawa
 tandha, kang bisa awujud $\sFmla{\True}{!A}$ utawa
-$\sFmla{\False}{!A}$. Wit tuwuh mudhun. Ing wiwitané
-ana !!{formula}s kang nemtokaké apa kang arep
-!!{prove}. Tuladhané, kanggo !!{prove} sekuen
-$!A, !B \Sequent !C, !D$, tableau diwiwiti saka
+$\sFmla{\False}{!A}$. Wit tuwuh mudhun. Wit iku diwiwiti nganggo
+!!{formula}s kang nemtokaké apa kang arep kita buktèkaké.
+Tuladhané, kanggo !!{prove} sekuen
+$!A, !B \Sequent !C, !D$, tableau bakal diwiwiti nganggo
 $\sFmla{\True}{!A}, \sFmla{\True}{!B},
 \sFmla{\False}{!C}, \sFmla{\False}{!D}$.
 !!^a{structure} kang ndadèkaké $!A$ lan $!B$
-bener, déné $!C$ lan $!D$ salah, yaiku
+bener lan $!C$ lan $!D$ salah iku
 !!a{structure} kang nuduhaké yèn
 $!A, !B \Sequent !C, !D$ ora valid.
 
 Simpul godhong (paling ngisor) ing tableau bisa
-ditambahi nganggo aturan pangambakan cabang, kang
-nambah simpul ing cabang kang padha utawa nambah loro
-simpul sedulur ing sangisoré, saéngga cabang pecah
-dadi loro cabang anyar. Aturan bisa ditrapaké marang
-saben !!{formula} mawa tandha ing sandhuwuré simpul
-iku ing cabang kang padha. Aturan pangambakan cabang kanggo sistem tableau klasik \Log{Tc} kapacak ing
+diambakaké nganggo aturan-aturan pangambakan cabang, kang
+nambah simpul ing cabang kang padha utawa nambah rong
+simpul sedulur ing sangisoré, lan mecah cabang iku
+dadi rong cabang anyar. Aturan-aturan iku bisa ditrapaké marang
+!!{formula} mawa tandha endi waé ing sandhuwuré simpul
+iku ing cabang kang padha. Aturan pangambakan cabang kanggo sistem tableau klasik \Log{Tc} diwènèhaké ing
 \olref{tab:Tc}.
 
 \subfile{rules-Tc}
 
-Kaya kang katon, aturan-aturan mau padha karo aturan
-\Log{G3c} kang diwalik arahé. Tandha $\True$
-lan $\False$ nuduhaké yèn !!a{formula} dadi
+Kaya kang bisa sampeyan deleng, aturan-aturan mau ora liya aturan
+\Log{G3c} kang diwalik ndhuwur dadi ngisor, lan tandha $\True$
+lan $\False$ nuduhaké apa !!a{formula} dadi
 formula utama ing sisih kiwa utawa tengen
-sekuen, kanthi urutan mau.
+sekuen, miturut urutané.
 
 Cabang tableau diarani \emph{katutup} yèn ngemot
 $\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$
 bebarengan, utawa yèn ngemot $\sFmla{\True}{\lfalse}$.
 Yèn saben cabang katutup, tableau
-sakabèhé diarani katutup. Tuladhané, iki tableau
+sakabèhé kita arani katutup. Tuladhané, iki tableau
 katutup kanggo $!A \lor (!B \land !C) \Sequent
-(!A \lor !B) \land (!A \lor !C)$, kang diwiwiti
-saka $\sFmla{\True}{!A \lor (!B \land !C)}$
+(!A \lor !B) \land (!A \lor !C)$, yaiku kang diwiwiti
+nganggo $\sFmla{\True}{!A \lor (!B \land !C)}$
 lan $\sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}$:
 \begin{maxwidth}
 \begin{tableau}{}
@@ -122,54 +122,53 @@ lan $\sFmla{\False}{(!A \lor !B) \land (!A \lor !C)}$:
 \end{maxwidth}
 
 Tandha cènthang nuduhaké yèn aturan kang cocog wis
-ditrapaké marang !!a{formula} ing kabèh cabang
-sangisoré. Simbol $\otimes$ nuduhaké cabang katutup.
+ditrapaké marang !!a{formula} ing kabèh cabang ing
+sangisoré. Simbol $\otimes$ nuduhaké yèn sawijining cabang iku katutup.
 Nomer larik ing sawisé aturan nuduhaké !!{formula}s
-mawa tandha kang ditrapi aturan iku (yaiku
+mawa tandha endi kang ditrapi aturan iku (yaiku
 !!{formula} ing cabang kang padha lan ing larik
 kang dituduhaké).
 
 Panelusuran bukti gampang ing tableau. Kita ngasilaké
 tableau tahap demi tahap. Ing tahap~$0$,
 tulis !!{formula}s wiwitan ing pérangan paling dhuwur.
-Ing tahap~$n+1$, tindakna iki tumrap saben simpul godhong.
-Golèkana formula nonatomik mawa tandha kapisan (paling dhuwur) kang
-durung dicènthang lan ora awujud $\sFmla{\True}{\lforall}$ utawa
+Ing tahap~$n+1$, tindakna prakara iki tumrap saben simpul godhong: goleki formula nonatomik mawa tandha kapisan (paling dhuwur) kang
+durung dicènthang lan kang wujudé dudu $\sFmla{\True}{\lforall}$ utawa
 $\sFmla{\False}{\lexists}$. Trapna aturan pangambakan cabang marang formula iku. Sawisé aturan ditrapaké ing saben cabang kang
 ngemot formula mawa tandha iku, cènthangen formula mau. (Tuladha ing
 ndhuwur diasilaké nganggo algoritma iki.)
 
-!!{formula}s mawa tandha kang awujud
+!!{formula}s mawa tandha kang wujudé
 $\sFmla{\True}{\lforall}$ lan
 $\sFmla{\False}{\lexists}$ ora tau dicènthang, mula
-kudu ditangani kanthi cara mligi. Yèn ana, kita
+kudu kita tangani kanthi cara mligi. Yèn ana, kita
 kudu njamin yèn aturan $\TRule{\True}{\forall}$
 lan $\TRule{\False}{\lexists}$ pungkasané ditrapaké
-kanggo kabèh terma kang cocog. Iki bisa dijamin,
+kanggo kabèh terma kang bisa dienggo. Iki bisa dijamin,
 tuladhané, kanthi ngetrapaké aturan mau ing saben
 tahap marang kabèh formula kaya mangkono ing saben cabang
-(sawisé ngurusi !!{formula} mawa tandha paling dhuwur kang ora
-awujud mangkono). Terma~$t$
+(sawisé ngurusi !!{formula} mawa tandha paling dhuwur kang
+wujudé ora mangkono). Terma~$t$
 kang dienggo yaiku terma kapisan~$t$ kang bisa
-dibangun saka !!{constant}s kang wis katon ing
+dibangun saka !!{constant}s kang wis ana ing
 cabang (utawa $\Obj c_0$ yèn ora ana !!{constant})
-lan !!{function}s kang katon ing !!{formula}s
-wiwitan, lan kang !!{formula} mawa tandha cocog,
+lan !!{function}s kang ana ing !!{formula}s
+wiwitan, lan kang duwé sipat yèn !!{formula} mawa tandha kang cocog,
 $\sFmla{\True}{!B(t)}$ utawa~$\sFmla{\False}{!B(t)}$,
-durung katon ing cabang.
+durung ana ing cabang.
 
-Yèn panelusuran iki ora ngasilaké tableau katutup,
-ana cabang kabuka winates kang kabèh !!{formula}s
-nonatomik wis dicènthang, kajaba kang awujud $\sFmla{\True}{\lforall}$
+Yèn panelusuran bukti iki ora ngasilaké tableau katutup,
+mesthi salah siji: tableau iku ngemot cabang kabuka winates kang kabèh !!{formula}s
+nonatomik ing njeroné wis dicènthang, kajaba kang wujudé $\sFmla{\True}{\lforall}$
 lan $\sFmla{\False}{\lexists}$, kang wis ditrapaké marang saben
 terma kang cumawis, utawa panelusuran ngasilaké
-wit tanpa wates kanthi cabang winates ing saben
-simpul, kang mesthi nduwèni cabang tanpa wates.
-Kaya ing \olref[cpl]{sec}, kita bisa netepaké
+wit tanpa wates kang nyabang winates,
+kang mesthi ngemot cabang tanpa wates.
+Persis kaya ing \olref[cpl]{sec}, kita bisa netepaké
 !!a{structure}~$\Struct{M}$ saéngga yèn
-$\sFmla{\True}{!A}$ katon ing cabang, mula
+$\sFmla{\True}{!A}$ ana ing cabang, mula
 $\Sat{M}{!A}$, lan yèn $\sFmla{\False}{!A}$
-katon, mula $\Sat/{M}{!A}$. (Jupuk $\Theta =
+ana, mula $\Sat/{M}{!A}$. (Jupuk $\Theta =
 \Setabs{!A}{\sFmla{\True}{!A} \text{ ing cabang}}$
 lan $\Xi =
 \Setabs{!A}{\sFmla{\False}{!A} \text{ ing cabang}}$.)
@@ -178,8 +177,8 @@ Tableau kang diasilaké déning cara panelusuran bukti iki gampang
 diterjemahaké dadi bukti \Log{G3c} kanthi mènèhi sekuen marang
 saben simpul. Yèn formula-formula wiwitan cocog karo sekuen
 $\Gamma \Sequent \Delta$, wènèhana labèl $\Gamma \Sequent \Delta$
-marang saben formula wiwitan. Yèn cabang diambakaké kanthi ngetrapaké aturan pangambakan cabang marang !!{formula} mawa tandha
-$\sFmla{\True}{!A}$, godhongé diwènèhi labèl $!A, \Pi \Sequent \Lambda$,
+ing saben formula wiwitan. Yèn cabang diambakaké kanthi ngetrapaké aturan pangambakan cabang marang !!{formula} mawa tandha
+$\sFmla{\True}{!A}$, mula godhongé diwènèhi labèl $!A, \Pi \Sequent \Lambda$,
 lan yèn aturan iku ditrapaké marang !!{formula} mawa tandha
 $\sFmla{\False}{!A}$, godhongé diwènèhi labèl $\Pi \Sequent \Lambda, !A$.
 Ing panggonan tableau ngetrapaké aturan \TRule{\True}{\star},
@@ -189,9 +188,9 @@ formula utama). Ing panggonan tableau ngetrapaké aturan
 aturan iku sekuen kang dadi labèl simpul-simpul kang cocog kang
 ditambahaké ing tableau. Sawisé tableau katutup nganggo
 $\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$, labèl simpul godhong
-pungkasan awujud sekuen $!A, \Pi \Sequent \Lambda, !A$.
-Sawenèh simpul kang urut-urutan ing tableau bakal diwènèhi
-sekuen kang padha. Busaken rangkepané. Tuladhané, tableau ing
+pungkasan bakal awujud sekuen kang wujudé $!A, \Pi \Sequent \Lambda, !A$.
+Sawetara simpul kang urut-urutan ing tableau bakal diwènèhi
+sekuen kang padha; busaken rangkepané. Tuladhané, tableau ing
 ndhuwur diterjemahaké dadi !!{proof} iki:
 
 \begin{maxwidth}

@@ -14,12 +14,12 @@
 
 \begin{explain}
 Sawijining sistem !!{derivation}, kayata deduksi alami, iku \emph{sahih} yèn
-ora bisa !!{derive} bab kang sejatiné ora ndhèrèk. Mula kasahihan iku
-sawijining sipat kaslametan kang dijamin kanggo sistem
+ora bisa !!{derive} bab kang sejatiné ora kadudut. Mula kasahihan iku
+sawijining jinis sipat kaslametan kang dijamin kanggo sistem
 !!{derivation}. Gumantung marang sipat teoretis-bukti kang dirembug,
 kita kepéngin ngerti, upamané, yèn
 \begin{enumerate}
-\item saben !!{derivable} !!{sentence} iku
+\item saben !!{sentence} kang !!{derivable} iku
   \iftag{FOL}{valid}{tautologi};
 \item yèn !!a{sentence} !!{derivable} saka ukara-ukara liyané,
   ukara iku uga dadi akibaté;
@@ -28,7 +28,7 @@ kita kepéngin ngerti, upamané, yèn
 \end{enumerate}
 Iki sipat-sipat wigati saka sawijining sistem !!{derivation}. Yèn salah sijiné
 ora lumaku, sistem !!{derivation} kasebut cacad---sistem iku bakal
-!!{derive} kakèhan. Mula, netepaké kasahihan sistem !!{derivation}
+!!{derive} kakèhan. Mula, mbuktèkaké kasahihan sistem !!{derivation}
 iku wigati banget.
 \end{explain}
 
@@ -55,13 +55,13 @@ Saiki kanggo langkah induktif. Upamana $\delta$ ngemot~$n$ inferènsi.
 Premis siji utawa luwih saka inferènsi paling ngisor iku !!{derive}d
 nganggo sub-!!{derivation}s kang saben-sabené ngemot inferènsi kurang
 saka~$n$. Kita nganggep hipotesis induksi: premis-premis saka
-inferènsi paling ngisor ndhèrèk saka asumsi-asumsi !!{undischarged} ing
-sub-!!{derivation}s kang mungkasi ing premis kasebut. Kita kudu
-nuduhaké yèn kesimpulan~$!A$ ndhèrèk saka asumsi-asumsi !!{undischarged} ing
+inferènsi paling ngisor kadudut saka asumsi-asumsi !!{undischarged} ing
+sub-!!{derivation}s kang pungkasané premis-premis kasebut. Kita kudu
+nuduhaké yèn kesimpulan~$!A$ kadudut saka asumsi-asumsi !!{undischarged} ing
 bukti sakabèhé.
 
 Kita mbédakaké kasus adhedhasar jinis inferènsi paling ngisor. Sepisan,
-kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
+kita nimbang inferènsi-inferènsi kang bisa ana kanthi siji premis waé.
 
 \begin{enumerate}
 \item Upamana inferènsi pungkasan iku \Intro{\lnot}:
@@ -73,21 +73,21 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
     \DischargeRule{\Intro{\lnot}}{n}
     \UnaryInfC{$\lnot !A$}
   \end{prooftree}
-  Miturut hipotesis induksi, $\lfalse$ ndhèrèk saka asumsi-asumsi
-  !!{undischarged} $\Gamma \cup \{!A\}$ ing~$\delta_1$. Nimbang
+  Miturut hipotesis induksi, $\lfalse$ kadudut saka asumsi-asumsi
+  !!{undischarged} $\Gamma \cup \{!A\}$ ing~$\delta_1$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
-  Kita kudu nuduhaké yèn, yèn
+  Kita kudu nuduhaké yèn manawa
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mula
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$. Kanggo reductio,
   upamana $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, nanging
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lnot !A}$, yaiku
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Iki bakal ateges yèn
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma \cup \{!A\}}$. Iki
-  mbantah hipotesis induksi kita. Dadi,
+  cengkah karo hipotesis induksi kita. Dadi,
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\lnot !A}$.
 
 \item Inferènsi pungkasan iku \Elim{\land}: Ana rong varian: $!A$
-  utawa $!B$ bisa diturunaké saka premis $!A \land !B$. Nimbang kasus
+  utawa $!B$ bisa diturunaké saka premis $!A \land !B$. Gatèkna kasus
   kapisan. !!{derivation}~$\delta$ katon kaya mangkéné:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
@@ -96,10 +96,10 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
     \RightLabel{\Elim{\land}}
     \UnaryInfC{$!A$}
   \end{prooftree}
-  Miturut hipotesis induksi, $!A \land !B$ ndhèrèk saka asumsi-asumsi
-  !!{undischarged}~$\Gamma$ ing~$\delta_1$. Nimbang
+  Miturut hipotesis induksi, $!A \land !B$ kadudut saka asumsi-asumsi
+  !!{undischarged}~$\Gamma$ ing~$\delta_1$. Gatèkna
   !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}. Kita kudu
-  nuduhaké yèn, yèn $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mula
+  nuduhaké yèn manawa $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mula
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Upamana
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Miturut hipotesis induksi
   kita ($\Gamma \Entails !A \land !B$), kita ngerti yèn
@@ -107,11 +107,11 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$ yèn lan mung yèn
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ lan
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. (Kasus nalika $!B$
-  diturunaké saka $!A \land !B$ ditangani kanthi cara kang padha.)
+  diturunaké saka $!A \land !B$ ditangani kanthi cara kang mèmper.)
 
 \item Inferènsi pungkasan iku \Intro{\lor}: Ana rong varian: $!A
   \lor !B$ bisa diturunaké saka premis~$!A$ utawa premis~$!B$.
-  Nimbang kasus kapisan. !!{derivation} kasebut awujud
+  Gatèkna kasus kapisan. !!{derivation} kasebut awujud
   \begin{prooftree}
     \AxiomC{$\Gamma$}
     \RightLabel{$\delta_1$}
@@ -119,17 +119,17 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
     \RightLabel{\Intro{\lor}}
     \UnaryInfC{$!A \lor !B$}
   \end{prooftree}
-  Miturut hipotesis induksi, $!A$ ndhèrèk saka asumsi-asumsi
-  !!{undischarged}~$\Gamma$ ing~$\delta_1$. Nimbang
+  Miturut hipotesis induksi, $!A$ kadudut saka asumsi-asumsi
+  !!{undischarged}~$\Gamma$ ing~$\delta_1$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
-  Kita kudu nuduhaké yèn, yèn
+  Kita kudu nuduhaké yèn manawa
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mula
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$. Upamana
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$; banjur
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$ amarga $\Gamma \Entails !A$
   (hipotesis induksi). Mula uga mesthi
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lor !B}$. (Kasus nalika $!A
-  \lor !B$ diturunaké saka~$!B$ ditangani kanthi cara kang padha.)
+  \lor !B$ diturunaké saka~$!B$ ditangani kanthi cara kang mèmper.)
 
 \item Inferènsi pungkasan iku \Intro{\lif}: $!A \lif !B$
   diturunaké saka subbukti kanthi asumsi~$!A$
@@ -141,9 +141,9 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
     \DischargeRule{\Intro{\lif}}{n}
     \UnaryInfC{$!A \lif !B$}
   \end{prooftree}
-  Miturut hipotesis induksi, $!B$ ndhèrèk saka asumsi-asumsi
+  Miturut hipotesis induksi, $!B$ kadudut saka asumsi-asumsi
   !!{undischarged} ing~$\delta_1$, yaiku $\Gamma \cup \{!A\}
-  \Entails !B$. Nimbang
+  \Entails !B$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
   Asumsi-asumsi !!{undischarged} ing~$\delta$ mung $\Gamma$, amarga
   $!A$ dibubaraké ing inferènsi pungkasan. Dadi kita kudu nuduhaké yèn
@@ -159,7 +159,7 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
   $\Gamma \Entails !A \lif !B$.
 
 \item Inferènsi pungkasan iku \FalseInt: Ing kéné, $\delta$
-  mungkasi nganggo
+  pungkasané mangkéné:
   \begin{prooftree}
     \AxiomC{$\Gamma$}
     \RightLabel{$\delta_1$}
@@ -173,7 +173,7 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
     $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$ lan
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A}$. Nanging kita tansah duwé
     $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{\lfalse}$, mula iki bakal ateges
-    yèn $\Gamma \Entails/ \lfalse$, kang mbantah hipotesis induksi.
+    yèn $\Gamma \Entails/ \lfalse$, kang cengkah karo hipotesis induksi.
 
 \item Inferènsi pungkasan iku \FalseCl: Gladhèn.
 
@@ -187,8 +187,8 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
     \RightLabel{\Intro{\lforall}}
     \UnaryInfC{$\lforall[x][!A(x)]$}
   \end{prooftree}
-  Miturut hipotesis induksi, premis $!A(a)$ iku akibat saka asumsi-asumsi !!{undischarged} $\Gamma$. Nimbang sawijining struktur,
-  $\Struct{M}$, kang $\Sat{M}{\Gamma}$. Kita kudu nuduhaké yèn
+  Miturut hipotesis induksi, premis $!A(a)$ iku akibat saka asumsi-asumsi !!{undischarged} $\Gamma$. Gatèkna sawijining struktur,
+  $\Struct{M}$, kanthi $\Sat{M}{\Gamma}$. Kita kudu nuduhaké yèn
   $\Sat{M}{\lforall[x][!A(x)]}$. Amarga $\lforall[x][!A(x)]$ iku
   !!a{sentence}, iki ateges kita kudu nuduhaké yèn kanggo saben
   pangaji variabèl~$s$, $\Sat{M}{!A(x)}[s]$
@@ -206,7 +206,7 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
   (élinga yèn $!A(a)$ iku mung $\Subst{!A(x)}{a}{x}$). Mula
   $\Sat{M'}{!A(x)}[s]$. Amarga $a$ ora muncul ing~$!A(x)$, miturut
   \olref[syn][ext]{prop:extensionality}, $\Sat{M}{!A(x)}[s]$. Nanging
-  $s$ iku pangaji variabèl sawenang-wenang, mula
+  $s$ iku sembarang pangaji variabèl, mula
   $\Sat{M}{\lforall[x][!A(x)]}$.
 
 \item Inferènsi pungkasan iku \Intro{\lexists}: Gladhèn.
@@ -215,7 +215,7 @@ kita nimbang inferènsi-inferènsi kang mung duwé siji premis.
 }{}
 \end{enumerate}
 
-Saiki kita nimbang inferènsi-inferènsi kang bisa duwé sawetara premis:
+Saiki kita nimbang inferènsi-inferènsi kang bisa ana kanthi sawetara premis:
 \Elim{\lor}, \Intro{\land},
 \iftag{FOL}{\Elim{\lif}, lan \Elim{\lexists}}{lan \Elim{\lif}}.
 \begin{enumerate}
@@ -232,12 +232,12 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa duwé sawetara premis:
     \RightLabel{\Intro{\land}}
     \BinaryInfC{$!A \land !B$}
   \end{prooftree}
-  Miturut hipotesis induksi, $!A$ ndhèrèk saka asumsi-asumsi
-  !!{undischarged}~$\Gamma_1$ ing~$\delta_1$, lan $!B$ ndhèrèk saka
+  Miturut hipotesis induksi, $!A$ kadudut saka asumsi-asumsi
+  !!{undischarged}~$\Gamma_1$ ing~$\delta_1$, lan $!B$ kadudut saka
   asumsi-asumsi !!{undischarged}~$\Gamma_2$ ing~$\delta_2$. Asumsi-asumsi
   !!{undischarged} ing~$\delta$ yaiku $\Gamma_1 \cup \Gamma_2$, mula
   kita kudu nuduhaké yèn $\Gamma_1 \cup \Gamma_2 \Entails !A \land
-  !B$. Nimbang
+  !B$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}
   kanthi $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$.
   Amarga $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1}$, mesthi
@@ -262,11 +262,11 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa duwé sawetara premis:
     \RightLabel{\Elim{\lif}}
     \BinaryInfC{$!B$}
   \end{prooftree}
-  Miturut hipotesis induksi, $!A \lif !B$ ndhèrèk saka asumsi-asumsi
-  !!{undischarged}~$\Gamma_1$ ing~$\delta_1$, lan $!A$ ndhèrèk saka
-  asumsi-asumsi !!{undischarged}~$\Gamma_2$ ing~$\delta_2$. Nimbang
+  Miturut hipotesis induksi, $!A \lif !B$ kadudut saka asumsi-asumsi
+  !!{undischarged}~$\Gamma_1$ ing~$\delta_1$, lan $!A$ kadudut saka
+  asumsi-asumsi !!{undischarged}~$\Gamma_2$ ing~$\delta_2$. Gatèkna
   \iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}.
-  Kita kudu nuduhaké yèn, yèn
+  Kita kudu nuduhaké yèn manawa
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$, mula
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$. Upamana
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma_1 \cup \Gamma_2}$. Amarga
@@ -276,7 +276,7 @@ Saiki kita nimbang inferènsi-inferènsi kang bisa duwé sawetara premis:
   Iki ateges $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!B}$ (amarga yèn
   $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!B}$, awit
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$, kita bakal duwé
-  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$, kang mbantah
+  $\iftag{FOL}{\Sat/{M}}{\pSat/{v}}{!A \lif !B}$, kang cengkah karo
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \lif !B}$).
 
 \item Inferènsi pungkasan iku \Elim{\lnot}: Gladhèn.

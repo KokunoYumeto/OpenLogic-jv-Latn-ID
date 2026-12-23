@@ -10,60 +10,59 @@
 
 \olsection{Kelengkapan}
 
-Saiki kita nuduhaké yèn algoritma panelusuran bukti bisa
-dipercaya: yèn algoritma mandheg tanpa asil utawa ora tau
+Saiki kita nuduhaké yèn algoritma panelusuran bukti iku mesthi kasil, yaiku yèn algoritma mandheg tanpa asil utawa ora tau
 mandheg, ora ana !!{proof} tumrap sekuen wiwitan
-$\Gamma \Sequent \Delta$. Kanggo kuwi, kita netepaké
+$\Gamma \Sequent \Delta$. Kanggo iku, kita netepaké
 !!a{structure}~$\Struct M$ saéngga kanggo saben $!A \in \Gamma$,
 $\Sat{M}{!A}$, lan kanggo saben~$!A \in \Delta$,
-$\Sat/{M}{!A}$. Tegesé, kabèh !!{formula}s ing~$\Gamma$
+$\Sat/{M}{!A}$. Kanthi tembung liya, kabèh !!{formula}s ing~$\Gamma$
 bener lan kabèh !!{formula}s ing~$\Delta$ salah
-ing~$\Struct M$; mula $\Gamma \Sequent \Delta$ ora valid.
+ing~$\Struct M$, yaiku $\Gamma \Sequent \Delta$ ora valid.
 Amarga \Log{G3c} sahih, $\Gamma \Sequent \Delta$ ora nduwèni
 !!{proof}.
 
 Kita netepaké $\Struct{M}$ saka pasangan $\Theta, \Xi$
 kang isiné !!{formula}s lan himpunan~$C$ kang isiné
-!!{constant}s. $\Theta, \Xi$, lan~$C$ dijupuk saka
-\emph{cabang gagal} ing panelusuran bukti kang gagal
+!!{constant}s. $\Theta, \Xi$, lan~$C$ kita olèh saka
+\emph{cabang gagal} saka lakuné panelusuran bukti kang gagal
 (mandheg tanpa asil utawa ora tau mandheg). Cabang gagal
 iku rerangkèn saka sekuen $\Pi_n \Sequent \Lambda_n$ lan
-himpunan !!{constant}s~$C_n$, kanthi
-$\Pi_0 \Sequent \Lambda_0$ minangka sekuen pungkasan
+himpunan !!{constant}s~$C_n$, saéngga
+$\Pi_0 \Sequent \Lambda_0$ iku sekuen pungkasan
 $\Gamma \Sequent \Delta$, lan
-$\Pi_{n+1} \Sequent \Lambda_{n+1}$ minangka premis saka
+$\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku premis saka
 $\Pi_n \Sequent \Lambda_n$ kang diasilaké ing tahap~$n+1$
-nanging ora ditemokaké !!a{proof} déning algoritma.
+lan kang ora ditemokaké buktiné déning algoritma.
 Cetha yèn kanggo saben~$n$ mesthi ana premis kaya mangkono,
 amarga yèn ora, algoritma mesthi wis nemokaké !!a{proof}.
-Kita anggep $C_n$ minangka himpunan !!{constant}s kang
-gegayutan karo~$\Pi_n \Sequent \Delta_n$.
+Upamakna $C_n$ iku himpunan !!{constant}s kang
+digandhèngaké karo~$\Pi_n \Sequent \Delta_n$.
 
 Yèn algoritma mandheg tanpa asil ing sekuen paling dhuwur
-kang mung ngemot !!{formula}s atomik, cabang kang pungkasané
-ing sekuen iku dadi cabang gagal. Yèn algoritma ora tau
-mandheg, algoritma terus ngasilaké wit-witan kang saya
-gedhé. Wit-witan iku bisa dianggep minangka tahap-tahap
-pambangunan wit tanpa wates (wit kang kawangun sawisé
-algoritma lumaku tanpa wates). Wit iki nduwèni cabang
-winates ing saben simpul: saben simpul mung nduwèni siji
-utawa loro anak, yaiku sekuen kang langsung ana ing
-sandhuwuré. Miturut Lema K\H{o}nig, saben wit tanpa wates
-kang cabang saben simpulé winates mesthi nduwèni cabang
-tanpa wates. Cabang iki dadi cabang gagal yèn algoritma
+kang isiné mung !!{formula}s atomik, cabang kang pungkasané
+ana ing sekuen iku cabang gagal. Yèn algoritma ora tau
+mandheg, algoritma terus ngasilaké wit kang saya suwé saya
+gedhé. Wit-wit iku bisa sampeyan bayangaké minangka
+wit tanpa wates kang lagi tuwuh (yaiku wit kang bakal sampeyan duwèni sawisé
+algoritma nglakokaké langkah tanpa wates cacahé). Wit iku bakal dadi wit tanpa wates kang, nanging, nyabang
+winates (saben simpul mung nduwèni siji
+utawa loro anak---yaiku sekuen-sekuen kang langsung ana ing
+sandhuwuré). Miturut Lema K\H{o}nig, saben wit tanpa wates
+kang nyabang winates mesthi nduwèni cabang
+tanpa wates. Cabang tanpa wates kaya mangkono bakal dadi cabang gagal ing kasus nalika algoritma
 panelusuran lumaku salawasé.
 
 Yèn rerangkèn $\Pi_n \Sequent \Lambda_n$ lan $C_n$
-iku cabang gagal, tetepaké $\Theta = \bigcup_n \Pi_n$
+iku cabang gagal, upamakna $\Theta = \bigcup_n \Pi_n$
 lan $\Xi = \bigcup_n \Lambda_n$ (kanthi mbusak indèks lan
-munculé ganda !!{formula}s), sarta $C = \bigcup_n C_n$.
+munculé !!{formula}s kang luwih saka sepisan), lan $C = \bigcup_n C_n$.
 
 Saiki kita bisa netepaké~$\Struct{M}$.
 \begin{enumerate}
 \item Ranah $\Domain{M}$ yaiku himpunan terma kang bisa
-dibangun saka~$C$ lan !!{function}s ing~$\Gamma \Sequent \Delta$
-(yèn ana), nanging tanpa !!{variable}s.
-\item Yèn $c \in \Domain{M}$, $\Assign{c}{M} = c$.
+dibentuk saka~$C$ lan !!{function}s ing~$\Gamma \Sequent \Delta$,
+yèn ana, nanging tanpa !!{variable}s.
+\item Yèn $c \in \Domain{M}$, mula $\Assign{c}{M} = c$.
 \item Yèn $f$ iku !!{function} aritas~$m$ ing
 $\Gamma \Sequent \Delta$, lan $t_1$, \dots,
 $t_m \in \Domain{M}$, mula
@@ -73,11 +72,11 @@ $\Gamma \Sequent \Delta$, mula
 $\Assign{R}{M} = \Setabs{\tuple{t_1, \dots, t_m} \in
 \Domain{M}^n}{R(t_1, \dots, t_n) \in \Theta}$.
 \end{enumerate}
-$\Struct{M}$ iku \emph{modèl terma} amarga ranahé
-himpunan terma, lan !!{constant}s sarta !!{function}s
-ditafsiraké saéngga $\Value{t}{M} = t$. !!{formula}s
+$\Struct{M}$ iku \emph{modèl terma} ing teges yèn ranahé
+iku himpunan terma, lan !!{constant}s sarta !!{function}s
+ditafsiraké saéngga ana jaminan yèn $\Value{t}{M} = t$. !!{formula}s
 atomik ing~$\Theta$ digunakaké kanggo netepaké
-$\Assign{R}{M}$ saéngga $\Sat{M}{R(t_1, \dots, t_n)}$
+$\Assign{R}{M}$ saéngga ana jaminan yèn $\Sat{M}{R(t_1, \dots, t_n)}$
 yèn lan mung yèn $R(t_1, \dots, t_n) \in \Theta$.
 
 \begin{lem}\ollabel{lem:truth}
@@ -89,54 +88,54 @@ Kanggo saben $!A \in \Theta \cup \Xi$:
 \end{lem}
 
 \begin{proof}
-  Kanthi induksi miturut $\depth{!A}$.
+  Kanthi induksi tumrap $\depth{!A}$.
 
-Sepisan, anggep $!A$ atomik, yaiku $!A \ident \lfalse$
+Luwih dhisik, upamakna $!A$ iku atomik, yaiku mesthi salah siji: $!A \ident \lfalse$
 utawa $!A \ident R(t_1, \dots, t_m)$.
 
 Amarga $\Pi_n \Sequent \Lambda_n$ iku cabang gagal,
-ora ana $\Pi_n$ kang ngemot $\lfalse$ (yèn ana,
-$\Pi_n \Sequent \Lambda_n$ dadi aksioma).
+ora ana $\Pi_n$ kang bisa ngemot $\lfalse$ (yèn ana,
+$\Pi_n \Sequent \Lambda_n$ mesthi iku aksioma).
 $\Sat{M}{R(t_1, \dots, t_m)}$
 yèn lan mung yèn $R(t_1, \dots, t_m) \in \Theta$
 miturut definisi~$\Struct{M}$.
-Saka loro prakara iki, yèn $!A \in \Theta$,
+Yèn digabung, kita olèh: yèn $!A \in \Theta$,
 mula $\Sat{M}{!A}$.
 
 Yèn $!A$ atomik lan $!A \in \Pi_n$, mula
-$!A \in \Pi_{n+1}$; yèn $!A \in \Lambda_n$, mula
-$!A \in \Lambda_{n+1}$. (Iki manut cara algoritma
-panelusuran bukti ngasilaké sekuen panerus.) Mula,
-yèn $!A \in \Theta \cap \Xi$, ana~$n$ saéngga
-$!A \in \Pi_n \cap \Lambda_n$. Iki ndadèkaké
-$\Pi_n \Sequent \Lambda_n$ aksioma, padahal cabang gagal
+$!A \in \Pi_{n+1}$, lan yèn $!A \in \Lambda_n$, mula
+$!A \in \Lambda_{n+1}$. (Iki kadudut saka cara algoritma
+panelusuran bukti ngasilaké sekuen-sekuen panerus.) Mula,
+yèn $!A \in \Theta \cap \Xi$, mula ana~$n$ kanthi
+$!A \in \Pi_n \cap \Lambda_n$. Iki ateges
+$\Pi_n \Sequent \Lambda_n$ iku aksioma, lan cabang gagal
 ora bisa ngemot aksioma. Dadi,
 $!A \notin \Theta \cap \Xi$ kanggo~$!A$ atomik
 miturut konstruksi. Akibaté,
 yèn $!A \in \Xi$, mula $!A \notin \Theta$.
-Mula, yèn $!A \in \Xi$, iki ateges $\Sat/{M}{!A}$
+Iki ngakibataké yèn manawa $!A \in \Xi$, mula $\Sat/{M}{!A}$
 miturut definisi~$\Struct{M}$.
 
-Kanggo langkah induksi, anggep (1) lan (2) lumaku tumrap
-kabèh !!{formula}s kang !!{depth} luwih cilik tinimbang~$!A$.
+Kanggo langkah induksi, upamakna (1) lan (2) lumaku tumrap
+kabèh !!{formula}s kang jeroné luwih cilik tinimbang~$!A$.
 Kita mbuktèkaké (1) lan (2) tumrap $!A$ kanthi mbédakaké
-kasus-kasusé.
+kasus-kasus.
 
-Gatèkna dhisik yèn $!A^i$ katon ing $\Pi_n \Sequent \Lambda_n$,
-mula $!A^i$ uga katon ing $\Pi_{n+1} \Sequent \Lambda_{n+1}$,
+Luwih dhisik gatèkna yèn manawa $!A^i$ ana ing $\Pi_n \Sequent \Lambda_n$,
+mula $!A^i$ uga ana ing $\Pi_{n+1} \Sequent \Lambda_{n+1}$,
 kajaba yèn $i$ iku indèks paling cilik ing $\Pi_n \Sequent \Lambda_n$.
 Amarga indèks paling cilik mundhak ing sekuen-sekuen paling dhuwur
 kang ditambahaké ing saben tahap, pungkasané kita tekan
 $\Pi_n \Sequent \Lambda_n$ kang ngemot $!A^i$ lan $i$ iku
 indèks paling cilik. Ing tahap $n+1$ algoritma ngreduksi~$!A^i$.
-Tegesé, yèn $!A \in \Theta$, mula kanggo sawijiné $n$,
+Kanthi tembung liya, yèn $!A \in \Theta$, mula kanggo sawijining $n$,
 $\Pi_n = \Pi_n', !A^i$ lan $i$ iku indèks paling cilik.
-Lan yèn $!A \in \Xi$, mula kanggo sawijiné $n$,
+Lan yèn $!A \in \Xi$, mula kanggo sawijining $n$,
 $\Lambda_n = \Lambda_n', !A^i$ lan $i$ iku indèks paling cilik.
 
 \begin{enumerate}
   \item $!A \in \Theta$ lan $!A \ident !B \land !C$.
-  Mula kanggo sawijiné $n$,
+  Mula kanggo sawijining $n$,
   $\Pi_n = \Pi_n', (!B \land !C)^i$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku premis
   kang cocog saka~\LeftR{\land}, yaiku
@@ -147,87 +146,86 @@ $\Lambda_n = \Lambda_n', !A^i$ lan $i$ iku indèks paling cilik.
   $\Sat{M}{!B \land !C}$.
 
   \item $!A \in \Xi$ lan $!A \ident !B \land !C$.
-  Mula kanggo sawijiné $n$,
+  Mula kanggo sawijining $n$,
   $\Lambda_n = \Lambda_n', !B \land !C$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku salah siji
   saka rong premis~\RightR{\land} kang kesimpulané
   $\Pi_n \Sequent \Lambda'_n, !B \land !C$, yaiku
   $\Lambda_{n+1} = \Lambda_n', !B^k$ utawa
   $\Lambda_{n+1} = \Lambda_n', !C^k$.
-  Akibaté, $!B \in \Xi$ utawa $!C \in \Xi$.
-  Miturut hipotesis induksi, $\Sat/{M}{!B}$ utawa
+  Akibaté, mesthi $!B \in \Xi$ utawa $!C \in \Xi$.
+  Miturut hipotesis induksi, mesthi $\Sat/{M}{!B}$ utawa
   $\Sat/{M}{!C}$. Saka definisi $\Sat{M}{}$,
   kita olèh $\Sat/{M}{!B \land !C}$.
   
-  \item Kasus $!A \ident \lnot !B$,
+  \item Kasus nalika $!A \ident \lnot !B$,
   $!A \ident !B \lor !C$, lan
-  $!A \ident !B \lif !C$ padha carané lan
-  dipasrahaké dadi gladhèn.
+  $!A \ident !B \lif !C$ mèmper lan
+  kita tinggal minangka gladhèn.
 
   \item $!A \in \Theta$ lan
-  $!A \ident \lexists[x][!B(x)]$. Mula kanggo sawijiné
+  $!A \ident \lexists[x][!B(x)]$. Mula kanggo sawijining
   $n$, $\Pi_n = \Pi_n', \lexists[x][!B(x)]^i$.
   $\Pi_{n+1} \Sequent \Lambda_{n+1}$ iku premis
   kang cocog saka~\LeftR{\lexists}, yaiku
-  $\Pi_{n+1} = \Pi_n', !B(c)^k$ kanggo sawijiné~$c$.
+  $\Pi_{n+1} = \Pi_n', !B(c)^k$ kanggo sawijining~$c$.
   Akibaté, $!B(c) \in \Theta$ lan~$c \in C$.
   Miturut hipotesis induksi, $\Sat{M}{!B(c)}$.
   Saka definisi $\Sat{M}{}$, kita olèh
   $\Sat{M}{\lexists[x][!B(x)]}$.
 
   \item $!A \in \Xi$ lan
-  $!A \ident \lexists[x][!B(x)]$. Mula kanggo sawijiné
+  $!A \ident \lexists[x][!B(x)]$. Mula kanggo sawijining
   $n$, $\Lambda_n = \Lambda_n', \lexists[x][!B(x)]^i$.
-  Saben $\lexists[x][!B(x)]$ direduksi,
+  Amarga saben-saben $\lexists[x][!B(x)]$ direduksi,
   $\lexists[x][!B(x)]$ tetep ana ing sisih tengen sekuen
-  premis kanthi indèks anyar. Mula, yèn formula iku ana
-  ing sisih tengen cabang gagal,
-  $\lexists[x][!B(x)]$ direduksi tanpa wates ing sisih
-  tengen. Saben terma $t \in \Domain{M}$ pungkasané dadi
+  premis kanthi indèks anyar,
+  $\lexists[x][!B(x)]$ direduksi tanpa wates cacahé ing sisih
+  tengen ing cabang gagal, yèn formula iku ana ing kono. Saben terma $t \in \Domain{M}$ pungkasané dadi
   ``terma kapisan kang mung ngemot konstanta ing~$C_n$
-  lan durung digunakaké ing reduksi tengen
-  $\lexists[x][!B(x)]$'' ing cabang gagal. Mula,
+  kang durung dienggo ing reduksi
+  $\lexists[x][!B(x)]$ ing sisih tengen'' ing cabang gagal. Mula,
   kanggo saben $t \in \Domain{M}$,
-  $!B(t) \in \Lambda_n$ kanggo sawijiné~$n$,
+  $!B(t) \in \Lambda_n$ kanggo sawijining~$n$,
   lan akibaté $!B(t) \in \Xi$.
   Miturut hipotesis induksi, $\Sat/{M}{!B(t)}$
   kanggo saben $t \in \Domain{M}$. Saka definisi
   $\Sat{M}{}$, kita olèh
   $\Sat/{M}{\lexists[x][!B(x)]}$.
 
-  \item Kasus $!A \ident \lforall[x][!B(x)]$
-  padha carané lan dipasrahaké dadi gladhèn.
+  \item Kasus nalika $!A \ident \lforall[x][!B(x)]$
+  mèmper lan kita tinggal minangka gladhèn.
 \end{enumerate}
 \end{proof}
 
 \begin{cor}\ollabel{cor:complete} Algoritma panelusuran bukti
 kanggo \Log{G3c} jangkep: yèn mandheg tanpa asil utawa
 ora tau mandheg, sekuen wiwitan
-$\Gamma \Sequent \Delta$ ora valid, mula ora nduwèni
+$\Gamma \Sequent \Delta$ ora valid, lan mula ora nduwèni
 !!{proof}.
 \end{cor}
 
 \begin{proof}
   Yèn algoritma mandheg tanpa asil utawa ora tau mandheg,
-  ana cabang gagal kang bisa dadi dhasar netepaké
+  ana cabang gagal kang bisa dienggo kanggo netepaké
   $\Struct{M}$. Miturut \olref{lem:truth}, kanggo
   saben $!A \in \Gamma$, $\Sat{M}{!A}$, lan kanggo
   saben $!A \in \Delta$, $\Sat/{M}{!A}$.
   (Élinga yèn $\Pi_0 = \Gamma$ lan $\Lambda_0 =
   \Delta$, mula $\Gamma \subseteq \Theta$ lan
   $\Delta \subseteq \Xi$.) Dadi
-  $\Gamma \Sequent \Delta$ ora valid. Amarga
-  \Log{G3c} sahih, $\Gamma \Sequent \Delta$
+  $\Gamma \Sequent \Delta$ ora valid. Miturut kasahihan
+  \Log{G3c}, $\Gamma \Sequent \Delta$
   ora nduwèni !!{proof}.
 \end{proof}
 
 \begin{cor}
-\Log{G3c} jangkep: yèn $\Gamma \Sequent \Delta$ valid,
+\Log{G3c} jangkep: yèn $\Gamma \Sequent \Delta$ valid, mula
 $\Log{G3c} \Proves \Gamma \Sequent \Delta$.
 \end{cor}
 
 \begin{proof}
-  Kita mbuktèkaké kontraposisiné. Anggep
+  Kita mbuktèkaké kontraposisiné. Upamakna
   $\Log{G3c} \Proves/ \Gamma \Sequent \Delta$.
   Mula algoritma panelusuran bukti mesthi mandheg tanpa
   asil utawa ora tau mandheg, amarga ora ana !!{proof}

@@ -11,9 +11,9 @@
 \olsection{Definabilitas Bingkai}
 
 Sanajan implikasi kosok baliné \olref[acc]{thm:soundschemas}
-gagal, implikasi kasebut bener yèn ``modèl'' diganti ``bingkai'':
+gagal, implikasi kasebut lumaku yèn ``modèl'' diganti ``bingkai'':
 kanggo sipat kang ditliti ing \olref[acc]{thm:soundschemas},
-\emph{pancèn} bener yèn !!a{formula} valid ing sawijining
+\emph{pancèn} bener yèn manawa !!a{formula} valid ing sawijining
 \emph{bingkai}, mula relasi aksesibilitas bingkai iku nduwèni sipat
 kang cocog. Dadi, !!{formula}s kang ditliti \emph{ndefinisikaké}
 kelas bingkai kang nduwèni sipat kasebut.
@@ -25,7 +25,7 @@ kelas bingkai kang nduwèni sipat kasebut.
   bingkai kasebut.
 \end{defn}
 
-Saiki kita bakal netepaké asil definabilitas kang jangkep
+Saiki kita bakal mbuktèkaké asil definabilitas kang jangkep
 kanggo bingkai.
 
 \begin{thm}\ollabel{thm:fullCorrespondence}
@@ -42,7 +42,7 @@ bingkai~$\mModel{F}$, mula $\mModel{F}$ nduwèni sipat ing sisih kiwa.
     Upamané ora: mula $\mSat{M}{\Box !A}$ lan
     $\mSat/{M}{\Diamond !A}[w]$ kanggo sembarang~$!A$, kalebu~$p$.
     Nanging iki ateges $\mSat/{M}{\Box p \lif
-      \Diamond p}[w]$, kang mbantah asumsi yèn $\mModel{F}
+      \Diamond p}[w]$, kang cengkah karo asumsi yèn $\mModel{F}
     \Entails \Box p \lif \Diamond p$.
   \item Upamané \Ax{T} valid ing $\mModel{F}$, yaiku $\mModel{F} \Entails \Box
     p \lif p$. Pilih $w \in W$ minangka donya sembarang; kita kudu
@@ -51,7 +51,7 @@ bingkai~$\mModel{F}$, mula $\mModel{F}$ nduwèni sipat ing sisih kiwa.
     $V(q) = \emptyset$). Pilih $\mModel{M} = \tuple{W, R, V}$.
     Miturut konstruksi, kanggo saben $u$ kang nyukupi $Rwu$:
     $\mSat{M}{p}[u]$, mula $\mSat{M}{\Box p}[w]$. Nanging miturut
-    hipotesis, $\Box p \lif p$ bener ing~$w$, saéngga
+    asumsi, $\Box p \lif p$ bener ing~$w$, saéngga
     $\mSat{M}{p}[w]$; miturut definisi $V$ iki mung bisa yèn~$Rww$.
   \item Kita mbuktèkaké kontraposisiné: Upamané $\mModel{F}$ ora
     simètris, kita tuduhaké yèn \Ax{B}, yaiku $p \lif \Box\Diamond p$,
@@ -75,19 +75,19 @@ bingkai~$\mModel{F}$, mula $\mModel{F}$ nduwèni sipat ing sisih kiwa.
     lan mung yèn $Ruz$ (lan $V$ kanggo variabèl liyané dipilih
     sembarang). Pilih $\mModel{M} =\tuple{W, R, V}$. Miturut definisi
     $V$, $\mSat{M}{p}[z]$ kanggo kabèh $z$ kang nyukupi $Ruz$,
-    mula $\mSat{M}{\Box p}[u]$. Nanging miturut hipotesis \Ax{4},
+    mula $\mSat{M}{\Box p}[u]$. Nanging miturut asumsi \Ax{4},
     $\Box p \lif \Box \Box p$, bener ing $u$, saéngga
     $\mSat{M}{\Box \Box
       p}[u]$. Amarga $Ruv$ lan $Rvw$, kita duwé $\mSat{M}{p}[w]$;
     miturut definisi~$V$ iki mung bisa yèn $Ruw$, kaya kang dikarepaké.
   \item Kita nggunakaké kontraposisi kanthi nganggep bingkai
     $\mModel{F} = \tuple{W, R}$ ora Euklidean, lan nuduhaké yèn
-    bingkai iku mbantah~\Ax{5}, yaiku $\mModel{F} \Entails/ \Diamond p \lif
+    bingkai iku ndadèkaké~\Ax{5} salah, yaiku $\mModel{F} \Entails/ \Diamond p \lif
       \Box\Diamond p$. Upamané ana donya $u$, $v$, $w \in W$
     kang nyukupi $Rwu$ lan $Rwv$ nanging ora~$Ruv$. Temtokna $V$
     saéngga kanggo kabèh donya $z$, $z \in V(p)$ yèn lan mung yèn
     \emph{ora}~$Ruz$. Pilih $\mModel{M} =\tuple{W, R, V}$. Mula miturut
-    hipotesis $\mSat{M}{p}[v]$, lan amarga $Rwv$ uga
+    asumsi $\mSat{M}{p}[v]$, lan amarga $Rwv$ uga
     $\mSat{M}{\Diamond p}[w]$. Nanging ora ana donya $y$ kang
     nyukupi $Ruy$ lan $\mSat{M}{p}[y]$, mula $\mSat/{M}{\Diamond
       p}[u]$. Amarga $Rwu$, dadi $\mSat/{M}{\Box\Diamond
@@ -96,9 +96,9 @@ bingkai~$\mModel{F}$, mula $\mModel{F}$ nduwèni sipat ing sisih kiwa.
   \end{enumerate}
 \end{proof}
 
-Katon ana bédané bukti kanggo \Ax{D} lan
-kasus liyané: valuasi~$V$ ora kasebut. Sejatiné, kita mbuktèkaké yèn
-$\mSat{M}{\Ax{D}}$ mula $\mModel{M}$ serial. Dadi \Ax{D}
+Sampeyan bakal weruh ana bédané antarané bukti kanggo \Ax{D} lan
+kasus-kasus liyané: valuasi~$V$ ora kasebut. Sejatiné, kita mbuktèkaké yèn manawa
+$\mSat{M}{\Ax{D}}$, mula $\mModel{M}$ serial. Dadi \Ax{D}
 ndefinisikaké kelas \emph{modèl} serial, ora mung bingkai.
 
 \begin{cor}\ollabel{prop:D-serial}
@@ -122,7 +122,7 @@ ndefinisikaké kelas bingkai kang nduwèni sipat ing sisih kiwa.
 \begin{prob}
 Tuduhna manawa, yèn !!{formula} ing sisih tengen
 \olref[nml][frd][acc]{tab:anotherfive} valid ing bingkai~$\mModel{F}$,
-mula $\mModel{F}$ nduwèni sipat ing sisih kiwa. Kanggo iku, pilih
+mula $\mModel{F}$ nduwèni sipat ing sisih kiwa. Kanggo iku, gatèkna
 bingkai kang \emph{ora} nyukupi sipat ing sisih kiwa, banjur
 temtokna~$V$ kang cocog saéngga !!{formula} ing sisih tengen salah
 ing sawijining donya.
@@ -131,16 +131,16 @@ ing sawijining donya.
 \olref{thm:fullCorrespondence} uga nuduhaké yèn sipat-sipat
 iku bisa digabung: upamané, yèn \Ax{B} lan \Ax{4} loro-loroné valid
 ing~$\mModel{F}$, mula bingkai iku simètris lan transitif, lan
-sapanunggalané. Akèh logika modal wigati kang dicirèkaké minangka
+sapanunggalané. Akèh logika modal wigati kang dikarakterisasi minangka
 himpunan !!{formula}s kang valid ing kabèh bingkai kang nggabung
-sawetara sipat bingkai. Dadi, kita bisa nyirèkaké logika kasebut
+sawetara sipat bingkai. Dadi, kita bisa ngarakterisasi logika kasebut
 minangka himpunan !!{formula}s kang valid ing kabèh bingkai kang
 ndadèkaké !!{formula}s panentu sipat kasebut valid. Upamané, sistem
 klasik \Log{S4} yaiku himpunan kabèh !!{formula}s kang valid ing
-kabèh bingkai refleksif lan transitif, yaiku bingkai kang \Ax{T}
+kabèh bingkai refleksif lan transitif, yaiku bingkai ing ngendi \Ax{T}
 lan~\Ax{4} loro-loroné valid. \Log{S5} yaiku himpunan kabèh formula
 kang valid ing kabèh bingkai refleksif, simètris, lan Euklidean,
-yaiku bingkai kang \Ax{T}, \Ax{B}, lan \Ax{5} kabèh valid.
+yaiku bingkai ing ngendi \Ax{T}, \Ax{B}, lan \Ax{5} kabèh valid.
 
 Sesambungan logis antarané sipat-sipat $R$ lumrahé cocog
 karo sesambungan antarané !!{formula}s kang ndefinisikaké sipat-sipat
@@ -148,7 +148,7 @@ iku. Upamané, saben relasi refleksif iku serial; mula yèn \Ax{T}
 valid ing sawijining bingkai, \Ax{D} uga valid. (Gatèkna yèn
 sesambungan iki \emph{dudu} relasi akibat logis. Ora mesthi yèn
 $\mSat{M}{\Ax{T}}[w]$ banjur $\mSat{M}{\Ax{D}}[w]$.) Kita cathet
-sawetara sesambungan kaya mangkéné.
+sawetara sesambungan kaya mangkono.
 
 \begin{prop}\ollabel{prop:relation-facts}
   Upamané $R$ relasi binèr ing himpunan $W$; mula:

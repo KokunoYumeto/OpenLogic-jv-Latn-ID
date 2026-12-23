@@ -10,18 +10,18 @@
 
 \olsection{Deduksi Alami kanthi Sekuen}
 
-Kita nulis $\Gamma \Sequent !A$ yèn ana !!{derivation} deduksi alami
-kanthi $\Gamma$ minangka asumsi !!{undischarged}, lan $!A$ minangka
+Ayo kita nulis $\Gamma \Sequent !A$ yèn ana !!{derivation} deduksi alami
+kanthi $\Gamma$ minangka asumsi kang !!{undischarged}, lan $!A$ minangka
 kesimpulan; utawa $\Sequent !A$ yèn $\Gamma$ kosong.
 
 Kita nulis $\Gamma, !A_1, \dots, !A_n$ kanggo $\Gamma \cup \{!A_1,
 \dots, !A_n\}$, lan $\Gamma, \Delta$ kanggo $\Gamma \cup \Delta$.
 
 Gatèkna yèn nalika kita nduwèni $\Gamma \Sequent !A \land !A$, tegesé ana
-!!a{derivation} kanthi $\Gamma$ minangka asumsi !!{undischarged} lan
-$!A \land !A$ minangka !!{formula} pungkasan, kanthi ngetrapaké
-$\Elim{\land}$ ing ngisor, kita bisa ngasilaké !!a{derivation} kanthi
-asumsi !!{undischarged} kang padha lan $!A$ minangka kesimpulan.
+!!a{derivation} kanthi $\Gamma$ minangka asumsi kang !!{undischarged} lan
+$!A \land !A$ minangka !!{formula} pungkasan, mula kanthi ngetrapaké
+$\Elim{\land}$ ing pérangan ngisor, kita bisa olèh !!a{derivation} kanthi
+asumsi kang !!{undischarged} kang padha lan $!A$ minangka kesimpulan.
 Kanthi tembung liya, yèn $\Gamma \Sequent !A \land !B$, mula
 $\Gamma \Sequent !A$.
 \begin{prooftree}
@@ -33,24 +33,24 @@ $\Gamma \Sequent !A$.
   \RightLabel{$\Elim{\land}$}
   \UnaryInf$\Gamma \fCenter !B$
 \end{prooftree}
-Labèl $\Elim{\land}$ nuduhaké sesambungané karo aturan kanthi jeneng
-kang padha ing deduksi alami.
+Labèl $\Elim{\land}$ mènèhi pratandha ngenani sesambungané karo aturan kang jenengé
+padha ing deduksi alami.
 
-Semono uga, upamané kita nduwèni $\Gamma, !A \Sequent !B$, tegesé ana
-!!a{derivation} kanthi asumsi !!{undischarged} $\Gamma, !A$ lan
-!!{formula} pungkasan~$!B$. Yèn ngetrapaké aturan $\Intro{\lif}$, kita
-nduwèni !!a{derivation} kanthi $\Gamma$ minangka asumsi !!{undischarged}
+Mangkono uga, upamakna kita nduwèni $\Gamma, !A \Sequent !B$, tegesé ana
+!!a{derivation} kanthi asumsi kang !!{undischarged} $\Gamma, !A$ lan
+!!{formula} pungkasan~$!B$. Yèn kita ngetrapaké aturan $\Intro{\lif}$, kita
+nduwèni !!a{derivation} kanthi $\Gamma$ minangka asumsi kang !!{undischarged}
 lan $!A \lif !B$ minangka !!{formula} pungkasan, yaiku
-$\Gamma \Sequent !A \lif !B$. Gatèkna yèn iki nggawé !!{discharge}
-asumsi luwih cetha.
+$\Gamma \Sequent !A \lif !B$. Gatèkna carané iki ndadèkaké pambubaran
+asumsi luwih èksplisit.
 \begin{prooftree}
   \Axiom $\Gamma, !A \fCenter !B$
   \RightLabel{$\Intro{\lif}$}
   \UnaryInf $\Gamma \fCenter !A \lif !B$
 \end{prooftree}
 
-Kita bisa narik kesimpulan saka aturan liyané kanthi cara kang padha,
-kang diandharaké kaya mangkéné:
+Kita bisa narik kesimpulan saka aturan-aturan liyané kanthi cara kang padha,
+kang dirinci kaya mangkéné:
 \begin{gather*}
   \Axiom $\Gamma \fCenter !A$
   \Axiom $\Delta \fCenter !B$
@@ -99,7 +99,7 @@ kang diandharaké kaya mangkéné:
   \DisplayProof
 \end{gather*}
 
-Saben asumsi dhéwé iku !!a{derivation} saka $!A$ adhedhasar~$!A$, yaiku
+Asumsi apa waé iku dhéwé wis dadi !!a{derivation} kanggo $!A$ saka~$!A$, yaiku
 kita tansah nduwèni $!A \Sequent !A$.
 
 \begin{prooftree}
@@ -107,11 +107,11 @@ kita tansah nduwèni $!A \Sequent !A$.
   \UnaryInfC{$!A \fCenter !A$}
 \end{prooftree}
 
-Aturan iki bebarengan bisa dianggep kalkulus ngenani !!{derivation}s
-deduksi alami kang ana. Aturan iki uga bisa dianggep varian notasi
-deduksi alami, kanthi saben langkah nyathet ora mung !!{formula}
-kang !!{derive}, nanging uga asumsi !!{undischarged} kang dadi
-dhasar kanggo !!{derive} formula kasebut.
+Bebarengan, aturan-aturan iki bisa dianggep minangka kalkulus ngenani !!{derivation}s
+deduksi alami endi kang ana. Aturan-aturan iki uga bisa dianggep minangka varian notasi saka
+deduksi alami, kang saben langkahé ora mung nyathet !!{formula}
+kang diderivasi, nanging uga asumsi kang !!{undischarged} kang dadi asalé
+formula kasebut diderivasi.
 
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
@@ -124,6 +124,6 @@ dhasar kanggo !!{derive} formula kasebut.
   \BinaryInf$(!B \fCenter \lfalse$
   \UnaryInf$\fCenter !B \lif \lfalse$
 \end{prooftree}
-kanthi $!B$ minangka cekakan saka $(!A \lor (!A \lif \lfalse))\lif \lfalse$.
+kanthi $!B$ iku cekakan saka $(!A \lor (!A \lif \lfalse))\lif \lfalse$.
 
 \end{document}

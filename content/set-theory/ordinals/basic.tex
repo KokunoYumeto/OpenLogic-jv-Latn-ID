@@ -27,10 +27,10 @@ $b \subseteq \alpha$. Manèh, amarga $\alpha$
 transitif, $c \subseteq \alpha$, mula $x \in \alpha$.
 Dadi $x, c, b \in \alpha$. Nanging $\in$
 ngurutaké $\alpha$ kanthi becik, mula $\in$
-minangka relasi transitif ing $\alpha$ miturut
+iku relasi transitif ing $\alpha$ miturut
 \olref[sth][ordinals][wo]{wo:strictorder}. Amarga
 $x \in c \in b$, kita entuk $x \in b$. Kanthi
-umum, $c \subseteq b$.
+nggeneralisasi, $c \subseteq b$.
 \end{proof}
 
 \begin{cor}\ollabel{ordissetofsmallerord}
@@ -39,12 +39,12 @@ kanggo sembarang ordinal~$\alpha$.
 \end{cor}
 
 \begin{proof}
-Langsung ndhèrèk saka \olref{ordmemberord}.
+Langsung kadudut saka \olref{ordmemberord}.
 \end{proof}
 
-Inti saka rong asil utama sabanjuré,
+Kanthi kasar, inti saka rong asil utama sabanjuré,
 \olref{ordinductionschema} lan \olref{ordtrichotomy},
-yaiku ordinal dhéwé diurutaké kanthi becik déning
+yaiku yèn ordinal-ordinal iku dhéwé diurutaké kanthi becik déning
 relasi kaanggotaan:
 
 \begin{thm}[Induksi Transfinit]\ollabel{ordinductionschema}
@@ -53,7 +53,7 @@ Kanggo sembarang formula $\phi(x)$:
 	\text{yèn }\exists \alpha \phi(\alpha)\text{, mula }\exists \alpha(\phi(\alpha)
 	\land  (\forall \beta \in \alpha) \lnot \phi(\beta))
 \]
-ing kéné kuantor-kuantor kang ditampilaké kanthi
+ing ngendi kuantor-kuantor kang ditampilaké kanthi
 implisit diwatesi marang ordinal.
 \end{thm}
 
@@ -64,7 +64,7 @@ $\alpha$. Yèn $ (\forall \beta \in \alpha)
 \lnot \phi(\beta)$, bukti rampung. Yèn ora, amarga
 $\alpha$ ordinal, $\alpha$ nduwèni
 !!{element} paling cilik miturut $\in$ kang nyukupi
-$\phi$, lan unsur iki ordinal miturut
+$\phi$, lan anggota iki ordinal miturut
 \olref{ordmemberord}.
 %	\olref{ordinductionschema2}. Upamane ana ordinal
 %	$\gamma$ kanthi $\lnot\phi(\gamma)$. Mula miturut
@@ -74,13 +74,13 @@ $\phi$, lan unsur iki ordinal miturut
 %	salah.
 \end{proof}
 \noindent
-Élinga yèn \olref{ordinductionschema} uga bisa
+Gatèkna yèn \olref{ordinductionschema} uga bisa
 dinyatakaké minangka skema iki:
 \[
 \text{yèn }\forall \alpha((\forall \beta \in \alpha)\phi(\beta) \lif 
 \phi(\alpha))\text{, mula }\forall \alpha\phi(\alpha)
 \]
-yaiku kanthi njupuk $\lnot\phi(\alpha)$ ing
+yaiku mung kanthi njupuk $\lnot\phi(\alpha)$ ing
 \olref{ordinductionschema}, banjur nindakaké
 owah-owahan logis kang prasaja.
 
@@ -90,7 +90,7 @@ kanggo sembarang ordinal $\alpha$ lan $\beta$.
 \end{thm}
 
 \begin{proof}
-Bukti iki nganggo induksi kaping pindho, yaiku
+Bukti iki nganggo induksi rangkep loro, yaiku
 nggunakaké \olref{ordinductionschema} kaping pindho.
 Kita ngarani $x$ \emph{bisa dibandhingaké} karo
 $y$ yèn lan mung yèn $x \in y \lor x = y \lor y \in x$.
@@ -100,23 +100,23 @@ bisa dibandhingaké karo \emph{saben} ordinal. Kanggo
 induksi kapindho, upamané $\alpha$ bisa dibandhingaké
 karo saben ordinal ing~$\beta$. Kita bakal nuduhaké
 yèn $\alpha$ bisa dibandhingaké karo~$\beta$.
-Miturut induksi ing~$\beta$, mula $\alpha$ bisa
+Miturut induksi marang~$\beta$, bakal kadudut yèn $\alpha$ bisa
 dibandhingaké karo saben ordinal; banjur miturut
-induksi ing~$\alpha$, \emph{saben} ordinal bisa
+induksi marang~$\alpha$, \emph{saben} ordinal bisa
 dibandhingaké karo \emph{saben} ordinal, kaya kang
-dikarepaké. Cukup upamané $\alpha \notin \beta$
+dibutuhaké. Cukup nganggep yèn $\alpha \notin \beta$
 lan $\beta \notin \alpha$, banjur nuduhaké yèn
 $\alpha = \beta$.
 
-Kanggo nuduhaké $\alpha \subseteq \beta$, pilihen
+Kanggo nuduhaké $\alpha \subseteq \beta$, tetepna
 $\gamma \in \alpha$; iki ordinal miturut
 \olref{ordmemberord}. Miturut hipotesis induksi
 kapisan, $\gamma$ bisa dibandhingaké karo $\beta$.
 Nanging yèn $\gamma = \beta$ utawa
 $\beta \in \gamma$, mula $\beta \in \alpha$
 (yèn perlu, nganggo transitivitas $\alpha$),
-nentang panganggapan kita; mula $\gamma \in \beta$.
-Kanthi umum, $\alpha \subseteq \beta$.
+cengkah karo asumsi kita; mula $\gamma \in \beta$.
+Kanthi nggeneralisasi, $\alpha \subseteq \beta$.
 
 Panalaran kang padha persis, nganggo hipotesis
 induksi kapindho, nuduhaké $\beta \subseteq \alpha$.
@@ -129,9 +129,9 @@ lan amarga luwih gampang nulis $\alpha \leq \beta$
 tinimbang $\alpha \in \beta \lor \alpha = \beta$.
 \footnote{Kita bisa nulis
 $\alpha \mathrel{\underline{\in}} \beta$,
-nanging cara iki babar pisan ora lumrah.}
+nanging cara iki babar pisan ora standar.}
 
-Iki rong akibat langsung saka asil-asil mau;
+Iki rong akibat cekak saka asil-asil mau;
 kang kapisan nggunakaké notasi anyar kita:
 
 \begin{cor}\ollabel{ordordered}
@@ -165,9 +165,9 @@ mula $\in$ ngurutaké $A$ kanthi becik miturut
 \olref{ordinductionschema} lan \olref{ordtrichotomy}.
 \end{proof}
 
-Saiki, kita wis nerangaké
+Saiki, kita wis njlèntrèhaké
 \olref{ordinductionschema} lan \olref{ordtrichotomy}
-kaya-kaya loro asil iku negesaké yèn $\in$ ngurutaké
+minangka pratélan yèn $\in$ ngurutaké
 ordinal kanthi becik. Nanging kita kudu
 \emph{ngati-ati banget} marang pratélan kaya mangkéné,
 amarga asil sabanjuré:
@@ -182,7 +182,7 @@ himpunan kabèh ordinal. Yèn $\alpha \in \beta \in O$,
 mula $\alpha$ ordinal miturut \olref{ordmemberord},
 dadi $\alpha \in O$. Mula $O$ transitif, saéngga
 $O$ ordinal miturut \olref{corordtransitiveord}.
-Akibaté $O \in O$, mbantah \olref{ordordered}.
+Akibaté $O \in O$, kang cengkah karo \olref{ordordered}.
 \end{proof}
 \noindent
 Asil iki dijenengi miturut \citeauthor{Burali-Forti1897}.
@@ -203,8 +203,8 @@ ordinal-ordinal uga diurutaké kanthi becik déning
 kaanggotaan minangka sakabèhan, sanajan sakabèhan
 iku ora mbentuk siji himpunan.
 
-Kanggo ngrampungaké bab iki, iki sawetara sipat
-dhasar ordinal liyané kang ndhèrèk saka
+Kanggo nutup pérangan iki, ing ngisor iki sawetara sipat
+dhasar ordinal liyané kang kadudut saka
 \olref{ordinductionschema} lan \olref{ordtrichotomy}.
 
 \begin{prop}
@@ -216,7 +216,7 @@ nduwèni anggota kang cacahé winates.
 Sembarang rerangkèn ordinal tanpa wates kang mudhun
 kanthi ketat $\alpha_0 > \alpha_1 > \alpha_2 > \ldots$
 ora nduwèni anggota minimal miturut $<$,
-mbantah \olref{ordinductionschema}.
+kang cengkah karo \olref{ordinductionschema}.
 \end{proof}
 
 \begin{prop}\ollabel{ordinalsaresubsets}
@@ -240,13 +240,13 @@ $\alpha, \beta$.
 \end{prop}
 
 \begin{proof}
-Ordinal iku urutan becik; mula iki langsung ndhèrèk
+Ordinal iku urutan becik; mula iki langsung kadudut
 saka Trikotomi (\olref[basic]{ordtrichotomy}) lan
 \olref[iso]{wellordnotinitial}.
 \end{proof}
 
 \begin{prob}\ollabel{probunionordinalsordinal}
-Buktèkna yèn saben anggota $X$ iku ordinal,
+Buktèkna yèn manawa saben anggota $X$ iku ordinal,
 mula $\bigcup X$ uga ordinal.
 \end{prob}
 

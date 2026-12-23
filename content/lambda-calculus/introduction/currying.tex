@@ -14,38 +14,38 @@ siji argumèn. Iki dadi watesan kang cukup gedhé nalika kita arep
 netepaké fungsi kang nampa luwih saka siji argumèn.
 Salah siji cara yaiku ngambakaké kalkulus-$\lambd$
 supaya bisa mbentuk pasangan, tripel, lan saterusé;
-yèn mangkono, upamané, fungsi telung argumèn
-$\lambd[x][M]$ bakal nampa sawijining tripel
-minangka argumèné. Nanging luwih praktis yèn
+yèn mangkono, upamané, fungsi telung panggonan
+$\lambd[x][M]$ bakal ngarepaké argumèné
+awujud tripel. Nanging luwih praktis yèn
 kita nggunakaké \emph{Currying}.
 
-Gatèkna sawijining tuladha. Sedhéla waé, upamakna
-ana operasi~$+$ ing kalkulus-$\lambd$.
-Fungsi tambah iku fungsi $2$ argumèn, yaiku
+Ayo kita gatèkaké sawijining tuladha. Sedhéla waé, upamakna
+kita duwé operasi~$+$ ing kalkulus-$\lambd$.
+Fungsi tambah iku fungsi $2$-panggonan, yaiku
 nampa rong argumèn. Nanging abstraksi-$\lambd$
 mung ngasilaké fungsi siji argumèn: sintaksisé
 ora ngidini èksprèsi kaya
 $\lambd[(x,y)][(x+y)]$. Sanajan mangkono,
-kita bisa nimbang fungsi siji argumèn~$f_x(y)$
+kita bisa nggatèkaké fungsi siji panggonan~$f_x(y)$
 kang diwènèhaké déning $\lambd[y][(x+y)]$,
 yaiku nambahaké $x$ marang argumèn tunggalé~$y$.
 Satemené iki dudu siji fungsi, nanging kulawarga
 fungsi kang béda-béda, ``tambah~$x$'',
 siji kanggo saben wilangan~$x$. Saiki kita bisa
-netepaké fungsi siji argumèn liyané~$g$ minangka
+netepaké fungsi siji panggonan liyané~$g$ minangka
 $\lambd[x][f_x]$. Yèn diaplikasikaké marang
 argumèn $x$, $g(x)$ ngasilaké fungsi~$f_x$;
 dadi nilai-nilainé uga fungsi. Saiki yèn
 kita ngaplikasikaké $g$ marang $x$, banjur
 ngaplikasikaké asilé marang~$y$, kita olèh
 $(g(x))y = f_x(y) = x+y$. Kanthi cara iki,
-fungsi siji argumèn~$g$ bisa nindakaké pakaryan
-kang padha karo fungsi tambah rong argumèn.
-``Currying'' mung jeneng kanggo cara
-ngowahi fungsi rong argumèn dadi fungsi siji
-argumèn kang nilai-nilainé fungsi siji argumèn.
+fungsi siji panggonan~$g$ bisa nindakaké pakaryan
+kang padha karo fungsi tambah rong panggonan.
+``Currying'' iku mung nyebut akal iki, yaiku
+ngowahi fungsi rong panggonan dadi fungsi
+siji panggonan kang nilai-nilainé fungsi siji panggonan.
 
-Ing ngisor iki tuladha kang trep ing sintaksis
+Ing ngisor iki tuladha kang temenan nganggo sintaksis
 kalkulus-$\lambd$. Kepriyé carané makili
 fungsi $f(x,y) = x$? Yèn kita arep netepaké
 fungsi kang nampa rong argumèn lan ngasilaké
@@ -54,9 +54,9 @@ $\lambd[x][\lambd[y][x]]$, kang teges
 harfiahé fungsi kang nampa argumèn~$x$
 lan ngasilaké fungsi~$\lambd[y][x]$.
 Fungsi $\lambd[y][x]$ nampa argumèn
-liyané~$y$, nanging ora migunakaké argumèn
-iku lan tansah ngasilaké~$x$.
-Gatèkna apa kang kedadéyan nalika
+liyané~$y$, nanging mbuwang argumèn
+iku, lan tansah ngasilaké~$x$.
+Ayo kita deleng apa kang kedadéyan nalika
 $\lambd[x][\lambd[y][x]]$
 diaplikasikaké marang rong argumèn:
 \begin{align*}

@@ -15,21 +15,21 @@ ngformalaké matématika lan nuduhaké yèn
 formalisasi iku konsistèn lan jangkep,
 langkah kapisan yaiku milih basa, kerangka
 logis, lan sistem aksioma. Kanggo ancas kita,
-upamané matématika bisa diformalisasi ing basa
+upamana matématika bisa diformalisasi ing basa
 tataran kapisan. Tegesé, ana himpunan !!{constant}s,
 !!{function}s, lan !!{predicate}s kang, bebarengan
 karo konektif lan kuantor logika tataran kapisan,
 ngidini kita nyatakaké pratélan matématika.
 Akèh-akèhé wong sarujuk yèn basa kaya mangkono ana:
 basa teori himpunan, kang mung nduwé $\in$
-minangka simbol nonlogis. Sepisanan, pratélan
+minangka simbol nonlogis. Mesthi waé, yèn lagi sepisan dideleng, pratélan
 yèn basa kang prasaja iku bisa nyatakaké akèh
-banget bab mesthi katon angèl banget dipercaya; perlu
-pakaryan kang akèh kanggo netepaké yèn mèh
+banget bab katon angèl banget dipercaya, lan wis dibutuhaké
+pakaryan kang akèh kanggo mbuktèkaké yèn mèh
 kabèh matématika bisa dinyatakaké nganggo
 kosakata kang prasaja banget iki. Supaya prasaja,
 saiki kita watesi rembugan marang aritmetika,
-yaiku pérangan matématika kang ngurusi
+yaiku pérangan matématika kang mung ngurusi
 wilangan asli~$\Nat$. Basa kang lumrah kanggo
 nyatakaké fakta aritmetika yaiku~$\Lang L_A$.
 $\Lang L_A$ ngemot siji !!{predicate} rong panggonan~$<$,
@@ -39,7 +39,7 @@ rong panggonan~$+$ lan~$\times$.
 
 \begin{defn}
 Himpunan !!{sentence}s~$\Gamma$ diarani
-\emph{teori} yèn katutup tumrap akibat semantis,
+\emph{teori} yèn katutup tumrap akibat logis,
 yaiku yèn $\Gamma = \Setabs{!A}{\Gamma \Entails
 !A}$.
 \end{defn}
@@ -48,8 +48,8 @@ Ana rong cara gampang kanggo netepaké teori.
 Cara kapisan yaiku minangka himpunan !!{sentence}s
 kang bener ing sawijining !!{structure}. Tuladhané,
 gatèkna !!{structure} kanggo $\Lang L_A$ kang
-!!{domain}e yaiku~$\Nat$ lan kabèh simbol
-nonlogis diinterpretasi kaya kang lumrah.
+!!{domain}é yaiku~$\Nat$ lan kabèh simbol
+nonlogis diinterpretasi kaya kang mesthi sampeyan kira.
 
 \begin{defn}\ollabel{def:standard-model}
 \emph{Modèl standar aritmetika} yaiku
@@ -100,15 +100,15 @@ $\Sat{N}{!A}$, dadi $!A \in \Th{TA}$.
 
 Cara liyané kanggo netepaké teori~$\Gamma$
 yaiku minangka himpunan !!{sentence}s kang
-dadi akibat semantis saka himpunan ukara~$\Gamma_0$.
-Ing kahanan iki, $\Gamma$ iku ``tutupan''
-$\Gamma_0$ tumrap akibat semantis. Netepaké
+dadi akibat logis saka himpunan ukara~$\Gamma_0$.
+Ing kasus iki, $\Gamma$ iku ``tutupan''
+$\Gamma_0$ tumrap akibat logis. Netepaké
 teori kanthi cara iki mung narik kawigatèn yèn
-$\Gamma_0$ ditemtokaké kanthi cetha, upamané
+$\Gamma_0$ ditemtokaké kanthi èksplisit, upamané
 !!{element}s saka~$\Gamma_0$ didhaptar.
 Saora-orané, $\Gamma_0$ kudu bisa diputusaké,
 yaiku kudu ana tès komputabèl kanggo mutusaké
-apa !!a{sentence} kalebu unsur~$\Gamma_0$
+apa !!a{sentence} kalebu anggota~$\Gamma_0$
 utawa ora. !!{sentence}s ing~$\Gamma_0$
 diarani \emph{aksioma} tumrap~$\Gamma$,
 déné $\Gamma$ diarani \emph{diaksiomatisasi}
@@ -138,15 +138,15 @@ aritmetika kang prasaja banget.
 & \lforall[x][\lforall[y][(x < y \liff \lexists[z][\eq[(z' + x)][y]])]] \tag{$!Q_8$}
 \end{align*}
 !!{sentence}s $!Q_1, \dots, !Q_8$
-iku aksioma $\Th{Q}$, mula $\Th{Q}$ ngemot
-kabèh !!{sentence}s kang dadi akibat semantisé:
+iku aksioma $\Th{Q}$, mula $\Th{Q}$ dumadi saka
+kabèh !!{sentence}s kang dadi akibat logisé:
 \[
 \Th{Q} = \Setabs{!A}{\{!Q_1, \dots, !Q_8\} \Entails !A}.
 \]
 \end{defn}
 
 \begin{defn}
-Upamané $!A(x)$ iku !!a{formula} ing $\Lang L_A$
+Upamana $!A(x)$ iku !!a{formula} ing $\Lang L_A$
 kanthi variabèl bébas~$x$ lan $y_1$, \dots, $y_n$.
 Mula saben !!{sentence} kanthi wujud
 \[
@@ -175,13 +175,13 @@ Instansi skema induksi kang cocog yaiku
   \lforall[x][!A(x)]).
 \]
 Yèn antesèdené bener ing~$\Struct{N}$,
-mula $0 \in X_{!A}$ lan, saben
-$n \in X_{!A}$, uga $n+1$ kalebu.
+mula $0 \in X_{!A}$ lan, kapan waé
+$n \in X_{!A}$, $n+1$ uga kalebu.
 Amarga $0 \in X_{!A}$, kita entuk
 $1 \in X_{!A}$. Saka $1 \in X_{!A}$
 kita entuk $2 \in X_{!A}$, lan saterusé.
 Dadi kanggo saben $n \in \Nat$,
-$n \in X_{!A}$. Iki ateges
+$n \in X_{!A}$. Nanging iki ateges
 $\lforall[x][!A(x)]$ dicukupi ing~$\Struct{N}$.
 \end{explain}
 
@@ -190,13 +190,13 @@ kang diaksiomatisasi. Pitakon gedhéné,
 sepira kuwat teori-teori iku? Upamané,
 apa $\Th{PA}$ bisa mbuktèkaké kabèh
 kabeneran ngenani~$\Nat$ kang bisa
-dinyatakaké ing~$\Lang L_A$? Luwih
-cetha manèh, apa aksioma $\Th{PA}$
+dinyatakaké ing~$\Lang L_A$? Mliginé,
+apa aksioma $\Th{PA}$
 bisa mutusaké kabèh pitakon kang bisa
 dirumusaké ing~$\Lang L_A$?
 
 Pitakon iki uga bisa diucapaké mangkéné:
-Apa $\Th{PA} = \Th{TA}$? Mesthi waé $\Th{TA}$ mbuktèkaké (yaiku ngemot)
+Apa $\Th{PA} = \Th{TA}$? Cetha yèn $\Th{TA}$ pancèn mbuktèkaké (yaiku ngemot)
 kabèh kabeneran ngenani~$\Nat$, lan mutusaké kabèh pitakon kang bisa dirumusaké
 ing~$\Lang L_A$. Sebabé, yèn $!A$ iku
 !!a{sentence} ing $\Lang L_A$, mesthi
@@ -224,9 +224,9 @@ $\Gamma \Proves \lnot !A$.
 \end{explain}
 
 Pitakon liyané kang banjur kudu kita ajokaké yaiku iki: Apa ana prosedur komputasional
-kanggo mriksa apa !!a{sentence} kalebu~$\Th{TA}$,
-$\Th{PA}$, utawa malah mung~$\Th{Q}$?
-Iki bisa digawé luwih cetha kanthi netepaké
+kanggo mriksa apa !!a{sentence} ana ing~$\Th{TA}$, ing
+$\Th{PA}$, utawa malah mung ing~$\Th{Q}$?
+Iki bisa digawé luwih presisi kanthi netepaké
 kapan sawijining himpunan (upamané himpunan
 !!{sentence}s) iku !!{decidable}.
 
@@ -273,14 +273,14 @@ Yèn iya, wangsulané ``ya'' lan nilainé
 $\Char{X}(!B) = 1$. Yèn ora, priksa apa iku
 instansi skema induksi. Iki bisa ditindakaké
 kanthi sistematis; ing kéné mbokmenawa paling gampang dideleng yèn iki bisa ditindakaké kaya mangkéné: Saben instansi
-skema induksi diwiwiti sawetara kuantor universal,
+skema induksi diwiwiti nganggo sawetara kuantor universal,
 banjur sub-!!{formula} kang wujudé kondisional.
 Konsekuen kondisional iku
-$\lforall[x][!A(x, y_1, \dots, y_n)]$, ing ngendi
-$x$ lan $y_1$, \dots, $y_n$ iku kabèh variabèl
+$\lforall[x][!A(x, y_1, \dots, y_n)]$, kanthi
+$x$ lan $y_1$, \dots, $y_n$ minangka kabèh variabèl
 bébas saka~$!A$, déné kuantor-kuantor wiwitan
 ing~$!B$ ngiket variabèl~$y_1$, \dots,~$y_n$.
-Sawisé ngangkat~$!A$ iki lan mriksa yèn variabèl
+Sawisé njupuk~$!A$ iki lan mriksa yèn variabèl
 bébasé cocog karo variabèl kang diiket kuantor
 universal ing ngarep lan~$\lforall[x]$,
 kita mriksa apa antesèden kondisional iku cocog karo
@@ -329,20 +329,20 @@ saéngga $\Th{Q} \Proves !A_f(\num{n_1},
 \num{n_2}, \num{m})$ yèn $f(n_1, n_2) = m$.
 Kanthi mangkono, $\Th{Q}$ mbuktèkaké yèn
 nilai~$f$ kanggo argumèn $n_1$, $n_2$
-iku~$m$. Malah kita mbutuhaké luwih sethithik saka iku:
-teori iku uga kudu mbuktèkaké yèn ora ana
+iku~$m$. Malah kita mbutuhaké supaya teori iku mbuktèkaké rada luwih akèh, yaiku
+yèn ora ana
 wilangan liya kang dadi nilai~$f$ kanggo
 argumèn $n_1$,~$n_2$. Bab kang padha uga
-kanggo relasi !!{decidable}. Iki bakal
-ditetepaké kanthi cetha ing rong definisi
+lumaku kanggo relasi !!{decidable}. Iki bakal
+digawé presisi ing rong definisi
 ing ngisor iki.
 
 \begin{defn}
 !!{formula}~$!A(x_1, \dots, x_k, y)$
 \emph{!!{represents}} fungsi
 $f\colon \Nat^k \to \Nat$ ing~$\Gamma$
-yèn lan mung yèn saben $f(n_1, \dots, n_k) = m$,
-mangka
+yèn lan mung yèn, kapan waé $f(n_1, \dots, n_k) = m$,
+mula
 \begin{enumerate}
 \item $\Gamma \Proves !A(\num{n_1}, \dots, \num{n_k}, \num{m})$, lan
 \item $\Gamma \Proves \lforall[y](!A(\num{n_1}, \dots, \num{n_k},
@@ -355,10 +355,10 @@ y) \lif y = \num{m})$.
 \emph{!!{represents}} relasi
 $R \subseteq \Nat^k$ yèn lan mung yèn,
 \begin{enumerate}
-\item saben $R(n_1, \dots, n_k)$ bener,
+\item kapan waé $R(n_1, \dots, n_k)$ bener,
   $\Gamma \Proves !A(\num{n_1},
 \dots, \num{n_k})$, lan
-\item saben $R(n_1, \dots, n_k)$ ora bener,
+\item kapan waé $R(n_1, \dots, n_k)$ ora bener,
   $\Gamma \Proves \lnot
 !A(\num{n_1}, \dots, \num{n_k})$.
 \end{enumerate}
@@ -369,8 +369,8 @@ teorema-teorema ora jangkep bisa ditrapaké
 yèn teori iku !!{represents} kabèh fungsi
 komputabèl lan kabèh relasi !!{decidable}.
 $\Th{Q}$~lan ekstensiné nyukupi syarat iki,
-nanging kita isih perlu wektu kanggo netepaké
-iku---iki fakta kang ora prasaja ngenani apa
+nanging kita isih perlu wektu kanggo mbuktèkaké
+iku---iki fakta kang ora sepélé ngenani apa
 kang bisa dibuktèkaké déning $\Th{Q}$,
 lan angèl dituduhaké amarga $\Th{Q}$ mung
 nduwé sithik aksioma minangka landhesan
@@ -389,7 +389,7 @@ Iki ateges akèh teori kang narik kawigatèn
 nyukupi syarat teorema-teorema ora jangkep.
 Dadi upaya kita kang angèl iki bakal ana
 asilé, amarga nuduhaké yèn teorema-teorema
-ora jangkep ditrapaké marang akèh teori.
+ora jangkep lumaku kanggo akèh teori kang manéka warna.
 Mesthi waé, saben teori kang arep
 ngformalaké ``kabèh matématika'' kudu
 mbuktèkaké kabèh kang dibuktèkaké

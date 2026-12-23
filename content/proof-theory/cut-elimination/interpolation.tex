@@ -10,35 +10,35 @@
 
 \olsection{Lema Maehara lan Teorema Interpolasi Craig}
 
-Teorema interpolasi saka William Craig mratélakaké yèn
-$!A \Entails !B$, banjur ana !!a{sentence}~$!C$
-(\emph{interpolan}) kang marakaké $!A \Entails !C$ lan
+Teorema interpolasi anggitané William Craig mratélakaké yèn manawa
+$!A \Entails !B$, mula ana !!a{sentence}~$!C$
+(\emph{interpolan}) saéngga $!A \Entails !C$ lan
 $!C \Entails !B$. Kang wigati, interpolan~$!C$ bisa
 dipilih saéngga kabèh !!{constant}s lan !!{predicate}s
-ing~$!C$ uga ana ing~$!A$ lan~$!B$.
-(Kita nganggep ora ana !!{function}s.) Tanpa watesan iki,
-$!A$~lan $!B$ bisa kanthi gampang dadi interpolan.
+ing~$!C$ ana ing~$!A$ lan uga ing~$!B$.
+(Kita nganggep yèn ora ana !!{function}s kang katut.) Tanpa watesan iki,
+$!A$~lan $!B$ bisa dadi interpolan kanthi cara kang sepélé.
 
 Teorema interpolasi bener kanggo logika tataran kapisan klasik
 lan tau diarani ``sipat wigati pungkasan saka logika tataran
-kapisan'' kang ditemokaké. Teorema iki duwé panggunaan
+kapisan'' kang ditemokaké. Teorema iki duwé panganggo
 wigati ing teori modèl lan panalaran otomatis.
-Motivasi lan panggunaan wiwitané ana ing filsafat ilmu,
-amarga bisa dipigunakaké kanggo nyinaoni istilah primitif
+Motivasi lan panganggo wiwitané ana ing filsafat ilmu,
+amarga bisa digunakaké kanggo nyinaoni istilah primitif endi
 kang bisa utawa ora bisa dadi dhasar aksiomatisasi sawijining
-teori. Teorema iki uga ndadèkaké teorema definabilitas Beth,
-kang mratélakaké manawa, yèn sawijining teori bisa nemtokaké konsèp
-kanthi implisit, teori iku uga bisa nemtokaké kanthi èksplisit.
+teori. Teorema iki uga ngakibataké teorema definabilitas Beth,
+kang mratélakaké yèn manawa sawijining teori bisa netepaké konsèp
+kanthi implisit, teori iku uga bisa netepaké kanthi èksplisit.
 
 Kaya akèh asil ing logika matématis, teorema interpolasi
-bisa dibuktèkaké nganggo cara teori modèl utawa teori bukti.
-Kaluwihan cara teori bukti yaiku ora mung nuduhaké anané
+bisa dibuktèkaké nganggo cara teori modèl lan uga nganggo cara teori bukti.
+Kaluwihané cara teori bukti yaiku yèn cara iku ora mung nuduhaké anané
 interpolan, nanging uga mènèhi algoritma kanggo ngitung
 interpolan saka !!a{proof} yèn $!A \Entails !B$,
 tuladhané !!a{proof} ing~\Log{G3c} kanggo
 $!A \Sequent !B$.
 
-Upama $\Lang L(!A)$ himpunan !!{constant}s lan
+Upama $\Lang L(!A)$ iku himpunan !!{constant}s lan
 !!{predicate}s ing~$!A$, sarta
 $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
 \Gamma}$. Ing sakabèhé pérangan iki, kita nganggep
@@ -47,7 +47,7 @@ $\Lang L(\Gamma) = \bigcup \Setabs{\Lang L(!A)}{!A \in
 \begin{thm}[Teorema Interpolasi Craig]\ollabel{thm:interpolation}
 Upama !!{language} saka~$!A$ yaiku $\Lang L(!A)$ lan
 basa saka $!B$ yaiku $\Lang L(!B)$.
-Yèn $\Log{G3c} \Proves !A \Sequent !B$, banjur ana
+Yèn $\Log{G3c} \Proves !A \Sequent !B$, mula ana
 !!a{formula}~$!C$ ing !!{language}~$\Lang L(!C) \subseteq \Lang
 L(!A) \cap \Lang L(!B)$ saéngga
 $\Log{G3c} \Proves !A \Sequent !C$ lan
@@ -55,19 +55,18 @@ $\Log{G3c} \Proves !C \Sequent !B$.
 \end{thm}
 
 Kita mbuktèkaké generalisasi teorema interpolasi supaya bisa
-migunakaké struktur !!{proof}s ing~\Log{G3c}. Anggepen
-antesèden lan suksèden saben sekuen dipérang dadi rong
+nggunakaké struktur !!{proof}s ing~\Log{G3c}. Kanggo iku, bayangna
+antesèden lan suksèden saka sekuen dipérang dhéwé-dhéwé dadi rong
 pérangan. Kita nulis
 $\maeh{\Gamma_1}{\Gamma_2} \Sequent
 \maeh{\Delta_1}{\Delta_2}$ kanggo nandhakaké yèn
 $\Gamma_1$ lan $\Delta_1$ ana ing pérangan kapisan,
 déné $\Gamma_2$ lan $\Delta_2$ ana ing pérangan kapindho.
-Teorema interpolasi banjur langsung ndhèrèk saka lema iki.
+Teorema interpolasi banjur langsung kadudut saka lema ing ngisor iki.
 
 \begin{lem}[Lema Maehara]\ollabel{lem:maehara}
 Yèn $\Log{G3c}
-\Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\Delta_1}{\Delta_2}$,
-banjur ana !!a{formula}~$!C$ ing !!{language}~$\Lang L(!C)
+\Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\Delta_1}{\Delta_2}$, mula ana !!a{formula}~$!C$ ing !!{language}~$\Lang L(!C)
 \subseteq \Lang L(\Gamma_1,
 \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2)$ saéngga
 $\Log{G3c} \Proves \Gamma_1 \Sequent \Delta_1, !C$ lan
@@ -75,34 +74,34 @@ $\Log{G3c} \Proves !C, \Gamma_2 \Sequent \Delta_2$.
 \end{lem}
 
 \begin{proof}
-  Anggepen $\pi \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
+  Upamakna $\pi \Proves \maeh{\Gamma_1}{\Gamma_2} \Sequent
   \maeh{\Delta_1}{\Delta_2}$. Pratélan iki kita buktèkaké
   kanthi induksi tumrap $n=\pheight{\pi}$.
 
-  Yèn $n=0$, banjur $\maeh{\Gamma_1}{\Gamma_2} \Sequent
-\maeh{\Delta_1}{\Delta_2}$ iku aksioma, lan ana
-  !!{formula}~$!A$ atomik ing $\Gamma_1, \Gamma_2$
-  uga ing $\Delta_1, \Delta_2$. Ana patang kahanan,
-  manut $!A$~ana ing pérangan kapisan utawa kapindho
-  ing sisih kiwa, lan ing pérangan kapisan utawa kapindho
+  Yèn $n=0$, mula $\maeh{\Gamma_1}{\Gamma_2} \Sequent
+\maeh{\Delta_1}{\Delta_2}$ iku aksioma, lan ana sawijining
+  !!{formula}~$!A$ atomik ing $\Gamma_1, \Gamma_2$ lan
+  uga ing $\Delta_1, \Delta_2$. Ana patang kasus,
+  gumantung apa $!A$~ana ing pérangan kapisan utawa kapindho
+  ing sisih kiwa, lan apa ana ing pérangan kapisan utawa kapindho
   ing sisih tengen.
   \begin{enumerate}
     \item $!A \in \Gamma_1$ lan $!A \in \Delta_1$.
-    Kita nggolèki~$!C$ saéngga
+    Kita kepéngin olèh~$!C$ saéngga
     $\Gamma_1 \Sequent \Delta_1, !C$ lan
-    $!C, \Gamma_2 \Sequent \Delta_2$ kaloroné !!{provable}.
-    Sekuen kapisan wis aksioma tanpa gumantung pilihan~$!C$,
-    amarga $!A$ ana ing kiwa lan tengen. Supaya
+    $!C, \Gamma_2 \Sequent \Delta_2$ loro-loroné !!{provable}.
+    Sekuen kapisan wis aksioma, apa waé~$!C$ kang kita pilih,
+    amarga $!A$ ana ing kiwa lan uga ing tengen. Supaya
     $!C, \Gamma_2 \Sequent \Delta_2$ mesthi !!{provable},
     siji-sijiné pilihan kita yaiku $!C \ident \lfalse$.
     \item $!A \in \Gamma_1$ lan $!A \in \Delta_2$.
-    Banjur $\Gamma_1 \Sequent \Delta_1, !A$ lan
-    $!A, \Gamma_2 \Sequent \Delta_2$ kaloroné aksioma,
+    Mula $\Gamma_1 \Sequent \Delta_1, !A$ lan
+    $!A, \Gamma_2 \Sequent \Delta_2$ loro-loroné aksioma,
     mula kita bisa milih $!C \ident !A$.
     \item $!A \in \Gamma_2$ lan $!A \in \Delta_1$.
-    Banjur $!A, \Gamma_1 \Sequent \Delta_1$ lan
-    $\Gamma_2 \Sequent \Delta_2, !A$ dadi aksioma,
-    nanging~$!A$ ana ing sisih kang kliru. Dadi $!A$ dudu
+    Mula $!A, \Gamma_1 \Sequent \Delta_1$ lan
+    $\Gamma_2 \Sequent \Delta_2, !A$ bakal dadi aksioma,
+    nanging ing kéné~$!A$ ana ing sisih kang kliru. Dadi $!A$ dudu
     interpolané. Nanging, nganggo $\RightR{\lnot}$
     lan $\LeftR{\lnot}$ kita bisa !!{prove}
     $\Gamma_1 \Sequent \Delta_1, \lnot!A$ lan
@@ -110,24 +109,24 @@ $\Log{G3c} \Proves !C, \Gamma_2 \Sequent \Delta_2$.
     \item $!A \in \Gamma_2$ lan $!A \in \Delta_2$.
     Gladhèn.
   \end{enumerate}
-  Kahanan nalika $\maeh{\Gamma_1}{\Gamma_2} \Sequent
+  Kasus-kasus nalika $\maeh{\Gamma_1}{\Gamma_2} \Sequent
   \maeh{\Delta_1}{\Delta_2}$ dadi aksioma amarga
   $\lfalse \in \Gamma_1$ utawa $\lfalse \in \Gamma_2$
-dipasrahaké dadi gladhèn.
+kita tinggal minangka gladhèn.
 
   Yèn $n>0$, $\pi$ pungkasané nganggo inferènsi logis.
-  Kahanané dibédakaké manut aturan kang dienggo lan
-  pérangan endi kang ngemot formula utama. Ing saben
-  kahanan, kita bisa migunakaké hipotesis induksi yèn
+  Kita kudu mbédakaké kasus miturut aturan endi kang dienggo, lan
+  miturut pérangan endi kang ngemot formula utama. Ing saben
+  kasus, kita bisa nggunakaké hipotesis induksi yèn
   lema iki bener kanggo kabèh !!{proof}s~$\pi_1$ kanthi
-  $\pheight{\pi_1} < n$, sanajan sekuen pungkasan~$\pi_1$
-dipérang dadi rong pérangan kanthi cara apa waé.
-  Gatèkna sawetara kahanan tartamtu.
+  $\pheight{\pi_1} < n$, lan kepriyé waé carané sekuen pungkasan~$\pi_1$
+dipérang dadi rong pérangan.
+  Gatèkna sawetara kasus tartamtu.
   \begin{enumerate}
     \item $\pi$ pungkasané nganggo $\RightR{\lnot}$ kanthi
-    formula utama~$\lnot !A$. Ana rong kahanan: manut
+    formula utama~$\lnot !A$. Ana rong kasus: gumantung apa
     $\lnot !A$ ana ing pérangan kapisan utawa kapindho,
-    $\pi$ pungkasané nganggo salah siji saka
+    $\pi$ pungkasané mesthi
     \[
     \AxiomC{}
     \RightLabel{$\pi_1$}
@@ -151,28 +150,28 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \]
     Gatèkna yèn nalika !!{formula} utama~$\lnot !A$
     ana ing pérangan kapisan, !!{formula} aktif~$!A$
-    uga dilebokaké ing pérangan kapisan premis. Iki
-    pilihan kang bisa kita gawé. Hipotesis induksi uga
-    bisa ditrapaké yèn formula aktif mau dilebokaké
-    ing pérangan liyané, nanging banjur kita ora bakal bisa
+    uga kita lebokaké ing pérangan kapisan saka premis. Iki
+    pilihan kang bébas kita tindakaké. Hipotesis induksi uga
+    bakal bisa ditrapaké upama formula aktif mau kita lebokaké
+    ing pérangan liyané, nanging yèn mangkono kita ora bakal bisa
     nemokaké interpolan (gladhèn: cobanen).
 
-    Gatèkna dhisik kahanan kapisan nalika $\lnot !A$~ana
+    Luwih dhisik gatèkna kasus kapisan, yaiku nalika $\lnot !A$~ana
     ing pérangan kapisan. Miturut hipotesis induksi,
     ana interpolan kanggo sekuen pungkasan~$\pi_1$,
-    yaiku !!a{formula}~$!C_1$ saéngga kaloroné
+    yaiku !!a{formula}~$!C_1$ saéngga
     \begin{align*}
     !A, \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{lan} &
     !C_1, \Gamma_2 & \Sequent \Delta_2
-    \intertext{bisa dibuktèkaké. Kang dibutuhaké yaiku !!a{formula}~$!C$ saéngga
-    rong sekuen iki !!{provable}:}
+    \intertext{loro-loroné bisa dibuktèkaké. Kang kita butuhaké yaiku !!a{formula}~$!C$ saéngga
+    sekuen loro iki !!{provable}:}
     \Gamma_1 & \Sequent \Delta_1, \lnot !A, !C &&\text{lan} &
     !C, \Gamma_2 & \Sequent \Delta_2
     \end{align*}
-    Cetha yèn kita bisa njupuk $!C \ident !C_1$:
-    hipotesis induksi wis njamin sekuen tengen !!{provable},
-    lan sekuen kiwa ndhèrèk saka sekuen ing hipotesis induksi
-    kanthi~$\RightR{\lnot}$. Hipotesis induksi uga mènèhi
+    Cetha yèn kita kari njupuk $!C \ident !C_1$:
+    hipotesis induksi wis ngandhani kita yèn sekuen sisih tengen !!{provable},
+    lan sekuen sisih kiwa kadudut saka sekuen kang kita olèh saka hipotesis induksi
+    kanthi~$\RightR{\lnot}$. Hipotesis induksi uga ngandhani kita yèn
     $\Lang L(!C_1) \subseteq \Lang L(!A, \Gamma_1,
     \Delta_1) \cap \Lang L(\Gamma_2, \Delta_2)$.
     Amarga $\Lang L(\lnot !A) = \Lang L(!A)$ lan
@@ -180,26 +179,26 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1, \lnot !A) \cap \Lang
     L(\Gamma_2, \Delta_2)$.
 
-    Kahanan kapindho rada béda, amarga $\lnot !A$~kalebu ing
+    Kasus kapindho rada béda, amarga $\lnot !A$~kalebu ing
     pérangan kapindho. !!{formula} aktif ing premis uga kita
-    lebokaké ing pérangan kapindho, banjur hipotesis
-    induksi ditrapaké marang
+    lebokaké ing pérangan kapindho, banjur kita ngetrapaké hipotesis
+    induksi. Mula
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{lan} &
     !C_1, !A, \Gamma_2 & \Sequent \Delta_2
-    \intertext{kang bisa dibuktèkaké. Yèn aturan \RightR{\lnot} ditrapaké marang sekuen kapindho, kita ngolèhaké !!{proof}s kanggo}
+    \intertext{bisa dibuktèkaké. Yèn aturan \RightR{\lnot} manèh-manèh kita trapaké marang sekuen kang kapindho, kita ngolèhaké !!{proof}s kanggo}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{lan} &
     !C_1, \Gamma_2 & \Sequent \Delta_2, \lnot !A
     \end{align*}
-    Iki pancèn sekuen-sekuen kang kudu !!{provable} supaya
-    $!C_1$ dadi interpolan; kita njupuk manèh
+    Iki manèh-manèh persis sekuen-sekuen kang kudu !!{provable} yèn
+    $!C_1$ iku interpolan; kita njupuk manèh
     $!C \ident !C_1$. Kaya sadurungé,
     $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1) \cap \Lang L(\Gamma_2,
     \Delta_2, \lnot !A)$.
     \item $\pi$ pungkasané nganggo $\RightR{\lif}$ kanthi
-    !!{formula} utama~$!A \lif !B$. Ana manèh rong kahanan,
-    manut $!A \lif !B$ ana ing pérangan kapisan utawa
-    kapindho. !!{proof}~$\pi$ pungkasané nganggo salah siji saka
+    !!{formula} utama~$!A \lif !B$. Ana manèh rong kasus,
+    gumantung apa $!A \lif !B$ ana ing pérangan kapisan utawa
+    kapindho. !!{proof}~$\pi$ pungkasané mesthi
     \[
     \AxiomC{}
     \RightLabel{$\pi_1$}
@@ -221,19 +220,19 @@ dipérang dadi rong pérangan kanthi cara apa waé.
       \maeh{\Delta_1}{\Delta_2, !A \lif !B}$
     \DisplayProof
     \]
-    Manèh, !!{formula}s aktif dilebokaké ing pérangan
-    premis kang padha karo pérangan !!{formula} utama
-    ing kesimpulan. Ing kahanan kapisan, hipotesis induksi
+    Manèh-manèh !!{formula}s aktif kita lebokaké ing pérangan
+    kang padha ing premis kaya !!{formula} utama
+    ing kesimpulan. Ing kasus kapisan, hipotesis induksi
     mènèhi !!{proof}s kanggo
     \begin{align*}
     !A, \Gamma_1 & \Sequent \Delta_1, !B, !C_1 &&\text{lan} & !C_1, \Gamma_2 & \Sequent \Delta_2
-    \intertext{Sekuen kiwa dadi premis kang cocog kanggo \RightR{\lif}. Mula sekuen-sekuen iki !!{provable}:}
+    \intertext{Sekuen kiwa dadi premis kang cocog kanggo \RightR{\lif}. Dadi kita nduwèni sekuen-sekuen !!{provable} iki:}
     \Gamma_1 & \Sequent \Delta_1, !A \lif !B, !C_1 &&\text{lan} & !C_1, \Gamma_2 & \Sequent \Delta_2
     \end{align*}
-    Tegesé, $!C_1$ uga interpolan kanggo sekuen pungkasan
+    Tegesé, $!C_1$ uga dadi interpolan kanggo sekuen pungkasan
     saka~$\pi$, mula kita bisa njupuk $!C \ident !C_1$ manèh.
     
-    Kahanan kapindho ditangani kanthi cara kang padha.
+    Kasus kapindho ditangani kanthi cara kang padha.
     \item $\pi$ pungkasané nganggo $\LeftR{\lif}$ kanthi
     !!{formula} utama~$!A \lif !B$. Yèn $!A \lif !B$
     ana ing pérangan kapisan, !!{proof}~$\pi$ pungkasané kaya mangkéné:
@@ -251,8 +250,8 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \DisplayProof
     \]
     Hipotesis induksi saiki mènèhi patang sekuen
-    kang !!{provable}: loro kanggo interpolan $!C_1$
-    saka premis kiwa lan loro kanggo interpolan $!C_2$
+    kang !!{provable}: rong sekuen kanggo interpolan $!C_1$
+    saka premis kiwa lan rong sekuen kanggo interpolan $!C_2$
     saka premis kapindho:
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !A, !C_1 &&\text{(1)} &
@@ -261,7 +260,7 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     !C_2, \Gamma_2 & \Sequent \Delta_2 && \text{(4)}
     \end{align*}
     Sekuen (1) lan (3) bisa dadi premis~\LeftR{\lif}
-    yèn nganggo pelemahan kanggo nambah $!C_2$ ing sisih
+    yèn kita ngetrapaké pelemahan lan nambahaké $!C_2$ ing sisih
     tengen~(1) lan $!C_1$ ing sisih tengen~(3):
     \[
     \AxiomC{}
@@ -276,9 +275,9 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \[
     !A \lif !B, \Gamma_1 \fCenter \Delta_1, !C_1 \lor !C_2
     \]
-    Iki nuduhaké yèn $!C_1 \lor !C_2$ bisa dadi interpolan
-    ing kahanan iki. Pancèn, kita bisa !!{prove} sekuen
-    liyané kang dibutuhaké saka sekuen (2) lan~(4):
+    Iki mènèhi pratandha yèn $!C_1 \lor !C_2$ bisa uga dadi interpolan
+    kita ing kasus iki. Lan pancèn, kita bisa !!{prove} sekuen
+    liyané kang dibutuhaké saka sekuen-sekuen kang isih ana, (2) lan~(4):
     \[
     \AxiomC{}
     \Deduce$!C_1, \Gamma_2 \fCenter \Delta_2$
@@ -289,7 +288,7 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \DisplayProof
     \]
     Isih perlu dipriksa yèn $!C_1 \lor !C_2$ ana ing
-    basa kang trep. Hipotesis induksi mènèhi
+    basa kang bener. Hipotesis induksi mènèhi kita yèn
     \begin{align*}
     \Lang L(!C_1) & \subseteq
     \Lang L(\Gamma_1, \Delta_1, !A) \cap \Lang L(\Gamma_2, \Delta_2) &\text{lan}\\
@@ -298,7 +297,7 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \intertext{Amarga}
     \Lang L(!A) & \subseteq \Lang L(!A \lif !B) &\text{lan}\\
     \Lang L(!B) & \subseteq \Lang L(!A \lif !B)
-    \intertext{kita ngolèhaké kaloroné}
+    \intertext{kita ngolèhaké loro-loroné}
     \Lang L(!C_1) & \subseteq
     \Lang L(\Gamma_1, \Delta_1, !A \lif !B) \cap \Lang L(\Gamma_2, \Delta_2) &\text{lan}\\
     \Lang L(!C_2) & \subseteq
@@ -310,8 +309,8 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     kaya kang dibutuhaké.
 
     Yèn $!A \lif !B$ ana ing pérangan kapindho,
-    kahanané béda nanging ditangani kanthi cara kang
-    padha. Hipotesis induksi mènèhi manèh patang sekuen
+    kahanané béda, nanging ditangani kanthi cara kang
+    mèmper. Hipotesis induksi mènèhi manèh patang sekuen
     kang !!{provable}:
     \begin{align*}
     \Gamma_1 & \Sequent \Delta_1, !C_1 &&\text{(1)} &
@@ -330,10 +329,10 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \BinaryInf$!A \lif !B, !C_1, !C_2, \Gamma_2 \fCenter \Delta_2$
     \DisplayProof
     \]
-    Kita perlu ngowahi iki dadi sekuen kang nduwèni siji
-    !!{formula} saka $!C_1$ lan $!C_2$, nanging saiki
-    ana ing antesèden (amarga iki pérangan kapindho).
-    Ngetrapaké $\LeftR{\land}$ wis cukup; kita kudu njupuk
+    Kita manèh-manèh kepéngin ngowahi iki dadi sekuen kang nduwèni siji
+    !!{formula} waé kang kawangun saka $!C_1$ lan $!C_2$, nanging saiki
+    kita mbutuhaké ing antesèden (amarga saiki kita ngadhepi pérangan kapindho).
+    Kanthi ngetrapaké $\LeftR{\land}$ prakara iki rampung; kita kudu njupuk
     $!C \ident (!C_1 \land !C_2)$ minangka interpolan.
     Untungé, sekuen (1) lan (3) kang isih ana bisa digunakaké kanggo !!{prove}
     sekuen kang cocog kanggo pérangan liyané:
@@ -374,37 +373,37 @@ dipérang dadi rong pérangan kanthi cara apa waé.
       \maeh{\Delta_1}{\Delta_2, \lforall[x][!A(x)]}$
     \DisplayProof
     \]
-    Ing kahanan kapisan, hipotesis induksi mènèhi !!{proof}s
+    Ing kasus kapisan, hipotesis induksi mènèhi !!{proof}s
     kanggo $\Gamma_1 \Sequent \Delta_1, !A(c), !C_1$ lan
     $!C_1, \Gamma_2 \Sequent \Delta_2$.
-    Kita bisa ngetrapaké $\RightR{\lforall}$ marang kang
+    Kita bisa ngetrapaké $\RightR{\lforall}$ marang sekuen
     kapisan kanggo ngolèhaké
     $\Gamma_1 \Sequent \Delta_1, \lforall[x][!A(x)], !C_1$.
     (Syarat eigenvariabèl kacukupan, amarga wis kacukupan
     ing aturan \RightR{\lforall} ing pungkasan~$\pi$.)
-    Mula $!C_1$ dadi interpolan yèn
+    Mula $!C_1$ bakal dadi interpolan yèn syarat
     $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1, \lforall[x][!A(x)])
     \cap \Lang L(\Gamma_2, \Delta_2)$ kacukupan.
     Miturut hipotesis induksi, kita nduwèni
     $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1,
     \Delta_1, !A(c)) \cap \Lang L(\Gamma_2, \Delta_2)$.
-    Dadi kudu dipriksa babagan~$c$: apa $c$ bisa ana ing~$!C_1$?
-    Ora bisa. Yèn $c$ ana ing $!C_1$, banjur
+    Dadi kita kudu nguwatiraké~$c$: apa $c$ bisa ana ing~$!C_1$?
+    Ora bisa. Upama $c$ ana ing $!C_1$, mula mesthi
     $c \in \Lang L(\Gamma_1, \Delta_1,
     !A(c))$ (iki bener) lan uga
     $c \in \Lang L(\Gamma_2, \Delta_2)$.
-    Nanging iki ndadèkaké $c$ ana ing kesimpulan inferènsi
-    $\RightR{\lforall}$ ing~$\pi$, nerak syarat eigenvariabèl.
+    Nanging yèn mangkono $c$ bakal ana ing kesimpulan inferènsi
+    $\RightR{\lforall}$ ing~$\pi$, lan iku nerak syarat eigenvariabèl.
     
-    Kahanan kapindho padha polané.
+    Kasus kapindho mèmper.
 
     \item $\pi$ pungkasané nganggo $\RightR{\lexists}$
     kanthi !!{formula} utama~$\lexists[x][!A(x)]$.
-    Ana rong kahanan manèh. Kita ngrembug nalika
+    Ana rong kasus manèh. Kita nggatèkaké kasus nalika
     $\lexists[x][!A(x)]$ ana ing pérangan kapisan,
-    déné kahanan kapindho dipasrahaké dadi gladhèn.
+    lan kasus kapindho kita tinggal minangka gladhèn.
 
-    Ing kahanan kapisan, $\pi$ pungkasané kaya mangkéné:
+    Ing kasus kapisan, $\pi$ pungkasané kaya mangkéné:
     \[
     \AxiomC{}
     \RightLabel{$\pi_1$}
@@ -418,17 +417,17 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     Hipotesis induksi mènèhi !!{proof}s kanggo
     $\Gamma_1 \Sequent \Delta_1, \lexists[x][!A(x)], !A(t), !C_1$
     lan $!C_1, \Gamma_2 \Sequent \Delta_2$.
-    Kita bisa ngetrapaké $\RightR{\lexists}$ marang kang
+    Kita bisa ngetrapaké $\RightR{\lexists}$ marang sekuen
     kapisan kanggo ngolèhaké
     $\Gamma_1 \Sequent \Delta_1, \lexists[x][!A(x)], !C_1$.
-    Mula $!C_1$ manèh dadi interpolan yèn syarat
+    Mula $!C_1$ manèh-manèh bakal dadi interpolan yèn syarat
     $\Lang L(!C_1) \subseteq \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)]) \cap \Lang L(\Gamma_2, \Delta_2)$
     kacukupan. Ing kéné hipotesis induksi mènèhi
     $\Lang L(!C_1) \subseteq
     \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)], !A(t))
-    \cap \Lang L(\Gamma_2, \Delta_2)$. Élinga yèn kita
-    nganggep ora ana !!{function}s. Tegesé, terma~$t$ mung bisa
+    \cap \Lang L(\Gamma_2, \Delta_2)$. Saiki élinga yèn kita
+    wis nganggep ora ana !!{function}s. Tegesé, terma~$t$ mung bisa
     awujud !!a{constant}, yaiku $t \ident b$.
     Yèn $b \notin \Lang L(!C_1)$ utawa
     $b \in \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)]) \cap
@@ -438,16 +437,16 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     $b \in \Lang L(!C_1)$ lan
     $b \notin \Lang L(\Gamma_1, \Delta_1,
     \lexists[x][!A(x)]) \cap \Lang L(\Gamma_2, \Delta_2)$?
-    Sepisan, kanthi ngganti saben munculé~$b$ ing~$!C_1$
+    Luwih dhisik, kanthi ngganti kabèh munculé~$b$ ing~$!C_1$
     nganggo !!a{variable}~$y$,
     kita bisa nulis
     $!C_1 \ident \Subst{!C_1'}{b}{y}$ kanthi $!C_1'$~ora
-    ngemot~$b$. Sabanjuré, $b \notin
+    ngemot~$b$. Kajaba iku, mesthi $b \notin
     \Lang L(\Gamma_1, \Delta_1, \lexists[x][!A(x)])$ utawa
     $b \notin \Lang L(\Gamma_2, \Delta_2)$.
     Kita bisa njupuk $!C \ident \lforall[y][!C_1'(y)]$
     utawa $!C \ident \lexists[y][!C_1'(y)]$ miturut urutané.
-    Ing kahanan kapisan, kita nduwèni:
+    Ing kasus kapisan, kita nduwèni:
     \[
     \AxiomC{}
     \Deduce$\Gamma_1 \fCenter
@@ -469,7 +468,7 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \]
     !!{proof}s kanggo sekuen paling dhuwur asalé saka
     hipotesis induksi (ing kang kapindho, kita ngetrapaké
-    admisibilitas pelemahan kanthi nambah
+    admisibilitas pelemahan nganggo
     $\lforall[y][!C_1'(y)]$ ing antesèden). Syarat
     eigenvariabèl kanggo \RightR{\lforall} ing
     !!{proof} kapisan kacukupan amarga
@@ -477,8 +476,8 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     \lexists[x][!A(x)])$, lan $!C_1'$~wis ditetepaké
     supaya ora ngemot~$b$.
     
-    Ing kahanan kapindho, kita nduwèni (saka hipotesis
-    induksi lan admisibilitas pelemahan kanthi nambah
+    Ing kasus kapindho, kita nduwèni (saka hipotesis
+    induksi lan admisibilitas pelemahan nganggo
     $\lexists[y][!C_1'(y)]$):
     \[
     \AxiomC{}
@@ -505,11 +504,11 @@ dipérang dadi rong pérangan kanthi cara apa waé.
     $b \notin \Lang L(\Gamma_2, \Delta_2)$, lan $!C_1'$
     wis ditetepaké supaya ora ngemot~$b$.
   \end{enumerate}
-  Kahanan liyané padha polané; dipasrahaké dadi gladhèn.
+  Kasus liyané mèmper; kita tinggal minangka gladhèn.
 \end{proof}
 
 \begin{prob}
-Anggepen ana konektif $\lnand$ kanthi aturan
+Upama kita nduwèni konektif $\lnand$ kanthi aturan
 \[
 \Axiom$\Gamma \fCenter \Delta, !A$
 \Axiom$\Gamma \fCenter \Delta, !B$
@@ -522,50 +521,50 @@ Anggepen ana konektif $\lnand$ kanthi aturan
 \UnaryInf$\Gamma \fCenter \Delta, !A \lnand !B$
 \DisplayProof
 \]
-Tuduhna yèn Lema Maehara tetep bener kanthi ngrampungaké
-kahanan-kahanan ing bukti \olref{lem:maehara} nalika
+Tuduhna yèn Lema Maehara tetep bener kanthi nindakaké
+kasus-kasus ing bukti \olref{lem:maehara} nalika
 $\pi$ pungkasané nganggo salah siji aturan iki.
 \end{prob}
 
-Sawisé Lema Maehara kabuktèkaké, kita bisa migunakaké
+Sawisé Lema Maehara kabuktèkaké, lema iku bisa kita gunakaké
 kanggo mbuktèkaké Teorema Interpolasi Craig.
 
 \begin{proof}[Bukti \olref{thm:interpolation}]
-  Anggepen $!A \Sequent !B$ iku !!{provable}.
+  Upamakna $!A \Sequent !B$ iku !!{provable}.
   Trapna \olref{lem:maehara} marang
   $\maeh{!A}{\ } \Sequent \maeh{\ }{!B}$ kanggo
   ngolèhaké interpolan~$!C$. Kita nduwèni
   $\Proves !A \Sequent !C$ lan $\Proves !C \Sequent !B$.
 \end{proof}
 
-Anggepen $\Gamma$ iku teori (himpunan !!{sentence}s) ing
-!!a{language}~$\Lang L$ kang ngemot predikat $n$-panggonan~$R$.
-Kita kandha yèn $\Gamma$ \emph{nemtokaké kanthi implisit}~$R$
+Upamakna $\Gamma$ iku teori (himpunan !!{sentence}s) ing
+!!a{language}~$\Lang L$ kang ngemot predikat~$R$ kanthi $n$ panggonan.
+Kita kandha yèn $\Gamma$ \emph{netepaké kanthi implisit}~$R$
 yèn lan mung yèn
 \begin{align*}
 \Gamma, \Gamma'
 & \Entails \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff
 R'(x_1, \dots, x_n))]],
-\intertext{ing ngendi $\Gamma'$ asalé saka $\Gamma$ kanthi saben
-munculé~$R$ diganti~$R' \notin \Lang L$. $\Gamma$
-\emph{nemtokaké kanthi èksplisit}~$R$ yèn lan mung yèn ana~$!A(x_1, \dots, x_n)$
+\intertext{kanthi $\Gamma'$ iku $\Gamma$ kang kabèh
+munculé~$R$ diganti nganggo~$R' \notin \Lang L$. $\Gamma$
+\emph{netepaké kanthi èksplisit}~$R$ yèn lan mung yèn ana~$!A(x_1, \dots, x_n)$
 kang ora ngemot~$R$ saéngga}
 \Gamma &\Entails
 \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1,
 \dots, x_n))]].
 \end{align*}
-Cetha yèn $\Gamma$ nemtokaké $R$ kanthi èksplisit,
-mula uga nemtokaké kanthi implisit~$R$.
-Waliké ora langsung cetha, nanging tetep bener:
+Cetha yèn manawa $\Gamma$ netepaké $R$ kanthi èksplisit,
+mula uga netepaké kanthi implisit~$R$.
+Kosok baliné ora cetha, nanging tetep bener:
 
 \begin{lem}[Teorema Definabilitas Beth]
-  Yèn $\Gamma$ nemtokaké~$R$ kanthi implisit,
-  teori iku uga nemtokaké kanthi èksplisit.
+  Yèn $\Gamma$ netepaké~$R$ kanthi implisit,
+  teori iku uga netepaké kanthi èksplisit.
 \end{lem}
 
 \begin{proof}
-  Anggepen $\Gamma$ nemtokaké~$R$ kanthi implisit.
-  Upama $R'$ lan $\Gamma'$ kaya ing ndhuwur, sarta
+  Upamakna $\Gamma$ netepaké~$R$ kanthi implisit.
+  Upama $R'$ lan $\Gamma'$ iku kaya ing ndhuwur, sarta
   $\Lang L' = \Lang L(\Gamma') = \Lang L \setminus \{R\}
   \cup \{R'\}$. Miturut hipotesis, kita nduwèni
   \begin{align*}
@@ -577,7 +576,7 @@ Waliké ora langsung cetha, nanging tetep bener:
   \intertext{Trapna Lema Maehara marang}
     \maeh{\Gamma, R(c_1,\dots,c_n)}{\Gamma'} & \Sequent
       \maeh{\ }{R'(c_1, \dots, c_n)}
-  \intertext{kanggo nemokaké~$!A \ident !A(x_1, \dots, x_n)$
+  \intertext{kanggo nemokaké sawijining~$!A \ident !A(x_1, \dots, x_n)$
   saéngga sekuen-sekuen}
     \Gamma, R(c_1,\dots,c_n) & \Sequent !A(c_1, \dots, c_n) \\
     !A(c_1, \dots, c_n), \Gamma' & \Sequent R'(c_1, \dots, c_n)
@@ -592,27 +591,26 @@ Waliké ora langsung cetha, nanging tetep bener:
   \[
     \Gamma \Sequent \lforall[x_1][\dots\lforall[x_n][(R(x_1,\dots,x_n) \liff !A(x_1, \dots, x_n))]].
   \]
-  Iki nuduhaké yèn $!A(x_1, \dots, x_n)$ nemtokaké
+  Iki nuduhaké yèn $!A(x_1, \dots, x_n)$ netepaké
   $R$ kanthi èksplisit ing~$\Gamma$.
 \end{proof}
 
-Asil katelu kang ekuivalèn karo interpolasi (lan kaya
-interpolasi, bisa dibuktèkaké nganggo Lema Maehara)
+Asil katelu kang ekuivalèn karo interpolasi (lan, kaya
+interpolasi, uga bisa dibuktèkaké nganggo Lema Maehara)
 yaiku teorema iki: Yèn rong teori konsistèn~$\Gamma_1$
 lan $\Gamma_2$ ngemot teori jangkep $\Gamma$ ing basa
-$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$,
-banjur $\Gamma_1 \cup \Gamma_2$ konsistèn.
+$\Lang L(\Gamma) \subseteq \Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$, mula $\Gamma_1 \cup \Gamma_2$ konsistèn.
 
 Élinga yèn teori jangkep iku teori kang kanggo saben
-!!{sentence}~$!A$ ing basané, $\Gamma \Proves !A$ utawa
+!!{sentence}~$!A$ ing basané mesthi nyukupi $\Gamma \Proves !A$ utawa
 $\Gamma \Proves \lnot !A$. Amarga $\Gamma_1$ lan~$\Gamma_2$
-iku ekstensi konsistèn saka~$\Gamma$, mula $\Gamma$
-uga konsistèn. Dadi, yèn $!A$ iku !!a{sentence} ing basa
+iku ekstensi konsistèn saka~$\Gamma$, $\Gamma$
+uga mesthi konsistèn. Kadudut yèn manawa $!A$ iku !!a{sentence} ing basa
 $\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$, ora bisa
 $\Gamma_1 \Entails !A$ lan
 $\Gamma_2 \Entails \lnot !A$ bebarengan.
-Anggepen ana~$!A$ mangkono. Yèn
-$\Gamma_1 \Entails !A$, banjur $\Gamma \Entails !A$:
+Kanggo meruhi iki, upamakna ana~$!A$ mangkono. Yèn
+$\Gamma_1 \Entails !A$, mula $\Gamma \Entails !A$:
 yèn ora, amarga $\Gamma$ jangkep,
 $\Gamma \Entails \lnot !A$, lan amarga
 $\Gamma \subseteq \Gamma_1$, kita ngolèhaké
@@ -620,27 +618,27 @@ $\Gamma_1 \Entails \lnot !A$, kang ndadèkaké
 $\Gamma_1$ ora konsistèn. Dadi $\Gamma \Entails !A$,
 lan amarga $\Gamma \subseteq \Gamma_2$,
 $\Gamma_2 \Entails !A$. Mula $\Gamma \Entails/
-\lnot !A$; yèn ora, $\Gamma_2$ ora konsistèn.
+\lnot !A$; yèn ora, $\Gamma_2$ bakal ora konsistèn.
 
 Ora anané !!a{sentence}~$!A$ ing
 !!{language} sesarengan~$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$
 kanthi $\Gamma_1 \Entails !A$ lan
-$\Gamma_2 \Entails \lnot !A$ wis cukup kanggo bukti,
+$\Gamma_2 \Entails \lnot !A$ iku siji-sijiné kang dibutuhaké kanggo bukti,
 kang ing kéné kita wènèhaké kanthi cara teori bukti
 nganggo Lema Maehara.
 
 \begin{thm}[Teorema Konsistènsi Gabungan Robinson]
-Anggepen $\Gamma_1$ lan $\Gamma_2$ iku teori konsistèn,
+Upamakna $\Gamma_1$ lan $\Gamma_2$ iku teori konsistèn,
 lan ora ana~$!A$ ing !!{language}
-$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$ kang marakaké
+$\Lang L(\Gamma_1) \cap \Lang L(\Gamma_2)$ kang nyukupi
 $\Gamma_1 \Entails !A$ lan
-$\Gamma_2 \Entails \lnot !A$ bebarengan. Banjur
+$\Gamma_2 \Entails \lnot !A$ bebarengan. Mula
 $\Gamma_1 \cup \Gamma_2$ konsistèn.
 \end{thm}
 
 \begin{proof}
-  Kosok balènana, anggepen $\Gamma_1 \cup \Gamma_2$
-  ora konsistèn. Banjur sekuen
+  Kosok baliné, upamakna $\Gamma_1 \cup \Gamma_2$
+  ora konsistèn. Mula sekuen
   $\Gamma_1, \Gamma_2 \Sequent \ $ nduwèni !!a{proof}.
   Trapna Lema Maehara marang
   $\maeh{\Gamma_1}{\Gamma_2} \Sequent \maeh{\ }{\ }$
@@ -650,11 +648,11 @@ $\Gamma_1 \cup \Gamma_2$ konsistèn.
   $\Proves !A, \Gamma_2 \Sequent \quad$. Saka sekuen
   kapindho iki kita ngolèhaké
   $\Proves \Gamma_2 \Sequent \lnot !A$.
-  Nanging kita wis nganggep ora ana !!{sentence} mangkono.
+  Nanging kita wis nganggep yèn ora ana !!{sentence} kaya mangkono.
 \end{proof}
 
-Ing ndhuwur kita meneng-menengan nganggep teori
-$\Gamma$, $\Gamma_1$, lan $\Gamma_2$ winates.
+Ing ndhuwur kita wis nganggep, tanpa nyebutaké, yèn teori
+$\Gamma$, $\Gamma_1$, lan $\Gamma_2$ iku winates.
 Miturut kekompakan, asilé uga bener kanggo teori
 tanpa wates.
 

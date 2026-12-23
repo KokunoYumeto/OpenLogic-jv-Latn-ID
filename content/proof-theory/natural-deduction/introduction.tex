@@ -11,60 +11,59 @@
 \olsection{Pambuka}
 
 Deduksi alami iku kulawarga sistem !!{proof} kang saben
-konektif logis utawa kuantor nduwèni pasangan inferènsi:
-siji ``nglebokaké'' operator mau (aturan
-!!a{introduction}) lan siji ``ngilangaké'' operator
-mau (aturan !!a{elimination}). Tuladhané,
-\Intro{\lif} nduwèni !!{formula}s kanthi wujud
+konektif logis utawa kuantor nduwèni sepasang inferènsi:
+siji ``nglebokaké'' operator mau (aturan !!{introduction}) lan siji ``ngilangaké'' operator
+mau (aturan !!{elimination}). Tuladhané,
+\Intro{\lif} nduwèni !!{formula}s kang wujudé
 $!A \lif !B$ minangka kesimpulan, déné \Elim{\lif}
-nduwèni !!{formula}s kanthi wujud~$!A \lif !B$
+nduwèni !!{formula}s kang wujudé~$!A \lif !B$
 minangka premis.
 
-Rong vèrsi deduksi alami kang sepisanan dikenalaké ing
+Rong vèrsi kapisan saka deduksi alami dikenalaké ing
 taun 1930-an déning Gerhard Gentzen lan Stanisław Jaśkowski.
-Sistem Gentzen kang paling akèh dirembug ahli teori bukti,
-déné saka Jaśkowski lair sistem kang paling akèh dienggo
-mulang. Ing kaloro sistem, bukti bisa diwiwiti saka
+Sistem Gentzen iku kang paling akèh dirembug ahli teori bukti,
+déné saka Jaśkowski lair sistem-sistem kang paling akèh dienggo
+mulang. Ing sistem loro-loroné, bukti bisa diwiwiti saka
 \emph{asumsi}---!!{formula}s kang ora perlu
 !!{prove}d, nanging bisa dienggo kanggo !!{proving}
-!!{formula}s liya. Sakabèhé !!{proof} bisa gumantung
-marang asumsi mau, lan amarga asumsi durung kabuktèkaké,
-!!{proof} iku ora langsung netepaké kesimpulané
-(\emph{!!{formula} pungkasan}), nanging mung nuduhaké
-yèn kesimpulané ndhèrèk saka asumsi.
+!!{formula}s liya. Sawijining !!{proof} wutuh bisa gumantung
+marang asumsi mau, lan amarga asumsi iku ora dibuktèkaké,
+!!{proof} iku ora mbuktèkaké kesimpulané
+(\emph{!!{formula} pungkasan}), nanging mung mbuktèkaké
+yèn kesimpulané kadudut saka asumsi.
 
 Sawetara aturan inferènsi nduwèni kesimpulan kang ora
 gumantung manèh marang sawetara asumsi: aturan mau
 ``mbubaraké'' asumsi. Tuladhané, aturan \Intro{\lif}
 njupuk !!a{proof} kanggo kesimpulan~$!B$ saka
-asumsi~$!A$, banjur ngasilaké $!A \lif !B$ minangka
-kesimpulan. !!{proof} kang pungkasané ana ing
+asumsi~$!A$, lan nduwèni $!A \lif !B$ minangka
+kesimpulané. !!{proof} kang pungkasané ana ing
 $!A \lif !B$ ora gumantung manèh marang~$!A$;
 asumsi $!A$ wis dibubaraké. Ing sistem Gentzen,
-!!{proof}s wujudé wit !!{formula}s, asumsi ana minangka
+!!{proof}s iku wit saka !!{formula}s, asumsi iku
 !!{formula}s paling dhuwur, lan aturan kaya~\Intro{\lif}
 nduwèni labèl kang nuduhaké asumsi endi kang dibubaraké.
 Ing sistem Jaśkowski, pérangan !!{proof} kang gumantung
 marang asumsi dipisah kanthi cara tartamtu, upamané
 digèsèr mlebu ing mburi garis vertikal utawa dilebokaké
 ing kothak, kanthi asumsi~$!A$ kang dibubaraké lan
-konsekuen $!B$ saka kondisional minangka larik kapisan
-lan pungkasan ing kothak, déné kesimpulan~$!A \lif !B$
+konsekuen $!B$ saka kondisional dadi larik kapisan
+lan larik pungkasan ing kothak, déné kesimpulan~$!A \lif !B$
 saka \Intro{\lif} ana ing njaban kothak.
 
 Sistem iki diarani ``alami'' amarga aturan inferènsiné
-niru carané kita (utawa paling ora matématikawan)
-mikiran kanthi alami. Kanggo netepaké asil hipotetis
-(kondisional), kita nganggep antesèdené bener lan
-migunakaké kanggo mbuktèkaké konsekuené.
-Iki~\Intro{\lif}. Yèn kita ngerti kondisional
+nggambaraké carané kita (utawa paling ora para matématikawan)
+nalar kanthi alami. Kanggo mbuktèkaké asil hipotetis
+(kondisional), kita nganggep antesèdené lan
+nggunakaké iku kanggo mbuktèkaké konsekuené.
+Iku~\Intro{\lif}. Yèn kita ngerti kondisional
 $!A \lif !B$ lan antesèdené~$!A$, kita nyimpulaké~$!B$.
-Iki~\Elim{\lif}. Kita migunakaké bukti miturut kahanan
-kanggo nuduhaké yèn saka disjungsi~$!A \lor !B$
-ndhèrèk sawijining kesimpulan. Iki~\Elim{\lor}.
+Iku~\Elim{\lif}. Kita nggunakaké bukti miturut kasus
+kanggo nuduhaké yèn, kanthi asumsi disjungsi~$!A \lor !B$,
+sawijining kesimpulan bener. Iku~\Elim{\lor}.
 Kanggo mbuktèkaké pratélan umum~$\lforall[x][!A(x)]$,
-kita mbuktèkaké $!A(c)$ kanggo~$c$ kang arbitrèr.
-Iki~\Intro{\lforall}. Lan saterusé.
+kita mbuktèkaké yèn $!A(c)$ bener kanggo~$c$ sembarang.
+Iku~\Intro{\lforall}. Lan saterusé.
 
 Tuladhané, iki !!{proof} prasaja kanggo
 $!A \lif (!A \lor !B)$ ing deduksi alami gaya Gentzen:
@@ -83,17 +82,17 @@ $!A \lif (!A \lor !B)$. Inferènsi \Intro{\lif}
 mbubaraké asumsi~$!A$; iki ditandhani labèl~$x$.
 
 Ahli teori bukti luwih seneng sistem asli Gentzen kang
-nganggo wit !!{formula}s, nanging ana varian liya kang uga wigati ing teori bukti. !!^a{proof} kanggo~$!A$ saka
-asumsi~$\Gamma$ nuduhaké yèn $!A$ ndhèrèk saka~$\Gamma$,
-yaiku $\Gamma \Entails !A$. Aturan inferènsi deduksi alami kanthi lumrah bisa diwaca minangka pratélan babagan akibat
-mangkono; tuladhané, \Intro{\lif} mratélakaké yèn
-$\Gamma + !A \Entails !B$, banjur
-$\Gamma \Entails !A \lif !B$. Dadi lumrah yèn aturan
-dirumusaké langsung kanggo nggarap asumsi lan
-kesimpulan kang ndhèrèk saka asumsi mau ing premis
+makarya nganggo wit saka !!{formula}s, sanajan ana siji varian kang uga wigati ing teori bukti. !!^a{proof} kanggo~$!A$ saka
+asumsi~$\Gamma$ nuduhaké yèn $!A$ kadudut saka~$\Gamma$,
+yaiku $\Gamma \Entails !A$. Aturan inferènsi deduksi alami kanthi alami bisa diwaca minangka pratélan ngenani akibat logis
+mangkono; tuladhané, \Intro{\lif} mratélakaké yèn manawa
+$\Gamma + !A \Entails !B$, mula
+$\Gamma \Entails !A \lif !B$. Dadi alami waé yèn aturan
+dirumusaké langsung supaya nggarap asumsi lan uga
+kesimpulan kang kadudut saka asumsi mau ing premis
 lan kesimpulan aturan inferènsi, yaiku nggarap sekuen
 $\Gamma \Sequent !A$. Bukti prasaja ing ndhuwur
-dadi kaya mangkéné ing sistem iku:
+bakal katon kaya mangkéné ing sistem kaya mangkono:
 \[
 \Axiom$x:!A \fCenter !A$
 \RightLabel{\Intro{\lor}}
@@ -104,27 +103,27 @@ dadi kaya mangkéné ing sistem iku:
 \]
 Kaya kang katon, aturané padha: aturan nggarap
 !!{formula} ing sisih tengen~$\Sequent$, déné
-!!{formula}s ing sisih kiwa mung nyathet asumsi
-kang dienggo ing saben langkah.
+!!{formula}s ing sisih kiwa mung ndhaptar asumsi
+kang dadi gumantungané ing saben langkah.
 
 
 Himpunan jangkep pasangan aturan !!{introduction}/!!{elimination}
 iku dhéwé ora jangkep kanggo logika klasik. Kita perlu
 nambah rong aturan kang gegayutan karo~$\lfalse$.
 Kapisan yaiku ``aturan absurditas intuisionistik''~\FalseInt,
-utawa ``èksplosi'', kang ngidini nyimpulaké apa waé
-saka $\lfalse$. Kapindho yaiku prinsip klasik bukti
+utawa ``èksplosi'', kang mratélakaké yèn saka $\lfalse$
+kita bisa nyimpulaké apa waé. Kapindho yaiku prinsip klasik bukti
 ora langsung~\FalseCl{} (utawa ``aturan absurditas
-klasik''), kang mratélakaké manawa, yèn kita bisa !!{prove}~$\lfalse$ saka~$\lnot !A$, kita wis
-!!{prove}~$!A$. Yèn~\FalseCl{} dibusak, kita ngolèhaké
+klasik''), kang mratélakaké yèn manawa kita bisa !!{prove}~$\lfalse$ saka~$\lnot !A$, kita wis
+!!{prove}~$!A$. Yèn~\FalseCl{} ora dilebokaké, kita ngolèhaké
 sistem kang cocog kanggo logika intuisionistik.
-Yèn kaloroné dibusak, kita ngolèhaké kang diarani
+Yèn loro-loroné ora dilebokaké, kita ngolèhaké kang diarani
 ``logika minimal''.
 
 Kita bakal ngrembug deduksi alami gaya Gentzen kanggo
 logika klasik lan intuisionistik. Iki sistem \Log{N1c}
 lan \Log{N1i}. Sistem \Log{N2c} lan \Log{N2i} iku
 vèrsi kang cocog nanging nggarap sekuen
-$\Gamma \Sequent !A$ tinimbang !!{formula}s siji-siji~$!A$.
+$\Gamma \Sequent !A$, dudu !!{formula}s tunggal~$!A$.
 
 \end{document}

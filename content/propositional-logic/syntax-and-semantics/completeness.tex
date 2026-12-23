@@ -13,7 +13,7 @@
 \begin{defn}
 \ollabel{def:MaxCon}
 Himpunan $\Gamma$ saka !!{formula}s diarani \emph{konsistèn maksimal}
-yèn konsistèn lan yèn $\Delta$ minangka himpunan konsistèn kanthi
+yèn konsistèn lan yèn $\Delta$ minangka himpunan konsistèn saéngga
 $\Gamma \subseteq \Delta$, mula $\Gamma = \Delta$.
 \end{defn}
 
@@ -30,14 +30,14 @@ Upamané $\Gamma$ konsistèn maksimal; mula: \begin{enumerate}
 
 \begin{proof}
 \begin{enumerate}
-\item Yèn $!A \in \Gamma$ lan $\lnot !A \in \Gamma$,
-  mula $\Gamma$ ora konsistèn. Yèn $!A$ lan $\lnot!A$
+\item Upamané $!A \in \Gamma$. Yèn uga $\lnot !A \in \Gamma$,
+  mula $\Gamma$ ora konsistèn; lan yèn $!A$ lan $\lnot!A$
   kaloroné ora ana ing $\Gamma$, mula miturut \olref[pl][axd][prv]{prop:provability-exhaustive},
   salah siji saka $\Gamma\cup\{!A\}$ lan $\Gamma \cup \{\lnot !A\}$
   konsistèn. Iki ateges $\Gamma$ ora maksimal.
   Arah liyané dibuktèkaké kanthi cara padha.
-\item Yèn $!A \in \Gamma$, mesthi $\Gamma \Proves !A$.
-  Kosok baliné, upamané $\Gamma \Proves !A$. Yèn $!A \notin \Gamma$,
+\item Yèn $!A \in \Gamma$, mesthi waé $\Gamma \Proves !A$.
+  Ing sisih liya, upamané $\Gamma \Proves !A$. Yèn $!A \notin \Gamma$,
   mula miturut \olref{lem:truth-1}, $\lnot !A \in \Gamma$.
   Dadi $\Gamma \Proves !A$ lan $\Gamma \Proves \lnot !A$, sawijining kontradiksi.
 \item Gladhèn.
@@ -49,7 +49,7 @@ nuduhaké yèn $\Gamma$ \emph{katutup tumrap deduksi}, yaiku yèn
 $\Gamma \Proves !A$, mula $!A \in \Gamma$ kanggo kabèh~$!A$.
 
 \begin{prob}
-  Jangkepana bukti \olref{lem:truth}.
+  Jangkepna bukti \olref{lem:truth}.
 \end{prob}
 
 \begin{thm}[Kelengkapan]
@@ -75,16 +75,16 @@ Banjur tetepna:
 \[
 \Gamma^* = \bigcup_{0\le n}\Gamma_n.
 \]
-Bukti diterusaké kanthi netepaké kasunyatan ing ngisor iki kanthi urut:
+Bukti diterusaké kanthi mbuktèkaké kasunyatan ing ngisor iki kanthi urut:
 \begin{enumerate}
 \item Kanggo saben $n$, himpunan $\Gamma_n$ konsistèn
   (kanthi induksi marang $n$, nggunakaké \olref[pl][axd][prv]{prop:provability-exhaustive});
 \item $\Gamma^*$ konsistèn;
 \item $\Gamma^*$ maksimal.
 \end{enumerate}
-Banjur tetepna valuasi $v$ kanthi mènèhi $v(p_i) = \True$ yèn lan
+Banjur tetepna valuasi $v$ kanthi netepaké $v(p_i) = \True$ yèn lan
 mung yèn $p_i \in \Gamma^*$. Kanthi induksi marang $!A$ banjur dituduhaké yèn
-kaanggotaan ing $\Gamma^*$ cocog karo kabeneran miturut $v$
+kaanggotaan ing $\Gamma^*$ padha karo kabeneran miturut $v$
 uga kanggo !!{sentence}s kang luwih rumit:
 $\overline{v}(!A) = \True$ yèn lan mung yèn $!A \in \Gamma^*$.
 Mliginé, $v$ nyukupi $\Gamma^*$. Amarga $\Gamma \subseteq \Gamma^*$,
@@ -116,7 +116,7 @@ $\Gamma_0$ saka $\Gamma$ kang ora bisa dicukupi.
 
 \begin{cor}
 $\Gamma \Entails !A$ yèn lan mung yèn ana subhimpunan winates
-$\Gamma_0$ saka $\Gamma$ kanthi $\Gamma_0 \Entails !A$.
+$\Gamma_0$ saka $\Gamma$ saéngga $\Gamma_0 \Entails !A$.
 \end{cor}
 
 \end{document}

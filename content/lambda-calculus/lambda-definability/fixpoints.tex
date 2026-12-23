@@ -17,22 +17,22 @@ terma $\fn{Fac}$ kang nduwèni sipat iki:
 \]
 Tegesé, faktorial saka $n$ yaiku $1$ yèn $n = 0$, lan $n$ dikali
 faktorial saka $n-1$ yèn ora. Mesthi waé, kita ora bisa netepaké terma
-$\fn{Fac}$ kanthi cara iki amarga $\fn{Fac}$ dhéwé katon ing sisih
-tengen. Definisi rekursif kang ngrujuk marang awaké dhéwé kaya iki
+$\fn{Fac}$ kanthi cara iki amarga $\fn{Fac}$ iku dhéwé muncul ing sisih
+tengen. Definisi rekursif kang ngrujuk marang dhiriné dhéwé kaya iki
 dudu bagéyan saka kalkulus lambda. Netepaké sawijining terma, kayata
 \[
 \fn{Mult} \ident \lambd[ab][a (\fn{Add}\, b) 0]
 \]
 mung nggunakaké terma kang wis ditetepaké sadurungé ing sisih tengen,
-kayata $\fn{Add}$. Kita bisa tansah ngilangi $\fn{Add}$ kanthi nggantèni
+kayata $\fn{Add}$. Kita tansah bisa ngilangi $\fn{Add}$ kanthi nggantèni
 nganggo terma kang netepaké. Kanthi mangkono, $\fn{Mult}$ dadi terma
-lambda murni; yèn $\fn{Add}$ dhéwé ngemot terma kang wis ditetepaké
+lambda murni; yèn $\fn{Add}$ iku dhéwé ngemot terma kang wis ditetepaké
 (kaya $\fn{Add}'$), kita bisa nerusaké prosès iki nganti pungkasané
 entuk terma lambda murni.
 
 Nanging bab iki ora lumaku kanggo definisi rekursif kaya
 $\fn{Fac}$ ing ndhuwur. Yèn munculé $\fn{Fac}$ ing sisih tengen
-kita ganti nganggo definisi $\fn{Fac}$ dhéwé, kita entuk:
+kita ganti nganggo definisi $\fn{Fac}$ iku dhéwé, kita entuk:
 \begin{align*}
   \fn{Fac} & \ident \lambd[n][\fn{IsZero}\, n\, \num{1}] \\
     & \qquad (\fn{Mult}\, n
@@ -45,7 +45,7 @@ lan ora bakal ngasilaké terma lambda murni. Mula cara iki
 ora bisa digunakaké kanggo netepaké faktorial, utawa
 fungsi rekursif umumé.
 
-Nanging definisi rekursif iku mènèhi katrangan marang kita. Yèn $f$
+Nanging definisi rekursif iku pancèn mènèhi sawijining katrangan marang kita. Saupama $f$
 iku terma kang makili fungsi faktorial, mula terma
 \[
 \fn{Fac}' \ident \lambd[g][\lambd[n][\fn{IsZero} \, n \, \num 1\, (\fn{Mult} \, n\, (g (\fn{Pred} n)))]]
@@ -59,8 +59,8 @@ tetep} saka $\fn{Fac}'$. Dadi faktorial iku titik tetep saka
 $\fn{Fac}'$.
 
 Ing kalkulus lambda ana terma-terma kang ngitung titik tetep
-saka terma kang diwènèhaké. Terma-terma iki bisa digunakaké
-supaya terma kaya $\fn{Fac}'$ dadi definisi faktorial.
+saka terma kang diwènèhaké. Terma-terma iki banjur bisa digunakaké
+kanggo ngowahi terma kaya $\fn{Fac}'$ dadi definisi faktorial.
 
 \begin{defn}
   \ollabel{defn:Turing-Y}
@@ -76,14 +76,14 @@ supaya terma kaya $\fn{Fac}'$ dadi definisi faktorial.
 \end{thm}
 
 \begin{proof}
-  Cekakna $(\lambd[ux][x(uux)])$ dadi~$U$, saéngga $Y \ident UU$. Banjur
+  Ayo kita cekak $(\lambd[ux][x(uux)])$ dadi~$U$, saéngga $Y \ident UU$. Banjur
   \begin{align*}
     Y g &\ident (\lambd[ux][x(uux)])U\,g \\
     &\red (\lambd[x][x(UUx)])g\\
     & \red g(UUg) \ident g(Yg).
   \end{align*}
   Amarga $g(Yg)$ lan $Yg$ loro-loroné bisa direduksi dadi $g(Yg)$,
-  mula $g(Yg) \equal[\beta] Yg$; dadi $Yg$ titik tetep saka~$g$.
+  mula $g(Yg) \equal[\beta] Yg$; dadi $Yg$ iku titik tetep saka~$g$.
 \end{proof}
 
 Mesthi waé, amarga $Yg$ iku redex, reduksi bisa terus tanpa wates:
@@ -93,17 +93,17 @@ Mesthi waé, amarga $Yg$ iku redex, reduksi bisa terus tanpa wates:
     &\red g(g (g (Y g)))\\
     &\ldots
 \end{align*}
-Mula kita bisa nganggep $Yg$ minangka $g$ kang ditrapaké marang
-awaké dhéwé tanpa wates kaping. Yèn $g$ ditrapaké sepisan manèh,
-kaya-kaya ora ana tambahan apa-apa: $g$ kang ditrapaké marang~$g$
-kang wis ditrapaké tanpa wates kaping marang~$Yg$ isih padha karo
-$g$ kang ditrapaké tanpa wates kaping marang~$Yg$.
+Mula kita bisa nganggep $Yg$ minangka $g$ kang ditrapaké
+marang dhiriné dhéwé ping tanpa wates. Yèn kita ngetrapaké $g$ marang iku sepisan manèh,
+bisa diarani kita ora nindakaké tambahan apa-apa: $g$ kang ditrapaké marang~$g$
+kang wis ditrapaké ping tanpa wates marang~$Yg$ isih padha karo
+$g$ kang ditrapaké ping tanpa wates marang~$Yg$.
 
 Gatèkna yèn rerangkèning langkah reduksi-$\beta$ ing ndhuwur kang
 diwiwiti saka~$Yg$ iku tanpa wates. Dadi yèn $Yg$ ditrapaké marang
-sawijining terma, yaiku $(Yg)N$, terma iku uga bakal direduksi dadi
-tanpa wates terma kang béda-béda, yaiku $(g(Yg))N$,
-$(g(g(Yg)))N$, \dots. Nanging bisa waé ana rerangkèning reduksi
+sawijining terma, yaiku nggatèkaké $(Yg)N$, terma iku uga bakal direduksi dadi
+terma béda-béda kang cacahé tanpa wates, yaiku $(g(Yg))N$,
+$(g(g(Yg)))N$, \dots. Nanging bisa waé ana rerangkèn langkah reduksi
 \emph{liyané} kang mandheg ing wujud normal.
 
 Jupuken faktorial minangka tuladha. Tetepna $\fn{Fac}$ minangka
@@ -117,7 +117,7 @@ $Y\, \fn{Fac}'$ (yaiku titik tetep saka $\fn{Fac'}$). Banjur:
   & \red \fn{IsZero} \, \num 3\, \num 1\,
       (\fn{Mult}\, \num 3\, (\fn{Fac} (\fn{Pred}\, \num 3))) \\
   &\red  \fn{Mult}\, \num 3 \, (\fn{Fac} \, \num 2).
-  \intertext{Kanthi cara kang padha,}
+  \intertext{Semono uga,}
   \fn{Fac}\,\num 2
   &\red  \fn{Mult}\, \num 2 \, (\fn{Fac} \, \num 1) \\
   \fn{Fac}\,\num 1
@@ -140,7 +140,7 @@ Bab kang lumaku kanggo $\fn{Fac'}$ uga lumaku kanggo saben
 definisi rekursif. Upamakna kita duwé persamaan rekursif
 \begin{align*}
 g\,x_1\dots x_n & \equal[\beta] N
-\intertext{kanthi $N$ bisa ngemot~$g$ lan $x_1$, \dots,~$x_n$. Mula mesthi
+\intertext{kanthi $N$ bisa ngemot~$g$ lan $x_1$, \dots,~$x_n$. Mula tansah
 ana terma~$G \ident (Y \lambd[g][\lambd[x_1\dots x_n][N]])$ kang
 nyukupi}
 G\,x_1 \dots x_n & \equal[\beta] \Subst{N}{G}{g}.
@@ -170,8 +170,8 @@ $Y_C \ident \lambd[g][VV]$. Banjur
   Y_C g & \ident (\lambd[g][VV])g \red VV \red g(VV), \text{ nanging uga}\\
   g(Y_C g) & \ident g((\lambd[g][VV])g) \red g(VV).
 \end{align*}
-Tegesé, $Y_Cg$ lan $g(Y_Cg)$ loro-loroné direduksi dadi
+Kanthi tembung liya, $Y_Cg$ lan $g(Y_Cg)$ loro-loroné direduksi dadi
 terma kang padha, yaiku $g(VV)$; mula $Y_Cg \equal[\beta] g(Y_Cg)$.
-Sipat iki asring cukup kanggo panganggoné.
+Iki asring wis cukup kanggo aplikasi.
 
 \end{document}

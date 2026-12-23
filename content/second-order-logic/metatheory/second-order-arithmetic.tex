@@ -35,18 +35,18 @@ ditambah \emph{aksioma induksi} (tataran kapindho):
 \[
 \lforall[X][((X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]) \lif \lforall[x][X(x)])].
 \]
-Iki nyatakaké yèn subhimpunan~$X$ saka !!{domain}
+Iki nyatakaké yèn manawa subhimpunan~$X$ saka !!{domain}
 ngemot~$\Assign{\Obj{0}}{M}$ lan, kanggo saben~$x \in \Domain{M}$
 kang kalebu ing subhimpunan kasebut, uga
 ngemot~$\Assign{\prime}{M}(x)$ (yaiku ``katutup tumrap
-panerus''), mula subhimpunan iku ngemot sakabèhé unsur
-ing !!{domain} (yaiku $X = \Domain{M}$).
+panerus''), mula subhimpunan iku ngemot kabèh
+anggota !!{domain} (yaiku $X = \Domain{M}$).
 
 Aksioma induksi njamin yèn saben !!{structure} kang nyukupi
 aksioma iku mung ngemot !!{element}s saka~$\Domain{M}$
 kang pancèn diwajibaké déning aksioma, yaiku nilai
 saka~$\num{n}$ kanggo $n \in \Nat$. Modèl
-$\Th{PA^2}$ ora ngemot wilangan nonbaku.
+$\Th{PA^2}$ ora ngemot wilangan nonstandar.
 
 \begin{thm}
 \ollabel{thm:sol-pa-standard}
@@ -60,7 +60,7 @@ upamana $\Sat{M}{\Th{PA^2}}$. Mesthi waé, kanggo saben
 $n \in \Nat$, $\Value{\num{n}}{M} \in \Domain{M}$,
 mula $N \subseteq \Domain{M}$.
 
-Saiki buktèkaké inklusi arah kosok baliné. Gatèkna
+Saiki inklusi kanggo arah kosok baliné. Gatèkna
 pangaji variabèl $s$ kanthi $s(X) = N$. Miturut asumsi,
 \begin{align*}
 \Sat{M}{\lforall[X][((X(\Obj 0) \land \lforall[x][(X(x)
@@ -72,14 +72,14 @@ Gatèkna antesèden saka kondisional iki.
 $\Value{\Obj{0}}{M} \in N$, mula
 $\Sat{M}{X(\Obj{0})}[s]$. Konjung kapindho,
 $\lforall[x][(X(x) \lif X(x'))]$, uga dicukupi.
-Upamana $x \in N$. Miturut definisi~$N$,
+Amarga, upamana $x \in N$. Miturut definisi~$N$,
 $x = \Value{\num{n}}{M}$ kanggo sawijining~$n$.
 Mula $\Assign{\prime}{M}(x) = \Value{\num{n+1}}{M} \in N$.
 Dadi, $\Assign{\prime}{M}(x) \in N$.
 
 Kita nduwèni
 $\Sat{M}{X(\Obj 0) \land \lforall[x][(X(x) \lif X(x'))]}[s]$.
-Mula $\Sat{M}{\lforall[x][X(x)]}[s]$. Iki ateges
+Mula $\Sat{M}{\lforall[x][X(x)]}[s]$. Nanging iki ateges yèn
 kanggo saben $x \in \Domain{M}$, kita nduwèni
 $x \in s(X) = N$. Dadi, $\Domain{M} \subseteq N$.
 \end{proof}
@@ -91,10 +91,10 @@ Sembarang rong modèl saka~$\Th{PA^2}$ iku isomorfis.
 
 \begin{proof}
 Miturut \olref{thm:sol-pa-standard}, ranah saben modèl saka
-$\Th{PA^2}$ kapenuhan déning $\Value{\num{n}}{M}$.
+$\Th{PA^2}$ ora ngemot apa-apa liyané kajaba $\Value{\num{n}}{M}$.
 Saben modèl kaya mangkono uga modèl saka~$\Th{Q}$.
 Miturut \olref[mod][mar][stm]{prop:thq-standard}, saben
-modèl kasebut baku, yaiku isomorfis karo~$\Struct{N}$.
+modèl kasebut standar, yaiku isomorfis karo~$\Struct{N}$.
 \end{proof}
 
 Ing ndhuwur kita netepaké $\Th{PA^2}$ minangka teori kang ngemot
@@ -124,11 +124,11 @@ $\Setabs{m}{n \le m} \subseteq Y$. Mula
 kita bisa njupuk $!A_\le(x, y) \ident
 \lforall[Y][(!B(x, Y) \lif Y(y))]$.
 
-Kanggo nuduhaké yèn tambah bisa didefinisikaké, gatèkna
+Kanggo nyumurupi yèn panambahan bisa didefinisikaké, gatèkna yèn
 $k+l=m$ yèn lan mung yèn ana fungsi $u$ saéngga
 $u(0)=k$, $u(n')=u(n)'$ kanggo saben $n$, lan
 $m = u(l)$. Kita bisa nggunakaké ekuivalènsi iki kanggo
-netepaké tambah ing $\Th{PA^{2\dagger}}$ nganggo formula
+netepaké panambahan ing $\Th{PA^{2\dagger}}$ nganggo formula
 ing ngisor iki:
 \[
 !A_+(x,y,z) \ident \lexists[u][(u(\Obj 0)=x \land \lforall[w][u(x')=u

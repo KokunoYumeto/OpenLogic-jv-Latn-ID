@@ -10,7 +10,7 @@
 \olsection{Fungsi Representabèl ing $\Th{Q}$ Iku Komputabèl}
 
 Kita bakal mbuktèkaké yèn saben fungsi kang representabèl ing~$\Th{Q}$
-iku komputabèl. Luwih dhisik, kita kudu netepaké sawijining lema
+iku komputabèl. Luwih dhisik, kita kudu mbuktèkaké sawijining lema
 ngenani fungsi kang representabèl ing~$\Th{Q}$.
 
 \begin{lem}\ollabel{lem:rep-q}
@@ -52,25 +52,25 @@ Saben fungsi kang representabèl ing $\Th{Q}$ iku komputabèl.
 \end{lem}
 
 \begin{proof}
-Luwih dhisik, ayo deleng gagasan intuitif ngapa pratélan iki bener.
+Luwih dhisik, ayo kita wènèhaké gagasan intuitif ngapa pratélan iki bener.
 Kanggo ngitung~$f$, kita nindakaké iki. Dhaptarna kabèh
 !!{derivation}s~$\delta$ kang bisa ana ing basa aritmetika. Iki
 bisa ditindakaké kanthi mekanis. Kanggo saben derivasi, priksa apa iku
 !!a{derivation} saka !!a{formula} kang awujud~$!A_f(\num{n_0}, \dots,
 \num{n_k}, \num{m})$ (!!{formula} kang merepresentasikaké $f$ ing~$\Th{Q}$
 saka \olref{lem:rep-q}). Yèn iya, $m = f(n_0, \dots, n_k)$ miturut
-\olref{lem:rep-q}, lan kita wis nemokaké bijiné~$f$. Panggolèkan iki
+\olref{lem:rep-q}, lan kita wis nemokaké nilainé~$f$. Panggolèkan iki
 mandheg amarga $\Th{Q} \Proves !A_f(\num{n_0}, \dots, \num{n_k},
 \num{f(n_0, \dots, n_k)})$, mula pungkasané kita nemokaké $\delta$ kang
 cocog.
 
-Iki durung persis, amarga prosedur kita nggarap
+Iki durung presisi temenan, amarga prosedur kita nggarap
 !!{derivation}s lan !!{formula}s, dudu mung wilangan, lan kita
 durung nerangaké kanthi tepat ngapa ``ndhaptar kabèh !!{derivation}s
 kang bisa ana'' bisa ditindakaké kanthi mekanis. Nanging, kaya kang wis
-kita deleng, terma, !!{formula}s, lan !!{derivation}s bisa dikodeaké
+kita deleng, terma, !!{formula}s, lan !!{derivation}s bisa dikode
 nganggo wilangan G\"odel. Kita uga wis ngenalaké modèl komputasi kang
-persis, yaiku fungsi rekursif umum. Lan kita wis weruh yèn relasi
+presisi, yaiku fungsi rekursif umum. Lan kita wis weruh yèn relasi
 $\Prf[\Th{Q}](d,y)$, kang lumaku yèn lan mung yèn $d$ iku wilangan
 G\"odel saka !!a{derivation} kanggo !!{formula} kanthi wilangan
 G\"odel~$y$ saka aksioma~$\Th{Q}$, iku rekursif (primitif). Fungsi
@@ -88,7 +88,7 @@ Luwih dhisik, tetepna
 Iki katon ruwet, nanging mung fungsi $A(n_0, \dots, n_k,
 m) = \Gn{!A_f(\num{n_0}, \dots, \num{n_k}, \num{m})}$.
 
-Saiki, delengen relasi~$R(n_0, \dots, n_k, s)$ kang lumaku yèn
+Saiki, gatèkna relasi~$R(n_0, \dots, n_k, s)$ kang lumaku yèn
 $(s)_0$ iku wilangan G\"odel saka !!a{derivation} saka~$\Th{Q}$ kanggo
 $!A_f(\num{n_0}, \dots, \num{n_k}, \num{(s)_1})$:
 \[
@@ -98,14 +98,14 @@ R(n_0, \dots, n_k, s) \quad\text{yèn lan mung yèn}\quad \Prf[\Th{Q}]((s)_0, A(
 Yèn kita bisa nemokaké~$s$ saéngga $R(n_0, \dots, n_k, s)$ lumaku, kita wis
 nemokaké pasangan wilangan---$(s)_0$ lan~$(s)_1$---saéngga $(s)_0$ iku
 wilangan G\"odel saka !!a{derivation} kanggo~$A_f(\num{n_0}, \dots,
-\num{n_k}, (s)_1)$. Mula nggolèki~$s$ padha karo nggolèki pasangan
+\num{n_k}, (s)_1)$. Mula nggolèki~$s$ mèmper karo nggolèki pasangan
 $d$ lan $m$ ing bukti informal mau. Fungsi komputabèl kang
 ``nggolèki'' $s$ kaya mangkono bisa ditetepaké liwat minimisasi
 regulèr. Gatèkna yèn $R$ regulèr: kanggo saben $n_0$, \dots, $n_k$, ana
 !!a{derivation}~$\delta$ kanggo $\Th{Q} \Proves !A_f(\num{n_0}, \dots,
 \num{n_k}, \num{f(n_0, \dots, n_k)})$, mula $R(n_0, \dots, n_k, s)$
 lumaku kanggo $s = \tuple{\Gn{\delta}, f(n_0, \dots, n_k)}$. Dadi, kita bisa
-nulis $f$ dadi
+nulis $f$ minangka
 \[
 f(n_0,\dots,n_{k}) = (\umin{s}{R(n_0, \dots, n_k, s)})_1.
 \]

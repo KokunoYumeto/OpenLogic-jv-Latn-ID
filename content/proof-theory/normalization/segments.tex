@@ -10,12 +10,12 @@
 
 \olsection{Segmèn lan Cut}
 
-Aturan !!{introduction} kang disusul aturan !!a{elimination}
-iku liku-liku ing !!a{proof}; normalisasi !!a{proof} tegesé
+Aturan !!{introduction} kang disusul aturan !!{elimination}
+iku liku-liku ing !!a{proof}, lan normalisasi !!a{proof} tegesé
 ngilangi liku-liku kuwi. Nanging, \Elim{\lor} lan
-\Elim{\lexists} ndadèkaké definisi ``liku-liku kang arep
-diilangi'' rada ruwet. Masalahé mangkéné. Amarga aturan iki,
-ing liku-liku ora mesthi aturan !!{elimination} \emph{langsung}
+\Elim{\lexists} malah ndadèkaké definisi ``liku-liku kang arep
+kita ilangi'' rada ruwet. Masalahé mangkéné. Amarga aturan-aturan iki,
+ora ana jaminan yèn ing liku-liku aturan !!{elimination} \emph{langsung}
 nyusul aturan !!{introduction}. Ing antarané bisa ana
 \Elim{\lor} utawa \Elim{\lexists}, upamané,
 \[
@@ -33,8 +33,8 @@ nyusul aturan !!{introduction}. Ing antarané bisa ana
 \BinaryInfC{$!B$}
 \DisplayProof
 \]
-Malah, cacah pira waé aturan \Elim{\lor} utawa
-\Elim{\lexists} bisa misahaké \Intro{\lif} saka \Elim{\lif},
+Satemené, \Elim{\lor} utawa
+\Elim{\lexists} pira waé cacahé bisa misahaké \Intro{\lif} saka \Elim{\lif},
 upamané,
 \[
 \AxiomC{}
@@ -59,55 +59,54 @@ upamané,
 \BinaryInfC{$!B$}
 \DisplayProof
 \]
-Tuladha iki nuduhaké yèn siji \Elim{\lif} bisa kalebu ing
-pirang-pirang liku-liku, amarga inferènsi mau nyusul luwih saka
+Tuladha iki nuduhaké yèn \Elim{\lif} kang padha malah bisa kalibat ing
+luwih saka siji liku-liku, amarga inferènsi mau nyusul luwih saka
 siji~\Intro{\lif}. Kanggo nyakup kabèh kamungkinan iki, kita
-netepaké liku-liku nganggo rerangkèn tartamtu saka munculé
+netepaké liku-liku nganggo jinis tartamtu saka rerangkèn munculé
 !!{formula} ing bukti~\Log{N1i} kang diarani
-\emph{segmèn}. Ing tuladha iki, rerangkèn mau ngemot munculé
-$!A \lif !B$, nalika premis cilik $\Elim{\lor}$ utawa
-$\Elim{\lexists}$ nyusul kesimpulané. Ana rong segmèn kaya iki,
+\emph{segmèn}. Ing tuladha kita, iku rerangkèn munculé
+$!A \lif !B$, kanthi premis minor $\Elim{\lor}$ utawa
+$\Elim{\lexists}$ nyusul kesimpulané. Ing tuladha iku ana rong segmèn kaya mangkono,
 saben-saben ngemot telung munculé~$!A \lif !B$.
 Definisi resminé mangkéné.
 
 \begin{defn}
-\emph{Segmèn} ing \Log{N1i} !!{proof}~$\delta$ iku rerangkèn
+\emph{Segmèn} ing \Log{N1i}-!!{proof}~$\delta$ iku rerangkèn
 munculé $!A_1$, \dots, $!A_n$ saka !!{formula}~$!A$ kang padha
 ing $\delta$, kanthi syarat
 \begin{enumerate}
   \item $!A_1$ dudu kesimpulan saka \Elim{\lor} utawa \Elim{\lexists};
-  \item $!A_n$ dudu premis cilik saka \Elim{\lor} utawa
+  \item $!A_n$ dudu premis minor saka \Elim{\lor} utawa
   \Elim{\lexists};
-  \item Kanggo $i = 1$, \dots,~$n-1$, $!A_i$ iku premis cilik
+  \item Kanggo $i = 1$, \dots,~$n-1$, $!A_i$ iku premis minor
   saka \Elim{\lor} utawa \Elim{\lexists}, lan $!A_{i+1}$
   iku kesimpulan inferènsi mau.
 \end{enumerate}
-\emph{Dawa} segmèn mau yaiku~$n$.
+\emph{Dawané} segmèn mau yaiku~$n$.
 \end{defn}
 
-Ora saben segmèn dadi sasaran kanggo diilangi (yaiku liku-liku).
-Segmèn kang dadi sasaran diarani \emph{cut}.
+Ora saben segmèn dadi sasaran kanggo diilangi (liku-liku).
+Segmèn-segmèn kang dadi sasaran kanggo diilangi diarani \emph{cut}.
 
 \begin{defn}
-\emph{Cut} iku segmèn kang $!A_n$ dadi premis utama inferènsi
-!!a{elimination}, lan salah siji saka loro kahanan iki kelakon:
-$n=1$ lan $!A_1 = !A_n$ dadi kesimpulan inferènsi
-!!a{introduction} utawa~\FalseInt; utawa~$n>1$.
+\emph{Cut} iku segmèn kanthi $!A_n$ dadi premis mayor saka inferènsi
+!!{elimination}, lan mesthi salah siji: $n=1$ lan $!A_1 = !A_n$ dadi kesimpulan saka inferènsi
+!!{introduction} utawa saka~\FalseInt, utawa~$n>1$.
 \end{defn}
 
-Élinga yèn segmèn cut ora kudu diwiwiti saka kesimpulan aturan
-!!a{introduction}. Cukup yèn pungkasané dadi premis utama
-aturan !!a{elimination}. Nanging, supaya segmèn dawa~$1$
-kacathet minangka cut, segmèn mau kudu dadi kesimpulan aturan
+Gatèkna yèn segmèn cut ora kudu diwiwiti nganggo kesimpulan saka aturan
+!!{introduction}. Kang dituntut mung yèn pungkasané ana ing premis mayor saka
+aturan !!{elimination}. Nanging, supaya segmèn kang dawané~$1$
+kaétung minangka cut, segmèn mau pancèn kudu dadi kesimpulan saka aturan
 !!{introduction}.
 
 \begin{defn}
-\emph{Pangkat} cut yaiku~$\depth{!A}$. \emph{Pangkat
+\emph{Pangkaté} cut yaiku~$\depth{!A}$. \emph{Pangkat
 cut}~$\cutrank{\delta}$ saka !!a{proof}~$\delta$ iku pangkat
-paling gedhé ing antarané cut-cut ing~$\delta$. Cut diarani
+maksimal saka cut-cut ing~$\delta$. Cut diarani
 \emph{maksimal} ing~$\delta$ yèn pangkaté
 padha karo~$\cutrank{\delta}$, yaiku pangkat maksimal.
-\emph{Dawa cut}~$\delta$ iku gunggung dawa kabèh cut maksimalé.
+\emph{Dawa cut} saka~$\delta$ iku gunggungé dawa saka kabèh cut maksimalé.
 \end{defn}
 
 \end{document}

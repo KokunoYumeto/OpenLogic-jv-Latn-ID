@@ -11,7 +11,7 @@
 
 \begin{explain}
 Kanggo mriksa yèn representasi kita bisa digunakaké,
-kita kudu mbuktèkaké rong bab. Kapisan, kita kudu nuduhaké manawa, yèn $M$ mandheg nganggo masukan~$w$, mula
+kita kudu mbuktèkaké rong bab. Kapisan, kita kudu nuduhaké yèn manawa $M$ mandheg nganggo masukan~$w$, mula
 $!T(M, w) \lif !E(M, w)$ valid. Banjur kita kudu
 nuduhaké kosok baliné: yèn $!T(M, w) \lif !E(M, w)$
 valid, mula $M$ pancèn pungkasané mandheg nalika
@@ -34,20 +34,20 @@ kanggo mandheg nganggo masukan~$w$, mesthi ana
 Mesthi waé, induksi kita bakal adhedhasar cacahé
 langkah kang ditindakaké $M$ sadurungé tekan
 konfigurasi mandheg. Ing bukti induktif iki,
-kita bakal netepaké yèn kanggo saben langkah~$n$
+kita bakal mbuktèkaké yèn kanggo saben langkah~$n$
 nalika $M$ lumaku nganggo masukan~$w$,
 $!T(M, w) \Entails !C(M, w, n)$, ing ngendi $!C(M, w, n)$ njlèntrèhaké kanthi bener konfigurasi $M$ sawisé lumaku nganggo masukan~$w$ nganti~$n$
 langkah. Yèn $M$ mandheg nganggo masukan~$w$
 sawisé, upamané, $n$ langkah, $!C(M, w, n)$
 bakal njlèntrèhaké konfigurasi mandheg.
 Kita uga bakal nuduhaké yèn $!C(M, w, n)
-\Entails !E(M, w)$ saben $!C(M, w, n)$
+\Entails !E(M, w)$ saben-saben $!C(M, w, n)$
 njlèntrèhaké konfigurasi mandheg. Mula yèn
 $M$ mandheg nganggo masukan~$w$, ana sawijining~$n$
 saéngga $M$ ana ing konfigurasi mandheg sawisé
 $n$~langkah. Dadi $!T(M, w) \Entails !C(M, w, n)$,
 ing ngendi $!C(M, w, n)$ njlèntrèhaké konfigurasi
-mandheg; lan amarga ing kahanan iki
+mandheg; lan amarga ing kasus iku
 $!C(M, w, n) \Entails !E(M, w)$, kita entuk
 $!T(M, w) \Entails !E(M, w)$, yaiku
 $\Entails !T(M, w) \lif !E(M, w)$.
@@ -115,12 +115,12 @@ kothak~$m$, lan simbol~$\sigma$ saéngga:
   kahanan~$q$ lan maca kothak~$m$
   kang ngemot~$\sigma$.
 \item Fungsi transisi $\delta(q, \sigma)$
-  ora ditegesi.
+  ora ditetepaké.
 \end{enumerate}
 $!C(M, w, n)$ njlèntrèhaké konfigurasi iki
 lan ngemot klausa $\Obj Q_{q}(\num{m}, \num{n})$
 lan $\Obj S_{\sigma}(\num{m}, \num{n})$.
-Rong klausa iki bebarengan nyebabaké
+Rong klausa iki bebarengan ngimplikasikaké
 $!E(M, w)$:
 \[
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
@@ -153,7 +153,7 @@ ing $!C(M, w, 0)$ uga ana ing $!T(M, w)$,
 mula dadi akibat saka iku.
 
 Hipotesis induksi: Yèn $M$ durung mandheg
-sadurungé langkah kapangka-$n$, mula
+sadurungé langkah kaping $n$, mula
 $!T(M,w) \Entails !C(M, w, n)$.
 Kita kudu nuduhaké yèn (kajaba yèn
 $!C(M, w, n)$ njlèntrèhaké konfigurasi
@@ -176,7 +176,7 @@ iki ing program~$M$:
 \item \ollabel{stay} $\delta(q, \sigma) = \tuple{q', \sigma', \TMstay}$
 \end{enumerate}
 
-Kita bakal nliti telung kasus iki siji-siji.
+Kita bakal nggatèkaké telung kasus iki siji-siji.
 
 \begin{enumerate} 
 \item Upamané ana instruksi kanthi wujud~\olref{right}.
@@ -213,10 +213,10 @@ ngakibataké !!{sentence} ing ngisor iki
 & \qquad \lforall[x][(\num{k} < x \lif \Obj S_\TMblank(x, \num{n}'))]
 \end{align*}
 alesané kaya mangkéné: Larik kapisan langsung
-ndhèrèk saka konsekuen kondisional sadurungé,
+kadudut saka konsekuen kondisional sadurungé,
 kanthi modus ponens. Saben konjung ing larik
 tengah---kang ora kalebu $\Obj S_{\sigma_m}(\num{m},\num{n}')$
----ndhèrèk saka konjung kang cocog ing
+---kadudut saka konjung kang cocog ing
 $!C(M, w, n)$ bebarengan karo $!A(\num{m},\num{n})$.
 
 Yèn $m < k$, $!T(M,w) \Proves \num{m} < \num {k}$
@@ -224,15 +224,15 @@ Yèn $m < k$, $!T(M,w) \Proves \num{m} < \num {k}$
 kita entuk $\lforall[x][(\num{k} < x \lif \num{m} < x)]$.
 Yèn $m = k$, banjur
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$
-ndhèrèk saka logika waé. Larik pungkasan banjur
-ndhèrèk saka konjung kang cocog ing $!C(M, w, n)$,
+kadudut saka logika waé. Larik pungkasan banjur
+kadudut saka konjung kang cocog ing $!C(M, w, n)$,
 $\lforall[x][(\num{k} < x \lif \num{m} < x)]$,
 lan $!A(\num{m},\num{n})$. Yèn $m<k$,
 iki wis dadi $!C(M, w, n+1)$.
 
-Saiki upamané $m=k$. Ing kahanan iki, sawisé
+Saiki upamané $m=k$. Ing kasus iki, sawisé
 $n+1$ langkah, sirah maca-nulis uga wis
-ndatangi kothak~$k+1$, kang saiki dadi
+nekani kothak~$k+1$, kang saiki dadi
 kothak paling tengen kang tau ditekani.
 Mula $!C(M, w, n+1)$ nduwé konjung anyar,
 $\Obj S_\TMblank(\num{k}',\num{n}')$,
@@ -249,11 +249,11 @@ kita entuk $\num{k} < \num{k}'$.
 Kanthi modus ponens, kita entuk
 $\Obj S_\TMblank(\num{k}',\num{n}')$.
 
-Semono uga, amarga $!T(M,w) \Proves \num{k} < \num{k}'$,
+Uga, amarga $!T(M,w) \Proves \num{k} < \num{k}'$,
 aksioma transitivitas~$<$ mènèhi
 $\lforall[x][(\num{k}' < x \lif \Obj
   S_\TMblank(x, \num{n}'))]$.
-(Buktiné iki kita tinggalaké dadi gladhèn.)
+(Pamriksané iki kita tinggalaké dadi gladhèn.)
 
 \item Upamané ana instruksi kanthi wujud~\olref{left}.
   Miturut \olref[rep]{defn:tm-descr}\olref[rep]{rep-left},
@@ -277,12 +277,12 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 \num{n}') \land !A(\num{l}, \num{n}))
 \intertext{Yèn ora mangkono, tetepna
   $l = m = 0$ lan gatèkna !!{sentence}
-  ing ngisor iki kang ndhèrèk saka
+  ing ngisor iki kang diakibataké déning
   konjung kapindho:}
 & ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
 & \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
 !A(\num{0}, \num{n}))) 
-\intertext{Saben ukara iki nyebabaké}
+\intertext{Ukara endi waé saka rong ukara iki ngimplikasikaké}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
 &\qquad  \Obj S_{\sigma_0}(\num{0}, \num{n}')\land \dots \land
@@ -343,7 +343,7 @@ Mula $!C(M, w, k)$ njlèntrèhaké
 konfigurasi mandheg saka~$M$, yaiku
 ngemot konjung $\Obj Q_q(\num{m}, \num{k})$
 lan $\Obj S_\sigma(\num{m}, \num{k})$
-kanthi $\delta(q,\sigma)$ ora ditegesi.
+kanthi $\delta(q,\sigma)$ ora ditetepaké.
 Mula, miturut \olref{lem:halt-config-implies-halt},
 $!C(M, w, k) \Entails !E(M, w)$.
 Nanging amarga $!T(M, w) \Entails !C(M, w, k)$,
@@ -354,7 +354,7 @@ mula $!T(M, w) \lif !E(M, w)$ valid.
 
 \begin{explain} 
 Kanggo ngrampungaké pamriksan pratélan kita,
-kita uga kudu netepaké arah kosok baliné:
+kita uga kudu mbuktèkaké arah kosok baliné:
 yèn $!T(M, w) \lif !E(M, w)$ valid,
 mula $M$ pancèn mandheg nalika diwiwiti
 nganggo masukan~$w$.
@@ -394,12 +394,12 @@ Amarga $\Domain{M} = \Nat$, mesthi ana
 $m$, $n \in \Nat$ saéngga
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
 \num{n})}$ kanggo sawijining~$q$
-lan~$\sigma$ kang $\delta(q, \sigma)$
-ora ditegesi. Miturut definisi~$\Struct M$,
+lan~$\sigma$ saéngga $\delta(q, \sigma)$
+ora ditetepaké. Miturut definisi~$\Struct M$,
 iki ateges $M$ kang diwiwiti nganggo
 masukan~$w$ sawisé~$n$ langkah ana ing
 kahanan~$q$ lan maca simbol~$\sigma$,
-déné fungsi transisiné ora ditegesi,
+déné fungsi transisiné ora ditetepaké,
 yaiku $M$~wis mandheg.
 \end{proof}
 

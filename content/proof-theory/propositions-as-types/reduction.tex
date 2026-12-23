@@ -12,12 +12,12 @@
 
 Ing !!{derivation}s deduksi alami, aturan !!{introduction} kang
 ditututi aturan !!{elimination} iku liku-liku kang bisa ``direduksi''.
-Tuladhané, $\Intro{\land}$ kang ditututi $\Elim{\land}$ ``padha mbatalaké'',
+Tuladhané, $\Intro{\land}$ kang ditututi $\Elim{\land}$ iku ``silih mbatalaké'',
 amarga kesimpulan $\Elim{\land}$ tansah salah siji konjung saka konjungsi
-kang diasilaké \Intro{\land}, lan premis $\Intro{\land}$ iku loro konjung
-kasebut. Mula yèn mbutuhaké !!a{derivation} saka salah siji konjung,
-kita bisa langsung nggunakaké !!{derivation} kasebut tanpa ngenalaké
-konjungsi banjur ngeliminasi. Kita nduwèni
+kang diasilaké \Intro{\land}, lan premis-premis saka $\Intro{\land}$ iku konjung
+loro-loroné. Mula yèn kita mbutuhaké !!a{derivation} saka salah siji konjung,
+kita kari nggunakaké !!{derivation} kasebut tanpa nglebokaké
+konjungsi banjur ngilangi manèh. Kita nduwèni
 \begin{gather*}
   \bottomAlignProof
   \AxiomC{}
@@ -40,28 +40,28 @@ konjungsi banjur ngeliminasi. Kita nduwèni
   \DisplayProof
 \end{gather*}
 
-Panyederhanaan iki uga mènèhi gagasan relasi reduksi kang padha tumrap
-terma bukti kang cocog. Yèn $N_1$ iku terma bukti kanggo~$\delta_1$ lan
-$N_2$ kanggo~$\delta_2$, kita bisa ngarani yèn terma bukti saka bukti
-ing kiwa direduksi (kanthi siji langkah) dadi terma bukti saka bukti
-ing tengen:
+Kita bisa nimbang relasi reduksi kang mèmper tumrap
+terma-terma bukti kang gegandhèngan, kang disaranaké déning panyederhanaan iki. Yèn $N_1$ iku terma bukti kanggo~$\delta_1$ lan
+$N_2$ iku terma bukti kanggo~$\delta_2$, mula kita bisa ngarani yèn terma bukti kanggo bukti
+ing sisih kiwa direduksi (kanthi siji langkah) dadi terma bukti kanggo bukti
+ing sisih tengen:
 \[
   \proj{i}{\pair{N_1}{N_2}} \redone[\beta] N_i
 \]
-Ing kalkulus lambda mawa tipe, iki aturan \emph{reduksi beta} kanggo
+Ing kalkulus lambda mawa tipe, iki yaiku aturan \emph{reduksi beta} kanggo
 tipe produk.
 
 Ing deduksi alami, pasangan inferènsi kaya \Intro{\land} kang
 ditututi \Elim{\land}, yaiku pasangan kang bisa direduksi, diarani
 \emph{cut}. Ing kalkulus lambda mawa tipe, terma ing kiwa $\redone$
 diarani \emph{redex}, lan terma ing tengen diarani \emph{asil kontraksi}.
-Ing kalkulus lambda tanpa tipe, mung $(\lambd[x][N])Q$ kang dianggep
-redex. Ing kalkulus lambda mawa tipe, sintaksé ditambahi terma kang
+Béda karo kalkulus lambda tanpa tipe, kang mung nganggep $(\lambd[x][N])Q$
+minangka redex, ing kalkulus lambda mawa tipe sintaksé dijembaraké marang terma kang
 nggunakaké $\pair{N}{M}$, $\proj{i}{N}$, $\inj{i}{!A}{N}$,
 $\dcase{N}{x_1}{M_1}{x_2}{M_2}$, lan $\abort{!A}{N}$,
-karo redex kang cocog.
+kanthi redex kang cocog.
 
-Kanthi cara kang padha, kita nduwèni reduksi kanggo disjungsi:
+Kanthi cara kang mèmper, kita nduwèni reduksi kanggo disjungsi:
 \begin{gather*}
   \bottomAlignProof
   \AxiomC{}
@@ -92,8 +92,8 @@ Iki cocog karo reduksi tumrap terma bukti:
 \begin{gather*}
   \dcase{\inj[!A_i]{i}{M}}{x_1}{N_1}{x_2}{N_2} \redone \Subst{N_i}{M}{x_i}
 \end{gather*}
-kanthi $M$ minangka terma bukti saka~$\delta$, lan $N_i$ minangka
-terma bukti saka~$\delta_i$. Iki aturan reduksi beta kanggo tipe gunggung.
+kanthi $M$ iku terma bukti saka~$\delta$, lan $N_i$ iku
+terma bukti saka~$\delta_i$. Iki yaiku aturan reduksi beta kanggo tipe gunggung.
 Ing kéné, $\Subst{M}{N_i}{x}$ tegesé ngganti kabèh munculé bébas
 variabèl~$x$ ing $M$ nganggo~$N_i$.
 
@@ -122,15 +122,15 @@ $\Intro\lif$ kang ditututi $\Elim\lif$.
   \DeduceC{$!B$}
   \DisplayProof
 \end{gather*}
-Kanggo terma bukti, iki padha karo reduksi beta lumrah:
+Kanggo terma bukti, iki ora liya reduksi beta lumrah:
 \begin{gather*}
   (\lambd[\typeof{x}{!A}][N]M)
   \redone \Subst{N}{M}{x}
 \end{gather*}
 
-Kajaba konversi reduksi tumrap !!{proof}s, kita bisa nimbang konversi
+Saliyané konversi reduksi tumrap !!{proof}s, kita bisa nimbang konversi
 permutasi. Konversi iki ditrapaké marang (sub)!!{proof}s kang pungkasané
-kanthi \Elim{\lor} banjur ditututi aturan !!{elimination} liyané,
+nganggo \Elim{\lor} kang ditututi aturan !!{elimination} liyané,
 tuladhané:
 \begin{multline*}
   \bottomAlignProof
@@ -173,9 +173,9 @@ tuladhané:
   \DisplayProof
 \end{multline*}
 Yèn terma bukti saka $\delta$, $\delta_1$,
-lan $\delta_2$ yaiku $M$,
-$N_1$, lan $N_2$, aturan reduksi kang cocog kanggo terma bukti, yaiku
-terma $\lambd$, awujud:
+lan $\delta_2$ iku $M$,
+$N_1$, lan $N_2$, miturut urutané, aturan reduksi kang cocog kanggo terma bukti, tegesé
+terma $\lambd$, yaiku:
 \[
   \proj{i}{\dcase{M}{x_1}{N_1}{x_2}{N_2}} \redone 
 \dcase{M}{x_1}{\proj{i}{N_1}}{x_2}{\proj{i}{N_2}}
@@ -183,7 +183,7 @@ terma $\lambd$, awujud:
 
 Mesthi waé kita bisa ngilangi liku-liku ora mung ing pungkasan !!{proof}s,
 nanging uga ing sajroné !!{proof}s, kanthi ngetrapaké konversi reduksi
-marang sub-!!{proof} kang pungkasané liku-liku. Semono uga,
+marang sub-!!{proof} kang pungkasané nganggo liku-liku. Mèmper karo iku,
 reduksi $\beta$ bisa ditrapaké marang subterma saka terma $\lambd$. Yèn $N$ iku
 subterma saka $M$ lan $N \redone N'$, kita bisa ngganti subterma $N$
 ing~$M$ nganggo $N'$ kanggo ngasilaké $M'$. Ing kasus iki kita uga
@@ -191,9 +191,9 @@ nulis $M \redone M'$. Yèn ana rerangkèn $M = M_1 \redone M_2 \redone M_2 \redo
 \dots \redone M_k = M'$ (kalebu $k=1$, yaiku $M = M'$), kita nulis
 $M \red M'$.
 
-!!a{proof} kang ora bisa ditrapi konversi ing sub-!!{proof}
-apa waé diarani \emph{normal}. Semono uga, terma $\lambd$ kang
-ora bisa ditrapi konversi (ing subterma apa waé) diarani
+!!^a{proof} kang ora ana konversi bisa ditrapaké marang sub-!!{proof} endi waé
+ing njeroné diarani \emph{normal}. Mèmper karo iku, terma $\lambd$ kang
+ora bisa ditrapi konversi (ing subterma endi waé) diarani
 \emph{normal}. Terma $\lambd$ normal uga diarani \emph{wujud normal}.
 
 \end{document}

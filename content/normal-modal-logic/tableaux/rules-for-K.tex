@@ -14,8 +14,8 @@ Aturan kanggo konektif proposisional lumrah padha karo aturan
 kanggo !!{tableau}s proposisional mawa tandha lumrah, mung ditambahi
 prefiks. Ing saben kasus, aturan kang ditrapaké marang !!{formula}
 mawa tandha $\sFmla{S}{!A}[\sigma]$ ngasilaké !!{formula}s anyar kang
-uga nduwèni prefiks~$\sigma$. Iki cetha miturut intuisi: upamané, yèn $!A
-\land !B$ bener ing donya kang dijenengi~$\sigma$, mula $!A$ lan $!B$
+uga nduwèni prefiks~$\sigma$. Iki kuduné cetha miturut intuisi: upamané, yèn $!A
+\land !B$ bener ing (donya kang dijenengi déning)~$\sigma$, mula $!A$ lan $!B$
 bener ing~$\sigma$ (lan ora ing donya liyané). Aturan
 proposisional diklumpukaké ing \olref{tab:prop-rules}.
 
@@ -82,8 +82,8 @@ proposisional diklumpukaké ing \olref{tab:prop-rules}.
 \end{table}
 
 Syarat tutupan padha karo kang ana ing !!{tableau}s lumrah, nanging
-kita mbutuhaké supaya ora mung !!{formula}s, nanging uga prefiks-prefiksé
-padha. Dadi sawijining cabang katutup yèn ngemot loro-loroné
+kita nuntut supaya ora mung !!{formula}s-é, nanging uga prefiks-prefiksé
+kudu cocog. Dadi sawijining cabang katutup yèn ngemot loro-loroné
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{lan}\quad \sFmla{\False}{!A}[\sigma]
 \]
@@ -92,7 +92,7 @@ kanggo sawijining prefiks $\sigma$ lan !!{formula}~$!A$.
 Aturan kanggo netepaké asumsi uga padha karo kang ana ing
 !!{tableau}s lumrah, kajaba yèn kanggo asumsi kita tansah nggunakaké
 prefiks~$1$. (Prefiks endi waé sejatiné bisa dienggo, anggeré padha
-kanggo kabèh asumsi.) Dadi, upamané, kita nyebut yèn
+kanggo kabèh asumsi.) Dadi, upamané, kita kandha yèn
 \[
 !B_1, \dots, !B_n \Proves !A
 \]
@@ -104,13 +104,13 @@ yèn lan mung yèn ana tableau katutup kanggo asumsi
 
 Kanggo operator modal\iftag{prvBox}{\iftag{prvDiamond}{~$\Box$
     lan}{~$\Box$}}{}\iftag{prvDiamond}{~$\Diamond$}{}, prefiks ing
-kesimpulan aturan kang ditrapaké marang !!a{formula} kanthi
+kesimpulan aturan kang ditrapaké marang !!a{formula} mawa
 prefiks~$\sigma$ yaiku $\sigma.n$. Nanging, $n$ endi kang diidini
 gumantung marang apa tandhané~$\True$ utawa~$\False$.
 
 \iftag{prvBox}{Aturan $\TRule{\True}{\Box}$ ngambakaké cabang
   kang ngemot $\sFmla{\True}{\Box !A}[\sigma]$ kanthi
-  $\sFmla{\True}{!A}[\sigma.n]$.\iftag{prvDiamond}{ Mangkono uga,
+  $\sFmla{\True}{!A}[\sigma.n]$.\iftag{prvDiamond}{ Semono uga,
     a}{}}{A}\iftag{prvDiamond}{turan $\TRule{\False}{\Diamond}$
   ngambakaké cabang kang ngemot $\sFmla{\False}{\Diamond !A}[\sigma]$ kanthi
   $\sFmla{\False}{!A}[\sigma.n]$.}{}
@@ -121,12 +121,12 @@ dienggo'' (ing cabang kasebut).
 
 \iftag{prvBox}{Aturan $\TRule{\False}{\Box}$ ngambakaké cabang
   kang ngemot $\sFmla{\False}{\Box !A}[\sigma]$ kanthi
-  $\sFmla{\False}{!A}[\sigma.n]$.\iftag{prvDiamond}{ Mangkono uga,
+  $\sFmla{\False}{!A}[\sigma.n]$.\iftag{prvDiamond}{ Semono uga,
     a}{}}{A}\iftag{prvDiamond}{turan $\TRule{\True}{\Diamond}$ ngambakaké
   cabang kang ngemot $\sFmla{\True}{\Diamond !A}[\sigma]$ kanthi
   $\sFmla{\True}{!A}[\sigma.n]$.}{}
-\iftag{notprvBox,notprvDiamond}{Aturan iki}{Aturan-aturan iki},
-nanging, mung bisa ditrapaké kanggo prefiks~$\sigma.n$ kang
+\iftag{notprvBox,notprvDiamond}{Nanging aturan iki}{Nanging aturan-aturan iki}
+mung bisa ditrapaké kanggo prefiks~$\sigma.n$ kang
 \emph{durung} ana ing cabang papan aturan iku ditrapaké. Prefiks
 mangkono diarani ``anyar'' (tumrap cabang kasebut).
 
@@ -171,7 +171,7 @@ Aturan-aturan kasebut disajèkaké ing \olref{tab:rules-K}.
 
 Syarat yèn prefiks kanggo
 \iftag{prvBox}{\TRule{\True}{\Box}}{\TRule{\False}{\Diamond}} kudu wis
-dienggo iku perlu; tanpa syarat iki, kita bakal nganggep ing ngisor iki
+dienggo iku perlu; tanpa syarat iki, kita bakal nganggep wit ing ngisor iki
 minangka !!{tableau} katutup:
 \iftag{notprvBox,notprvDiamond}{%
   \iftag{prvBox}{%
@@ -221,10 +221,10 @@ minangka !!{tableau} katutup:
 \end{oltableau}}
 
 Nanging $\Box \formula{A} \Entails/ \Diamond \formula{A}$, mula sistem
-bukti kita bakal ora sahih. Mangkono uga, $\Diamond \formula{A} \Entails/
+bukti kita bakal ora sahih. Semono uga, $\Diamond \formula{A} \Entails/
 \Box \formula{A}$, nanging tanpa syarat yèn prefiks kanggo
 \iftag{prvBox}{\TRule{\False}{\Box}}{\TRule{\True}{\Diamond}} kudu
-anyar, ing ngisor iki bakal dadi tableau katutup: \iftag{notprvBox,notprvDiamond}{%
+anyar, wit ing ngisor iki bakal dadi tableau katutup: \iftag{notprvBox,notprvDiamond}{%
   \iftag{prvBox}{%
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss

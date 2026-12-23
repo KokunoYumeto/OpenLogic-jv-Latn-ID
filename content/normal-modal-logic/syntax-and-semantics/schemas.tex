@@ -18,12 +18,12 @@
   \SSubst{!C}{\subst{!D_1}{p_1}, \dots, \subst{!D_n}{p_n}} \right) }.
   \]
   !!{formula}~$!C$ diarani !!{formula} \emph{khas} saka skema
-  kasebut, lan tunggal nganti panggantian jeneng !!{propositional
-  variable}s. !!^a{formula}~$!A$ iku \emph{instansi} sawijining skema yèn
+  kasebut, lan formula iku tunggal, kajaba jeneng !!{propositional
+  variable}s bisa diganti. !!^a{formula}~$!A$ iku \emph{instansi} sawijining skema yèn
   dadi anggota himpunan kasebut.
 \end{defn}
 
-Kita bisa mènèhi jeneng skema kanthi èksprèsi metalinguistik
+Luwih kepénak yèn skema dituduhaké nganggo èksprèsi metalinguistik
 kang dipikolèhi saka nggunakaké `$!A$', `$!B$',~\dots kanggo
 ngganti komponèn atomik saka~$!C$. Upamané, ing ngisor iki nuduhaké skema:
 `$!A$', `$!A \lif \Box!A$', `$!A \lif (!B \lif !A)$'. Skema kasebut
@@ -46,12 +46,12 @@ cocog karo !!{formula}s khas $p$, $p \lif \Box p$, $p \lif (q
 
 \begin{proof}
   Kita kudu mbuktèkaké yèn kabèh instansi skema kasebut bener ing saben
-  donya ing saben modèl. Mula pilih $\mModel{M} = \tuple{W,R,V}$ lan $w \in
-  W$ sembarang. Kanggo mbuktèkaké yèn sawijining kondisional bener ing
-  donya, kita nganggep antesèdené bener banjur nuduhaké yèn
+  donya ing saben modèl. Mula anggepen $\mModel{M} = \tuple{W,R,V}$ lan $w \in
+  W$ iku sembarang. Kanggo mbuktèkaké yèn sawijining kondisional bener ing
+  donya, kita nganggep antesèdené bener kanggo nuduhaké yèn
   konsekuené uga bener. Ing kasus iki, upamané $\mSat{M}{\Box(!A \lif !B)}[w]$
   lan $\mSat{M}{\Box !A}[w]$. Kita kudu mbuktèkaké $\mSat{M}{\Box !B}[w]$.
-  Pilih $w'$ sembarang kang nyukupi $Rww'$. Miturut asumsi kapisan,
+  Mula anggepen $w'$ iku sembarang saéngga $Rww'$. Banjur miturut asumsi kapisan,
   $\mSat{M}{!A \lif !B}[w']$, lan miturut asumsi kapindho,
   $\mSat{M}{!A}[w']$. Mula $\mSat{M}{!B}[w']$. Amarga $w'$
   sembarang, $\mSat{M}{\Box !B}[w]$.
@@ -86,7 +86,7 @@ cocog karo !!{formula}s khas $p$, $p \lif \Box p$, $p \lif (q
 
 \begin{proof}
   Arah ``yèn'' cetha, amarga $!A$ iku instansi substitusi saka
-  awaké dhéwé.
+  formula iku dhéwé.
 
 Kanggo mbuktèkaké arah ``mung yèn'', kita nuduhaké iki: Upamané
   $\mModel{M} = \tuple{W, R, V}$ sawijining modèl modal, lan $!B \ident
@@ -97,7 +97,7 @@ Kanggo mbuktèkaké arah ``mung yèn'', kita nuduhaké iki: Upamané
   (Buktiné kita tinggal dadi gladhèn.) Saiki upamané $!A$ valid,
   nanging ana instansi substitusi $!B$ saka~$!A$ kang ora valid. Mula
   kanggo sawenèhing $\mModel{M} = \tuple{W, R, V}$ lan $w \in W$,
-  $\mSat/{M}{!B}[w]$. Nanging saka pratélan mau $\mSat/{M'}{!A}[w]$,
+  $\mSat/{M}{!B}[w]$. Nanging miturut pratélan mau $\mSat/{M'}{!A}[w]$,
   dadi $!A$ ora valid, sawijining kontradiksi.
 \end{proof}
 
@@ -107,13 +107,13 @@ Kanggo mbuktèkaké arah ``mung yèn'', kita nuduhaké iki: Upamané
   marang~$!A$.)
 \end{prob}
 
-Nanging élinga, ora bener yèn skema bener ing sawijining modèl
+Nanging gatèkna yèn ora bener manawa skema bener ing sawijining modèl
 yèn lan mung yèn formula khas-é bener ing modèl kasebut.
-Mesthi, arah ``mung yèn'' lumaku: yèn saben instansi $!A$ bener
+Mesthi waé, arah ``mung yèn'' lumaku: yèn saben instansi $!A$ bener
 ing~$\mModel{M}$, $!A$ dhéwé uga bener ing~$\mModel{M}$. Nanging
 bisa uga $!A$ bener ing~$\mModel{M}$ déné ana instansi~$!A$ kang
-salah ing sawijining donya ing~$\mModel{M}$. Kanggo tuladha kontra kang prasaja banget, delengen~$p$ ing modèl kang mung nduwèni donya~$w$ lan
-$V(p) = \{w\}$, mula $p$ bener ing~$w$. Nanging $\lfalse$ iku
+salah ing sawijining donya ing~$\mModel{M}$. Kanggo tuladha kontra kang prasaja banget, gatèkna~$p$ ing modèl kang mung nduwèni siji donya~$w$ lan
+$V(p) = \{w\}$, saéngga $p$ bener ing~$w$. Nanging $\lfalse$ iku
 instansi~$p$, lan ora bener ing~$w$.
 
 \begin{prob}
@@ -172,7 +172,7 @@ instansi~$p$, lan ora bener ing~$w$.
 
 \begin{prob}
   Kanggo saben skema ing ngisor iki, golèka modèl $\mModel{M}$
-  kang saben instansi !!{formula} kasebut bener ing $\mModel{M}$:
+  saéngga saben instansi !!{formula} kasebut bener ing $\mModel{M}$:
   \begin{enumerate}
   \item $p \lif \Diamond\Diamond p$;
   \item $\Diamond p \lif \Box p$.

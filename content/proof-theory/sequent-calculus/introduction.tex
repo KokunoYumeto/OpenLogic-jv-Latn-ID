@@ -10,70 +10,70 @@
 
 \olsection{Pambuka}
 
-Kalkulus sekuen minangka sistem !!{proof} kang dikenalaké déning
-Gerhard Gentzen ing taun 1930-an. Ancas utamané dudu dadi cara
-praktis kanggo !!{proving} samubarang. Gentzen nggunakaké sistem
+Kalkulus sekuen iku sistem-sistem !!{proof} kang dikenalaké
+ing taun 1930-an déning Gerhard Gentzen. Ancasé ora pati minangka cara
+praktis kanggo !!{proving} samubarang; Gentzen luwih nggunakaké sistem-sistem
 iki supaya bisa mbuktèkaké asil tartamtu ngenani struktur kang
-bisa diduwèni !!{proof}s lan sipat-sipaté. Pitakon kaya mangkono iku persis pitakon kang ditliti ing teori bukti.
+bisa diduwèni !!{proof}s lan ngenani sipat-sipaté. Pitakon-pitakon kaya mangkono iku persis pitakon kang digarap ing teori bukti.
 
-Kalkulus sekuen tumindak marang \emph{sekuen}, manut jenengé,
-dudu marang !!{formula}s. Sekuen minangka pasangan rerangkèn utawa
+Kalkulus sekuen makarya ing \emph{sekuen}, kaya kang dituduhaké jenengé,
+lan dudu ing !!{formula}s. Sekuen iku pasangan saka rerangkèn utawa
 multiset !!{formula}s. Sistem asli Gentzen (\Log{LK} lan \Log{LJ})
 nggunakaké rerangkèn; saiki ahli teori bukti luwih milih multiset.
 Multiset iku kaya himpunan, nanging multiset bisa ngemot
-!!{element} luwih saka sepisan. Nanging kaya ing himpunan,
+!!{element} luwih saka sepisan. Nanging, persis kaya ing himpunan,
 urutan !!{element}s ora wigati. Dadi èksprèsi $\{!A, !A, !B\}$
 lan $\{!A, !B, !A\}$ nggambaraké multiset kang padha, nanging
-multiset kasebut béda saka $\{!A, !B\}$ lan $\{!A, !A, !B, !B\}$,
-amarga loro kang pungkasan ngemot $!A$ lan $!B$ kanthi cacah kang béda saka kang kapisan.
+multiset kasebut béda karo $\{!A, !B\}$ lan $\{!A, !A, !B, !B\}$,
+amarga kang kasebut keri ngemot $!A$ lan $!B$ kanthi cacah kang béda karo kang kasebut dhisik.
 
-Lumrahé, multiset !!{formula}s ing teori bukti ditulis nganggo
-aksara Yunani gedhé. Dadi nalika kita nulis $\Gamma$, $\Delta$,
-$\Pi$, $\Lambda$, utawa $\Theta$, iki dimaksudaké minangka
-multiset !!{formula}s ing logika kang lagi digunakaké. Uga
-lumrahé, ahli teori bukti ora nulis $\tuple{\Gamma, \Delta}$,
-nanging misahaké rong komponèn nganggo tandha sekuen;
+Miturut tradhisi, multiset !!{formula}s ing teori bukti ditulis nganggo
+aksara Yunani gedhé. Mula nalika kita nulis $\Gamma$, $\Delta$,
+$\Pi$, $\Lambda$, utawa $\Theta$, karepé yaiku
+multiset !!{formula}s saka logika apa waé kang lagi kita garap. Uga
+miturut tradhisi, ahli teori bukti ora nulis $\tuple{\Gamma, \Delta}$,
+nanging misahaké rong komponèn iku nganggo simbol sekuen;
 kita nggunakaké~$\Sequent$.
 
 \begin{defn}[Sekuen]
-\emph{Sekuen} minangka èksprèsi awujud
+\emph{Sekuen} iku èksprèsi kang wujudé
 \[
 \Gamma \Sequent \Delta
 \]
-kanthi $\Gamma$ lan $\Delta$ minangka multiset !!{formula}s winates
-kang bisa uga kosong. $\Gamma$ diarani \emph{antesèden}, déné
+kanthi $\Gamma$ lan $\Delta$ iku multiset !!{formula}s kang winates
+(lan bisa uga kosong). $\Gamma$ diarani \emph{antesèden}, déné
 $\Delta$ diarani \emph{suksèden}.
 \end{defn}
 
-Upamané $!G$~minangka konjungsi !!{formula}s ing~$\Gamma$
-(konjungsi kosong dianggep~$\ltrue$), lan $!D$~minangka
-disjungsi !!{formula}s ing~$\Delta$ (disjungsi kosong
-dianggep~$\lfalse$). Mula sekuen $\Gamma \Sequent \Delta$ bener
-(ing struktur~$\Struct{M}$) yèn lan mung yèn $!G \lif !D$ bener.
-Ing logika klasik, iki padha karo nyatakaké yèn ana siji
-!!{formula}s ing~$\Gamma$ kang salah, utawa ana siji
-!!{formula}s ing~$\Delta$ kang bener.
+Upamakna $!G$~iku konjungsi saka !!{formula}s ing~$\Gamma$
+(konjungsi kosong dianggep~$\ltrue$), lan $!D$~iku
+disjungsi saka !!{formula}s ing~$\Delta$ (disjungsi kosong
+dianggep~$\lfalse$). Mula sekuen $\Gamma \Sequent \Delta$ iku bener
+(ing sawijining struktur~$\Struct{M}$) yèn lan mung yèn $!G \lif !D$ bener.
+Ing logika klasik, iki padha karo ngandhakaké yèn mesthi salah siji
+!!{formula}s ing~$\Gamma$ iku salah, utawa salah siji
+!!{formula}s ing~$\Delta$ iku bener.
 
-Yèn $\Gamma$ minangka multiset !!{formula}s, kita nulis
-$\Gamma, !A$ (utawa $!A, \Gamma$) kanggo asil nambahaké
-$!A$ ing~$\Gamma$. Yèn $\Delta$ uga multiset !!{formula}s,
-maka $\Gamma, \Delta$ minangka gabungan multiset saka rong
+Yèn $\Gamma$ iku multiset !!{formula}s, kita nulis
+$\Gamma, !A$ (utawa $!A, \Gamma$) kanggo asil saka nambahaké
+$!A$ marang~$\Gamma$. Yèn $\Delta$ uga multiset !!{formula}s,
+mula $\Gamma, \Delta$ iku gabungan multiset saka rong
 rerangkèn kasebut---yèn $\Gamma$ ngemot $!A$ kanthi
 \emph{multiplikitas}~n (yaiku ngemot $n$ salinan~$!A$), lan
 $\Delta$ ngemot kanthi multiplikitas~$m$, mula
 $\Gamma, \Delta$ ngemot $!A$ kanthi multiplikitas~$n+m$.
 Yèn multiset ing salah siji sisih sekuen kosong, lumrahé
-kita mung ninggalaké papan kosong. Upamané, $\Sequent !A$
-yaiku sekuen kanthi antesèden kosong lan suksèden kang
+kita mung ngosongaké papané. Tuladhané, $\Sequent !A$
+iku sekuen kanthi antesèden kosong lan suksèden kang
 ngemot $!A$ kanthi multiplikitas~$1$.
 
-!!^a{proof} ing kalkulus sekuen minangka wit sekuen: sekuen
-paling ndhuwur (utawa sekuen awal) minangka aksioma ing
-sistem kang digunakaké; yèn sekuen ana ing sangisoré siji
-utawa rong sekuen liyané, sekuen kasebut kudu dijupuk kanthi
-bener saka aturan inferènsi sistem. Dhisik kita bakal
-ngrembug rong sistem sekuen kanggo logika klasik,
-$\Log{G1c}$ lan~$\Log{G3c}$. Aksioma lan aturané ana ing
+!!^a{proof} ing kalkulus sekuen iku wit sekuen, kang sekuen-sekuen
+paling dhuwuré (utawa sekuen wiwitané) iku aksioma ing
+sistem kang ditimbang, lan yèn sawijining sekuen ana ing sangisoré siji
+utawa rong sekuen liyané, sekuen iku kudu kadudut kanthi
+bener miturut aturan inferènsi ing sistem mau. Luwih dhisik kita bakal
+nimbang rong sistem sekuen kang béda kanggo logika klasik,
+$\Log{G1c}$ lan~$\Log{G3c}$. Aksioma lan aturané diwènèhaké ing
 \zcref{pt:seq:int:tab:G1c,pt:seq:int:tab:G3c}.
 \oliflabeldef{fol:seq::chap}{ (Sistem asli Gentzen \Log{LK}
 diterangaké ing \olref[fol][seq][]{chap}.)}{}
@@ -81,49 +81,49 @@ diterangaké ing \olref[fol][seq][]{chap}.)}{}
 \subfile{rules-G1c}
 \subfile{rules-G3c}
 
-Ana prabédan alus antarané sistem iki, lan prabédan kasebut
-njalari sipat teori buktiné béda. \Log{G1c} nduwèni aksioma
-$!A \Sequent !A$ tanpa !!{formula}s liyané. \Log{G3c} duwé
-aksioma awujud $!C, \Gamma \Sequent \Delta, !C$, kanthi
+Ana prabédan alus antarané sistem-sistem iki, lan prabédan kasebut
+ateges yèn sipat teori-buktiné béda. \Log{G1c} nduwèni aksioma
+$!A \Sequent !A$ tanpa ngidini !!{formula}s liyané. \Log{G3c} duwé
+aksioma kang wujudé $!C, \Gamma \Sequent \Delta, !C$, kanthi
 !!{formula}s ``sisih'' sembarang ing $\Gamma$ lan~$\Delta$,
-nanging !!{formula}~$!C$ kang ana ing loro sisih kudu
+nanging !!{formula}~$!C$ kang ana ing sisih loro-loroné kudu
 \emph{atomik}.
-\Log{G1c} duwé rong vèrsi saben aturan
+\Log{G1c} duwé rong vèrsi kanggo saben-saben aturan
 $\LeftR{\land}$ lan $\RightR{\lor}$, déné \Log{G3c} mung
-duwé siji vèrsi saben aturan. \Log{G1c} uga duwé ``aturan
+duwé siji kanggo saben-sabené. \Log{G1c} uga duwé ``aturan
 struktural'' tambahan, yaiku ``kontraksi''
 (\LeftR{\Contraction}, \RightR{\Contraction}) lan
 ``pelemahan'' (\LeftR{\Weakening}, \RightR{\Weakening}).
 
 
-Sistem \Log{G1c} lan \Log{G3c} sahih lan jangkep tumrap
+Sistem \Log{G1c} lan \Log{G3c} ndilalah sahih lan jangkep tumrap
 logika klasik. Kanthi tembung liya, saben sekuen kang
 !!{provable} ing sistem iki bener ing saben !!{structure},
 lan saben sekuen kang bener ing saben !!{structure} duwé
-!!a{proof}. Dadi pitakon \emph{apa} sekuen duwé !!a{proof}
-uga bisa diwales nganggo cara logika liyané, upamané cara
-teori modèl. Amarga loro sistem !!{prove} persis sekuen
-kang bener ing saben !!{structure}, mliginé loro sistem
-mbuktèkaké sekuen kang padha.
+!!a{proof}. Mula pitakon \emph{apa} sawijining sekuen duwé !!a{proof}
+uga bisa diwangsuli nganggo cara logika liyané (upamané cara saka
+teori modèl). Lan amarga sistem loro-loroné !!{prove} persis sekuen
+kang bener ing saben !!{structure}, mliginé sistem loro iku
+mbuktèkaké sekuen-sekuen kang padha.
 
 Nanging teori bukti ora mung ngrembug \emph{apa} samubarang
 bisa dibuktèkaké, nanging uga \emph{kepriyé} carané.
-Ahli teori bukti ngrembug pitakon kaya ``Apa aturan
-tartamtu mesthi bisa disingkiri?,'' ``Apa aturan iki
+Ahli teori bukti nimbang pitakon kaya ``Apa aturan
+tartamtu tansah bisa diéndhani?,'' ``Apa aturan iki
 bisa ditambahaké ing sistem tanpa ndadèkaké sekuen
 anyar bisa dibuktèkaké?,'' utawa ``Apa !!{proof}s ing
 siji sistem bisa diowahi dadi !!{proof}s ing sistem
-liyané?'' Yèn wangsulané ``iya,'' buktiné asring
-nggunakaké induksi tumrap kerumitan !!{proof}s,
+liyané?'' Yèn wangsulané pitakon kaya mangkono iku ``iya,'' bukti saka kasunyatan iki asring
+nggunakaké induksi tumrap komplèksitas !!{proof}s,
 utawa, kanthi ekuivalèn, induksi tumrap struktur
-!!{proof}s. Asilé ora mung bukti tumrap pratélan
-kasebut (upamané, yèn \Log{G1c} mbuktèkaké sekuen, mula \Log{G3c} mbuktèkaké sekuen kang padha), nanging
+!!{proof}s. Iki ora mung ngasilaké bukti saka kasunyatan mau
+(upamané, yèn \Log{G1c} mbuktèkaké sawijining sekuen, mula \Log{G3c} mbuktèkaké sekuen kang padha), nanging
 uga prosedur (upamané, ngowahi !!{proof}s ing~\Log{G1c}
 dadi !!{proof}s ing~\Log{G3c}).
 
-Asil utama ing teori bukti yaiku \emph{teorema eliminasi
-potongan}. Teorema iki nuduhaké yèn kita bisa nambahaké
-aturan potongan
+Salah siji asil kang pokok ing teori bukti yaiku \emph{teorema eliminasi
+cut}. Teorema iki nuduhaké yèn kita bisa nambahaké
+aturan cut
 \[
 \Axiom$\Gamma \fCenter \Delta, !A$
 \Axiom$!A, \Pi \fCenter \Lambda$
@@ -132,7 +132,7 @@ aturan potongan
 \DisplayProof
 \]
 ing sistem sekuen tanpa ngowahi sekuen endi kang
-!!{provable}. Kajaba iku, buktiné mènèhi cara ngowahi
+!!{provable}. Kajaba iku, buktiné nyedhiyakaké cara kanggo ngowahi
 saben !!{proof} kang nggunakaké aturan \Log{G1c}
 (utawa \Log{G3c}) bebarengan karo \Cut{} dadi bukti
 kang mung nggunakaké aturan \Log{G1c} (utawa \Log{G3c}).

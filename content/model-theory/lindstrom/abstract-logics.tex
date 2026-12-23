@@ -15,7 +15,7 @@ kanthi $L$ iku fungsi kang masangaké marang saben !!{language}~$\Lang{L}$
 sawijining himpunan $L(\Lang{L})$ saka !!{sentence}s, lan $\models_L$
 iku relasi antarané !!{structure}s kanggo !!{language}~$\Lang{L}$
 lan !!{element}s saka $L(\Lang{L})$. Mliginé, $\tuple{F, \models}$
-iku logika tataran kapisan lumrah, yaiku $F$ fungsi kang masangaké marang
+iku logika tataran kapisan lumrah, yaiku $F$ iku fungsi kang masangaké marang
 !!{language}~$\Lang{L}$ himpunan !!{sentence}s tataran kapisan kang
 kawangun saka konstanta ing $\Lang{L}$, lan $\models$ iku relasi
 nyukupi ing logika tataran kapisan.
@@ -23,14 +23,14 @@ nyukupi ing logika tataran kapisan.
 
 Gatèkna yèn kita isih nggunakaké pangertèn !!{structure} kang padha
 kanggo !!{language} tartamtu kaya ing logika tataran kapisan, nanging kita
-ora nganggep yèn !!{sentence}s kawangun saka simbol-simbol dhasar ing
+ora nganggep luwih dhisik yèn !!{sentence}s kawangun saka simbol-simbol dhasar ing
 $\Lang{L}$ kanthi cara lumrah, utawa yèn relasi $\models_L$
 ditetepaké kanthi rekursif kaya ing logika tataran kapisan. Mula, upamané,
-definisi iki, kang sipaté umum sakabèhé, dikarepaké uga nyakup !!{sentence}s ing
-$\tuple{L,\models_L}$ kang ngemot konjungsi utawa disjungsi tanpa wates
+definisi iki, kang sipaté umum babar pisan, dikarepaké uga nyakup kasus nalika !!{sentence}s ing
+$\tuple{L,\models_L}$ ngemot konjungsi utawa disjungsi tanpa wates
 dawané, kuantor saliyané $\lexists$ lan $\lforall$ (upamané,
-``ana tanpa wates akèhé~$x$ saéngga \dots''), utawa mbokmenawa
-runtutan kuantor tanpa wates dawané. Kanggo negesaké yèn
+``ana~$x$ kang cacahé tanpa wates saéngga \dots''), utawa mbokmenawa
+prefiks kuantor kang tanpa wates dawané. Kanggo negesaké yèn
 ``!!{sentence}s'' ing $L(\Lang{L})$ ora kudu awujud !!{sentence}s
 lumrah ing logika tataran kapisan, ing bab iki kita nggunakaké
 !!{variable}s $!E$, $!F$,~\dots kanggo nglambangaké ukara-ukara iku,
@@ -38,13 +38,13 @@ lan nyisihaké $!A$, $!B$,~\dots kanggo !!{formula}s lumrah ing
 logika tataran kapisan.
 
 \begin{defn}
-Upamana $\Mod(L){!E}$ nglambangaké kelas
+Upamakna $\Mod(L){!E}$ nglambangaké kelas
 $\Setabs{\Struct{M}}{\Struct{M} \models_L !E}$. Yèn !!{language}
 kudu dicethakaké, kita nulis $\Mod[L](L){!E}$. Rong !!{structure}s
 $\Struct{M}$ lan $\Struct{N}$ kanggo $\Lang{L}$ iku
 \emph{ekuivalèn elemèntèr ing} $\tuple{L, \models_L}$, ditulis
 $\Struct{M} \elemequiv[L] \Struct{N}$, yèn !!{sentence}s kang
-padha saka $L(\Lang{L})$ bener ing kaloroné.
+padha saka $L(\Lang{L})$ bener ing loro-loroné.
 \end{defn}
 
 \begin{defn}
@@ -66,8 +66,8 @@ sipat-sipat ing ngisor iki:
 \item (\emph{Sipat Isomorfisme}) Yèn $\Struct{M} \models_L !E$
   lan $\Struct{M} \simeq \Struct{N}$, mula $\Struct{N} \models_L
   !E$ uga.
-\item (\emph{Sipat Pangowahan Jeneng}) Relasi $\models_L$ tetep
-  lumaku nalika simbol-simbol diganti jenengé: yèn !!{language}
+\item (\emph{Sipat Panggantèn Jeneng}) Relasi $\models_L$ dijaga
+  tumrap panggantèn jeneng: yèn !!{language}
   $\Lang{L}'$ dipikolèhi saka $\Lang{L}$ kanthi ngganti saben
   simbol $P$ nganggo simbol $P'$ kang aritasé padha lan saben
   konstanta $c$ nganggo konstanta $c'$ kang béda, mula kanggo
@@ -89,14 +89,14 @@ sipat-sipat ing ngisor iki:
   L(\Lang{L})$ saéngga
   \[
   \Mod[L'](L){!F} = \Setabs{\Struct{M}}{\Expan{M}{a} \in
-  \Mod[L](L){!E} \text{ kanggo sawenèhing } a \in \Domain{M}},
+  \Mod[L](L){!E} \text{ kanggo sawijining } a \in \Domain{M}},
   \]
   kanthi $\Lang{L'} = \Lang{L} \setminus \{c\}$ lan
   $\Expan{M}{a}$ iku èkspansi $\Struct{M}$ menyang $\Lang{L}$
   kang masangaké $a$ marang~$c$.
-\item (\emph{Sipat Relativisasi}) Yèn diwènèhi !!a{sentence}
+\item (\emph{Sipat Relativisasi}) Kanggo !!a{sentence}
   $!E \in L(\Lang{L})$ lan simbol-simbol $R$, $c_1$, \dots,
-  $c_n$ kang ora ana ing $\Lang{L}$, ana !!a{sentence}
+  $c_n$ kang ora ana ing $\Lang{L}$, mesthi ana !!a{sentence}
   $!F \in L(\Lang{L} \cup \{R,c_1,\ldots,c_n\})$
   kang diarani \emph{relativisasi} $!E$ marang
   $\Atom{R}{x, c_1, \dots c_n}$, saéngga kanggo saben
@@ -117,7 +117,7 @@ sipat-sipat ing ngisor iki:
 \begin{defn}
 Yèn diwènèhi rong logika abstrak $\tuple{L_1, \models_{L_1}}$
 lan $\tuple{L_2, \models_{L_2}}$, kita kandha yèn logika kapindho
-\emph{paling ora sakuwaté kang kapisan anggoné nyatakaké},
+\emph{daya ungkapé paling ora padha karo} logika kapisan,
 ditulis $\tuple{L_1, \models_{L_1}} \leq
 \tuple{L_2, \models_{L_2}}$, yèn kanggo saben !!{language}
 $\Lang{L}$ lan !!{sentence} $!E \in L_1(\Lang{L})$ ana
@@ -133,16 +133,16 @@ $\tuple{L_1, \models_{L_1}} \leq \tuple{L_2,
 \begin{rem}
   Logika tataran kapisan, yaiku logika abstrak $\tuple{F, \models}$,
   iku normal. Satemené, sipat-sipat ing ndhuwur umumé langsung
-  lumaku kanggo logika tataran kapisan. Kita mung ngélingaké yèn
-  sipat èkspansi mujudaké ekstensionalitas, lan relativisasi
+  lumaku kanggo logika tataran kapisan. Kita mung nyathet yèn
+  sipat èkspansi intiné padha karo ekstensionalitas, lan relativisasi
   !!a{sentence} $!E$ marang $\Atom{R}{x, c_1, \dots, c_n}$
   dipikolèhi kanthi ngganti saben !!{subformula}
   $\lforall[x][!F]$ dadi
   $\lforall[x][(\Atom{R}{x, c_1, \dots, c_n} \lif \ !F)]$.
   Kajaba iku, yèn $\tuple{L, \models_L}$ normal, mula
   $\tuple{F, \models} \leq \tuple{L, \models_{L}}$,
-  kaya kang bisa dibuktèkaké kanthi induksi miturut
-  !!{formula}s tataran kapisan. Mula, tanpa ngilangaké kalumrahan,
+  kaya kang bisa dituduhaké kanthi induksi tumrap
+  !!{formula}s tataran kapisan. Mula, tanpa ngurangi sipat umumé,
   kita bisa nganggep yèn saben !!{sentence} tataran kapisan
 kalebu ing saben logika normal.
 \end{rem}

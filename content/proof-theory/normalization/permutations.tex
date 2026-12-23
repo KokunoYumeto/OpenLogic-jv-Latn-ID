@@ -10,16 +10,16 @@
 
 \olsection{Konversi Permutasi}
 
-Cut ing \Log{N1i} iku segmèn kang pungkasané ana ing premis utama
-aturan !!a{elimination}. Salah siji kasus ing bukti normalisasi
+Cut ing \Log{N1i} iku segmèn kang pungkasané ana ing premis mayor
+aturan !!{elimination}. Salah siji kasus ing bukti normalisasi
 yaiku nyuda dawa cut maksimal, lan kanthi mangkono uga nyuda dawa
-cut sakabèhé !!{proof}. Cut kang dawané $>1$ bisa pungkasané
-warna-warna, gumantung apa munculé !!{formula}~$!A$ kang pungkasan
-ing cut mau dadi kesimpulan saka (\Elim{\lor} utawa
+cut sakabèhé !!{proof}. Cut kang dawané $>1$ pungkasané bisa
+warna-warna, gumantung marang munculé !!{formula}~$!A$ kang pungkasan
+ing cut mau dadi kesimpulan saka apa (\Elim{\lor} utawa
 \Elim{\lexists}), lan gumantung marang inferènsi
-!!{elimination} kang migunakaké minangka premis utama.
+!!{elimination} endi kang premis mayoré munculé formula iku.
 
-Tuladhané, yèn inferènsi kang mèlu yaiku \Elim{\lor} lan
+Tuladhané, upamakna inferènsi kang kalibat yaiku \Elim{\lor} lan
 \Elim{\land}, $!A \ident !B \lor !C$, lan ana
 sub-!!{proof}~$\delta_1$ kang pungkasané mangkéné:
 \[
@@ -41,11 +41,11 @@ sub-!!{proof}~$\delta_1$ kang pungkasané mangkéné:
 Munculé !!{formula}~$!A_n$ kang pungkasan ing cut iku
 kesimpulan saka~\Elim{\lor}, yaiku $!B \land !C$ kang ana ing ngisor.
 Munculé !!{formula}~$!A_{n-1}$ kang sadurungé pungkasan
-iku salah siji premis cilik saka~\Elim{\lor}.
+iku salah siji premis minor saka~\Elim{\lor}.
 
-Kanggo nyuda dawa cut iki, urutan inferènsi \Elim{\lor} lan
-\Elim{\land} bisa diijolaké (``dipermutasi''). Dadi,
-subbukti~$\delta_1$ ing~$\delta$ diganti mangkéné:
+Kanggo nyuda dawa cut iki, kita bisa ngijolaké urutan (``mermutasi'') inferènsi \Elim{\lor} lan
+\Elim{\land}. Tegesé,
+subbukti~$\delta_1$ ing~$\delta$ kita ganti nganggo iki:
 \[
 \AxiomC{}
 \RightLabel{$\delta_2$}
@@ -64,17 +64,17 @@ subbukti~$\delta_1$ ing~$\delta$ diganti mangkéné:
 \TrinaryInfC{$!B$}
 \DisplayProof
 \]
-Cut kang mauné pungkasan ing premis \Elim{\land} ing sangisoré
-\Elim{\lor} saiki pungkasan ing premis salah siji inferènsi
-\Elim{\land} ing sandhuwuré premis cilik \Elim{\lor};
-tegesé, dawané saben cut mau suda~$1$.
+Cut-cut kang mauné pungkasané ana ing premis \Elim{\land} ing sangisoré
+\Elim{\lor} saiki pungkasané ana ing premis salah siji inferènsi
+\Elim{\land} ing sandhuwuré premis-premis minor \Elim{\lor};
+tegesé, dawané saben cut mau wis suda~$1$.
 
 Kajaba iku, saben cut kang kabèh ana ing $\delta_2$, $\delta_3$,
 utawa $\delta_4$, utawa kabèh ana ing sanjabané~$\delta_1$
 ing~$\delta$, ora owah: cut mau isih nglibataké !!{formula}s kang
-padha lan ngliwati inferènsi kang padha, mula pangkat lan dawané
-padha karo cut kang cocog ing~$\delta$. Mula pangkat cut !!{proof}
-anyar ora mundhak, lan dawa cut !!{proof} anyar luwih cendhèk
+padha lan ngliwati inferènsi kang padha, mula mliginé pangkat lan dawané
+padha karo cut kang cocog ing~$\delta$. Mula pangkat cut saka !!{proof}
+anyar ora mundhak, lan dawa cut saka !!{proof} anyar luwih cilik
 tinimbang dawa cut !!{proof} lawas.
 
 \begin{prob}
@@ -86,11 +86,11 @@ luwih saka~$2$ kanthi siji permutasi kaya mangkono?
 Apa \emph{pangkat} cut bisa suda?
 \end{prob}
 
-Prosès mindhah aturan !!a{elimination} menyang sandhuwuré aturan
+Prosès mindhah aturan !!{elimination} menyang sandhuwuré aturan
 \Elim{\lor} utawa \Elim{\lexists} diarani
 \emph{konversi permutasi}. Pola kanggo sawetara pasangan aturan
-kacetha ing~\olref{tab:permutation-conversions}. (Pasangan liyané
-dadi gladhèn.) 
+diwènèhaké ing~\olref{tab:permutation-conversions}. (Liyané kita tinggal
+minangka gladhèn.) 
 
 % \begin{table}
 % \begin{multline*}
@@ -321,8 +321,8 @@ Wènèhana konversi permutasi kanggo \Elim{\lexists} kang disusul
 kang dilanggar ing kasus kang pungkasan.
 \end{prob}
 
-Kita kudu mastèkaké yèn ngetrapaké konversi permutasi ora
-nglanggar syarat eigenvariabèl. Coba delengen
+Kita kudu ngyakinaké awaké dhéwé yèn nalika ngetrapaké konversi permutasi,
+kita ora malah nglanggar syarat eigenvariabèl. Gatèkna
 \[
 \AxiomC{}
 \RightLabel{$\delta_2$}
@@ -367,15 +367,15 @@ Yèn iki kita ganti nganggo
 \TrinaryInfC{$!C$}
 \DisplayProof
 \]
-kita bisa kuwatir yèn eigenvariabèl~$c$ ana, upamané, ing~$!D$.
-Pancèn, asumsi $!D$ dibubaraké ing sandhuwuré
-$\Elim{\lexists}$ kang asli, mula ing !!{proof} asli formula mau ora ana
-ing asumsi kang isih kabuka ing sandhuwuré premis utama
-inferènsi~\Elim{\exists}; ing kono syarat eigenvariabèl
-dicukupi. Nanging ing !!{proof} anyar, $!D$~durung dibubaraké nganti
-sawisé inferènsi-inferènsi~\Elim{\lexists}, mula syarat eigenvariabèl bakal dilanggar. Nanging, élinga yèn !!{proof}s kita
-dianggep regulèr: saben eigenvariabèl dadi eigenvariabèl mung
-kanggo siji inferènsi lan mung ana ing sandhuwuré premis cilik
+kita bisa uga kuwatir yèn eigenvariabèl~$c$ bisa ana, upamané, ing~$!D$.
+Kepriyé waé, asumsi $!D$ dibubaraké ing sandhuwuré
+$\Elim{\lexists}$ kang asli, mula ing !!{proof} asli eigenvariabèl iku ora ana
+ing asumsi kang kabuka ing sandhuwuré premis mayor
+inferènsi~\Elim{\exists}, lan mula ing kono syarat eigenvariabèl
+dicukupi. Nanging ing !!{proof} anyar, $!D$~lagi dibubaraké
+sawisé inferènsi-inferènsi~\Elim{\lexists}, lan mula syarat eigenvariabèl bakal dilanggar. Nanging, élinga yèn kita nganggep !!{proof}s kita
+iku regulèr: saben eigenvariabèl iku eigenvariabèl saka
+siji inferènsi waé lan mung ana ing sandhuwuré premis minor
 \Elim{\lexists} ing !!{proof}. Mliginé, $c$~ora bisa ana ing
 $\delta_3$ utawa~$\delta_4$.
 
@@ -383,10 +383,10 @@ Tuladha iki uga nuduhaké prakara liya. Gatèkna yèn !!{proof} anyar
 nduwèni rong salinan~$\delta_5$. Iki ateges yèn $\delta_5$ ngemot
 cut maksimal, kita \emph{ora} nyuda dawa cut! Mula kita kudu ngati-ati
 supaya ngetrapaké konversi permutasi mung yèn kita ngerti yèn ora
-ana cut maksimal ing $\delta_5$. Kita njamin iki kanthi tansah
+ana cut maksimal ing $\delta_5$. Kita bakal njamin iki kanthi tansah
 milih cut maksimal kang \emph{paling dhuwur}, yaiku cut maksimal
-kang sub-!!{proof}é (ing kasus iki,~$\delta_1$) ora ngemot cut
-maksimal kang pungkasan ing sandhuwuré inferènsi pungkasan ing
+kang duwé sipat yèn sub-!!{proof} mau (ing kasus iki,~$\delta_1$) ora ngemot cut
+maksimal kang pungkasané ana ing sandhuwuré inferènsi pungkasan ing
 sub-!!{proof} iku. Iki nyingkiraké kamungkinan anané cut maksimal
 liyané ing~$\delta_5$ (utawa ing $\delta_2$, $\delta_3$,
 utawa~$\delta_4$).

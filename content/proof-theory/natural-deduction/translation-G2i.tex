@@ -12,43 +12,41 @@
 
 Antesèden sekuen ing \Log{G2i} iku multiset~$\Gamma$
 saka !!{formula}s, déné antesèden sekuen ing \Log{N2i} iku
-himpunan~$\Gamma'$ saka formula mawa labèl, kanthi saben labèl
-katon mung sepisan. Himpunan~$\Gamma'$ saka !!{formula}s mawa labèl
-diarani \emph{cocog karo} multiset~$\Gamma$ yèn, kanggo
-saben !!{formula}~$!A$, cacah !!{element}s ing~$\Gamma'$ kang wujudé
-$x : !A$ ora ngungkuli multiplisitas~$!A$ (yaiku cacah salinan~$!A$)
+himpunan~$\Gamma'$ saka formula mawa labèl kang nduwèni sipat yèn saben labèl
+mung ana sepisan. Ayo kita sebut himpunan~$\Gamma'$ saka !!{formula}s mawa labèl
+\emph{cocog karo} multiset~$\Gamma$ yèn, kanggo
+saben !!{formula}~$!A$, cacahé !!{element}s saka~$\Gamma'$ kang wujudé
+$x : !A$ kurang saka utawa padha karo multiplikitasé~$!A$ (yaiku cacahé salinan~$!A$)
 ing~$\Gamma$.
 
 \begin{prop}\ollabel{prop:G2i-to-N2i}
-Yèn $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$,
-banjur $\Log{N2i} \Proves \Gamma' \Sequent !C$,
-kanthi $!C \ident \lfalse$ yèn $\Delta$ kosong, déné
-$\Delta = \{!A\}$ yèn ora, lan
+Yèn $\Log{G2i} + \Cut \Proves \Gamma \Sequent \Delta$, mula $\Log{N2i} \Proves \Gamma' \Sequent !C$,
+kanthi $!C \ident \lfalse$ yèn $\Delta$ kosong, lan
+$\Delta = \{!A\}$ yèn ora kosong, lan
 $\Gamma'$ cocog karo~$\Gamma$.
 \end{prop}
 
 \begin{proof}
-  Kita tuduhaké yèn $\pi$ iku !!a{proof} kanggo
+  Kita nuduhaké yèn manawa $\pi$ iku !!a{proof} kanggo
   $\Gamma \Sequent \Delta$ ing \Log{G2ci},
-  banjur ana~$\Gamma'$ kang cocog karo~$\Gamma$ lan
+  mula ana~$\Gamma'$ kang cocog karo~$\Gamma$ lan
   !!a{proof}~$\delta$ kanggo~$\Gamma' \Sequent !C$ ing~\Log{N2i}.
-  Iki dibuktèkaké kanthi induksi marang $n = \pheight{\pi}$.
+  Iki dibuktèkaké kanthi induksi tumrap $n = \pheight{\pi}$.
 
-  Yèn $n = 0$, banjur $\pi$ iku aksioma. Yèn iku aksioma
-  $\lfalse \Sequent \quad$, $\delta$ iku aksioma
+  Yèn $n = 0$, mula $\pi$ iku aksioma. Yèn iku aksioma
+  $\lfalse \Sequent \quad$, mula $\delta$ iku aksioma
   $x:\lfalse \Sequent \lfalse$, yaiku
   $\Gamma' = \{x:\lfalse\}$ lan $!C \ident \lfalse$.
-  Yèn $\pi$ aksioma kang wujudé $!A \Sequent !A$,
-  banjur $\delta$ iku $x: !A \Sequent !A$.
+  Yèn $\pi$ iku aksioma kang wujudé $!A \Sequent !A$, mula $\delta$ iku $x: !A \Sequent !A$.
   
-  Yèn $n>0$, $\pi$ pungkasané aturan~$R$. Hipotesis induksi
+  Yèn $n>0$, $\pi$ pungkasané nganggo aturan~$R$. Hipotesis induksi
   njamin anané !!{proof}s sekuen kang cocog karo premis-premis
-  aturan mau ing~\Log{N2c}. Kita bisa nganggep kabèh labèl pambubaran ing bukti-bukti mau béda-béda, lan labèl $x$
-  mung katon ing sandhuwuré inferènsi kang mbubaraké labèl iku,
-  yèn pancèn dibubaraké (kanthi ngowahi labèl yèn perlu).
-  Banjur kita tuduhaké carané nggandhèngaké !!{proof}s mau
+  aturan mau ing~\Log{N2c}. Kita bisa nganggep yèn kabèh labèl pambubaran ing bukti-bukti mau béda-béda, lan yèn labèl $x$
+  mung ana ing sandhuwuré inferènsi kang mbubaraké labèl iku,
+  yèn pancèn dibubaraké (kanthi ngganti labèl yèn perlu).
+  Banjur kita nuduhaké carané nggandhèngaké !!{proof}s mau
   kanggo ngasilaké bukti $\Gamma' \Sequent !C$ kang trep.
-  Kasus-kasusé dibédakaké miturut~$R$.
+  Kita mbédakaké kasus-kasus miturut~$R$.
 
   \begin{enumerate}
     \item Yèn $R$ iku \RightR{\Weakening}, $\pi$ pungkasané
@@ -74,11 +72,11 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \DisplayProof
     \]
     Hipotesis induksi kanggo $\pi_1$ ngasilaké !!a{proof}
-    kanggo~$\Gamma' \Sequent !C$; iki dipilih dadi $\delta$.
-    Élinga yèn $\Gamma'$ cocog karo $\Gamma$, uga cocog karo
-    $!A, \Gamma$, amarga cacah $x : !A$ ing $\Gamma'$ ora ngungkuli
-    cacah salinan~$!A$ ing $\Gamma$, mula uga ora ngungkuli
-    cacah salinan $!A$ ing $\Gamma \cup \{!A\}$.
+    kanggo~$\Gamma' \Sequent !C$. Iki kita jupuk minangka $\delta$.
+    Gatèkna yèn manawa $\Gamma'$ cocog karo $\Gamma$, mula uga cocog karo
+    $!A, \Gamma$, amarga cacahé $x : !A$ ing $\Gamma'$ ora ngungkuli
+    cacahé salinan~$!A$ ing $\Gamma$, lan mula uga ora ngungkuli
+    cacahé salinan $!A$ ing $\Gamma \cup \{!A\}$.
     \item Yèn $R$ iku \LeftR{\Contraction}, $\pi$ pungkasané
     \[
     \AxiomC{}
@@ -90,10 +88,10 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \]
     Hipotesis induksi kanggo $\pi_1$ ngasilaké !!a{proof}
     kanggo~$\Pi, \Gamma' \Sequent !C$, kanthi $\Pi \subseteq \{x : !A,
-    y:!A\}$. Yèn $\Pi = \{x : !A, y:!A\}$, ganti kabèh
+    y:!A\}$. Yèn $\Pi = \{x : !A, y:!A\}$, gantinen kabèh
     !!{formula}s mawa labèl $y:!A$ ing~$\pi_1$ dadi $x:!A$.
     Amarga $x$~katon ing kontèks sekuen pungkasan saka~$\pi_1$,
-    kita bisa nganggep ora ana inferènsi ing~$\pi_1$ kang
+    kita bisa nganggep yèn ora ana inferènsi ing~$\pi_1$ kang
     mbubaraké !!a{formula} kang wujudé~$x:!B$; tegesé, ora ana
     $x:!B$ ing sisih kiwa sekuen ing~$\pi_1$ kang aktif.
     Mula asilé isih !!a{proof} ing~\Log{N2i}.
@@ -108,8 +106,8 @@ $\Gamma'$ cocog karo~$\Gamma$.
     \]
     Miturut hipotesis induksi, ana !!a{proof}~$\delta_1$ kanggo $x:
     !A, \Gamma' \Sequent !B$ utawa $\Gamma' \Sequent !B$,
-kanthi $\Gamma'$ cocog karo~$\Gamma$. Kita bisa milih
-$\delta_1$ dadi $\delta$ kang ditambahi sepisan
+kanthi $\Gamma'$ cocog karo~$\Gamma$. Kita bisa njupuk
+$\delta_1$ minangka $\delta$ ditambah siji
 panrapan \Intro{\lif}.
     \item Yèn $R$ iku \LeftR{\lif}, $\pi$ pungkasané
     \[
@@ -126,14 +124,13 @@ panrapan \Intro{\lif}.
     Hipotesis induksi ngasilaké !!{proof}s $\delta_1$ kanggo
     $\Gamma_1' \Sequent !A$ lan $\delta_2$ kanggo
     $x: !B, \Gamma_2' \Sequent !C$ utawa kanggo
-    $\Gamma_2' \Sequent !C$. Yèn $\delta_2$ wujudé kang kapindho,
-    $\delta_2$ bisa dadi~$\delta$. Yèn ora, kita bisa ngowahi
-    labèl formula lan labèl pambubaran ing~$\pi_1$ supaya
-    ora ana labèl kang katon ing $\delta_1$ lan~$\delta_2$
-    bebarengan. Banjur $\Gamma_1' \cup \Gamma_2'$ cocog karo
+    $\Gamma_2' \Sequent !C$. Yèn wujudé $\delta_2$ iku kang kapindho,
+    $\delta_2$ bisa dienggo minangka~$\delta$. Yèn ora, kita bisa ngganti
+    labèl saka kabèh formula lan kabèh labèl pambubaran ing~$\pi_1$ kanggo njamin yèn
+    ora ana labèl kang ana ing $\delta_1$ lan uga ing~$\delta_2$. Mula $\Gamma_1' \cup \Gamma_2'$ cocog karo
     $\Gamma_1 \cup \Gamma_2$. Amarga $x:!B$ katon ing sekuen
-    pungkasan saka~$\delta_2$, $x:!B$ ora bisa aktif ing inferènsi
-    mawa labèl pambubaran~$x$ ing~$\delta_2$. Ganti saben aksioma
+    pungkasan saka~$\delta_2$, $x:!B$ ora bisa aktif ing inferènsi endi waé
+    mawa labèl pambubaran~$x$ ing~$\delta_2$. Gantinen saben aksioma
     $x:!B \Sequent !B$ ing~$\delta_2$ nganggo !!{proof}~$\delta_3$
     \[
     \Axiom$x: !A \lif !B \fCenter !A \lif !B$
@@ -144,7 +141,7 @@ panrapan \Intro{\lif}.
     \BinaryInf$x: !A \lif !B \fCenter !B$
     \DisplayProof
     \]
-lan ganti saben munculé $x:!B$ ing~$\delta_2$
+lan gantinen saben munculé $x:!B$ ing~$\delta_2$
 nganggo $x:!A \lif !B$. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     iku !!a{proof} kanggo
     $x:!A \lif !B, \Gamma_1', \Gamma_2' \Sequent !C$.
@@ -162,10 +159,10 @@ nganggo $x:!A \lif !B$. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     \]
     Hipotesis induksi ngasilaké bukti $\delta_1$ kanggo
     $\Gamma_1' \Sequent !A$ lan $\delta_2$ kanggo
-    $\Gamma_2' \Sequent !A$. Kanthi ngowahi labèl formula
-    lan labèl pambubaran ing~$\pi_2$, kita bisa njamin ora ana
-    labèl kang katon ing $\delta_1$ lan $\delta_2$ bebarengan.
-    Banjur $\Gamma_1' \cup \Gamma_2'$ cocog karo
+    $\Gamma_2' \Sequent !A$. Kanthi ngganti labèl saka kabèh formula
+    lan kabèh labèl pambubaran ing~$\pi_2$, kita bisa njamin yèn ora ana
+    labèl kang ana ing $\delta_1$ lan uga ing $\delta_2$.
+    Mula $\Gamma_1' \cup \Gamma_2'$ cocog karo
     $\Gamma_1 \cup \Gamma_2$. Kita olèh !!a{proof}~$\delta$
     kanthi ngetrapaké $\Intro{\land}$ marang sekuen pungkasan
     saka $\delta_1$ lan~$\delta_2$.
@@ -182,10 +179,10 @@ nganggo $x:!A \lif !B$. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     Miturut hipotesis induksi ana !!a{proof}~$\delta_1$ kanggo
     $x: !A, \Gamma' \Sequent !C$ utawa $\Gamma' \Sequent !C$,
     kanthi $\Gamma'$ cocog karo~$\Gamma$. Ing kasus kapindho,
-    bukti~$\delta_1$ bisa langsung dadi~$\delta$. Ing kasus kapisan,
-    amarga $x:!A$ katon ing sekuen pungkasan, $x:!A$ ora aktif
-    ing inferènsi mawa labèl pambubaran~$x$ ing~$\delta_1$.
-    Ganti saben aksioma $x:!A \Sequent !A$ nganggo
+    kita bisa njupuk~$\delta_1$ minangka~$\delta$. Ing kasus kapisan, gatèkna yèn
+    amarga $x:!A$ ana ing sekuen pungkasan, $x:!A$ ora aktif
+    ing inferènsi endi waé mawa labèl pambubaran~$x$ ing~$\delta_1$.
+    Gantinen saben aksioma $x:!A \Sequent !A$ nganggo
     !!{proof}~$\delta_2$
     \[
     \Axiom$x: !A \land !B \fCenter !A \land !B$
@@ -193,8 +190,8 @@ nganggo $x:!A \lif !B$. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     \UnaryInf$x: !A \land !B \fCenter !A$
     \DisplayProof
     \]
-    lan ganti saben munculé $x:!A$ dadi $x:!A \land !B$,
-    yaiku mbentuk $\Subst{\delta_1}{\delta_2}{x:!A}$.
+    lan saben munculé $x:!A$ nganggo $x:!A \land !B$,
+    yaiku gatèkna $\Subst{\delta_1}{\delta_2}{x:!A}$.
     Iki !!a{proof} kanggo $x:!A \land !B, \Gamma' \Sequent !C$.
     \item Yèn $R$ iku \Cut, $\pi$ pungkasané
     \[
@@ -212,7 +209,7 @@ nganggo $x:!A \lif !B$. Asilé $\Subst{\delta_2}{\delta_3}{x:!B}$
     $\Gamma_1' \Sequent !A$ lan $\delta_2$ kanggo
     $x:!A, \Gamma_2' \Sequent !C$ utawa kanggo
     $\Gamma_2' \Sequent !C$. Ing kasus kapindho,
-    pilih $\delta$ dadi~$\delta_2$. Yèn ora, ganti saben aksioma
+    jupuken $\delta$ padha karo~$\delta_2$. Yèn ora, gantinen saben aksioma
     $x:!A \Sequent !A$ ing $\delta_2$ nganggo $\delta_1$
     supaya ngolèhaké~$\delta$ minangka !!{proof}~$\Subst{\delta_2}{\delta_1}{x:!A}$
     kanggo $\Gamma_1', \Gamma_2' \Sequent !C$.

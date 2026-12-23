@@ -8,7 +8,7 @@
 
 \olfileid[jv]{pt}{seq}{inv}
 
-\olsection{Kuwalikan Aturan}
+\olsection{Inversibilitas Aturan}
 
 \begin{defn}
 Aturan~$R$,
@@ -20,11 +20,11 @@ Aturan~$R$,
 \TrinaryInfC{$S$}
 \DisplayProof
 \]
-diarani \emph{bisa diwalik} ing sistem yèn saben $\Proves S$,
-uga $\Proves[h_i] S_i$ kanggo $i = 1$, \dots,~$n$.
+diarani \emph{bisa diwalik} ing sawijining sistem yèn, saben-saben $\Proves S$,
+mula $\Proves[h_i] S_i$ kanggo $i = 1$, \dots,~$n$.
 Aturan iki \emph{bisa diwalik kanthi njaga !!{height}}
-(utawa \emph{bisa diwalik-!!{hp}}) ing sistem yèn saben
-$\Proves_n S$, uga $\Proves[n] S_i$ kanggo $i = 1$, \dots,~$n$.
+(utawa \emph{bisa diwalik-!!{hp}}) ing sawijining sistem yèn, saben-saben
+$\Proves_n S$, mula $\Proves[n] S_i$ kanggo $i = 1$, \dots,~$n$.
 \end{defn}
 
 \begin{lem}\ollabel{lem:G3c-invert}
@@ -65,47 +65,47 @@ Kita kudu nuduhaké yèn kanggo saben aturan~$R$
 saka~\Log{G3c}, yèn ana !!a{proof}~$\pi$ kanggo kesimpulan~$S$
 saka~$R$, mula uga ana !!{proof}s~$\pi_i$ kanggo premis $S_i$
 saka~$R$, kanthi $\pheight{\pi_i} \le \pheight{\pi}$.
-Gatèkna aturan \LeftR{\land}: upamané ana !!a{proof}~$\pi$
-kanthi sekuen pungkasan awujud $!A \land !B, \Gamma \Sequent \Delta$.
+Gatèkna aturan \LeftR{\land}: upamakna ana !!a{proof}~$\pi$
+kang sekuen pungkasané wujudé $!A \land !B, \Gamma \Sequent \Delta$.
 Kita kudu nuduhaké yèn ana !!a{proof} $\pi'$ kanggo
 $!A, !B, \Gamma \Sequent \Delta$ kanthi
-$\pheight{\pi'} \le \pheight{\pi}$. Iki ditindakaké kanthi
+$\pheight{\pi'} \le \pheight{\pi}$. Iki kita tindakaké kanthi
 induksi tumrap $n = \pheight{\pi}$.
 
-Yèn $n = 0$, $\pi$ mung kasusun saka aksioma
+Yèn $n = 0$, $\pi$ isiné mung sawijining aksioma:
 $!A \land !B, \Gamma \Sequent \Delta$. Ing \Log{G3c},
-aksioma awujud $!C, \Gamma \Sequent \Delta, !C$
+aksioma iku wujudé $!C, \Gamma \Sequent \Delta, !C$
 kanthi $!C$ atomik. Kanthi tembung liya, $!C$ ora bisa
 dadi $!A \land !B$. Yèn $!A \land !B, \Gamma \Sequent \Delta$
-minangka aksioma, mula ana formula atomik $!C$ kang dadi
-!!a{element} ing $\Gamma$ lan~$\Delta$. Mula $!A, !B, \Gamma \Sequent \Delta$
-uga aksioma, lan kita wis nemokaké !!{proof}~$\pi'$ kang
-uga duwé !!{height}~$0$.
+iku aksioma, mula mesthi ana formula atomik $!C$ kang dadi
+!!a{element} saka $\Gamma$ lan uga saka~$\Delta$. Nanging yèn mangkono $!A, !B, \Gamma \Sequent \Delta$
+uga aksioma, lan kita wis nemokaké !!{proof}~$\pi'$ kang kita golèki (kang
+dhuwuré uga~$0$).
 
-Yèn $n>0$, bukti dipungkasi nganggo inferènsi. Kita kudu
-mbuktèkaké pratélan kanggo~$n$, nanging bisa nganggep pratélan
-iki bener kanggo saben !!{proof} kang dhuwuré~$<n$, sanajan
+Yèn $n>0$, bukti iku pungkasané nganggo inferènsi. Kita kudu
+mbuktèkaké pratélan iku kanggo~$n$, nanging kita bisa nganggep yèn pratélan
+iku bener kanggo saben !!{proof} kang dhuwuré~$<n$, sanajan
 kontèksé béda. Kanthi tembung liya, kanggo saben $k<n$ lan
 saben $\Pi$ lan $\Lambda$, yèn $!A \land !B, \Pi \Sequent \Lambda$
 duwé !!a{proof} kanthi !!{height}~$k$, mula ana !!a{proof}
 kanthi !!{height}~$\le k$ kanggo $!A, !B, \Pi \Sequent \Lambda$.
 
-Ana rong kasus: $!A \land !B$ ing sisih kiwa dadi formula
-utama, utawa ora. Yèn dadi formula utama, inferènsi pungkasan
+Ana rong kasus: $!A \land !B$ ing sisih kiwa iku mesthi formula
+utama, utawa dudu. Yèn iku formula utama, inferènsi pungkasan
 yaiku \LeftR{\land}, lan sub-!!{proof} langsung~$\pi_1$
-dipungkasi ing $!A, !B, \Gamma \Sequent \Delta$. Ing kasus iki
-asilé langsung ditampa amarga $\pheight{\pi_1} < \pheight{\pi}$.
+pungkasané ana ing $!A, !B, \Gamma \Sequent \Delta$. Ing kasus iki
+asilé lumaku amarga $\pheight{\pi_1} < \pheight{\pi}$.
 
 Yèn $!A \land !B$ dudu formula utama, mula ana !!{formula}
-liyané kang dadi formula utama, lan $!A \land !B$ kalebu kontèks
-inferènsi pungkasan. Hipotesis induksi bisa ditrapaké marang
-sub-!!{proof}s langsung saka aturan pungkasan~$R$, lan mènèhi
+liyané kang dadi formula utama, lan $!A \land !B$ kalebu ing kontèks
+inferènsi pungkasan. Mula hipotesis induksi bisa ditrapaké marang
+sub-!!{proof}s langsung saka aturan pungkasan~$R$, kang ngasilaké
 !!a{proof}~$\pi_1'$ utawa rong !!{proof}s~$\pi_1'$ lan~$\pi_2'$
-kanthi !!{height} kang ora ngluwihi dhuwur sub-!!{proof}s
-langsung saka~$\pi$. Sekuen pungkasan $\pi_1'$ lan $\pi_2'$
-ngemot $!A, !B$ ing kontèks kiwa minangka gantiné $!A \land !B$.
-Trapna aturan~$R$ kanggo olèh bukti~$\pi'$. Upamané,
-$\pi$ dipungkasi nganggo~\LeftR{\lif}:
+kang dhuwuré ora ngluwihi dhuwuré sub-!!{proof}s
+langsung saka~$\pi$. Sekuen pungkasan saka $\pi_1'$ lan $\pi_2'$
+ngemot $!A, !B$ ing kontèks ing sisih kiwa minangka gantiné $!A \land !B$.
+Trapna aturan~$R$ kanggo olèh bukti~$\pi'$. Tuladhané, upamakna
+$\pi$ pungkasané nganggo~\LeftR{\lif}:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -117,13 +117,13 @@ $\pi$ dipungkasi nganggo~\LeftR{\lif}:
 \BinaryInf$!A \land !B, \Gamma', !C \lif !D \fCenter \Delta$
 \DisplayProof
 \]
-Ing kéné $!C \lif !D$ ing kiwa dadi formula utama, lan
-kontèks kiwa yaiku $!A \land !B, \Gamma'$ (yaiku
-$\Gamma = \Gamma', !C \lif !D$). Hipotesis induksi mènèhi
+Ing kéné $!C \lif !D$ ing sisih kiwa iku formula utama, lan
+kontèks ing sisih kiwa yaiku $!A \land !B, \Gamma'$ (yaiku
+$\Gamma = \Gamma', !C \lif !D$). Hipotesis induksi ngasilaké
 !!{proof}s $\pi_1'$ lan $\pi_2'$ kanggo
 $!A \land !B, \Gamma' \Sequent \Delta, !C$ lan
-$!A \land !B, \Gamma', !D \Sequent \Delta$, manut urutané.
-Rong sekuen iki bisa manèh dadi premis aturan \LeftR{\lif}
+$!A \land !B, \Gamma', !D \Sequent \Delta$, miturut urutané.
+Rong sekuen iki bisa dienggo manèh minangka premis kanggo aturan \LeftR{\lif}
 kanggo olèh~$\pi'$:
 \[
 \AxiomC{}
@@ -154,7 +154,7 @@ Wènèhana bukti \olref{lem:G3c-invert} kanggo \RightR{\lif}.
 
 \begin{lem}\ollabel{lem:invert-quant}
 Aturan \RightR{\lforall} lan \LeftR{\lexists} bisa diwalik
-kanthi njaga !!{height} ing pangertèn iki:
+kanthi njaga !!{height} ing teges iki:
 \begin{enumerate}
   \item Yèn $\Log{G3c} \Proves[n] \Gamma \Sequent \Delta,
   \lforall[x][!A(x)]$, mula $\Log{G3c} \Proves[n] \Gamma \Sequent
@@ -162,32 +162,32 @@ kanthi njaga !!{height} ing pangertèn iki:
   \item yèn $\Log{G3c} \Proves[n] \lexists[x][!A(x)], \Gamma \Sequent
   \Delta$, mula $\Log{G3c} \Proves[n] !A(c), \Gamma \Sequent \Delta$,
 \end{enumerate}
-kanggo saben $c$ kang ora ana ing $\Gamma$, $\Delta$, lan
-$\lforall[x][!A(x)]$ utawa $\lexists[x][!A(x)]$, manut urutané.
+kanggo $c$ endi waé kang ora ana ing $\Gamma$, $\Delta$, lan
+$\lforall[x][!A(x)]$ utawa $\lexists[x][!A(x)]$, miturut urutané.
 \end{lem}
 
 \begin{proof}
-  Kita nuduhaké (1) lan ninggalaké (2) minangka gladhèn.
-  Argumèntasiné mèmper karo bukti \olref{lem:G3c-invert}.
-  Ing langkah induksi, ana rong kasus manèh. Kasus nalika
-  $\lforall[x][!A(x)]$ dadi formula utama bisa dirampungaké
-  langsung: premis inferènsi $\RightR{\lforall}$ pungkasan
-  wis awujud kang dibutuhaké, yaiku $\Gamma \Sequent \Delta, !A(a)$,
-  lan sub-!!{proof} langsung~$\pi_1$ kang dipungkasi ing
+  Kita nuduhaké (1) lan ninggal (2) minangka gladhèn.
+  Argumèné mèmper karo bukti \olref{lem:G3c-invert}.
+  Ing langkah induksi, manèh-manèh ana rong kasus. Kasus nalika
+  $\lforall[x][!A(x)]$ iku formula utama, manèh-manèh cepet rampungé:
+  premis saka inferènsi $\RightR{\lforall}$ kang pungkasan
+  wis nduwèni wujud kang dibutuhaké, yaiku $\Gamma \Sequent \Delta, !A(a)$,
+  lan sub-!!{proof} langsung~$\pi_1$ kang pungkasané ana ing
   premis kasebut duwé $\pheight{\pi_1} < \pheight{\pi}$.
-  Kajaba iku, syarat eigenvariabèl njamin $a$ ora ana ing
+  Kajaba iku, syarat eigenvariabèl njamin yèn $a$ ora ana ing
   $\Gamma$, $\Delta$, utawa $\lforall[x][!A(x)]$.
-Amarga kita bisa nganggep yèn $\pi_1$ regulèr,
-  $\Subst{\pi_1}{c}{a}$ minangka !!a{proof} kanthi
+Amarga kita bisa nganggep yèn $\pi_1$ iku regulèr,
+  $\Subst{\pi_1}{c}{a}$ iku !!a{proof} kanthi
   !!{height} kang padha kanggo $\Gamma \Sequent \Delta, !A(c)$,
   miturut \olref[qua]{lem:subst-regular}.
 
   Ing kasus kapindho, $\lforall[x][!A(x)]$ dudu formula utama
-  ing inferènsi pungkasan; formula liyané kang dadi formula
-  utama. Kita mènèhi siji kasus minangka tuladha manèh.
-  Upamané inferènsi pungkasan yaiku~\RightR{\land}.
-  Ana !!{formula} ing $\Delta$ awujud~$!B \land !C$ kang
-  dadi formula utama. !!{proof}~$\pi$ dipungkasi nganggo
+  ing inferènsi pungkasan; ana formula liyané kang dadi formula
+  utama. Manèh-manèh kita nimbang siji kasus minangka tuladha.
+  Upamakna inferènsi pungkasan yaiku~\RightR{\land}.
+  Ana !!{formula} ing $\Delta$ kang wujudé~$!B \land !C$ lan kang
+  dadi formula utama. !!^{proof}~$\pi$ pungkasané nganggo
   \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -199,8 +199,8 @@ Amarga kita bisa nganggep yèn $\pi_1$ regulèr,
 \BinaryInf$\Gamma \fCenter \Delta', \lforall[x][!A(x)], !B \land !C$
 \DisplayProof
 \]
-kanthi $\Delta = \Delta', !B \land !C$. Upamané $c$ minangka
-!!a{constant} kang ora ana ing $\Delta$; mula cetha yèn
+kanthi $\Delta = \Delta', !B \land !C$. Upamakna $c$ iku
+!!a{constant} kang ora ana ing $\Delta$; mula cetha yèn konstanta iku
 uga ora ana ing $\Delta', !B$ utawa ing $\Delta', !C$.
 Mula hipotesis induksi bisa ditrapaké marang $\pi_1$ lan~$\pi_2$;
 kita duwé !!{proof}s~$\pi_1'$ lan $\pi_2'$ kanthi
@@ -221,9 +221,9 @@ kang dibutuhaké kanggo $\Gamma \Sequent \Delta, !A(c)$ yaiku:
 kanthi $\pheight{\pi'} = \max(\pheight{\pi_1'}, \pheight{\pi_2'})+1 \le \pheight{\pi}$.
 \end{proof}
 
-\Olref{lem:G3c-invert} duwé peran wigati ing bukti teorema
-eliminasi potongan. Nanging lema iki uga bisa digunakaké
-kanggo nuduhaké asil iki:
+\Olref{lem:G3c-invert} duwé peran wigati ing bukti saka teorema
+eliminasi cut. Nanging lema iki uga bisa digunakaké
+kanggo nuduhaké prakara iki:
 
 \begin{prop}\ollabel{prop:G3c-cont-adm}
 Aturan kontraksi \LeftR{\Contraction} lan \RightR{\Contraction}
@@ -231,41 +231,41 @@ saka~\Log{G1c} admisibèl kanthi njaga !!{height} ing~\Log{G3c}.
 \end{prop}
 
 \begin{proof}
-Kita mènèhi argumèntasi kanggo \RightR{\Contraction} lan
-\LeftR{\Contraction} bebarengan. Upamané $\pi$ minangka
+Kita mènèhi argumèn kanggo \RightR{\Contraction} lan
+\LeftR{\Contraction} bebarengan. Upamakna $\pi$ iku
 !!a{proof} kanggo $\Gamma \Sequent \Delta, !A, !A$ utawa
 $!A, !A, \Gamma \Sequent \Delta$ ing~\Log{G3c}.
 Kita kudu nuduhaké yèn uga ana \Log{G3c}-!!{proof}~$\pi'$
 kanggo $\Gamma \Sequent \Delta, !A$ utawa
-$!A, \Gamma \Sequent \Delta$, manut urutané, kanthi
+$!A, \Gamma \Sequent \Delta$, miturut urutané, kanthi
 $\pheight{\pi'} \le \pheight{\pi}$. Kita nindakaké iki
 kanthi induksi tumrap $n = \pheight{\pi}$.
 
-Yèn $n=0$, $\pi$ mung aksioma. Nanging yèn
-$\Gamma \Sequent \Delta, !A, !A$ minangka aksioma~\Log{G3c},
-mula $\Gamma \Sequent \Delta, !A$ uga aksioma: ana
-$!C$ atomik kang dadi !!a{element} ing $\Gamma$ lan~$\Delta$,
-utawa $!A$ atomik lan dadi !!a{element} ing~$\Gamma$.
-Panalaran kang padha ditrapaké yèn sekuen pungkasan yaiku
+Yèn $n=0$, $\pi$ ora liya sawijining aksioma. Nanging yèn
+$\Gamma \Sequent \Delta, !A, !A$ iku aksioma saka~\Log{G3c},
+mula $\Gamma \Sequent \Delta, !A$ uga aksioma: mesthi ana
+$!C$ atomik kang dadi !!a{element} saka $\Gamma$ lan uga saka~$\Delta$,
+utawa $!A$ iku atomik lan dadi !!a{element} saka~$\Gamma$.
+Panalaran kang padha lumaku yèn sekuen pungkasané
 $!A, !A, \Gamma \Sequent \Delta$.
 
-Yèn $n>0$, $\pi$ dipungkasi nganggo aturan~$R$.
+Yèn $n>0$, $\pi$ pungkasané nganggo sawijining aturan~$R$.
 Yèn $!A$ dudu formula utama ing inferènsi pungkasan,
 kita bisa olèh !!a{proof}~$\pi'$ kaya ing bukti
 \olref{lem:G3c-invert}, kanthi ngetrapaké hipotesis
 induksi marang sub-!!{proof}s langsung saka~$\pi$
 lan ngetrapaké aturan~$R$ kang padha marang
-!!{proof}(s) asilé. Hipotesis induksi nyatakaké manawa, yèn ana !!a{proof} kanthi !!{height}~$k<n$ kanggo
+!!{proof}(s) asilé. Hipotesis induksiné yaiku yèn manawa ana !!a{proof} kanthi !!{height}~$k<n$ kanggo
 $\Pi \Sequent \Lambda, !D, !D$ utawa
 $!D, !D, \Pi \Sequent \Lambda$, mula ana
 !!a{proof} kanthi !!{height}~$\le k$ kanggo
 $\Pi \Sequent \Lambda, !D$ utawa
-$!D, \Pi \Sequent \Lambda$, manut urutané.
-(Gatèkna yèn hipotesis induksi bisa ditrapaké
-sanajan kontèks utawa !!{formula} kang dikontraksi
-béda saka $\Gamma$, $\Delta$, utawa~$!A$!)
+$!D, \Pi \Sequent \Lambda$, miturut urutané.
+(Gatèkna yèn hipotesis induksi uga bisa ditrapaké
+yèn kontèks utawa !!{formula} kang dikontraksi
+béda karo $\Gamma$, $\Delta$, utawa~$!A$!)
 
-Upamané $R$ yaiku $\RightR{\land}$ lan $\pi$~dipungkasi nganggo
+Tuladhané, upamakna $R$ iku $\RightR{\land}$ lan $\pi$~pungkasané nganggo
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -278,9 +278,9 @@ Upamané $R$ yaiku $\RightR{\land}$ lan $\pi$~dipungkasi nganggo
 \DisplayProof
 \]
 kanthi $\Delta = \Delta', !B \land !C$. Hipotesis induksi
-mènèhi !!{proof}s $\pi_1'$ lan $\pi_2'$ kanggo
+ngasilaké !!{proof}s $\pi_1'$ lan $\pi_2'$ kanggo
 $\Gamma \fCenter \Delta', !B, !A$ lan
-$\Gamma \fCenter \Delta', !C, !A$, manut urutané, kanthi
+$\Gamma \fCenter \Delta', !C, !A$, miturut urutané, kanthi
 $\pheight{\pi_1'} \le \pheight{\pi_1}$ lan
 $\pheight{\pi_2'} \le \pheight{\pi_2}$.
 !!{proof}~$\pi'$ yaiku:
@@ -297,13 +297,13 @@ $\pheight{\pi_2'} \le \pheight{\pi_2}$.
 \]
 
 Yèn $!A$ dadi formula utama ing inferènsi pungkasan,
-kita ngetrapaké lema kuwalikan (\olref{lem:G3c-invert})
+kita ngetrapaké lema inversi (\olref{lem:G3c-invert})
 marang sub-!!{proof}s langsung saka~$\pi$, banjur
 hipotesis induksi, lan banjur aturan~$R$ manèh.
-Upamané $\pi$ mbuktèkaké $\Gamma \Sequent \Delta, !A, !A$,
+Tuladhané, upamakna $\pi$ mbuktèkaké $\Gamma \Sequent \Delta, !A, !A$,
 $!A \ident (!B \land !C)$, lan formula iki dadi
 formula utama ing inferènsi pungkasan. Mula
-$\pi$ duwé wujud iki:
+$\pi$ wujudé kaya mangkéné:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -317,22 +317,22 @@ $\pi$ duwé wujud iki:
 \]
 Trapna \olref{lem:G3c-invert} marang $\pi_1$ kanggo
 olèh !!a{proof}~$\pi_1'$ kanggo
-$\Gamma \Sequent \Delta, !B, !B$. (Iki uga mènèhi
+$\Gamma \Sequent \Delta, !B, !B$. (Iki uga ngasilaké
 !!a{proof} kanggo $\Gamma \Sequent \Delta, !C, !B$,
-nanging bukti iki ora kita butuhaké.) Semono uga,
+nanging bukti iki ora kita butuhaké.) Mèmper karo iku,
 kanthi ngetrapaké \olref{lem:G3c-invert} marang~$\pi_2$,
 kita olèh !!a{proof}~$\pi_2'$ kanggo
 $\Gamma \Sequent \Delta, !C, !C$.
-Amarga kuwalikan \RightR{\land} njaga !!{height},
+Amarga inversi saka \RightR{\land} njaga !!{height},
 $\pheight{\pi_1'} \le \pheight{\pi_1} < \pheight{\pi}$ lan
 $\pheight{\pi_2'} \le \pheight{\pi_2} < \pheight{\pi}$.
 Mula hipotesis induksi bisa ditrapaké marang
 $\pi_1'$ lan $\pi_2'$: ana !!{proof}s~$\pi_1''$
 lan $\pi_2''$ kanggo $\Gamma \Sequent \Delta, !B$
-lan $\Gamma \Sequent \Delta, !C$, manut urutané,
+lan $\Gamma \Sequent \Delta, !C$, miturut urutané,
 kanthi $\pheight{\pi_1''} \le \pheight{\pi_1'} \le \pheight{\pi_1}$
 lan $\pheight{\pi_2''} \le \pheight{\pi_2'} \le \pheight{\pi_2}$.
-!!{proof}~$\pi'$ banjur yaiku:
+Mula !!{proof}~$\pi'$ yaiku:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1''$}
@@ -346,11 +346,11 @@ lan $\pheight{\pi_2''} \le \pheight{\pi_2'} \le \pheight{\pi_2}$.
 \]
 kanthi $\pheight{\pi'} \le \pheight{\pi}$.
 
-Kita kudu luwih ngati-ati tumrap aturan kuantor
-ing kasus nalika !!{formula} dadi formula utama.
+Kita kudu ngati-ati mligi tumrap aturan kuantor
+ing kasus-kasus nalika !!{formula} iku dadi formula utama.
 
-Upamané $!A \ident \lforall[x][!B(x)]$ dadi formula
-utama ing tengen. Mula $\pi$ dipungkasi nganggo
+Upamakna $!A \ident \lforall[x][!B(x)]$ dadi formula
+utama ing sisih tengen. Mula $\pi$ pungkasané nganggo
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -361,12 +361,11 @@ utama ing tengen. Mula $\pi$ dipungkasi nganggo
 \]
 Miturut \olref{lem:invert-quant}, ana !!a{proof}~$\pi_1'$
 kanthi !!{height} $\le \pheight{\pi_1}$ kanggo
-$\Gamma \fCenter \Delta, !B(c), !B(a)$, kanggo
-saben~$c$ kang ora ana ing $\Gamma \fCenter \Delta,
-\lforall[x][!B(x)], !B(a)$. Kita bisa nganggep
-$\pi_1'$ regulèr. Mula miturut
+$\Gamma \fCenter \Delta, !B(c), !B(a)$, kanggo~$c$ endi waé kang ora ana ing $\Gamma \fCenter \Delta,
+\lforall[x][!B(x)], !B(a)$. Kita bisa nganggep yèn
+$\pi_1'$ iku regulèr. Mula miturut
 \olref[qua]{lem:subst-regular}, !!{proof}
-$\Subst{\pi_1'}{a}{c}$ minangka !!a{proof} kanggo
+$\Subst{\pi_1'}{a}{c}$ iku !!a{proof} kanggo
 $\Gamma \fCenter \Delta, !B(a), !B(a)$, uga kanthi
 !!{height} $\le \pheight{\pi_1}$. Saiki hipotesis
 induksi bisa ditrapaké lan mènèhi !!a{proof}~$\pi_1''$
@@ -382,8 +381,8 @@ Trapna aturan \RightR{\lforall} kanggo olèh~$\pi'$:
 \]
 kanthi $\pheight{\pi'} \le \pheight{\pi}$.
 
-Saiki upamané $!A \ident \lexists[x][!B(x)]$ lan
-dadi formula utama ing tengen. Mula $\pi$ duwé wujud iki:
+Saiki upamakna $!A \ident \lexists[x][!B(x)]$ lan
+dadi formula utama ing sisih tengen. Mula $\pi$ wujudé kaya mangkéné:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1$}
@@ -395,8 +394,8 @@ dadi formula utama ing tengen. Mula $\pi$ duwé wujud iki:
 Hipotesis induksi bisa ditrapaké marang~$\pi_1$,
 lan ana !!a{proof}~$\pi_1'$ kanggo
 $\Gamma \Sequent \Delta, \lexists[x][!B(x)], !B(t)$.
-(Gatèkna yèn ing kéné ora perlu lema kuwalikan!)
-!!{proof}~$\pi'$ banjur yaiku:
+(Gatèkna yèn ing kéné ora perlu lema inversi!)
+Mula !!{proof}~$\pi'$ yaiku:
 \[
 \AxiomC{}
 \RightLabel{$\pi_1'$}

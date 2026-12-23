@@ -10,7 +10,7 @@
 
 \olsection{Lema Kabeneran}
 
-Lema iki nggayutaké relasi nyukupi ing modèl kanonik karo !!{formula}s
+Lema iki nggayutaké relasi nyukupi ing modèl kanonik karo pitakon !!{formula}s endi
 kang dadi !!{element}s saka himpunan prim $\Delta$.
 
 \begin{lem}\ollabel{lem:truth}
@@ -22,7 +22,7 @@ kang dadi !!{element}s saka himpunan prim $\Delta$.
   Kanthi induksi tumrap~$!A$.
   \begin{enumerate}
     \item \indcase{!A}{\lfalse}{Amarga $\Delta(\sigma)$ prim,
-      uga konsistèn, mula $\Delta(\sigma) \Proves/ \indfrm$.
+      himpunan iku konsistèn, mula $\Delta(\sigma) \Proves/ \indfrm$.
       Miturut definisi, $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.}
       \item \indcase{!A}{p}{Miturut definisi $\mSat{{}}{}$,
         $\mSat{M(\Delta)}{\indfrm}[\sigma]$ yèn lan mung yèn $\sigma \in V(p)$,
@@ -33,23 +33,23 @@ kang dadi !!{element}s saka himpunan prim $\Delta$.
         $\mSat{M(\Delta)}{!B}[\sigma]$ lan
         $\mSat{M(\Delta)}{!C}[\sigma]$. Miturut hipotesis induksi,
         $\mSat{M(\Delta)}{!B}[\sigma]$ yèn lan mung yèn
-        $\Delta(\sigma) \Proves !B$, lan kanthi cara kang padha kanggo~$!C$.
+        $\Delta(\sigma) \Proves !B$, lan semono uga kanggo~$!C$.
         Nanging $\Delta(\sigma) \Proves !B$ lan $\Delta(\sigma) \Proves !C$
         yèn lan mung yèn $\Delta(\sigma) \Proves \indfrm$.}
       \item \indcase{!A}{!B \lor
         !C}{$\mSat{M(\Delta)}{\indfrm}[\sigma]$ yèn lan mung yèn
         $\mSat{M(\Delta)}{!B}[\sigma]$ utawa
         $\mSat{M(\Delta)}{!C}[\sigma]$. Miturut hipotesis induksi,
-        iki kasembadan yèn lan mung yèn $\Delta(\sigma) \Proves !B$
+        iki lumaku yèn lan mung yèn $\Delta(\sigma) \Proves !B$
         utawa $\Delta(\sigma) \Proves !C$. Kita kudu nuduhaké yèn iki
-        kasembadan yèn lan mung yèn $\Delta(\sigma) \Proves \indfrm$.
+        lumaku yèn lan mung yèn $\Delta(\sigma) \Proves \indfrm$.
         Arah saka kiwa menyang tengen cetha. Arah saka tengen menyang
-        kiwa kasimpulaké amarga $\Delta(\sigma)$ prim.}
-      \item \indcase{!A}{!B \lif !C}{Sepisan, kontrapositif arah saka
-        kiwa menyang tengen: upamané $\Delta(\sigma) \Proves/ !B \lif !C$.
+        kiwa kadudut amarga $\Delta(\sigma)$ prim.}
+      \item \indcase{!A}{!B \lif !C}{Sepisan, kontraposisi arah saka
+        kiwa menyang tengen: upamana $\Delta(\sigma) \Proves/ !B \lif !C$.
         Mula uga $\Delta(\sigma) \cup \{!B\} \Proves/ !C$.
         Amarga $\tuple{!B, !C}$ iku $\tuple{!B_n, !C_n}$ kanggo
-        sawenèhing~$n$, kita nduwèni
+        sawijining~$n$, kita nduwèni
         $\Delta(\sigma.n) = (\Delta(\sigma) \cup \{!B\})^*$,
         lan $\Delta(\sigma.n) \Proves !B$ nanging
         $\Delta(\sigma.n) \Proves/ !C$. Miturut hipotesis induksi,
@@ -57,13 +57,13 @@ kang dadi !!{element}s saka himpunan prim $\Delta$.
         $\mSat/{M(\Delta)}{!C}[\sigma.n]$. Amarga $R\sigma(\sigma.n)$,
         iki tegesé $\mSat/{M(\Delta)}{\indfrm}[\sigma]$.
 
-        Saiki upamané $\Delta(\sigma) \Proves !B \lif !C$, lan
+        Saiki upamana $\Delta(\sigma) \Proves !B \lif !C$, lan
         $R\sigma\sigma'$. Amarga $\Delta(\sigma) \subseteq \Delta(\sigma')$,
         yèn $\Delta(\sigma') \Proves !B$, mula $\Delta(\sigma') \Proves !C$.
         Kanthi tembung liya, kanggo saben $\sigma'$ kanthi $R\sigma\sigma'$,
-        salah siji $\Delta(\sigma') \Proves/ !B$ utawa
+        mesthi $\Delta(\sigma') \Proves/ !B$ utawa
         $\Delta(\sigma') \Proves !C$. Miturut hipotesis induksi,
-        tegesé saben $R\sigma\sigma'$, salah siji
+        tegesé, kapan waé $R\sigma\sigma'$, mesthi
         $\mSat/{M(\Delta)}{!B}[\sigma']$ utawa
         $\mSat{M(\Delta)}{!C}[\sigma']$, yaiku
         $\mSat{M(\Delta)}{\indfrm}[\sigma]$.}

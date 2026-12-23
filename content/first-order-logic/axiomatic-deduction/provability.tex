@@ -115,7 +115,7 @@ Anggepen $\Gamma_0 \Proves !A$.
 \end{derivation}
 
 Mula $\Gamma \Proves !A \lor !B$. Bukti kanggo kahanan
-$\Gamma \Proves !B$ padha carané.}}
+$\Gamma \Proves !B$ mèmper.}}
 
 % prop:provability-land-left 
 \tagitem{defAnd}{}{ \iftag{probAnd}{Gladhèn}{
@@ -127,7 +127,7 @@ Anggepen $\Gamma_0 \Proves !A \land !B$
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\ 
 \end{derivation}
 
-Mula $\Gamma \Proves !A$. !!{derivation} kang padha carané
+Mula $\Gamma \Proves !A$. !!{derivation} kang mèmper
 uga nuduhaké yèn $\Gamma \Proves !B$.}}
 
 % prop:provability-land-right
@@ -156,7 +156,7 @@ anggepen $\Gamma \Proves \lnot !A$.
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2\\ \end{derivation}
 
-Bukti kanggo $\Gamma \Proves !B$ padha carané:
+Bukti kanggo $\Gamma \Proves !B$ mèmper:
 
 \begin{derivation} 
 1. & $\Gamma_0 \Proves !B$ & asumsi \\ 
@@ -197,10 +197,10 @@ ing $!A$ saéngga $\Gamma
 \end{thm}
 
 \begin{proof} Anggepen $!A_1,\ldots,!A_n$ minangka bukti $!A$ saka
-$\Gamma$, saéngga $!A=!A_n$. Pilih variabèl $x$ kang ora katon
+$\Gamma$, saéngga $!A=!A_n$. Pilihen variabèl $x$ kang ora katon
 ing $!A_1,\ldots,!A_n$, banjur delengen rerangkèn anyar:
-$\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ Runtutan iki
-minangka bukti $\Subst{!A}{x}{c}$ saka $\Gamma$. Kanggo saben
+$\Subst{!A_1}{x}{c},\ldots,\Subst{!A_n}{x}{c}.$ Rerangkèn kaya mangkono
+minangka bukti $\Subst{!A}{x}{c}$ saka $\Gamma$. Malah, kanggo saben
 $i=1,\ldots,n$: \begin{itemize} \item yèn $!A$ iku aksioma,
 $\Subst{!A_i}{x}{c}$ uga aksioma; \item yèn $!A_i \in \Gamma$,
 amarga $c$ ora katon ing $\Gamma$, kita olèh
@@ -237,7 +237,7 @@ mula $x$ iku !!{free for} $y$ ing $\Subst{!A}{y}{c}$.
 \begin{proof} Yèn $x$ ora !!{free for} $y$ ing
 $\Subst{!A}{y}{x}$, mula ana munculé bébas saka $y$ ing
 $\Subst{!A}{y}{c}$ kang mapan ing cakupan kuantor
-$\lforall[x]$. Nanging, miturut hipotesis, $y$ ora bébas
+$\lforall[x]$. Nanging, miturut asumsi, $y$ ora bébas
 ing $!A$, mula saben munculé kaya mangkono asalé saka
 substitusi $\Subst{}{y}{c}$. Dadi ana munculé $c$
 ing cakupan $\lforall[x]$, saéngga $x$ ora
@@ -253,9 +253,9 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \end{lem}
 
 \begin{proof} 
-Miturut hipotesis, $y$ iku !!{free for} $c$ ing $!A$ lan $x$
-ora bébas ing $!A$. Mula, miturut \olref{lem:free-for}, $y$
-iku !!{free for} $x$ ing $\Subst{!A}{x}{c}$. Saka kéné,
+Miturut asumsi, $y$ iku !!{free for} $c$ ing $!A$ lan $x$
+ora bébas ing $!A$. Mula, miturut \olref{lem:free-for} sadurungé, $y$
+iku !!{free for} $x$ ing $\Subst{!A}{x}{c}$. Dadi,
 $\lforall[x][\Subst{!A}{x}{c}] \lif \Subst{!A}{x}{c} \Subst{}{y}{x}$
 iku aksioma (\textbf{Ax1}). Amarga $x$ ora bébas ing $!A$,
 kita olèh $\Subst{!A}{x}{c} \Subst{}{y}{x} = \Subst{!A}{y}{c}$,
@@ -265,13 +265,13 @@ mula
 \] 
 lan miturut Teorema Deduksi,
 $\lforall[x][\Subst{!A}{x}{c}] \Proves \Subst{!A}{y}{c}$.
-Amarga $y$ ora bébas ing $!A$, dhèwèké uga ora bébas ing
+Amarga $y$ ora bébas ing $!A$, variabèl iku uga ora bébas ing
 $\lforall[x][\Subst{!A}{x}{c}]$, mula miturut Generalisasi,
 $\lforall[x][\Subst{!A}{x}{c}] \Proves \lforall[y][\Subst{!A}{y}{c}]$.
 Teorema Deduksi sepisan manèh mènèhi $\Proves
 \lforall[x][\Subst{!A}{x}{c}] \lif \lforall[y][\Subst{!A}{y}{c}]$.
 Bukti kanggo $\Proves \lforall[y][\Subst{!A}{y}{c}] \lif \lforall[x]
-[\Subst{!A}{x}{c}]$ simètris sampurna, mula kesimpulané manut aturan Taut.
+[\Subst{!A}{x}{c}]$ simètris sampurna, mula kesimpulané kadudut miturut Taut.
 \end{proof}
 
 \begin{thm}[Generalisasi Kuwat tumrap Konstanta]
@@ -287,9 +287,9 @@ Amarga $\Gamma \Proves !A$ lan $c$ ora katon ing $\Gamma$,
 miturut Generalisasi Ringkih ana !!a{variable} $y$ kang ora
 katon ing $!A$ saéngga
 $\Gamma \Proves \lforall[y][\Subst{!A}{y}{c}]$.
-Amarga $y$ ora katon babar pisan ing $!A$, dhèwèké ora bébas
+Amarga $y$ ora katon babar pisan ing $!A$, variabèl iku ora bébas
 ing $!A$ lan uga !!{free for} $c$ ing $!A$.
-Miturut hipotesis, $x$ uga ora bébas ing $!A$ lan !!{free for}
+Miturut asumsi, $x$ uga ora bébas ing $!A$ lan !!{free for}
 $c$ ing $!A$. Mula syarat kanggo ngganti !!{variable} kaiket
 wis kacukupan, saéngga
 $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv

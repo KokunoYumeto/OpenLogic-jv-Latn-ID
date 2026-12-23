@@ -13,16 +13,16 @@
 Saiki kita nimbang arah kosok baliné: ngowahi terma bukti~$N$ dadi
 !!a{proof} manèh ing \Log{N2i}. Umumé, iki mung bisa ditindakaké
 relatif marang kontèks kang ngemot pasangan $x : !A$ kanggo saben
-variabèl~$x$ kang muncul bébas ing terma bukti kasebut. Nanging,
-kita wiwiti saka tuladha tanpa variabèl bébas, yaiku terma
+variabèl~$x$ kang ana kanthi bébas ing terma bukti kang diwènèhaké. Nanging,
+ayo kita wiwiti saka tuladha kang ora ana variabèl bébasé, yaiku terma
 \[
 \lambd[\typeof{x}{!A \land
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}]
 \]
-Terma iki awujud $\lambd[\typeof{x}{!A \land !B}][N_1]$. Amarga
+Terma iki wujudé $\lambd[\typeof{x}{!A \land !B}][N_1]$. Amarga
 siji-sijiné aturan \Log{tN2i} kang ngasilaké terma kaya mangkono
 iku~\Intro{\lif}, kita ngerti yèn !!{proof} kang dikode déning~$N$
-kudu dipungkasi kanthi~\Intro{\lif}, yaiku dipungkasi kaya mangkéné
+mesthi pungkasané nganggo~\Intro{\lif}, yaiku pungkasané mangkéné
   \[
   \Axiom$x : !A\land !B \fCenter \pair{\proj{2}{x}}{\proj{1}{x}} : 
     !C$
@@ -31,14 +31,14 @@ kudu dipungkasi kanthi~\Intro{\lif}, yaiku dipungkasi kaya mangkéné
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif !C$
   \DisplayProof
   \]
-Kita durung ngerti $!C$, nanging kita ngerti yèn antesèdené iku
-$!A \land !B$, lan kontèks premis kudu ngandhut $x:!A \land !B$.
+Kita durung ngerti $!C$ iku apa, nanging kita ngerti yèn antesèdené iku
+$!A \land !B$, lan yèn kontèks saka premisé mesthi ngemot $x:!A \land !B$.
 
 Saiki terma bukti kang digandhèngaké karo premis wis ditemtokaké:
 $\pair{\proj{2}{x}}{\proj{1}{x}}$. !!{proof} kang \emph{dikode déning
-terma iki} kudu dipungkasi kanthi \Intro{\land}. Kita isih durung
-ngerti $!C$, nanging amarga iku kesimpulan saka~\Intro{\land}, kita
-gerti yèn kudu awujud konjungsi, yaiku $!C \ident (!C_1 \land !C_2)$.
+terma iki} mesthi pungkasané nganggo \Intro{\land}. Kita isih durung
+ngerti $!C$ iku apa, nanging amarga iku kesimpulan saka~\Intro{\land}, kita
+ngerti yèn iku mesthi konjungsi, yaiku $!C \ident (!C_1 \land !C_2)$.
 Kita nerusaké pangrakitan manèh:
   \[
   \Axiom$x : !A\land !B \fCenter \proj{2}{x} : !C_1$
@@ -51,10 +51,10 @@ Kita nerusaké pangrakitan manèh:
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
   \]
-Terma bukti $\pi_2(x)$ nuduhaké yèn sekuen paling ndhuwur ing kiwa
-dipikolèhi kanthi \Elim{\land}[2], yaiku premisé awujud
-$!D \land !C_1$. Ing tengen, kita bisa nemtokaké yèn inferènsi kang
-ngasilaké $!C_2$ kudu \Elim{\land}[1], lan premisé awujud
+Terma bukti $\pi_2(x)$ ateges yèn sekuen paling dhuwur ing sisih kiwa
+diolèhaké kanthi \Elim{\land}[2], yaiku premisé wujudé
+$!D \land !C_1$. Ing sisih tengen, kita bisa nemtokaké yèn inferènsi kang
+ngasilaké $!C_2$ mesthi \Elim{\land}[1], lan yèn premisé wujudé
 $!C_2 \land !E$.
   \[
   \Axiom$x : !A\land !B \fCenter x: !D\land !C_1$
@@ -71,8 +71,8 @@ $!C_2 \land !E$.
   !B}][\pair{\proj{2}{x}}{\proj{1}{x}}] : (!A \land !B) \lif (!C_1 \land !C_2)$
   \DisplayProof
   \]
-Amarga terma bukti saka sekuen paling ndhuwur saiki awujud variabèl,
-kita ngerti yèn sekuen kasebut kudu aksioma. Iki nemtokaké $!C_1$,
+Amarga terma bukti saka sekuen-sekuen paling dhuwur saiki awujud variabèl,
+kita ngerti yèn sekuen-sekuen iku mesthi aksioma. Iki nemtokaké $!C_1$,
 $!C_2$, $!D$, lan $!E$: $!D \ident !A$ lan $!C_1 \ident !B$, amarga
 yèn ora, sekuen kiwa dudu aksioma; lan $!C_2 \ident !A$ lan
 $!E \ident !B$, amarga yèn ora, sekuen tengen dudu aksioma. Kita wis

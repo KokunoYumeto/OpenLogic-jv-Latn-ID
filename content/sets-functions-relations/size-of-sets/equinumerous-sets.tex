@@ -10,18 +10,18 @@
 
 \olsection{Padha Cacahé}
 
-Kita duwé gagasan intuisi babagan ``ukurané'' himpunan, kang lumaku kanthi
+Kita duwé gagasan intuitif babagan ``ukurané'' himpunan, kang lumaku kanthi
 becik kanggo himpunan winates. Nanging kepriyé yèn himpunané tanpa wates?
-Yèn arep nemokaké cara formal kanggo mbandhingaké ukurané rong himpunan
+Yèn kita arep nemokaké cara formal kanggo mbandhingaké ukurané rong himpunan
 kang ukurané \emph{sembarang}, prayoga miwiti kanthi netepaké kapan
 rong himpunan padha ukurané. Frege ngandharaké:
 \begin{quote}
   Yèn sawijining pelayan arep mesthèkaké yèn cacah péso kang ditata ing méja
-  persis padha karo cacah piring, dhèwèké ora perlu ngitung loro-loroné.
-  Cukup nyèlèhaké siji péso ing sisih tengen saben piring, saéngga saben
+  persis padha karo cacah piring, dhèwèké ora perlu ngitung loro-loroné,
+  yèn dhèwèké mung nyèlèhaké siji péso ing sisih tengen saben piring, saéngga saben
   péso ing méja ana ing sisih tengen sawijining piring. Kanthi mangkono,
   piring lan péso digandhèngaké siji karo sijiné kanthi tunggal,
-  lan kanthi sesambungan papan kang padha. \citep[\S70]{Frege1884}
+  lan pancèn lumantar sesambungan papan kang padha mau. \citep[\S70]{Frege1884}
 \end{quote}
 Gagasan ing pethikan iki bisa diandharaké nganggo definisi formal:
 
@@ -38,16 +38,16 @@ Padha cacahé iku relasi ekuivalènsi.
 Kita kudu nuduhaké yèn relasi padha cacahé iku refleksif, simètris,
 lan transitif. Upamakna $A, B$, lan $C$ himpunan.
 
-\emph{Refleksif.} Pemetaan identitas $\Id{A} \colon A \to A$, kanthi
+\emph{Refleksivitas.} Pemetaan identitas $\Id{A} \colon A \to A$, kanthi
 $\Id{A} (x) = x$ kanggo kabèh $x \in A$, iku !!a{bijection}.
 Dadi $\cardeq{A}{A}$.
 
-\emph{Simètris.} Upamakna $\cardeq{A}{B}$, yaiku ana
+\emph{Simètri.} Upamakna $\cardeq{A}{B}$, yaiku ana
 !!a{bijection} $f\colon A \to B$. Amarga $f$ iku !!{bijective},
 invers $f^{-1}$ ana lan uga !!{bijective}. Mula,
 $f^{-1}\colon B \to A$ iku !!a{bijection}, dadi $\cardeq{B}{A}$.
 
-\emph{Transitif.} Upamakna $\cardeq{A}{B}$ lan $\cardeq{B}{C}$,
+\emph{Transitivitas.} Upamakna $\cardeq{A}{B}$ lan $\cardeq{B}{C}$,
 yaiku ana !!{bijection}s $f\colon A \to B$ lan $g\colon B \to
 C$. Mula komposisi $\comp{f}{g}\colon A \to C$ iku !!{bijective},
 saéngga $\cardeq{A}{C}$.
@@ -68,12 +68,12 @@ yèn ora.
 Upamakna $\cardeq{A}{B}$, mula ana !!{bijection} $f \colon A
 \to B$, lan upamakna $A$ iku !!{enumerable}.
 \oliflabeldef{sfr:siz:enm:defn:enumerable}{
-  Dadi $A = \emptyset$ utawa ana fungsi !!a{surjective}
+  Dadi mesthi $A = \emptyset$ utawa ana fungsi !!a{surjective}
   $g\colon \PosInt \to A$. Yèn $A = \emptyset$, mula $B = \emptyset$
   uga (yèn ora, bakal ana !!a{element}~$y \in B$ nanging ora ana $x \in A$
   kanthi $g(x) = y$). Nanging yèn $g\colon \PosInt \to A$
   iku !!{surjective}, mula $\comp{g}{f} \colon \PosInt \to B$
-  iku !!{surjective}. Kanggo mriksa iki, upamakna $y \in B$. Amarga $f$
+  iku !!{surjective}. Kanggo weruh iki, upamakna $y \in B$. Amarga $f$
   iku !!{surjective}, ana $x \in A$ saéngga $f(x) = y$. Amarga
   $g$ iku !!{surjective}, ana $n \in \PosInt$ saéngga $g(n) =
   x$. Mula,
@@ -83,7 +83,7 @@ Upamakna $\cardeq{A}{B}$, mula ana !!{bijection} $f \colon A
 dadi $\comp{g}{f}$ iku !!{surjective}. Kita olèh yèn $\comp{g}{f}$
 iku enumerasi saka~$B$, mula $B$~iku !!{enumerable}.}
 {
-  Dadi $A  = \emptyset$ utawa ana !!a{bijection}~$g$ kang
+  Dadi mesthi $A  = \emptyset$ utawa ana !!a{bijection}~$g$ kang
   jangkauané $A$ lan ranahé $\Nat$ utawa rerangkèn wiwitan
   wilangan asli. Yèn $A = \emptyset$, mula $B =
   \emptyset$ uga (yèn ora, bakal ana~$y \in B$ tanpa $x \in A$
@@ -98,12 +98,12 @@ kanggo ngganti~$f$.
 \end{proof}
 
 \begin{prob}
-Tuduhna yèn $\cardeq{A}{C}$ lan $\cardeq{B}{D}$, sarta $A \cap B =
+Tuduhna yèn manawa $\cardeq{A}{C}$ lan $\cardeq{B}{D}$, sarta $A \cap B =
 C \cap D = \emptyset$, mula $\cardeq{A \cup B}{C \cup D}$.
 \end{prob}
 
 \begin{prob}
-Tuduhna yèn $A$ tanpa wates lan !!{enumerable}, mula
+Tuduhna yèn manawa $A$ tanpa wates lan !!{enumerable}, mula
 $\cardeq{A}{\Nat}$.
 \end{prob}
 

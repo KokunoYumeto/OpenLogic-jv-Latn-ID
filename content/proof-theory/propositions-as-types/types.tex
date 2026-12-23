@@ -10,41 +10,41 @@
 
 \olsection{Tipe}
 
-Terma bukti kaya $(MN)$ dhéwé ora nemtokaké kanthi tunggal bukti kang
-dikode. Iki amarga variabèl bébas, yaiku terma bukti saka aksioma,
-ora nemtokaké !!{formula}s ing aksioma kang cocog. Nanging, yèn kita
-nemtokaké formula kasebut ing kontèks~$\Gamma$, buktiné \emph{pancèn}
+Terma bukti kaya $(MN)$ iku dhéwé ora nemtokaké kanthi tunggal bukti endi
+kang terma buktiné iku. Iki amarga variabèl bébas, yaiku terma bukti saka aksioma,
+ora nyebutaké !!{formula}s ing aksioma-aksioma kang cocog. Nanging, yèn
+formula-formula iku kita sebutaké ing kontèks~$\Gamma$, buktiné \emph{pancèn}
 ditemtokaké kanthi tunggal.
 
 \begin{defn}
-\emph{Kontèks} kanggo terma bukti~$N$ iku himpunan $\Gamma$ kanthi
-kanggo saben variabèl bébas saka~$N$, $\Gamma$ ngandhut persis siji
+\emph{Kontèks} kanggo terma bukti~$N$ iku himpunan $\Gamma$ saéngga
+kanggo saben variabèl bébas saka~$N$, $\Gamma$ ngemot persis siji
 pasangan $x : !A$.
 \end{defn}
 
-Gatèkna yèn definisi ora mbutuhaké $\Gamma$ ngandhut $x:!A$
+Gatèkna yèn definisi iku ora nuntut supaya $\Gamma$ ngemot $x:!A$
 \emph{mung} kanggo variabèl bébas saka~$N$. Mula, tuladhané,
 $\Gamma = \{x:!A, y:!B, z:!C\}$ iku kontèks kanggo $\pair{x}{y}$.
 
 \begin{defn}\ollabel{defn:type}
-  Upamané $\Gamma$ iku kontèks kanggo~$N$. \emph{Tipe} saka~$N$
-  (relatif marang~$\Gamma$) ditetepaké kanthi induktif kaya mangkéné:
+  Upamakna $\Gamma$ iku kontèks kanggo~$N$. \emph{Tipe} saka~$N$
+  (relatif marang~$\Gamma$) ditetepaké kanthi induksi kaya mangkéné:
   \begin{enumerate}
   \item Tipe $x$ iku $!A$ yèn lan mung yèn $x:!A \in \Gamma$.
-  \item Yèn $N$ nduwèni tipe~$!B$ relatif marang $x:!A, \Gamma$, tipe $\lambd[\typeof{x}{!A}][N]$ iku $!A \lif !B$.
-  \item Yèn $N$ nduwèni tipe $!A \lif !B$ lan $M$ nduwèni tipe~$!A$,
+  \item Yèn $N$ nduwèni tipe~$!B$ relatif marang $x:!A, \Gamma$, mula tipe $\lambd[\typeof{x}{!A}][N]$ iku $!A \lif !B$.
+  \item Yèn $N$ nduwèni tipe $!A \lif !B$ lan $M$ nduwèni tipe~$!A$, mula
     $(NM)$ nduwèni tipe~$!B$
-  \item Yèn $N$ nduwèni tipe $!A$ lan $M$ nduwèni tipe~$!B$,
+  \item Yèn $N$ nduwèni tipe $!A$ lan $M$ nduwèni tipe~$!B$, mula
     $\pair{N}{M}$ nduwèni tipe $!A \land !B$.
-  \item Yèn $N$ nduwèni tipe~$!A_1 \land !A_2$, $\proj{i}{N}$ nduwèni tipe~$!A_i$.
-  \item Yèn $N$ nduwèni tipe $!A$,
+  \item Yèn $N$ nduwèni tipe~$!A_1 \land !A_2$, mula $\proj{i}{N}$ nduwèni tipe~$!A_i$.
+  \item Yèn $N$ nduwèni tipe $!A$, mula
     $\inj[!B]{i}{N}$ nduwèni tipe $!A \lor !B$ yèn $i=1$ lan tipe
     $!B \lor !A$ yèn $i=2$.
-  \item Yèn $M$ nduwèni tipe $!A \lor !B$, lan $N_1$ nduwèni tipe
-    $!C$ relatif marang $x_1:!A, \Gamma$ lan $N_2$ nduwèni tipe~$!C$
-    relatif marang $x_2:!B, \Gamma$, $\dcase{M}{x_1}{N_1}{x_2}{N_2}$
+  \item Yèn $M$ nduwèni tipe $!A \lor !B$, $N_1$ nduwèni tipe
+    $!C$ relatif marang $x_1:!A, \Gamma$, lan $N_2$ nduwèni tipe~$!C$
+    relatif marang $x_2:!B, \Gamma$, mula $\dcase{M}{x_1}{N_1}{x_2}{N_2}$
     nduwèni tipe~$!C$.
-  \item Yèn $N$ nduwèni tipe~$\lfalse$,
+  \item Yèn $N$ nduwèni tipe~$\lfalse$, mula
     $\abort{!A}{N}$ nduwèni tipe~$!A$.
   \end{enumerate}
 \end{defn}
@@ -56,60 +56,60 @@ kontèks~$\Gamma$ kanggo~$N$, yèn terma iku pancèn nduwèni tipe
 \end{prop}
 
 \begin{proof}
-  Kanthi induksi marang~$N$.
+  Kanthi induksi tumrap~$N$.
 \end{proof}
 
 Kita nulis $\Gamma \Sequent N : !A$ yèn tipe $N$ relatif marang
-$\Gamma$ iku~$!A$. Klausa ing \olref{defn:type} mesthiné wis katon
-lumrah: klausa kasebut persis aturan \Log{tN2i} kanthi siji bédané
-cilik, yaiku kontèks~$\Gamma$ tansah padha. Kita bisa ngrumusaké
-definisi kasebut minangka kalkulus \Log{tN3i} kanthi aturan kang
+$\Gamma$ iku~$!A$. Klausa ing \olref{defn:type} mesthiné krasa wis
+tepung: klausa-klausa iku persis aturan \Log{tN2i} kanthi siji prabédan
+cilik: kontèks~$\Gamma$ padha ing saindhenging bukti. Kita bisa ngodifikasi
+definisi iku minangka kalkulus \Log{tN3i} kanthi aturan kang
 diwènèhaké ing \olref{tab:tN3ip}.
 
 \subfile{rules-tN3}
 
 Terma bukti iku terma ing sawijining vèrsi kalkulus $\lambd$, yaiku
 \emph{kalkulus $\lambd$ mawa tipe kanthi produk, gunggung, lan tipe kosong}.
-Kalkulus $\lambd$ klasik mung nduwèni terma kang digawé saka variabèl,
+Kalkulus $\lambd$ klasik mung nduwèni terma kang dibangun saka variabèl,
 \emph{abstraksi $\lambd$}~$\lambd[x][N]$ lan aplikasi $(MN)$,
-lan ora nduwèni anotasi~$!A$ ing abstraksi $\lambd$ mawa tipe
+lan ora nduwèni anotasi nganggo~$!A$ ing abstraksi $\lambd$ mawa tipe
 $\lambd[\typeof{x}{!A}][N]$. Kalkulus $\lambd$ iku modèl komputasi
 kang jangkep miturut Turing (yaiku saben fungsi komputabèl parsial bisa
 diwakili déning terma ing kalkulus kasebut). Vèrsi kalkulus $\lambd$
 kang diwènèhaké déning terma bukti lan aturan tipe iku modèl
-komputasi kang diwatesi, nanging gagasan dhasaré padha. Wates kasebut
-ditetepaké déning panetepan tipe: mung terma \emph{kang tipené bener},
-yaiku terma bukti mawa tipe (relatif marang kontèks~$\Gamma$), kang
-dadi terma sah. Tuladhané, $\lambd[x][(xx)]$ iku terma sah ing kalkulus
+komputasi kang diwatesi, nanging gagasan dhasaré padha. Modèl iku
+diwatesi déning panetepan tipe: mung terma \emph{kang tipené bener},
+yaiku terma bukti kang nduwèni tipe (relatif marang kontèks~$\Gamma$), kang
+diidinaké. Tuladhané, $\lambd[x][(xx)]$ iku terma kang diidinaké ing kalkulus
 $\lambd$ klasik tanpa tipe, nanging $\lambd[\typeof{x}{!A}][(xx)]$
-ora bisa nduwèni tipe kang bener kanggo $!A$ endi waé. Iki amarga
-aturan tipe mbutuhaké, supaya $(xx)$ nduwèni tipe, $x$ kapisan kudu
-mawa tipe $!A \lif !B$ lan $x$ kapindho mawa tipe~$!A$, lan iki
-ora mungkin amarga $!A$ iku sub-!!{formula} sejati saka~$!A \lif !B$.
+tipené ora bener kanggo $!A$ endi waé. Iki amarga
+aturan tipe nuntut yèn, supaya $(xx)$ nduwèni tipe, $x$ kapisan kudu
+nduwèni tipe $!A \lif !B$ lan $x$ kapindho nduwèni tipe~$!A$, lan iku
+mokal amarga $!A$ iku sub-!!{formula} sejati saka~$!A \lif !B$.
 
-Kanthi intuisi, kita bisa nganggep tipe minangka jinis barang kang
+Kanthi intuisi, kita bisa mikir ngenani tipe minangka jinis barang kang
 dijenengi déning terma mawa tipe kasebut. Mula terma mawa tipe
-$!A \land !B$ nemtokaké pasangan kanthi komponèn kapisan mawa
+$!A \land !B$ nunjuk pasangan kanthi komponèn kapisan mawa
 tipe~$!A$ lan komponèn kapindho mawa tipe~$!B$, yaiku !!a{element}
 saka produk~$!A \times !B$. Terma mawa tipe $!A \lif !B$ iku
 fungsi saka barang mawa tipe $!A$ menyang barang mawa tipe~$!B$.
-Terma mawa tipe $!A \lor !B$ iku barang mawa tipe $!A$ utawa barang
-mawa tipe~$!B$, bebarengan karo informasi endi kang dipilih.
+Terma mawa tipe $!A \lor !B$ iku mesthi barang mawa tipe $!A$ utawa barang
+mawa tipe~$!B$, ditambah informasi iku kang endi.
 Iki kaya gabungan pisah saka rong himpunan $!A$ lan $!B$ kang
 ditetepaké minangka $\{\tuple{i,x} : i = 1 \text{ utawa } 2,
 x \in !A \text{ yèn } i = 1, x \in !B \text{ yèn } i=2\}$.
 Tipe $\lfalse$ iku himpunan kosong, yaiku yèn sawijining terma mawa
 tipe kasebut, terma iku ora bisa mènèhi jeneng barang apa waé.
-Amarga deduksi alami (kalebu \Log{tN3i}) konsistèn, ora ana
-!!{proof} saka~$\lfalse$ kajaba ana asumsi kabuka, mula ora ana
+Amarga deduksi alami (kalebu \Log{tN3i}) iku konsistèn, ora ana
+!!{proof} saka~$\lfalse$ kajaba yèn ana asumsi kabuka, lan mula ora ana
 terma bukti katutup (terma tanpa variabèl bébas) mawa tipe~$\lfalse$.
 
 Operator kalkulus $\lambd$ mawa tipe ngasilaké terma kang, kanthi
-intuisi, mènèhi jeneng barang saka jinis kang bener, yèn terma kang
-diwènèhi operator kasebut mènèhi jeneng barang tartamtu. Tuladhané,
+intuisi, mènèhi jeneng barang saka jinis kang bener, angger terma-terma kang
+ditrapi operator iku mènèhi jeneng barang tartamtu. Tuladhané,
 ``yèn $N_1 : !A$ lan $N_2 : !B$, mula $\pair{N_1}{N_2} : !A \land !B$''
-nyatakaké yèn nalika $N_1$ mènèhi jeneng barang mawa tipe~$!A$ lan
-$N_2$ mènèhi jeneng barang mawa tipe~$!B$, $\pair{N_1}{N_2}$ mènèhi
+ngandhakaké yèn manawa $N_1$ mènèhi jeneng barang mawa tipe~$!A$ lan
+$N_2$ mènèhi jeneng barang mawa tipe~$!B$, mula $\pair{N_1}{N_2}$ mènèhi
 jeneng barang mawa tipe $!A \land !B$.
 
 \end{document}
