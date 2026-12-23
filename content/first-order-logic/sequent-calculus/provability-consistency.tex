@@ -51,22 +51,24 @@ konsistèn.
 
 \begin{proof}
 Sepisan, upamakna $\Gamma \Proves !A$, yaiku ana !!a{derivation}~$\pi_0$
-saka $\Gamma \Sequent !A$. Kanthi nambahaké aturan $\LeftR{\lnot}$,
-kita entuk !!a{derivation} saka~$\lnot !A, \Gamma \Sequent \quad$,
+saka $\Gamma_0 \Sequent !A$ kanggo sawijining subhimpunan winates $\Gamma_0
+\subseteq \Gamma$. Kanthi nambahaké aturan $\LeftR{\lnot}$,
+kita entuk !!a{derivation} saka~$\lnot !A, \Gamma_0 \Sequent \quad$,
 yaiku $\Gamma \cup \{\lnot !A\}$ ora konsistèn.
 
 Yèn $\Gamma \cup \{\lnot !A\}$ ora konsistèn, ana !!a{derivation}~$\pi_1$
-saka $\lnot !A, \Gamma \Sequent \quad$. Ing ngisor iki
-!!a{derivation} saka $\Gamma \Sequent !A$.
+saka $\lnot !A, \Gamma_0 \Sequent \quad$ kanggo sawijining subhimpunan winates
+$\Gamma_0 \subseteq \Gamma$. Ing ngisor iki
+!!a{derivation} saka $\Gamma_0 \Sequent !A$.
 \begin{prooftree}
   \Axiom$!A \fCenter !A$
   \RightLabel{\RightR{\lnot}}
   \UnaryInf$\fCenter !A, \lnot !A$
   \AxiomC{}
   \RightLabel{$\pi_1$}
-  \Deduce$\lnot !A, \Gamma \fCenter$
+  \Deduce$\lnot !A, \Gamma_0 \fCenter$
   \RightLabel{\Cut}
-  \BinaryInf$\Gamma \fCenter !A$
+  \BinaryInf$\Gamma_0 \fCenter !A$
 \end{prooftree}
 \end{proof}
 

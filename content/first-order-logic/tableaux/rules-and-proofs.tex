@@ -13,8 +13,8 @@
 \olsection{Aturan lan \usetoken{P}{tableau}}
 
 !!^a{tableau} yaiku pamriksa sistematis tumrap kabèh cara kang bisa
-ndadèkaké !!a{sentence} bener utawa salah ing !!a{structure}. Unsur
-pambangun tableau yaiku !!{signed formula}s: !!{sentence}s bebarengan
+ndadèkaké !!a{sentence} bener utawa salah ing \iftag{FOL}{!!a{structure}}{!!a{valuation}}.
+Unsur pambangun tableau yaiku !!{signed formula}s: !!{sentence}s bebarengan
 karo ``tandha'' nilai kabeneran, yaiku salah siji saka $\True$
 utawa~$\False$. !!^{formula}s mawa tandha iki disusun dadi wit (kang tuwuh
 mudhun).
@@ -29,7 +29,7 @@ mudhun).
 
 Miturut pangertèn intuitif, $\sFmla{\True}{!A}$ bisa diwaca minangka ``$!A$
 bisa waé bener'' lan $\sFmla{\False}{!A}$ minangka ``$!A$ bisa waé
-salah'' (ing sawijining !!{structure}).
+salah'' (ing sawijining \iftag{FOL}{!!{structure}}{!!{valuation}}).
 
 Saben !!{signed formula} ing wit iku \emph{asumsi}
 (asumsi-asumsi kasebut didhaptar ing pucuk wit), utawa diolèhaké saka
@@ -42,20 +42,24 @@ aturan bisa (lan kerep kudu) ditrapaké dudu marang !!{signed formula}
 kang langsung ana sadurungé, nanging marang sembarang
 !!{signed formula} ing cabang saka oyod nganti panggonan aturan iku ditrapaké.
 
-Sawijining cabang \emph{katutup} yèn ngemot $\sFmla{\True}{!A}$ lan
-$\sFmla{\False}{!A}$ bebarengan. !!^{tableau} katutup yèn saben
+Sawijining cabang \emph{katutup} yèn ngemot $\sFmla{\True}{!A}$
+lan $\sFmla{\False}{!A}$ bebarengan\iftag{prvTrue}{, utawa ngemot
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, utawa ngemot
+$\sFmla{\True}{\lfalse}$}{}. !!^{tableau} katutup yèn saben
 cabangé katutup. Miturut interpretasi intuitif mau, saben cabang
 nggambaraké kamungkinan bebarengan, nanging
 $\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$ ora bisa kelakon
-bebarengan. Kanthi tembung liya, yèn cabang katutup, kamungkinan kang
+bebarengan\iftag{prvFalse}{, $\lfalse$ ora bisa bener}{}\iftag{prvTrue}{, lan
+$\ltrue$ ora bisa salah}{}. Kanthi tembung liya, yèn cabang katutup,
+kamungkinan kang
 digambaraké wis disingkiraké. Mliginé, iki ateges !!{tableau} katutup
 nyingkiraké kabèh kamungkinan kanggo bebarengan ndadèkaké saben asumsi
 awujud $\sFmla{\True}{!A}$ bener lan saben asumsi awujud
 $\sFmla{\False}{!A}$ salah.
 
-!!^{tableau} katutup \emph{kanggo $!A$} yaiku !!{tableau} katutup
-kang oyodé~$\sFmla{\False}{!A}$. Yèn ana !!{tableau} katutup kaya
+!!^{tableau} katutup \emph{kanggo $!A$} yaiku !!{tableau}
+katutup kang asumsiné mung~$\sFmla{\False}{!A}$. Yèn ana !!{tableau} katutup kaya
 mangkono, kabèh kamungkinan yèn~$!A$ salah wis disingkiraké; yaiku, $!A$
-kudu bener ing saben !!{structure}.
+kudu bener ing saben \iftag{FOL}{!!{structure}}{!!{valuation}}.
 
 \end{document}

@@ -98,9 +98,9 @@ kita nimbang inferènsi-inferènsi kang bisa ana kanthi siji premis waé.
   \end{prooftree}
   Miturut hipotesis induksi, $!A \land !B$ kadudut saka asumsi-asumsi
   !!{undischarged}~$\Gamma$ ing~$\delta_1$. Gatèkna
-  !!a{structure}~\iftag{FOL}{$\Struct{M}$}{$\pAssign{v}$}. Kita kudu
-  nuduhaké yèn manawa $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mula
-  $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Upamakna
+\iftag{FOL}{!!a{structure}~$\Struct{M}$}{!!a{valuation}~$\pAssign{v}$}. Kita
+kudu nuduhaké yèn manawa $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$, mula
+$\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A}$. Upamakna
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{\Gamma}$. Miturut hipotesis induksi
   kita ($\Gamma \Entails !A \land !B$), kita ngerti yèn
   $\iftag{FOL}{\Sat{M}}{\pSat{v}}{!A \land !B}$. Miturut definisi,
@@ -193,8 +193,9 @@ kita nimbang inferènsi-inferènsi kang bisa ana kanthi siji premis waé.
   !!a{sentence}, iki ateges kita kudu nuduhaké yèn kanggo saben
   pangaji variabèl~$s$, $\Sat{M}{!A(x)}[s]$
   (\olref[syn][ass]{prop:sat-quant}). Amarga $\Gamma$ mung dumadi saka
-  ukara, $\Sat{M}{!B}[s]$ kanggo kabèh $!B \in \Gamma$ miturut
-  \olref[syn][sat]{defn:satisfaction}. Tetepna $\Struct{M'}$ minangka
+  ukara, $\Sat{M}{!B}[s]$ kanggo kabèh $!B \in \Gamma$
+miturut \olref[syn][ass]{defn:sat} lan \olref[syn][ass]{defn:satisfaction}.
+Tetepna $\Struct{M'}$ minangka
   struktur kang padha karo
   $\Struct{M}$ kajaba $\Assign{a}{M'} = s(x)$. Amarga $a$ ora muncul
   ing~$\Gamma$, $\Sat{M'}{\Gamma}$ miturut
@@ -217,7 +218,7 @@ kita nimbang inferènsi-inferènsi kang bisa ana kanthi siji premis waé.
 
 Saiki kita nimbang inferènsi-inferènsi kang bisa ana kanthi sawetara premis:
 \Elim{\lor}, \Intro{\land},
-\iftag{FOL}{\Elim{\lif}, lan \Elim{\lexists}}{lan \Elim{\lif}}.
+\Elim{\lnot}, \iftag{FOL}{\Elim{\lif}, lan \Elim{\lexists}}{lan \Elim{\lif}}.
 \begin{enumerate}
 
 \item Inferènsi pungkasan iku \Intro{\land}. $!A \land !B$

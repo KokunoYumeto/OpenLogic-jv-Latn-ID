@@ -83,7 +83,7 @@ kudu pecah dadi rong sekuen ndhuwur kaya mangkéné:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$ \lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -101,7 +101,7 @@ siji pertukaran saka sekuen wiwitan, banjur cabang iku rampung:
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -122,7 +122,7 @@ kita nggatèkaké sawijining panrapan aturan \LeftR{\lnot}.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -144,7 +144,7 @@ pelemahan lan siji pertukaran kanggo uga ngrampungaké cabang kiwa iki.
 \UnaryInf$!B, !A \fCenter !B$
 \RightLabel{\LeftR{\lor}}
 \BinaryInf$\lnot !A \lor !B, !A \fCenter !B $
-\RightLabel{\RightR{\Exchange}}
+\RightLabel{\LeftR{\Exchange}}
 \UnaryInf$ !A, \lnot !A \lor !B \fCenter !B $
 \RightLabel{\RightR{\lif}}
 \UnaryInf$ \lnot !A \lor !B \fCenter !A \lif !B $
@@ -173,8 +173,10 @@ $\lor$ lan simbol $\lnot$. Ing kéné aturan \LeftR{\lor} utawa aturan
 \end{prooftree}
 Saiki kita bisa milih aturan \LeftR{\land} utawa \LeftR{\lor}. Ayo
 deleng apa kang kelakon yèn aturan \LeftR{\land} ditrapaké: kita bisa
-miwiti saka sekuen $!A, \lnot !A \lor !B \Sequent \quad$ utawa
-sekuen $!B, \lnot !A \lor !B \Sequent \quad$. Amarga
+miwiti saka sekuen $!A,
+\lnot !A \lor \lnot !B \Sequent \quad$ utawa
+sekuen $!B, \lnot !A
+\lor \lnot !B \Sequent \quad$. Amarga
 !!{derivation} iku simètris tumrap $!A$ lan $!B$, ayo milih kang
 kapisan.
 \begin{prooftree}
@@ -336,6 +338,6 @@ Wènèhana !!{derivation}s kanggo sekuen-sekuen iki:
 \item $(!A \lif !B) \lif !A \Sequent !A$.
 \item $\Sequent (!A \lif !B) \lor (!B \lif !C)$.
 \end{enumerate}
-(Kabèh iki mbutuhaké aturan~$\RightR{\Contraction}$.)
+(Kabèh mbutuhaké aturan kontraksi, kajaba kang kapisan, kapindho, lan kapapat.)
 \end{prob}
 \end{document}

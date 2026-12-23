@@ -23,7 +23,7 @@ duwé peran ing bukti teorema kelengkapan.
 
 \begin{proof}
 Ana subhimpunan winates $\Gamma_0 = \{!B_1, \dots, !B_n\}$ lan $\Gamma_1
-  =\{!C_1, \dots, !C_n\} \subseteq \Gamma$ saéngga
+  =\{!C_1, \dots, !C_m\} \subseteq \Gamma$ saéngga
   \begin{align*}
     \{\sFmla{\False}{!A}, &
     \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} \\
@@ -31,7 +31,10 @@ Ana subhimpunan winates $\Gamma_0 = \{!B_1, \dots, !B_n\}$ lan $\Gamma_1
     \sFmla{\True}{!C_1}, \dots, \sFmla{\True}{!C_m}\}
   \end{align*}
   nduwèni !!{tableau}s katutup.
-Kanthi ngetrapaké aturan \Cut{} ing $!A$, kita bisa nggabungaké
+\iftag{FOL}{Kaya ing bukti \olref[ptn]{prop:transitivity}, kita bisa nganggep
+yèn ora ana !!{constant} kang dadi eigenvariabèl ing salah siji saka rong
+tableau iki kang muncul ing asumsi-asumsi tableau sijiné.}{} Kanthi ngetrapaké
+aturan \Cut{} ing $!A$, kita bisa nggabungaké
 tableau loro iki dadi siji !!{tableau} katutup kang nuduhaké yèn
 $\Gamma_0 \cup \Gamma_1$ ora konsistèn. Amarga $\Gamma_0
 \subseteq \Gamma$ lan $\Gamma_1 \subseteq \Gamma$, mula $\Gamma_0
@@ -58,21 +61,15 @@ Kanthi aturan $\TRule{\True}{\lnot}$, iki bisa diowahi dadi
 \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}.
 \]
 
-Kosok baliné, yèn ana !!{tableau} katutup kanggo himpunan kang
-kapindho, kita bisa ngowahi dadi !!{tableau} katutup kanggo himpunan
-kang kapisan kanthi mbusak saben formula kang diasilaké saka panrapan
-\TRule{\True}{\lnot} marang asumsi kapisan~$\sFmla{\True}{\lnot !A}$
-sarta asumsi iku dhéwé, lan nambahaké asumsi $\sFmla{\False}{!A}$.
-Amarga yèn sawijining cabang sadurungé katutup amarga ngemot
-kesimpulan \TRule{\True}{\lnot} kang ditrapaké marang
-$\sFmla{\True}{\lnot !A}$, yaiku $\sFmla{\False}{!A}$, cabang kang
-cocog ing !!{tableau} anyar uga katutup. Yèn sawijining cabang ing
-tableau lawas katutup amarga ngemot asumsi $\sFmla{\True}{\lnot !A}$
-lan uga $\sFmla{\False}{\lnot !A}$, kita bisa ngowahi dadi cabang
-katutup kanthi ngetrapaké $\TRule{\False}{\lnot}$ marang
-$\sFmla{\False}{\lnot !A}$ supaya olèh $\sFmla{\True}{!A}$. Iki nutup
-cabang mau amarga kita wis nambahaké $\sFmla{\False}{!A}$ minangka
-asumsi.
+Kosok baliné, upamakna ana !!{tableau} katutup kanggo himpunan
+kang kapindho. Kita miwiti nganggo asumsi-asumsi himpunan kang kapisan lan
+ngetrapaké aturan \Cut{} ing~$\lnot !A$. Ing cabang kang ngemot
+$\sFmla{\True}{\lnot !A}$, kabèh asumsi !!{tableau} katutup mau wis cumawis,
+mula kita bisa nyambungaké pérangané kang ana ing sangisoré asumsi-asumsiné,
+lan saben cabang katutup. Ing cabang kang ngemot $\sFmla{\False}{\lnot !A}$,
+kita ngetrapaké $\TRule{\False}{\lnot}$ supaya olèh $\sFmla{\True}{!A}$.
+Cabang iki katutup, amarga $\sFmla{\False}{!A}$ iku salah siji saka
+asumsi-asumsiné.
 \end{proof}
 
 \begin{prob}
@@ -93,10 +90,10 @@ Buktèkna yèn $\Gamma \Proves \lnot !A$ yèn lan mung yèn $\Gamma \cup
   \]
   nduwèni tableau katutup. Gantinen asumsi \sFmla{\False}{!A} nganggo
   \sFmla{\True}{\lnot !A}, lan lebokna kesimpulan
-  \TRule{\True}{\lnot} kang ditrapaké marang \sFmla{\False}{!A} sawisé
-  asumsi-asumsi. Saben !!{sentence} ing !!{tableau} kang dibeneraké
+  \TRule{\True}{\lnot} kang ditrapaké marang \sFmla{\True}{\lnot
+!A} sawisé asumsi-asumsi. Saben !!{sentence} ing !!{tableau} kang dibeneraké
   kanthi rujukan marang larik~$1$ ing !!{tableau} lawas saiki dibeneraké
-  kanthi rujukan marang larik~$n+1$. Dadi yèn !!{tableau} lawas katutup,
+  kanthi rujukan marang larik~$n+2$. Dadi yèn !!{tableau} lawas katutup,
   kang anyar uga katutup. Iki nuduhaké
   yèn $\Gamma$ ora konsistèn, amarga kabèh asumsi kalebu ing~$\Gamma$.
 \end{proof}
@@ -123,31 +120,22 @@ Buktèkna yèn $\Gamma \Proves \lnot !A$ yèn lan mung yèn $\Gamma \cup
   Iki ngasilaké rong cabang, siji diwiwiti kanthi $\sFmla{\True}{!A}$
   lan sijiné kanthi $\sFmla{\False}{!A}$.
 
-  Ing sisih kiwa, sambungna pérangan !!{tableau} kapisan kang ana
-  ing sangisoré asumsi-asumsiné. Ing kéné saben panrapan aturan
+  \iftag{FOL}{Kaya ing bukti \olref[ptn]{prop:transitivity},
+kita bisa nganggep yèn ora ana !!{constant} kang dadi eigenvariabèl ing salah
+siji saka rong tableau mau kang muncul ing asumsi-asumsi tableau sijiné.}{}
+Ing sisih kiwa, sambungna pérangan !!{tableau} kapisan kang ana ing sangisoré
+asumsi-asumsiné. Ing kéné saben panrapan aturan
   isih bener, amarga saben asumsi !!{tableau} kapisan, kalebu
   $\sFmla{\True}{!A}$, wis cumawis. Mula saben cabang ing sangisoré
   $\sFmla{\True}{!A}$ katutup.
 
-  Ing sisih tengen, sambungna pérangan !!{tableau} kapindho kang ana
-  ing sangisoré asumsiné, kanthi mbusak asil saben
-  panrapan~$\TRule{\True}{\lnot}$ marang $\sFmla{\True}{\lnot !A}$.
-  Kesimpulan $\TRule{\True}{\lnot}$ marang $\sFmla{\True}{\lnot !A}$
-  yaiku $\sFmla{\False}{!A}$, kang tetep cumawis, amarga iku kesimpulan
-  aturan \Cut{} ing sisih tengen !!{tableau} gabungan.
-
-  Yèn sawijining cabang ing tableau kapindho katutup amarga ngemot
-  asumsi $\sFmla{\True}{\lnot !A}$ (kang ora muncul manèh minangka
-  asumsi ing !!{tableau} gabungan) lan uga $\sFmla{\False}{\lnot !A}$,
-  kita bisa ngetrapaké $\TRule{\False}{\lnot}$ marang
-  $\sFmla{\False}{\lnot !A}$ supaya olèh $\sFmla{\True}{!A}$. Saiki
-  cabang kang cocog ing !!{tableau} gabungan uga katutup, amarga ngemot
-  kesimpulan sisih tengen saka aturan \Cut{}, $\sFmla{\False}{!A}$.
-  Yèn sawijining cabang ing !!{tableau} kapindho katutup amarga sebab
-  liya apa waé, cabang kang cocog ing !!{tableau} gabungan uga katutup,
-  amarga saben !!{signed formula}s saliyané $\sFmla{\True}{\lnot !A}$
-  kang muncul ing cabang ing !!{tableau} kapindho kang lawas uga muncul
-  ing cabang kang cocog ing !!{tableau} gabungan.
+  Ing sisih tengen, trapna aturan \Cut{} manèh, saiki ing~$\lnot
+!A$. Ing cabang kang ngemot $\sFmla{\True}{\lnot !A}$, kabèh asumsi
+!!{tableau} kapindho wis cumawis, mula kita bisa nyambungaké pérangané kang
+ana ing sangisoré asumsi-asumsiné, lan saben cabang katutup. Ing cabang kang
+ngemot $\sFmla{\False}{\lnot !A}$, trapna $\TRule{\False}{\lnot}$ supaya olèh
+$\sFmla{\True}{!A}$. Cabang iki katutup, amarga uga
+ngemot~$\sFmla{\False}{!A}$.
 \end{proof}
 
 \end{document}

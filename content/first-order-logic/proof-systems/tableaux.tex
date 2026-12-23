@@ -30,24 +30,27 @@ pecah dadi loro, lan rong !!{signed
   formula}s kang ditambahaké dadi pucuk rong cabang kasebut.
 
 Aturan kang ditrapaké marang !!{signed formula} komplèks ngasilaké
-tambahan !!{signed formula}s kang dadi sub-!!{formula}s langsung.
-Aturan-aturan iki awujud pasangan, siji kanggo saben tandha.
+tambahan !!{signed formula}s kang dadi sub-!!{formula}s langsung\iftag{FOL}{
+(utawa, tumrap kuantor, instansi substitusiné)}{}. Aturan-aturan iki awujud
+pasangan, siji kanggo saben tandha.
 Tuladhané, aturan $\TRule{\True}{\land}$ ditrapaké marang
 $\sFmla{\True}{!A \land !B}$ lan ngidini loro !!{signed formula}s,
 $\sFmla{\True}{!A}$ lan~$\sFmla{\True}{!B}$, ditambahaké ing pucuk
 saben cabang kang ngemot $\sFmla{\True}{!A \land !B}$, déné aturan
-$\TRule{\False}{!A \land !B}$ ngidini sawijining cabang dipecah kanthi
+$\TRule{\False}{\land}$ ngidini sawijining cabang dipecah kanthi
 nambahaké $\sFmla{\False}{!A}$ lan $\sFmla{\False}{!B}$ kanthi jèjèr.
 !!^a{tableau} katutup yèn saben cabangé ngemot pasangan
-!!{signed formula}s kang cocog, yaiku $\sFmla{\True}{!A}$ lan
-$\sFmla{\False}{!A}$.
+!!{signed formula}s kang cocog, yaiku $\sFmla{\True}{!A}$
+lan $\sFmla{\False}{!A}$\iftag{prvTrue}{, utawa
+$\sFmla{\False}{\ltrue}$}{}\iftag{prvFalse}{, utawa
+$\sFmla{\True}{\lfalse}$}{}.
 
 Relasi $\Proves$ adhedhasar !!{tableau}s ditemtokaké kaya mangkéné:
 $\Gamma \Proves !A$ yèn lan mung yèn ana himpunan winates
 $\Gamma_0 = \{!B_1, \dots, !B_n\} \subseteq \Gamma$ saéngga ana
 !!{tableau} katutup kanggo asumsi
 \[
-\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\} 
+\{\sFmla{\False}{!A}, \sFmla{\True}{!B_1}, \dots, \sFmla{\True}{!B_n}\}
 \]
 Tuladhané, iki !!{tableau} katutup kang nuduhaké yèn $\Proves
 (!A \land !B) \lif !A$:
@@ -55,8 +58,8 @@ Tuladhané, iki !!{tableau} katutup kang nuduhaké yèn $\Proves
   [\sFmla{\False}{(\formula{A} \land \formula{B}) \lif \formula{A}}, just = \TAss
     [\sFmla{\True}{\formula{A} \land \formula{B}}, just = {\TRule{\False}{\lif}[1]}
       [\sFmla{\False}{\formula{A}}, just = {\TRule{\False}{\lif}[1]}
-        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\lif}[2]}
-          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\lif}[2]}, close]
+        [\sFmla{\True}{\formula{A}}, just = {\TRule{\True}{\land}[2]}
+          [\sFmla{\True}{\formula{B}}, just = {\TRule{\True}{\land}[2]}, close]
         ]
       ]
     ]
@@ -77,10 +80,11 @@ Raymond Smullyan. Tableau gampang banget digunakaké, amarga mbangun
 sistematis, !!{tableau}s uga gampang ditindakaké nganggo komputer.
 Nanging, !!a{tableau} kerep angèl diwaca lan gegayutané karo bukti
 kadhangkala ora gampang katon. Ancangan iki uga cukup umum, lan akèh logika kang béda-béda duwé sistem !!{tableau}. !!^{tableau}s uga mbiyantu kita nemokaké
-!!{structure}s kang nyukupi (himpunan) !!{sentence}s kang diwènèhaké.
+\iftag{FOL}{!!{structure}s}{!!{valuation}s} kang nyukupi (himpunan) !!{sentence}s kang diwènèhaké.
 Yèn himpunan iku bisa dicukupi, ora ana !!{tableau} katutup kanggo
 himpunan iku, tegesé saben !!{tableau} nduwèni cabang kabuka.
-!!^{structure} kang nyukupi bisa ``diwaca'' saka cabang kabuka, angger saben
+\iftag{FOL}{!!^{structure}}{!!^{valuation}} kang nyukupi bisa ``diwaca'' saka
+cabang kabuka, angger saben
 aturan kang bisa ditrapaké wis ditrapaké ing cabang iku.
 Uga ana gegayutan kang raket banget karo kalkulus sekuen: ing dhasaré,
 !!{tableau} katutup iku !!{derivation} kalkulus sekuen kang dipadhetaké

@@ -35,9 +35,10 @@ nduwèni dhasar miturut aturan \Intro{\lif}.
 Amarga ora ana aturan kang cetha bisa ditrapaké kanggo
 $\lnot \lforall[x][!A(x)]$, kita nata !!{derivation} supaya bisa
 nggunakaké aturan \Elim{\lexists}. Ing kéné kita kudu nggatèkaké
-syarat eigenvariabèl lan milih konstanta kang ora katon ing
-$\lexists[x][!A(x)]$ utawa ing asumsi apa waé kang dadi dhasaré.
-(Nanging amarga ora ana !!{constant}s kang katon, pilihan apa waé bisa.)
+syarat eigenvariabèl lan milih konstanta kang ora katon
+ing $\lexists[x][\lnot !A(x)]$, ing kesimpulan, utawa ing asumsi liyané kang
+!!{undischarged}. (Dadi !!{constant}~$a$ endi waé kang ora katon ing~$!A(x)$
+bisa digunakaké.)
 \begin{prooftree}
 \AxiomC{$\Discharge{\lexists[x][\lnot !A(x)]}{1}$}
 \AxiomC{$\Discharge{\lnot !A(a)}{2}$}
@@ -88,8 +89,8 @@ tetep nggunakaké~$a$ supaya bisa nggayuh kontradiksi.
 Ing tahap iki, mliginé nalika nangani kuantor, wigati yèn kita mriksa manèh
 manawa syarat eigenvariabèl ora dilanggar. Amarga siji-sijiné aturan
 kang kita trapaké lan kena syarat eigenvariabèl yaiku
-\Elim{\exists}, lan eigenvariabèl~$a$ ora ana ing
-asumsi apa waé kang dadi gandhèngané inferènsi iku,
+\Elim{\exists}, lan eigenvariabèl~$a$ ora
+ana ing kesimpulané utawa ing asumsi apa waé kang dadi gandhèngané inferènsi iku,
 mula iki !!{derivation} kang bener.
 \end{ex}
 
@@ -111,8 +112,9 @@ Kita duwé rong premis kang bisa digunakaké. Kanggo nggunakaké premis
 kapisan, yaiku nyoba nemokaké !!a{derivation} saka
 $\lexists[x][!C(x, b)]$ adhedhasar $\lexists[x][(!A(x)
   \land !B(x))]$, kita bakal nggunakaké aturan \Elim{\lexists}.
-Amarga ana syarat eigenvariabèl, aturan iki kita trapaké luwih dhisik.
-Kita entuk wit ing ngisor iki.
+Amarga ana syarat eigenvariabèl, aturan iki kita trapaké luwih
+dhisik. Asumsi-asumsiné ngemot !!{constant}~$b$, mula kita kudu nggunakaké
+kang béda, upamané~$a$. Kita entuk wit ing ngisor iki.
 \begin{prooftree}
 \AxiomC{$\lexists[x][(!A(x) \land !B(x))]$}
 \AxiomC{$\Discharge{!A(a) \land !B(a)}{1}$}

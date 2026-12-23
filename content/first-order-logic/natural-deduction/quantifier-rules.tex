@@ -55,10 +55,8 @@ sembarang asumsi kang !!{undischarged} ing !!{derivation}s kang
 pungkasané premis loro mau (kajaba asumsi $!A(a)$). Kita ngarani
 $a$ \emph{eigenvariabèl} saka inferènsi \Elim{\lexists}.
 
-Syarat yèn eigenvariabèl ora muncul ing premis-premis utawa
-ing asumsi apa waé kang !!{undischarged} ing !!{derivation}s
-kang ngasilaké premis-premis kanggo inferènsi \Intro{\lforall}
-utawa \Elim{\lexists} diarani \emph{syarat eigenvariabèl}.
+Watesan-watesan tumrap~$a$ iki ing inferènsi \Intro{\lforall}
+lan \Elim{\lexists} diarani \emph{syarat eigenvariabèl}.
 
 \begin{explain}
 Élinga konvensi iki: yèn $!A$ iku !!a{formula} kanthi !!{variable}~$x$ bébas,
@@ -94,7 +92,7 @@ Tanpa syarat iki, bab ing ngisor iki bakal diidinaké:
   \AxiomC{$\Discharge{!A(a)}{1}$}
   \RightLabel{*\Intro{\lforall}}
   \UnaryInfC{$\lforall[x][!A(x)]$}
-  \RightLabel{\Elim{\lexists}}
+  \DischargeRule{\Elim{\lexists}}{1}
   \BinaryInfC{$\lforall[x][!A(x)]$}
 \end{prooftree}
 Nanging,

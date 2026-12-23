@@ -32,9 +32,11 @@ iku wigati banget.
 Amarga kabèh sipat teoretis-bukti iki ditemtokaké liwat sawijining jinis !!{tableau}s
 katutup, mbuktèkaké (1)--(3) ing ndhuwur
 mbutuhaké bukti ngenani sipat semantis !!{tableau}s katutup. Luwih
-dhisik kita nemtokaké apa tegesé !!a{signed formula} dicukupi ing
-sawijining struktur. Banjur kita nuduhaké yèn manawa sawijining !!{tableau} katutup,
-ora ana struktur kang nyukupi kabèh asumsiné. (1)--(3) banjur kadudut minangka korolari saka asil iki.
+dhisik kita nemtokaké apa tegesé !!a{signed formula} dicukupi
+ing \iftag{FOL}{!!a{structure}}{!!a{valuation}}. Banjur kita nuduhaké yèn
+manawa sawijining !!{tableau} katutup,
+ora ana \iftag{FOL}{!!{structure}}{!!{valuation}} kang nyukupi kabèh asumsiné.
+(1)--(3) banjur kadudut minangka korolari saka asil iki.
 \end{explain}
 
 \begin{defn}
@@ -66,9 +68,12 @@ bisa dicukupi. Iki bakal mbuktèkaké teorema: saben !!{tableau} katutup
 diasilaké kanthi ngetrapaké aturan inferènsi marang !!{tableau} kang
 mung dumadi saka asumsi-asumsi saka~$\Gamma$. Dadi, yèn $\Gamma$ bisa
 dicukupi, saben !!{tableau} kanggo himpunan iku uga bisa dicukupi.
-Nanging !!{tableau} katutup cetha ora bisa dicukupi: saben cabang
-ngemot $\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$, lan ora ana
-struktur kang bisa nyukupi lan ora nyukupi~$!A$ bebarengan.
+Nanging !!{tableau} katutup cetha ora bisa dicukupi: ora ana
+\iftag{FOL}{!!{structure}}{!!{valuation}} kang bisa nyukupi
+$\sFmla{\True}{!A}$ lan $\sFmla{\False}{!A}$ loro-loroné. \iftag{prvTrue}{Uga
+ora ana kang bisa nyukupi $\sFmla{\False}{\ltrue}$.}{} \iftag{prvFalse}{Uga
+ora ana kang bisa nyukupi $\sFmla{\True}{\lfalse}$.}{} Dadi saben cabang
+katutup ora bisa dicukupi.
 
 Upamakna kita duwé !!{tableau} kang bisa dicukupi, yaiku !!a{tableau}
 kanthi paling ora siji cabang kang bisa dicukupi. Ngetrapaké aturan
@@ -81,7 +86,7 @@ kita mung kudu nimbang kasus nalika aturan ditrapaké marang cabang
 kang bisa dicukupi.
 
 Tetepna $\Gamma$ minangka himpunan !!{signed formula}s ing cabang kasebut,
-lan $\sFmla{S}{!A} \in \Gamma$ minangka !!{signed formula} kang
+lan, kajaba kanggo \Cut, $\sFmla{S}{!A} \in \Gamma$ minangka !!{signed formula} kang
 ditrapi aturan. Yèn aturan kasebut ora mecah cabang, kita kudu
 nuduhaké yèn cabang kang wis diambakaké, yaiku $\Gamma$ bebarengan
 karo kesimpulan aturan, isih bisa dicukupi. Yèn aturan mecah cabang,
@@ -127,20 +132,20 @@ Kaping pisan, kita nimbang inferènsi-inferènsi kang mungkin kang ora mecah cab
 \iftag{FOL}{%
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lforall}$
   marang $\sFmla{\True}{\lforall[x][!B(x)]} \in \Gamma$: Iki
-  ngasilaké !!{signed formula} anyar~$\sFmla{\True}{!A(t)}$ ing
+  ngasilaké !!{signed formula} anyar~$\sFmla{\True}{!B(t)}$ ing
   cabang. Upamakna $\Sat{M}{\Gamma}$, mliginé
-  $\Sat{M}{\lforall[x][!A(x)]}$. Miturut
-  \olref[syn][sem]{prop:quant-terms}, $\Sat{M}{!A(t)}$. Mula,
-  $\Struct{M}$ nyukupi $\sFmla{\True}{!A(t)}$.
+  $\Sat{M}{\lforall[x][!B(x)]}$. Miturut
+  \olref[syn][sem]{prop:quant-terms}, $\Sat{M}{!B(t)}$. Mula,
+  $\Struct{M}$ nyukupi $\sFmla{\True}{!B(t)}$.
 
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lforall}$
   marang $\sFmla{\False}{\lforall[x][!B(x)]} \in \Gamma$: Iki
-  ngasilaké !!{signed formula} anyar~$\sFmla{\False}{!A(a)}$, kanthi
+  ngasilaké !!{signed formula} anyar~$\sFmla{\False}{!B(a)}$, kanthi
   $a$ iku !!a{constant} kang ora muncul ing~$\Gamma$. Amarga
   $\Gamma$ bisa dicukupi, ana $\Struct{M}$ saéngga
   $\Sat{M}{\Gamma}$, mliginé
   $\Sat/{M}{\lforall[x][!B(x)]}$. Kita kudu nuduhaké yèn $\Gamma \cup
-  \{\sFmla{\False}{!A(a)}\}$ bisa dicukupi. Kanggo nindakaké iki,
+  \{\sFmla{\False}{!B(a)}\}$ bisa dicukupi. Kanggo nindakaké iki,
   kita nemtokaké $\Struct{M'}$ kang trep kaya mangkéné.
 
   Miturut \olref[syn][ass]{prop:sat-quant},
@@ -152,12 +157,12 @@ Kaping pisan, kita nimbang inferènsi-inferènsi kang mungkin kang ora mecah cab
   $\sFmla{\False}{!C} \in \Gamma$, $\Sat/{M'}{!C}$, amarga $a$ ora
   muncul ing~$\Gamma$.
 
-  Miturut \olref[syn][ext]{prop:extensionality}, $\Sat/{M'}{!A(x)}[s]$.
+  Miturut \olref[syn][ext]{prop:extensionality}, $\Sat/{M'}{!B(x)}[s]$.
   Miturut
-  \olref[syn][ext]{prop:ext-formulas}, $\Sat/{M'}{!A(a)}[s]$. Amarga
-  $!A(a)$ iku !!a{sentence}, miturut
-  \olref[syn][ass]{prop:sentence-sat-true}, $\Sat/{M'}{!A(a)}$, yaiku
-  $\Struct{M'}$ nyukupi $\sFmla{\False}{!A(a)}$.
+  \olref[syn][ext]{prop:ext-formulas}, $\Sat/{M'}{!B(a)}[s]$. Amarga
+  $!B(a)$ iku !!a{sentence}, miturut
+  \olref[syn][ass]{prop:sentence-sat-true}, $\Sat/{M'}{!B(a)}$, yaiku
+  $\Struct{M'}$ nyukupi $\sFmla{\False}{!B(a)}$.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lexists}$
   marang $\sFmla{\True}{\lexists[x][!B(x)]} \in \Gamma$: Gladhèn.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lexists}$
