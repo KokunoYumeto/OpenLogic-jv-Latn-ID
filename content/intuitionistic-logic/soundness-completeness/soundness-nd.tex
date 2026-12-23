@@ -30,7 +30,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     $!A \Proves !A$, lan arep nuduhaké yèn $!A \Entails !A$.
     Upamana $\mSat{M}{!A}[w]$. Mula, kanthi cara kang sepélé, $\mSat{M}{!A}[w]$.
 
-  \item !!{derivation} pungkasané $\Intro{\land}$:
+  \item !!^{derivation} pungkasané $\Intro{\land}$:
     \iftag{probAnd}{Gladhèn.}{!!{derivation}s kanggo premis
       $!B$ saka asumsi kang !!{undischarged}~$\Gamma$ lan kanggo~$!C$
       saka asumsi kang !!{undischarged}~$\Delta$ nuduhaké yèn
@@ -42,7 +42,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
       $\mSat{M}{\Gamma \cup \Delta}[w]$. Mula uga $\mSat{M}{\Gamma}[w]$.
       Amarga $\Gamma \Entails !B$, $\mSat{M}{!B}[w]$. Semono uga, $\mSat{M}{!C}[w]$. Mula $\mSat{M}{!B \land !C}[w]$.}
 
-  \item !!{derivation} pungkasané $\Elim{\land}$:
+  \item !!^{derivation} pungkasané $\Elim{\land}$:
     \iftag{probAnd}{Gladhèn.}{!!{derivation} kanggo premis $!B \land !C$
         saka asumsi kang !!{undischarged} $\Gamma$ nuduhaké yèn
         $\Gamma \Proves !B \land !C$. Miturut hipotesis induksi,
@@ -52,7 +52,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
         Mula uga $\mSat{M}{!B}[w]$. Semono uga, yèn
         $\Elim\land$ pungkasané~$!C$, mula $\Gamma \Entails !C$.}
 
-  \item !!{derivation} pungkasané $\Intro{\lor}$:
+  \item !!^{derivation} pungkasané $\Intro{\lor}$:
     \iftag{probOr}{Gladhèn.}{Upamana premisé $!B$, lan asumsi kang
       !!{undischarged} saka !!{derivation} kang pungkasané~$!B$
       iku $\Gamma$. Mula $\Gamma \Proves !B$ lan miturut hipotesis
@@ -62,7 +62,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
       $\mSat{M}{!B \lor !C}[w]$. Semono uga, yèn premisé~$!C$,
       kita nduwèni $\Gamma \Entails !C$.}
     
-  \item !!{derivation} pungkasané~$\Elim{\lor}$:
+  \item !!^{derivation} pungkasané~$\Elim{\lor}$:
     \iftag{probOr}{Gladhèn.}{!!{derivation}s kang pungkasané
       premis iku kanggo $!B \lor !C$ saka asumsi kang !!{undischarged}
       $\Gamma$, kanggo $!D$ saka asumsi kang !!{undischarged}
@@ -84,7 +84,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     Amarga $\Delta_2 \cup !C \Entails !D$, kita entuk $\mSat{M}{!D}[w]$.
     Dadi ing kasus endi waé, $\mSat{M}{!D}[w]$, kaya kang arep dituduhaké.}
 
-  \item !!{derivation} pungkasané $\Intro{\lif}$ kanthi
+  \item !!^{derivation} pungkasané $\Intro{\lif}$ kanthi
     kesimpulan~$!B\lif !C$. Premisé yaiku~$!C$, lan !!{derivation}
     kang pungkasané premis iku nduwèni asumsi kang !!{undischarged}
     $\Gamma \cup \{!B\}$. Mula $\Gamma \cup \{!B\} \Proves !C$,
@@ -98,7 +98,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     $\mSat{M}{\Gamma}[w']$. Amarga $\Gamma \cup \{!B\} \Entails !C$,
     $\mSat{M}{!C}[w']$, kaya kang arep dituduhaké.
 
-  \item !!{derivation} pungkasané $\Elim{\lif}$ kanthi
+  \item !!^{derivation} pungkasané $\Elim{\lif}$ kanthi
     kesimpulan~$!C$. Premis-premisé yaiku $!B \lif !C$ lan $!B$,
     kanthi !!{derivation}s saka asumsi kang !!{undischarged} $\Gamma$,
     $\Delta$. Mula $\Gamma \Proves !B \lif !C$ lan $\Delta \Proves !B$.
@@ -116,7 +116,7 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     $\Delta \Entails !B$, $\mSat{M}{!B}[w]$. Mula $\mSat{M}{!C}[w]$,
     kaya kang arep dituduhaké.
 
-  \item !!{derivation} pungkasané $\FalseInt$ kanthi kesimpulan~$!A$.
+  \item !!^{derivation} pungkasané $\FalseInt$ kanthi kesimpulan~$!A$.
     Premisé $\lfalse$ lan asumsi kang !!{undischarged} saka
     !!{derivation} kanggo premis iku yaiku~$\Gamma$. Mula
     $\Gamma \Proves \lfalse$. Miturut hipotesis induksi,
@@ -127,8 +127,8 @@ saka himpunan asumsi, mula himpunan asumsi iku ngakibataké
     lan $\mSat/{M}{!A}[w]$. Amarga $\Gamma \Entails \lfalse$,
     $\mSat{M}{\lfalse}[w]$. Nanging iki mokal, amarga miturut
     definisi, $\mSat/{M}{\lfalse}[w]$. Mula $\Gamma \Entails !A$.
-  \item !!{derivation} pungkasané $\Intro\lnot$: Gladhèn.
-  \item !!{derivation} pungkasané $\Elim\lnot$: Gladhèn.
+  \item !!^{derivation} pungkasané $\Intro\lnot$: Gladhèn.
+  \item !!^{derivation} pungkasané $\Elim\lnot$: Gladhèn.
   \end{enumerate}
 \end{proof}
 
