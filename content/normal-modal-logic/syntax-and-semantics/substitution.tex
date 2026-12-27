@@ -11,8 +11,8 @@
 \olsection{Substitusi Simultan}
 
 Sawijining \emph{instansi} saka !!a{formula}~$!A$ iku asil
-ngganti kabèh munculé !!a{propositional variable} ing~$!A$
-nganggo !!{formula} liyané. Kita bakal kerep ngrujuk marang instansi
+ngganti kabèh munculé siji utawa luwih !!{propositional variable}s ing~$!A$
+nganggo !!{formula}s miturut pasangané dhéwé-dhéwé, kanthi bebarengan. Kita bakal kerep ngrujuk marang instansi
 saka !!{formula}s, becik nalika ngrembug validitas utawa nalika ngrembug
 !!{derivability}. Mula migunani yèn gagasan iki ditetepaké kanthi tliti.
 
@@ -85,12 +85,12 @@ saka !!{formula}s, becik nalika ngrembug validitas utawa nalika ngrembug
       karo substitusi kang ditindakaké siji-siji; upamané bandhingna
       $\SSubst{!A}{\subst{!D_1}{p_1}, \subst{!D_2}{p_2}}$ ing ndhuwur karo
       $\Subst{(\Subst{!A}{!D_1}{p_1})}{!D_2}{p_2}$, kang asilé:}
-    \Diamond(p_2 \lif p_3) & \Subst{\lif \Box(\Diamond(p_2 \lif p_3) \land p_2)}{\lnot\Box p_1}{p_2}, \text{ yaiku,}\\
+    & \Subst{(\Diamond(p_2 \lif p_3) \lif \Box(\Diamond(p_2 \lif p_3) \land p_2))}{\lnot\Box p_1}{p_2}, \text{ yaiku,}\\
     \Diamond(\lnot\Box p_1 \lif p_3) &
     \lif \Box(\Diamond(\lnot\Box p_1
     \lif p_3) \land \lnot\Box p_1)\\
     \intertext{lan karo $\Subst{(\Subst{!A}{!D_2}{p_2})}{!D_1}{p_1}$:}
-    p_1 & \lif \Subst{\Box(p_1 \land \lnot\Box p_1)}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ yaiku,}\\
+    & \Subst{(p_1 \lif \Box(p_1 \land \lnot\Box p_1))}{\Diamond(p_2 \lif p_3)}{p_1}, \text{ yaiku,}\\
     \Diamond(p_2 \lif p_3) &
     \lif \Box(\Diamond(p_2
     \lif p_3) \land \lnot\Box\Diamond(p_2 \lif p_3)).

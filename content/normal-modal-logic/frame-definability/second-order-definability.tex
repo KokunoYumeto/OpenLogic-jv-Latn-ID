@@ -25,10 +25,11 @@ kang katon ing~$!A$.
 
 \begin{defn}
   \emph{Terjemahan standar}~$\ST_x(!A)$ didefinisikaké kanthi
-  induksi kaya mangkéné:
+  induksi kaya mangkéné. Ing klausa-klausa modal, pilihen $y$ kang anyar,
+  lan yèn perlu variabèl kaiket diganti jenengé:
   \begin{enumerate}
   \tagitem{prvFalse}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \lfalse$.}}{}
-  \tagitem{prvTrue}{\indcase{!A}{\lfalse}{$\ST_x(\indfrm) = \ltrue$.}}{}
+  \tagitem{prvTrue}{\indcase{!A}{\ltrue}{$\ST_x(\indfrm) = \ltrue$.}}{}
   \item \indcase{!A}{\Obj p_i}{$\ST_x(\indfrm) = \Atom{P_i}{x}$.}
   \tagitem{prvNot}{\indcase{!A}{\lnot !B}{$\ST_x(\indfrm) = \lnot \ST_x(!B)$.}}{}
   \tagitem{prvAnd}{\indcase{!A}{(!B \land !C)}{$\ST_x(\indfrm) = (\ST_x(!B)
@@ -90,7 +91,8 @@ relasi nyukupi kanggo $!A$ ing modèl modal lan kanggo $\ST_x(!A)$ ing
 \end{prop}
 
 \begin{proof}
-  $\Sat{F'}{!A'}$ yèn lan mung yèn kanggo saben !!{structure}~$\mModel{M'}$
+  $\Sat{F'}{!A'}$ yèn lan mung yèn kanggo saben èkspansi~$\Struct{M'}$ saka $\Struct{F'}$
+  kanthi $\Domain{M'}=W$ lan $\Assign{Q}{M'}=R$,
   ing ngendi $\Assign{P_i}{M'} \subseteq W$ kanggo $i = 1$, \dots,~$n$,
   lan kanggo saben $s$ kanthi $s(x) \in W$,
   $\Sat{M'}{\ST_x(!A)}[s]$. Miturut \olref{prop:st}, iki bener yèn
@@ -102,8 +104,8 @@ relasi nyukupi kanggo $!A$ ing modèl modal lan kanggo $\ST_x(!A)$ ing
 \begin{defn}
   Kelas bingkai~$\mClass{F}$ \emph{bisa didefinisikaké kanthi tataran
     kapindho} yèn ana !!a{sentence}~$!A$ ing basa tataran kapindho kang
-  mung nduwèni siji !!{predicate} rong panggonan~$P$ lan kuantor
-  mung tumrap variabèl himpunan monadik, saéngga $\mModel{F} =
+  mung nduwèni siji !!{predicate} rong panggonan~$P$ lan kang kuantor
+  tataran kapindhoné mung tumrap variabèl himpunan monadik, saéngga $\mModel{F} =
   \tuple{W, R} \in \mClass{F}$ yèn lan mung yèn $\Sat{M}{!A}$ ing
   !!{structure}~$\Struct{M}$ kanthi $\Domain{M} = W$ lan
   $\Assign{P}{M} = R$.
@@ -135,9 +137,10 @@ iku bener ing !!a{structure}~$\Struct{M}$. Amarga $x$ lan $X$
 dikuantifikasi universal, sisané kudu lumaku kanggo
 sembarang $x \in W$ lan himpunan~$X \subseteq W$, upamané himpunan
 $\Setabs{z}{Rxz}$ kanthi $R = \Assign{Q}{M}$. Dadi, kanggo saben~$s$
-kanthi $s(x) \in W$ lan $s(X) = \Setabs{z}{Rxz}$, kita duwé
+kanthi $s(x) \in W$ lan $s(X) =
+\Setabs{z}{R s(x) z}$, kita duwé
 $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
-    \Atom{X}{y})] \lif \Atom{X}{x}}$. Nanging amarga pilihan
+    \Atom{X}{y})] \lif \Atom{X}{x}}[s]$. Nanging amarga pilihan
 $s(X)$, iki ateges $\Sat{M}{\lforall[y][(\Atom{Q}{x,y} \lif
     \Atom{Q}{x,y})] \lif \Atom{Q}{x,x}}[s]$, kang ekuivalèn karo
 $\Atom{Q}{x,x}$ amarga antesèdené valid. Amarga $s(x)$ dipilih

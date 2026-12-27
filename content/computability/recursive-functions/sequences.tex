@@ -165,7 +165,10 @@ ora ngluwihi~$p_{k-1}$, lan èksponèné ora
 ngluwihi $x+1$ ing faktorisasi prima~$s$.
 Kanthi tembung liya, yèn kita netepaké
 \[
-\fn{sequenceBound}(x,k) = p_{k-1}^{k \cdot (x+1)},
+\fn{sequenceBound}(x,k) = \begin{cases}
+1 & \text{yèn $k=0$},\\
+p_{k-1}^{k \cdot (x+1)} & \text{yèn $k>0$},
+\end{cases}
 \]
 kode numerik rerangkèn~$s$ kang kasebut mau
 ora ngluwihi~$\fn{sequenceBound}(x,k)$.
@@ -181,8 +184,9 @@ gandhèngan), lan wates panggolèkané. Iki kang nyukupi:
   \fn{concat}(s,t) = {} & \bmin{v < \fn{sequenceBound}(s+t,\len{s} +
     \len{t})}{} \\
   & \quad(\len{v} = \len{s} + \len{t} \land {}\\
-    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i) \land {} \\
-      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})}
+    & \qquad \bforall{i < \len{v}}{(p_i \mid v)} \land {} \\
+    & \qquad \bforall{i < \len{s}}{((v)_i = (s)_i)} \land {} \\
+      & \qquad \bforall{j < \len{t}}{((v)_{\len{s}+j} = (t)_j)})
 \end{align*}
 %
 %
@@ -210,7 +214,8 @@ kang nyukupi
   \ollabel{prop:subseq}
   Fungsi $\fn{subseq}(s, i, n)$ kang ngasilaké
   rerangkèn bagéyan saka $s$ kang dawané~$n$ wiwit
-unsur kaping~$i$, iku rekursif primitif.
+unsur kaping~$i$, utawa $0$ yèn rerangkèn mangkono ora ana,
+iku rekursif primitif.
 \end{prop}
 
 \begin{proof}

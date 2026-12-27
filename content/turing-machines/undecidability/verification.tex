@@ -68,7 +68,7 @@ $\Obj S_\sigma$ diwènèhaké déning
 konfigurasi~$M$ sajroné lumaku nganggo
 masukan~$w$. Tuladhané,
 $\Sat{M}{\Obj Q_q(\num{m}, \num{n})}$
-yèn lan mung yèn $T$, sawisé lumaku
+yèn lan mung yèn $M$, sawisé lumaku
 nganggo masukan~$w$ nganti $n$ langkah,
 ana ing kahanan~$q$ lan lagi maca
 kothak~$m$.
@@ -93,11 +93,11 @@ Tetepna $!C(M, w, n)$ minangka !!{sentence}
 ing ngendi $q$ yaiku kahanan $M$ ing wektu~$n$,
 $M$ maca kothak~$m$ ing wektu~$n$, kothak~$i$
 ngemot simbol~$\sigma_i$ ing wektu~$n$ kanggo
-$0 \le i \le k$, lan $k$ yaiku kothak paling
-tengen ing pita kang ora kosong ing wektu~$0$,
-utawa kothak paling tengen kang wis ditekani
-sirah maca-nulis sawisé $n$ langkah, endi
-waé kang luwih gedhé.
+$0 \le i \le k$, lan $k$ yaiku kang luwih gedhé
+saka loro iki: dawa rerangkèn masukan~$w$ sawutuhé
+lan kothak paling tengen kang wis ditekani
+sirah maca-nulis nganti wektu~$n$ (kalebu
+panggonan wiwitané, yaiku~$1$).
 \end{defn}
 
 \begin{lem}\ollabel{lem:halt-config-implies-halt}
@@ -110,7 +110,7 @@ langkah, mula $!C(M, w, n) \Entails !E(M, w)$.
 Upamakna $M$ mandheg kanggo masukan~$w$
 sawisé $n$ langkah. Ana kahanan~$q$,
 kothak~$m$, lan simbol~$\sigma$ saéngga:
-\begin{enumerate} 
+\begin{enumerate}
 \item Sawisé $n$ langkah, $M$ ana ing
   kahanan~$q$ lan maca kothak~$m$
   kang ngemot~$\sigma$.
@@ -126,10 +126,10 @@ $!E(M, w)$:
 \lexists[x][\lexists[y][(\bigvee_{\tuple{q, \sigma} \in
       X}(\Obj Q_q(x, y) \land \Obj S_\sigma(x, y)))]]
 \]
-amarga $\Obj Q_{q'}(\num{m}, \num{n}) \land S_{\sigma'}(\num{m},
-\num{n}) \Entails \bigvee_{\tuple{q, \sigma} \in X} (\Obj Q_q(\num{m},
-\num{n}) \land \Obj S_{\sigma}(\num{m}, \num{n}))$,
-amarga $\tuple{q',\sigma'} \in X$.
+amarga $\Obj Q_q(\num{m}, \num{n}) \land \Obj S_\sigma(\num{m},
+\num{n}) \Entails \bigvee_{\tuple{q', \sigma'} \in X} (\Obj Q_{q'}(\num{m},
+\num{n}) \land \Obj S_{\sigma'}(\num{m}, \num{n}))$,
+amarga $\tuple{q,\sigma} \in X$.
 \end{proof}
 
 \begin{explain}
@@ -143,14 +143,21 @@ $!T(M, w) \Entails !C(M, w, n)$.
 \begin{lem}
 \ollabel{lem:config}
 Kanggo saben $n$, yèn $M$ durung
-mandheg sawisé $n$ langkah, mula
+mandheg sadurungé langkah kaping~$n$, mula
 $!T(M, w) \Entails !C(M, w, n)$.
 \end{lem}
 
 \begin{proof}
-Dhasar induksi: Yèn $n = 0$, konjung-konjung
+Dhasar induksi: Yèn $n = 0$ lan $w$ ora kosong, konjung-konjung
 ing $!C(M, w, 0)$ uga ana ing $!T(M, w)$,
-mula dadi akibat saka iku.
+mula dadi akibat saka iku. Yèn $w$ kosong, $!C(M, w, 0)$ ngemot
+$\Obj S_\TMblank(\num{1}, \num{0})$ lan
+$\lforall[x][(\num{1} < x \lif \Obj S_\TMblank(x, \num{0}))]$, déné
+$!T(M, w)$ ngemot
+$\lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{0}))]$.
+Loro kang kasebut dhisik iku akibat saka kang kasebut pungkasan, amarga
+miturut aksioma kanggo~$<$, $\num{0} < \num{1}$, lan $\num{0} < x$ kapan
+waé $\num{1} < x$.
 
 Hipotesis induksi: Yèn $M$ durung mandheg
 sadurungé langkah kaping $n$, mula
@@ -160,7 +167,7 @@ $!C(M, w, n)$ njlèntrèhaké konfigurasi
 mandheg), $!T(M, w) \Entails
 !C(M, w, n+1)$.
 
-Upamakna $n > 0$ lan sawisé $n$ langkah,
+Upamakna sawisé $n$ langkah,
 $M$ kang diwiwiti nganggo $w$ ana ing
 kahanan~$q$ lan maca kothak~$m$.
 Amarga $M$ ora mandheg sawisé~$n$
@@ -257,14 +264,14 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 
 \item Upamakna ana instruksi kanthi wujud~\olref{left}.
   Miturut \olref[rep]{defn:tm-descr}\olref[rep]{rep-left},
-\begin{align*} 
+\begin{align*}
 & \lforall[x][\lforall[y][((\Obj Q_{q}(x', y) \land \Obj
     S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad (\Obj Q_{q'}(x, y') \land \Obj
-  S_{\sigma'}(x', y') \land !A(x, y))) \land {}\\
-& \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
+  S_{\sigma'}(x', y') \land !A(x', y))) \land {}\\
+& \lforall[y][((\Obj Q_q(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
-& \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
+& \qquad (\Obj Q_{q'}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0}, y')
   \land !A(\num{0}, y)))
 \intertext{iku konjung saka $!T(M,w)$.
   Yèn $m>0$, tetepna $l = m - 1$
@@ -274,14 +281,14 @@ $\lforall[x][(\num{k}' < x \lif \Obj
 & (\Obj Q_{q}(\num{l}', \num{n}) \land \Obj S_{\sigma}(\num{l}', \num{n}))
 \lif {} \\
 & \qquad (\Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{l}',
-\num{n}') \land !A(\num{l}, \num{n}))
+\num{n}') \land !A(\num{l}', \num{n}))
 \intertext{Yèn ora mangkono, tetepna
   $l = m = 0$ lan gatèkna !!{sentence}
   ing ngisor iki kang diakibataké déning
   konjung kapindho:}
-& ((\Obj Q_{q_i}(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
-& \qquad   (\Obj Q_{q_j}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
-!A(\num{0}, \num{n}))) 
+& ((\Obj Q_q(\num{0}, \num{n}) \land \Obj S_{\sigma}(\num{0}, \num{n})) \lif {}\\
+& \qquad   (\Obj Q_{q'}(\num{0}, \num{n}') \land \Obj S_{\sigma'}(\num{0}, \num{n}') \land
+!A(\num{0}, \num{n})))
 \intertext{Ukara endi waé saka rong ukara iki ngimplikasikaké}
 &  \Obj Q_{q'}(\num{l}, \num{n}') \land \Obj S_{\sigma'}(\num{m},
   \num{n}') \land {}\\
@@ -310,7 +317,8 @@ ing bukti \olref[tur][und][ver]{lem:config}.
  Wènèhana !!a{derivation} kanggo
 $\Obj S_{\sigma_i}(\num{i}, \num{n}')$
 saka $\Obj S_{\sigma_i}(\num{i}, \num{n})$
-lan $!A(m, n)$ (kanthi nganggep $i \neq m$,
+lan $!A(\num{m}, \num{n})$, bebarengan karo aksioma kanggo~$<$
+ing~$!T(M, w)$ (kanthi nganggep $i \neq m$,
 yaiku $i < m$ utawa $m < i$).
 \end{prob}
 

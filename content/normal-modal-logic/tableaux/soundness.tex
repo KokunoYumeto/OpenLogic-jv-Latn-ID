@@ -68,13 +68,19 @@ Bukti kasahihan iki migunakaké manèh bukti kasahihan kanggo logika proposision
 \begin{prop}
   Yèn $\Gamma$ ngemot $\sFmla{\True}{!A}[\sigma]$ lan
   $\sFmla{\False}{!A}[\sigma]$, kanggo sawijining !!{formula}~$!A$
-  lan prefiks~$\sigma$, mula $\Gamma$ ora bisa dicukupi.
+  lan prefiks~$\sigma$\iftag{prvFalse}{, utawa ngemot
+    $\sFmla{\True}{\lfalse}[\sigma]$}{}\iftag{prvTrue}{, utawa ngemot
+    $\sFmla{\False}{\ltrue}[\sigma]$}{}, mula $\Gamma$ ora bisa dicukupi.
 \end{prop}
 
 \begin{proof}
   Ora mungkin ana modèl~$\mModel{M}$ lan interpretasi~$f$ saka
   $P(\Gamma)$ saéngga $\mSat{M}{!A}[f(\sigma)]$ lan
-  $\mSat/{M}{!A}[f(\sigma)]$ loro-loroné.
+  $\mSat/{M}{!A}[f(\sigma)]$ loro-loroné.\iftag{prvFalse}{
+    Tansah $\mSat/{M}{\lfalse}[f(\sigma)]$, mula $\mModel{M}$ uga ora bisa
+    nyukupi $\sFmla{\True}{\lfalse}[\sigma]$.}{}\iftag{prvTrue}{
+    Tansah $\mSat{M}{\ltrue}[f(\sigma)]$, mula $\mModel{M}$ uga ora bisa
+    nyukupi $\sFmla{\False}{\ltrue}[\sigma]$.}{}
 \end{proof}
 
 \begin{thm}[Kasahihan]
@@ -114,8 +120,7 @@ yèn cabang kang wis diambakaké, yaiku $\Gamma$ bebarengan karo
 kesimpulan aturan iku, isih bisa dicukupi. Yèn aturan iku mecah cabang,
 kita kudu nuduhaké yèn paling ora siji saka rong cabang asilé bisa
 dicukupi.
-\tagfalse{prvDiamond}
-Kaping pisan, kita nggatèkaké inferènsi kang mungkin kanthi mung siji premis.
+Kaping pisan, kita nggatèkaké aturan-aturan kang ora mecah cabang.
 \begin{enumerate}
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\lnot}$ marang
   $\sFmla{\True}{\lnot !B}[\sigma] \in \Gamma$. Banjur cabang kang
@@ -136,7 +141,7 @@ Kaping pisan, kita nggatèkaké inferènsi kang mungkin kanthi mung siji premis.
   $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$
   loro-loroné relatif marang~$f$.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lor}$ marang
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhèn.
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Gladhèn.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lif}$ marang
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Iki ngasilaké rong
   !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}[\sigma]$ lan
@@ -163,7 +168,7 @@ Kaping pisan, kita nggatèkaké inferènsi kang mungkin kanthi mung siji premis.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\Box}$ marang
   $\sFmla{\False}{\Box !B}[\sigma] \in \Gamma$:
   \iftag{probBox}{Gladhèn.}{Iki ngasilaké !!{signed
-      formula}~$\sFmla{\False}{!A}[\sigma.n]$ anyar, kanthi $\sigma.n$
+      formula}~$\sFmla{\False}{!B}[\sigma.n]$ anyar, kanthi $\sigma.n$
     minangka prefiks anyar ing cabang, yaiku $\sigma.n \notin P(\Gamma)$.
     Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan
     interpretasi~$f$ saka $P(\Gamma)$ saéngga $\mSat{M}{\Gamma}[f]$,
@@ -187,7 +192,7 @@ Kaping pisan, kita nggatèkaké inferènsi kang mungkin kanthi mung siji premis.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\True}{\Diamond}$ marang
   $\sFmla{\True}{\Diamond !B}[\sigma] \in \Gamma$:
   \iftag{probDiamond}{Gladhèn.}{Iki ngasilaké !!{signed
-      formula}~$\sFmla{\True}{!A}[\sigma.n]$ anyar, kanthi $\sigma.n$
+      formula}~$\sFmla{\True}{!B}[\sigma.n]$ anyar, kanthi $\sigma.n$
     minangka prefiks anyar ing cabang, yaiku $\sigma.n \notin P(\Gamma)$.
     Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan
     interpretasi~$f$ saka $P(\Gamma)$ saéngga $\mSat{M}{\Gamma}[f]$,
@@ -218,7 +223,7 @@ Kaping pisan, kita nggatèkaké inferènsi kang mungkin kanthi mung siji premis.
     yaiku $\mModel{M}, f$ nyukupi $\sFmla{\False}{!B}[\sigma.n]$.}
   }{}
 \end{enumerate}
-Saiki kita nggatèkaké inferènsi kang mungkin kanthi rong premis.
+Saiki kita nggatèkaké aturan-aturan kang mecah cabang.
 \begin{enumerate}
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\land}$ marang
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilaké
@@ -259,7 +264,7 @@ Yèn $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
   relatif marang~$f$. Nanging miturut
   \olref{thm:tableau-soundness}, $\Delta$ ora bisa dicukupi amarga
   nduwèni !!{tableau} katutup; iki kontradiksi. Dadi mesthi
-  $\Gamma \Proves !A$.
+  $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{cor}

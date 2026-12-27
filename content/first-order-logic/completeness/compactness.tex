@@ -36,8 +36,8 @@ kasebut.
 
 \begin{thm}[Teorema Kekompakan]
 \ollabel{thm:compactness}
-Pratélan-pratélan ing ngisor iki lumaku kanggo sembarang ukara
-$\Gamma$ lan $!A$:
+Pratélan-pratélan ing ngisor iki lumaku kanggo sembarang himpunan
+ukara~$\Gamma$ lan ukara~$!A$:
 \begin{enumerate}
   \item $\Gamma \Entails !A$ yèn lan mung yèn ana $\Gamma_0
     \subseteq \Gamma$ kang winates saéngga $\Gamma_0 \Entails !A$.
@@ -96,17 +96,17 @@ Buktèkna (1) saka \olref[pl][com][com]{thm:compactness}.
 \iftag{FOL}{%
 \begin{ex}
 Ing saben modèl~$\Struct{M}$ saka sawijining teori~$\Gamma$, saben
-terma~$t$ mesthi nuduhaké !!a{element} saka~$\Domain{M}$. Apa kita bisa
+terma katutup~$t$ mesthi nuduhaké !!a{element} saka~$\Domain{M}$. Apa kita bisa
 njamin yèn saben !!{element} saka~$\Domain{M}$ uga dituduhaké déning
-sawijining terma? Kanthi tembung liya, apa ana teori~$\Gamma$ kang
+sawijining terma katutup? Kanthi tembung liya, apa ana teori~$\Gamma$ kang
 kabèh modèlé katutup déning terma? Teorema kekompakan nuduhaké yèn ora mangkono kahanané manawa
 $\Gamma$ nduwèni modèl tanpa wates. Katrangané mangkéné: Upamakna
 $\Struct{M}$ minangka modèl tanpa wates saka~$\Gamma$, lan upamakna
 $c$ minangka !!a{constant} kang ora ana ing basa~$\Gamma$. Upamakna
 $\Delta$ minangka himpunan kabèh ukara $\eq/[c][t]$ kanggo saben terma
-$t$ ing basa~$\Lang{L}$ saka~$\Gamma$, yaiku
+katutup $t$ ing basa~$\Lang{L}$ saka~$\Gamma$, yaiku
   \[
-  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]}.
+  \Delta = \Setabs{\eq/[c][t]}{t \in \Trm[L]\text{ katutup}}.
   \]
 Sawijining subhimpunan winates saka $\Gamma \cup \Delta$ bisa ditulis
 minangka $\Gamma' \cup \Delta'$, kanthi $\Gamma' \subseteq \Gamma$ lan
@@ -124,8 +124,9 @@ $\Gamma' \cup \Delta'$ saka $\Gamma \cup \Delta$. Mula saben
 subhimpunan winates saka $\Gamma \cup \Delta$ bisa dicukupi. Miturut
 kekompakan, $\Gamma \cup \Delta$ iku dhéwé bisa dicukupi. Dadi,
 ana modèl-modèl~$\Sat{M}{\Gamma \cup \Delta}$. Saben $\Struct{M}$ kaya
-mangkono iku modèl saka~$\Gamma$, nanging ora katutup déning terma,
-amarga $\Value{c}{M} \neq \Value{t}{M}$ kanggo kabèh terma~$t$
+mangkono iku modèl saka~$\Gamma$, nanging yèn dianggep minangka
+!!a{structure} kanggo~$\Lang{L}$, modèl iku ora katutup déning terma,
+amarga $\Value{c}{M} \neq \Value{t}{M}$ kanggo kabèh terma katutup~$t$
 saka~$\Lang{L}$.
 \end{ex}
 
@@ -154,7 +155,7 @@ upamakna $\Delta$ yaiku
 Ing kéné $\num{k} = (\Obj{1} + (\Obj{1} + \dots + (\Obj{1} +
 \Obj{1})\dots))$ kanthi $\Obj{1}$ cacahé $k$.
 Kanggo saben subhimpunan winates~$\Delta_0$ saka~$\Delta$,
-ana~$K$ saéngga $k<K$ kanggo saben !!{sentence}
+ana wilangan bulat positif~$K$ saéngga $k<K$ kanggo saben !!{sentence}
 $c \times \num{k} < \Obj{1}$ ing~$\Delta_0$. Yèn
 kita njembaraké $\Struct{Q}$ dadi~$\Struct{Q'}$ kanthi
 $\Assign{c}{Q'} = 1/K$, kita duwé
@@ -200,7 +201,8 @@ nyatakaké sipat winates. Awit upamakna ana himpunan ukara~$\Lambda$
 kang dicukupi ing kabèh !!{structure}s winates lan mung ing kono. Mula $\Delta
 \cup \Lambda$ bisa dicukupi kanthi winates. Apa sebabé? Upamakna
 $\Delta' \cup \Lambda' \subseteq \Delta \cup \Lambda$ winates kanthi
-$\Delta' \subseteq \Delta$ lan $\Lambda' \subseteq \Lambda$. Jupuken
+$\Delta' \subseteq \Delta$ lan $\Lambda' \subseteq \Lambda$. Yèn
+$\Delta'$ kosong, tetepna $n=1$; yèn ora, jupuken
 $n$ minangka wilangan paling gedhé saéngga $!A_{\ge n} \in \Delta'$.
 Amarga $\Lambda$
 dicukupi ing kabèh struktur winates, himpunan kasebut nduwèni

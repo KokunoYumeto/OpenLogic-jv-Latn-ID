@@ -36,8 +36,11 @@ padha persis karo fungsi kabeneran klasik.
     yèn $x, y \in \{\True, \False\}$.
   \end{enumerate}
 Mula kanggo saben valuasi $\pAssign v$ menyang~$V$ kang nyukupi
-$\pAssign v(p) \in \{\True,\False\}$, kita duwé
-  $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$.
+$\pAssign v(p) \in \{\True,\False\}$ kanggo saben
+!!{propositional variable}~$p$, kita duwé
+  $\pValue v[\Log L](!A) = \pValue v[\LogCL](!A)$ kanggo saben
+  !!{formula}~$!A$ kang kasusun saka !!{propositional variable}s kanthi mung
+  nggunakaké konektif-konektif iki.
 \end{prop}
 
 \begin{proof}
@@ -89,9 +92,8 @@ iku mèmper.
   $\pValue v[\Log L](!A) = \True$ kanggo saben $!A \in \Gamma$,
   déné $\pValue v[\Log L](!B) = \False$.
   Amarga $\True \in V^+$ lan $\False \notin V^+$,
-  iki ateges $\pAssign v
-  \Entails[\Log L] \Gamma$ lan
-  $\pAssign v \Entails/[\Log L] !B$, yaiku
+  iki ateges $\pSat{v}{\Gamma}[\Log L]$ lan
+  $\pSat/{v}{!B}[\Log L]$, yaiku
   $\Gamma \Entails/[\Log L] !B$.
 \end{proof}
 \end{document}

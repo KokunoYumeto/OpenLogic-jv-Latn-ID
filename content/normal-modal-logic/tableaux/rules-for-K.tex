@@ -16,8 +16,10 @@ prefiks. Ing saben kasus, aturan kang ditrapaké marang !!{formula}
 mawa tandha $\sFmla{S}{!A}[\sigma]$ ngasilaké !!{formula}s anyar kang
 uga nduwèni prefiks~$\sigma$. Iki kuduné cetha miturut intuisi: upamané, yèn $!A
 \land !B$ bener ing (donya kang dijenengi déning)~$\sigma$, mula $!A$ lan $!B$
-bener ing~$\sigma$ (lan ora ing donya liyané). Aturan
-proposisional diklumpukaké ing \olref{tab:prop-rules}.
+bener ing~$\sigma$ (aturan iki ora mratélakaké apa-apa bab donya liyané). Aturan
+proposisional diklumpukaké ing \olref{tab:prop-rules}.\iftag{prvIff}{
+  (Kita nganggep $!A \liff !B$ minangka cekakan saka
+  $(!A \lif !B) \land (!B \lif !A)$.)}{}
 
 \begin{table}
   \[\def\arraystretch{3}\begin{array}{|c|c|}
@@ -87,7 +89,9 @@ kudu cocog. Dadi sawijining cabang katutup yèn ngemot loro-loroné
 \[
 \sFmla{\True}{!A}[\sigma] \quad\text{lan}\quad \sFmla{\False}{!A}[\sigma]
 \]
-kanggo sawijining prefiks $\sigma$ lan !!{formula}~$!A$.
+kanggo sawijining prefiks $\sigma$ lan !!{formula}~$!A$\iftag{prvFalse}{,
+  utawa yèn ngemot $\sFmla{\True}{\lfalse}[\sigma]$}{}\iftag{prvTrue}{,
+  utawa yèn ngemot $\sFmla{\False}{\ltrue}[\sigma]$}{}.
 
 Aturan kanggo netepaké asumsi uga padha karo kang ana ing
 !!{tableau}s lumrah, kajaba yèn kanggo asumsi kita tansah nggunakaké
@@ -201,7 +205,7 @@ minangka !!{tableau} katutup:
             [\pFmla{\False}{\lnot\formula{A}}{1.1},
               just = {\TRule{\False}{\Diamond}[4]}
               [\pFmla{\True}{\formula{A}}{1.1},
-                  just ={\TRule{\True}{\lnot}[5]}, close]
+                  just ={\TRule{\False}{\lnot}[5]}, close]
             ]
           ]
         ]
@@ -229,7 +233,7 @@ anyar, wit ing ngisor iki bakal dadi tableau katutup: \iftag{notprvBox,notprvDia
   \begin{oltableau}
     [\pFmla{\True}{\lnot\Box\lnot \formula{A}}{1}, just = \TAss
       [\pFmla{\False}{\Box \formula{A}}{1}, just = \TAss
-        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\True}{\Box}[2]}
+        [\pFmla{\False}{\formula{A}}{1.1}, just = {\TRule{\False}{\Box}[2]}
           [\pFmla{\False}{\Box\lnot\formula{A}}{1},
             just ={\TRule{\True}{\lnot}[1]}
             [\pFmla{\False}{\lnot\formula{A}}{1.1},

@@ -13,13 +13,13 @@
 Ancangan ing \olref[acc]{sec} ora lumaku kanggo modèl kang Euklidean
 utawa serial lan Euklidean. Gatèkna modèl ing pérangan ndhuwur
 \olref{fig:ser-eucl}, kang Euklidean lan serial. Upamané
-$\Gamma = \{p, \Box p \}$. Nalika nggawé filtrasi liwat $\Gamma$,
+\iftag{prvBox}{$\Gamma = \{p, \Box p \}$}{$\Gamma = \{p, \lnot p, \Diamond\lnot p, \Box p\}$}. Nalika nggawé filtrasi liwat $\Gamma$,
 mula $[w_1] = [w_3]$ amarga $w_1$ lan $w_3$ iku siji-sijiné donya
 kang padha nilainé tumrap~$\Gamma$. Saben filtrasi uga nduwèni panah
 warisan saka $\mModel{M}$, kaya ing \olref{fig:ser-eucl2}. Modèl iku
 ora Euklidean. Kajaba iku, kita ora bisa nambah panah ing modèl iku
 supaya dadi Euklidean. Kita kudu nambah panah bolak-balik antarané
-$[w_2]$ lan $[w_4]$, banjur uga antarané $w_2$ lan~$w_5$. Nanging $\Box
+$[w_2]$ lan $[w_4]$, banjur uga antarané $[w_2]$ lan~$[w_5]$. Nanging $\Box
 p$ kuduné bener ing~$w_2$, déné $p$ salah ing~$w_5$.
 
 \begin{figure}[htpb]
@@ -67,8 +67,8 @@ p$ kuduné bener ing~$w_2$, déné $p$ salah ing~$w_5$.
          [label={right: \mTrue{p}},
            label = {below: $\mSat{{}}{\Box p}$},
            right=of w1, yshift=1.5cm] {$[w_2]$}; 
+    \draw[reflexive above] (w2) to (w2);
     \draw[->] (w1) to (w2);
-%
     \node[world] (w4)
          [label={right:\mTrue{p}},
            label={below: $\mSat/{{}}{\Box p}$},

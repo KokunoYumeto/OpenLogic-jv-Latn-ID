@@ -81,9 +81,14 @@ Mliginé, kita nduwé
 Kanthi tembung liya, $\tuple{x, y} \in K_0$ yèn lan mung yèn $s(e,x,y) \in
 K_1$. Mula fungsi $g$ kang ditetepaké déning
 \[
-g(w) = s(e,(w)_0,(w)_1)
+g(w) = \begin{cases}
+s(e,(w)_0,(w)_1) & \text{yèn $w = \tuple{(w)_0, (w)_1}$}\\
+a & \text{yèn ora,}
+\end{cases}
 \]
-minangka reduksi $K_0$ menyang~$K_1$.
+kanthi $a$ iku indèks fungsi kang ora ditetepaké kanggo argumèn apa waé,
+minangka reduksi $K_0$ menyang~$K_1$. (Yèn $w$ ora ngode pasangan,
+mula $w \notin K_0$ lan $g(w) = a \notin K_1$.)
 \end{proof}
 
 \end{document}

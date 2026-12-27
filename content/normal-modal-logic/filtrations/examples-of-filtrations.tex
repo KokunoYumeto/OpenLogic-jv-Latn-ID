@@ -11,9 +11,9 @@
 \olsection{Tuladha Filtrasi}
 
 Kita durung nuduhaké yèn filtrasi pancèn ana. Nanging kanggo saben
-modèl $\mModel{M}$, ana akèh filtrasi saka $\mModel{M}$ liwat
-$\Gamma$. Kita mbédakaké mliginé rong jinis: filtrasi paling alus lan
-paling kasar. Filtrasi saka modèl kang padha bakal béda ing relasi
+modèl $\mModel{M}$, ana paling ora siji filtrasi saka $\mModel{M}$ liwat
+$\Gamma$. Kita mènèhi rong konstruksi èkstrem, yaiku filtrasi paling alus lan
+paling kasar, kang bisa uga padha. Filtrasi saka modèl kang padha bakal béda ing relasi
 aksesibilitasé (amarga \olref[fil]{defn:filtration} wis nemtokaké
 $W^*$ lan~$V^*$ kanthi langsung). Filtrasi paling alus nduwèni
 sesambungan antardonya sithik-dhikité, déné filtrasi paling kasar
@@ -100,7 +100,8 @@ nduwèni sesambungan akèh-akèhé.
 
 \begin{ex}
   Jupuken $W = \PosInt$, $Rnm$ yèn lan mung yèn $m = n + 1$, lan
-  $V(p) = \Setabs{2n}{n \in \Nat}$. Modèl
+  $V(p) = \Setabs{2n}{n \in
+    \PosInt}$. Modèl
   $\mModel{M} = \tuple{W, R, V}$ digambaraké ing
   \olref{fig:ex-filtration}. Donya-donyané yaiku $1$, $2$, lan
   saterusé; saben donya bisa ngakses persis siji donya liyané---
@@ -137,7 +138,7 @@ nduwèni sesambungan akèh-akèhé.
   \end{figure}
   
   Saiki jupuken $\Gamma$ minangka himpunan sub-!!{formula}s saka
-$\Box p \lif p$, yaiku $\{p, \Box p, \Box p \lif p\}$. $p$ bener
+$\Box p \lif p$, yaiku \iftag{prvBox}{$\{p, \Box p, \Box p \lif p\}$}{$\{p, \lnot p, \Diamond\lnot p, \Box p, \Box p \lif p\}$}. $p$ bener
   ing kabèh lan mung wilangan genep, $\Box p$ bener ing kabèh lan mung
   wilangan ganjil, mula $\Box p \lif p$ bener ing kabèh lan mung
   wilangan genep. Kanthi tembung liya, saben wilangan ganjil ndadèkaké
@@ -156,7 +157,9 @@ $\Box p \lif p$, yaiku $\{p, \Box p, \Box p \lif p\}$. $p$ bener
   bisa ngemot $\tuple{[1],[1]}$: yèn ngemot, kita bakal duwé
   $R^*[1][1]$, $\mSat{M}{\Box p}[1]$ nanging
   $\mSat/{M}{p}[1]$, kang cengkah karo
-\olref[fil]{defn:filtration-R2}. Ora ana syarat kang meksa utawa
+\iftag{prvBox}{\olref[fil]{defn:filtration-R2}}{\olref[fil]{defn:filtration-R3}
+  kang ditrapaké marang $\Diamond\lnot p$: $\lnot p$ bener ing~$1$ nanging
+  $\Diamond\lnot p$ salah ing kono}. Ora ana syarat kang meksa utawa
   nglarang $R^*[2][2]$. Mula, ana rong filtrasi kang mungkin saka
   $\mModel{M}$, miturut rong relasi aksesibilitas iki:
   \[
@@ -174,8 +177,8 @@ $\Box p \lif p$, yaiku $\{p, \Box p, \Box p \lif p\}$. $p$ bener
   = \Setabs{0\sigma}{\sigma \in \Bin^*}$ iku himpunan rerangkèn
   $0$ lan~$1$ kang diwiwiti nganggo~$0$, kanthi $R\sigma\sigma'$ yèn lan
   mung yèn $\sigma' = \sigma 0$ utawa $\sigma' = \sigma 1$, lan
-  $V(p) = \Setabs{\sigma 0}{\sigma \in \Bin^*}$ lan
-  $V(q) = \Setabs{\sigma 1}{\sigma \in \Bin^* \setminus \{1\}}$.
+  $V(p) = \Setabs{\sigma 0}{\sigma 0 \in W}$ lan
+  $V(q) = \Setabs{\sigma 1}{\sigma 1 \in W}$.
 Iki gambaré:
   \begin{center}
     \begin{tikzpicture}[modal,

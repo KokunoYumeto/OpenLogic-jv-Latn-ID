@@ -43,7 +43,7 @@
   masukan~$w$ mandheg sawisé~$k$ langkah. Dadekna
   ranah~$\Domain{M'}$ minangka himpunan
   $\{0, \dots, n\}$, ing ngendi $n$ iku nilai
-  paling gedhé saka~$k$ lan dawa~$w$,
+  paling gedhé saka~$k$ lan dawa~$w$, ditambah~$1$,
   banjur tetepna
   \[
     \Assign{\prime}{M'}(x) = 
@@ -85,10 +85,10 @@
   \begin{prob}
     Tetepna $M$ minangka mesin Turing kang mung nduwé
     kahanan $q_0$ lan instruksi tunggal
-    $\delta(q_0,\TMblank) = \tuple{q,\TMblank,\TMstay}$.
+    $\delta(q_0,\TMblank) = \tuple{q_0,\TMblank,\TMstay}$.
     Tetepna $\Domain{M''} = \{0, 1, 2\}$,
     $\Assign{\prime}{M''}(0) =
-    \Assign{\prime}{M'}(1) = 1$ lan
+    \Assign{\prime}{M''}(1) = 1$ lan
     $\Assign{\prime}{M''}(2) = 2$, lan
     $\Assign{<}{M''} = \{\tuple{0,1}, \tuple{1,1}, \tuple{2,2}\}$.
     Tetepna $\Assign{\Obj Q_{q_0}}{M''}$,
@@ -100,7 +100,7 @@
     Priksa supaya
     \begin{align*}
     & \Obj Q_{q_0}(\num{1}, \num{n}) \land \Obj S_{\TMendtape}(\num{0}, \num{n})
-      \land 
+      \land
       \lforall[x][(\num{0} < x \lif \Obj S_\TMblank(x, \num{n}))] \text{\quad kanggo kabèh $n \in \Nat$}\\
     & \lexists[y][(\Obj Q_{q_0}(\num{0}, y) \land \Obj S_{\TMendtape}(\num{0}, y))]
     \end{align*}
@@ -141,7 +141,7 @@ sadurungé, lan tetepna
 & \lforall[x][\lforall[y][
     ((\Obj Q_{q_i}(x', y) \land \Obj S_{\sigma}(x', y)) \lif {}]]\\
 & \qquad   (\Obj Q_{q_j}(x, y') \land \Obj S_{\sigma'}(x', y') \land
-!A(x, y))) \land {}\\
+!A(x', y) \land !B(y'))) \land {}\\
 & \lforall[y][((\Obj Q_{q_i}(\num{0}, y) \land \Obj S_{\sigma}(\num{0},
     y)) \lif {}]\\
 & \qquad (\Obj Q_{q_j}(\num{0}, y') \land \Obj S_{\sigma'}(\num{0},
@@ -201,14 +201,14 @@ lan masukan~$w$.
   \olref[ver]{lem:halt-if-valid}, kajaba
   \begin{align*}
     \Domain{M'} & = \{0, \dots, n\},\\
-    \Assign{\prime}{M'}(x) & = 
+    \Assign{\prime}{M'}(x) & =
     \begin{cases}
       x + 1 &\text{yèn $x < n$}\\
       n &\text{yèn ora,}
     \end{cases} \\
     \tuple{x,y} \in \Assign{<}{M'} &\text{yèn lan mung yèn $x < y$ utawa $x = y = n$,}
   \end{align*}
-  ing ngendi $n = \max(k,\len{w})$ lan $k$~iku
+  ing ngendi $n = \max(k,\len{w}) + 1$ lan $k$~iku
   wilangan paling cilik saéngga $M$ kang diwiwiti
   nganggo masukan~$w$ wis mandheg sawisé~$k$
   langkah. Pamriksan yèn
@@ -219,7 +219,7 @@ lan masukan~$w$.
 \begin{prob}
   Rampungna bukti \olref[tur][und][tra]{lem:halts-sat}
   kanthi mbuktèkaké yèn
-  $\Sat{M'}{!T(M,w) \land E(M,w)}$.
+  $\Sat{M'}{!T'(M,w) \land !E(M,w)}$.
 \end{prob}
 
 \begin{lem}\ollabel{lem:sat-halts}
@@ -232,16 +232,16 @@ lan masukan~$w$.
   diwiwiti nganggo~$w$ ora mandheg. Yèn
   $!T'(M,w) \land !E(M,w)$ ora nduwé modèl babar pisan,
   bukti wis rampung. Mula upamané $\Struct{M}$
-  modèl saka~$!T(M,w) \land !E(M, w)$.
+  modèl saka~$!T'(M,w) \land !E(M, w)$.
   Kita kudu nuduhaké yèn modèl iki ora mungkin winates.
   
   Kita bisa mbuktèkaké, kaya ing \olref[ver]{lem:config}, yèn manawa~$M$ kang diwiwiti
   nganggo masukan~$w$ durung mandheg sawisé~$n$
-  langkah, mula $!T'(M,w) \Entails !C(M, w, n)
-  \land !B(\num{n})$. Amarga $M$ kang diwiwiti
+  langkah, mula $!T'(M,w) \Entails !C(M, w, n)$, lan uga
+  $!T'(M,w) \Entails !B(\num{n})$ yèn $n > 0$. Amarga $M$ kang diwiwiti
   nganggo masukan~$w$ ora mandheg, mula
   $!T'(M,w) \Entails !C(M, w, n) \land
-  !B(\num{n})$ kanggo kabèh~$n \in \Nat$.
+  !B(\num{n})$ kanggo kabèh~$n > 0$.
   Gatèkna yèn miturut \olref[rep]{prop:mlessk},
   $!T'(M,w) \Entails \num{k} < \num{n}$
   kanggo kabèh~$k < n$. Kajaba iku,
@@ -260,7 +260,7 @@ lan masukan~$w$.
   Rampungna bukti \olref[tur][und][tra]{lem:sat-halts}
   kanthi mbuktèkaké yèn manawa~$M$ kang diwiwiti
   nganggo masukan~$w$ durung mandheg sawisé~$n$
-  langkah, mula $!T'(M,w) \Entails !B(\num{n})$.
+  langkah lan $n > 0$, mula $!T'(M,w) \Entails !B(\num{n})$.
 \end{prob}
 
 \begin{thm}[Teorema Trakhtenbrot]

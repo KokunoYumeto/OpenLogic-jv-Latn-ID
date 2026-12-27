@@ -28,8 +28,8 @@
   kanggo himpunan !!{formula}s mawa prefiks kang bisa dicukupi kudu
   nduwèni paling ora siji cabang kabuka.
 
-  Kanggo ngetrapaké stratègi iki ing kasus modal, kita kudu ngambakaké definisi kita kanggo
-  ``bisa dicukupi'' marang relasional
+  Kanggo ngetrapaké stratègi iki ing kasus intuisionistik, kita kudu ngambakaké definisi kita kanggo
+  ``bisa dicukupi'' marang modèl relasional
   lan prefiks. Nanging yèn iku wis ana, buktiné prasaja.
 \end{explain}
 
@@ -38,8 +38,8 @@
   $P \subseteq (\PosInt)^* \setminus \{\emptyseq\}$ lan
   $\mModel{M}$ iku modèl. Fungsi~$f\colon P \to W$ iku
   \emph{interpretasi saka}~$P$ ing~$\mModel{M}$ yèn, kapan waé $\sigma$
-  lan $\sigma.n$ loro-loroné ana ing~$P$, mula
-  $Rf(\sigma)f(\sigma.n)$.
+  lan $\sigma'$ loro-loroné ana ing~$P$ lan $\sigma'$ ngambakaké~$\sigma$, mula
+  $Rf(\sigma)f(\sigma')$.
 
   Tumrap interpretasi prefiks~$P$, kita bisa netepaké:
   \begin{enumerate}
@@ -50,9 +50,9 @@
   \end{enumerate}
 \end{defn}
 
-Gatèkna yèn amarga $R$ refleksif lan transitif, lan $\sigma.{*}$ nuduhaké
-$\sigma$, $\sigma.n_1$, $\sigma.n_1.n_2$, \dots, kita uga nduwèni
-$Rf(\sigma)f(\sigma.{*})$.
+Mula, kapan waé $\sigma$ lan $\sigma.{*}$ kalebu ing~$P$, kita nduwèni
+$Rf(\sigma)f(\sigma.{*})$; kasus nalika tambahané kosong uga kadudut saka
+refleksivitas~$R$.
 
 \begin{defn}
   Upamakna $\Gamma$ iku himpunan !!{formula}s mawa prefiks, lan
@@ -74,13 +74,15 @@ $Rf(\sigma)f(\sigma.{*})$.
 
 \begin{proof}
   Amarga tansah $\mSat/{M}{\lfalse}[f(\sigma)]$, $\Gamma$ kang
-  ngemot $\sFmla{\True}{\lfalse}$ ora bisa dicukupi.
+  ngemot $\sFmla{\True}{\lfalse}[\sigma]$ ora bisa dicukupi.
 
   Uga ora bisa ana modèl~$\mModel{M}$ lan interpretasi~$f$ saka
-  $P(\Gamma)$ kang nyukupi loro-loroné. Yèn $\mSat{M}{!A}[f(\sigma)]$, miturut
+  $P(\Gamma)$ kang ndadèkaké $\mSat{M}{!A}[f(\sigma)]$ lan
+  $\mSat/{M}{!A}[f(\sigma.{*})]$ loro-loroné lumaku.
+  Yèn $\mSat{M}{!A}[f(\sigma)]$, miturut
   \olref[sem][rel]{prop:true-monotonic}, amarga
-  $Rf(\sigma)(\sigma.{*})$, kita entuk
-  $\mSat{M}{!A}[f(\sigma)]$. Mula ora bisa nduwèni
+  $Rf(\sigma)f(\sigma.{*})$, kita entuk
+  $\mSat{M}{!A}[f(\sigma.{*})]$. Mula ora bisa nduwèni
   $\mSat{M}{!A}[f(\sigma)]$ lan
   $\mSat/{M}{!A}[f(\sigma.{*})]$ bebarengan.
 \end{proof}
@@ -142,7 +144,7 @@ kawangun bisa dicukupi.
   $\sFmla{\True}{!B}[\sigma]$ lan $\sFmla{\True}{!C}[\sigma]$
   loro-loroné tumrap~$f$.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lor}$ marang
-  $\sFmla{\False}{!B \lor !C} \in \Gamma$: Gladhèn.
+  $\sFmla{\False}{!B \lor !C}[\sigma] \in \Gamma$: Gladhèn.
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\lif}$ marang
   $\sFmla{\False}{!B \lif !C}[\sigma] \in \Gamma$: Iki ngasilaké rong
   !!{signed formula}s anyar ing cabang: $\sFmla{\True}{!B}[\sigma.n]$ lan
@@ -152,7 +154,8 @@ kawangun bisa dicukupi.
   Amarga $\Gamma$ bisa dicukupi, ana $\mModel{M}$ lan interpretasi~$f$
   saka $P(\Gamma)$ saéngga $\mSat{M}{\Gamma}[f]$, mliginé
   $\mSat/{M}{!B \lif !C}[f(\sigma)]$. Kita kudu nuduhaké yèn
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n],
+  \sFmla{\False}{!C}[\sigma.n]\}$
   bisa dicukupi. Kanggo iku, kita netepaké interpretasi saka
   $P(\Gamma) \cup \{\sigma.n\}$ kaya ing ngisor iki:
   
@@ -160,15 +163,22 @@ kawangun bisa dicukupi.
   $Rf(\sigma)w$, $\mSat{M}{!B}[w]$, lan $\mSat/{M}{!C}[w]$.
   Upamakna $f'$ kaya $f$, kajaba $f'(\sigma.n) = w$.
   Amarga $f'(\sigma) = f(\sigma)$ lan $Rf(\sigma)w$, kita nduwèni
-  $Rf'(\sigma)f'(\sigma.n)$, mula $f'$ iku interpretasi saka
+  $Rf'(\sigma)f'(\sigma.n)$. Yèn $\sigma$ ngambakaké sawijining
+  $\sigma' \in P(\Gamma)$, mula $Rf(\sigma')f(\sigma)$, dadi uga
+  $Rf'(\sigma')f'(\sigma.n)$, amarga $R$ transitif. Ora ana prefiks
+  ing~$P(\Gamma)$ kang ngambakaké~$\sigma.n$: amarga kabèh asumsi nduwèni
+  prefiks kang padha, prefiks $\sigma.n.k$ mung bisa ditambahaké ing cabang
+  kang wis ngemot $\sigma.n$, nanging $\sigma.n$ iku anyar.
+  Mula $f'$ iku interpretasi saka
   $P(\Gamma) \cup \{\sigma.n\}$.
   Cetha yèn $\mSat{M}{!B}[f'(\sigma.n)]$ lan
   $\mSat/{M}{!C}[f'(\sigma.n)]$. Amarga $f(\sigma') = f'(\sigma')$
   kanggo kabèh prefiks $\sigma' \in P(\Gamma)$, mula
   $\mSat{M}{\Gamma}[f']$. Dadi $\mModel{M}, f'$ nyukupi
-  $\Gamma \cup \{\sFmla{\False}{!B \lif !C}[\sigma.n]\}$
+  $\Gamma \cup \{\sFmla{\True}{!B}[\sigma.n], \sFmla{\False}{!C}[\sigma.n]\}$.
 \end{enumerate}
-Saiki ayo kita gatèkaké inferènsi kang bisa ana kanthi rong premis.
+Saiki ayo kita gatèkaké inferènsi kang bisa ana lan kang mecah
+sawijining cabang dadi loro.
 \begin{enumerate}
 \item Cabang diambakaké kanthi ngetrapaké $\TRule{\False}{\land}$ marang
   $\sFmla{\False}{!B \land !C}[\sigma] \in \Gamma$, kang ngasilaké
@@ -209,7 +219,7 @@ Yèn $\Gamma \Proves !A$, mula $\Gamma \Entails !A$.
   nyukupi~$\Delta$ tumrap~$f$. Nanging miturut
   \olref{thm:tableau-soundness}, $\Delta$ ora bisa dicukupi amarga
   nduwèni !!{tableau} katutup, sawijining kontradiksi. Mula, jebulé kita
-  mesthi nduwèni $\Gamma \Proves !A$.
+  mesthi nduwèni $\Gamma \Entails !A$.
 \end{proof}
 
 \begin{cor}

@@ -137,7 +137,7 @@ Upamakna $\Struct M(\Gamma^*)$ minangka modèl terma ing
     paling ora siji pangaji variabèl~$s$,
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Amarga
     $\Domain{M(\Gamma^*)}$ kasusun saka terma-terma katutup
-    ing~$\Lang{L}$, iki bener yèn lan mung yèn ana paling ora siji
+    ing~$\Lang{L}$, iki bener yèn lan mung yèn ana pangaji variabèl~$s$ lan
     terma katutup~$t$ saéngga $s(x) = t$ lan
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$. Miturut
     \olref[fol][syn][ext]{prop:ext-formulas},
@@ -151,8 +151,8 @@ Upamakna $\Struct M(\Gamma^*)$ minangka modèl terma ing
     $\Sat{M(\Gamma^*)}{\lforall[x][!A(x)]}$ yèn lan mung yèn kanggo
     saben pangaji variabèl $s$, $\Sat{M(\Gamma^*)}{!A(x)}[s]$.
     Élinga yèn $\Domain{M(\Gamma^*)}$ kasusun saka terma-terma katutup
-    ing~$\Lang{L}$, mula kanggo saben terma katutup~$t$, $s(x)=t$ iku
-    pangaji variabèl kaya mangkono, lan kanggo sembarang pangaji
+    ing~$\Lang{L}$, mula kanggo saben terma katutup~$t$ ana pangaji
+    variabèl~$s$ saéngga $s(x) = t$, lan kanggo sembarang pangaji
     variabèl, $s(x)$ iku sawijining terma katutup~$t$.
     Miturut \olref[fol][syn][ext]{prop:ext-formulas},
     $\Sat{M(\Gamma^*)}{!A(x)}[s]$ yèn lan mung yèn
@@ -257,20 +257,20 @@ Kita mbuktèkaké rong arah bebarengan kanthi induksi miturut $!A$.
   \iftag{probAll}{%
     \indcase!{!A}{\lforall[x][!B(x)]}{}}{%
     \indcase{!A}{\lforall[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ yèn
-      lan mung yèn $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo kabèh terma~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
+      lan mung yèn $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo kabèh terma katutup~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
       induksi, iki bener yèn lan mung yèn $!B(t) \in \Gamma^*$ kanggo
-      kabèh terma~$t$; miturut
+      kabèh terma katutup~$t$; miturut
       \olref[hen]{prop:saturated-instances}, iki sabanjuré bener yèn lan
-      mung yèn $\lforall[x][!A(x)] \in \Gamma^*$.}}}{}
+      mung yèn $\lforall[x][!B(x)] \in \Gamma^*$.}}}{}
 
 \tagitem{prvEx}{%
   \iftag{probEx}{%
     \indcase!{!A}{\lexists[x][!B(x)]}{}}{%
     \indcase{!A}{\lexists[x][!B(x)]}{$\Sat{M(\Gamma^*)}{\indfrm}$ yèn
       lan mung yèn $\Sat{M(\Gamma^*)}{!B(t)}$ kanggo paling ora siji
-      terma~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
+      terma katutup~$t$ (\olref{prop:quant-termmodel}). Miturut hipotesis
       induksi, iki bener yèn lan mung yèn $!B(t) \in \Gamma^*$ kanggo
-      paling ora siji terma~$t$. Miturut
+      paling ora siji terma katutup~$t$. Miturut
       \olref[hen]{prop:saturated-instances}, iki sabanjuré bener yèn lan
       mung yèn $\lexists[x][!B(x)] \in \Gamma^*$.}}}{}
 }{}

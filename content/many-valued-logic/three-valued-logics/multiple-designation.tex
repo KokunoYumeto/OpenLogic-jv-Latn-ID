@@ -20,7 +20,7 @@ netepaké ing matriks, upamané, $V^+ = \{\True, \Undef\}$.
 \begin{defn}
 \emph{Logika paradoks}~$\LogLP$ ditetepaké nganggo matriks iki:
 \begin{enumerate}
-  \item Basa proposisional standar $\Lang L_0$ kang ngemot
+  \item Subbasa saka $\Lang L_0$ kang mung ngemot
     $\lnot$, $\land$, $\lor$, $\lif$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
@@ -31,8 +31,8 @@ netepaké ing matriks, upamané, $V^+ = \{\True, \Undef\}$.
 \begin{defn}
 \emph{Logika tanpa makna}~$\LogHal$ saka Halld\'en ditetepaké nganggo matriks iki:
 \begin{enumerate}
-  \item Basa proposisional standar $\Lang L_0$ kang ngemot
-    $\lnot$, $\land$, $\lor$, $\lif$ lan konektif kanthi $1$ panggonan~$+$.
+  \item Subbasa saka $\Lang L_0$ kang mung ngemot
+    $\lnot$, $\land$, $\lor$, $\lif$, ditambahi konektif kanthi $1$ panggonan~$+$.
   \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
   \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
   \item Fungsi kabenerané padha karo logika Kleene kang ringkih,
@@ -87,7 +87,10 @@ Kanggo mbuktèkaké klaim kasebut, luwih dhisik kita tetepaké
   $\pValue {v'}(!A)[\LogCL] = \True$.
   \begin{enumerate}
   \item Dhasar induksi: $!A \ident p$. Miturut \olref[syn][val]{defn:pValue},
-    $\pValue v(!A)[\LogKs] = \pAssign v(p) = \pValue {v'}(!A)[\LogCL]$;
+    $\pValue v(!A)[\LogKs] = \pAssign v(p)$ lan
+    $\pValue {v'}(!A)[\LogCL] = \pAssign {v'}(p)$, déné
+    $\pAssign {v'}(p) = \pAssign v(p)$ yèn
+    $\pAssign v(p) \in \{\True, \False\}$;
     iki ngakibataké (a) lan uga~(b).
 
 Kanggo langkah induksi, gatèkna kasus-kasus iki:
@@ -110,7 +113,7 @@ Kanggo langkah induksi, gatèkna kasus-kasus iki:
       \item Upamakna $\pValue v(!B \land !C)[\LogKs] = \False$.
       Miturut definisi $\tf{\land}[\LogKs]$, kita olèh
       $\pValue v(!B)[\LogKs] = \False$ utawa
-      $\pValue v(!B)[\LogKs] = \False$. Miturut
+      $\pValue v(!C)[\LogKs]  = \False$. Miturut
       hipotesis induksi, kasus~(a), kita olèh
       $\pValue {v'}(!B)[\LogCL] = \False$ utawa
       $\pValue {v'}(!C)[\LogCL] = \False$; mula
@@ -118,7 +121,7 @@ Kanggo langkah induksi, gatèkna kasus-kasus iki:
       \item Upamakna $\pValue v(!B \land !C)[\LogKs] = \True$.
       Miturut definisi $\tf{\land}[\LogKs]$,
       $\pValue v(!B)[\LogKs] = \True$ lan
-      $\pValue v(!B)[\LogKs] = \True$. Miturut hipotesis induksi,
+      $\pValue v(!C)[\LogKs]  = \True$. Miturut hipotesis induksi,
       kasus~(b), $\pValue {v'}(!B)[\LogCL] = \True$ lan
       $\pValue {v'}(!C)[\LogCL] = \True$; mula
       $\pValue {v'}(!B \land !C)[\LogCL] = \True$.
@@ -165,7 +168,8 @@ yèn $!B$~iku tautologi.)
   \end{enumerate}
 \end{prob}
 
-Kepriyé yèn $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
+Ana logika liyané kang narik kawigatèn lan kang nduwèni $\Undef$ minangka
+nilai pinilih, kayata~$\LogRM[3]$.
 
 \begin{defn}
   Logika \emph{R-Mingle telung nilai}~$\LogRM[3]$ ditetepaké nganggo matriks iki:
@@ -174,7 +178,18 @@ Kepriyé yèn $\Undef$ uga dadi nilai pinilih ing $\LogLuk[3]$?
     $\lfalse$, $\lnot$, $\land$, $\lor$, $\lif$.
     \item Himpunan nilai kabeneran $V = \{\True, \Undef, \False\}$.
     \item $\True$ lan $\Undef$ iku nilai pinilih, yaiku $V^+ = \{\True, \Undef\}$.
-    \item Fungsi kabenerané padha karo logika \L ukasiewicz~$\LogLuk[3]$.
+    \item Fungsi kabeneran kanggo~$\lif$ diwènèhaké déning
+    \[
+    \begin{array}{c|ccc}
+      \tf{\lif} & \True & \Undef & \False\\
+      \hline
+      \True & \True & \False & \False\\
+      \Undef & \True & \Undef & \False\\
+      \False & \True & \True & \True
+    \end{array}
+    \]
+    déné fungsi kabeneran liyané padha karo logika
+    \L ukasiewicz~$\LogLuk[3]$ (kanthi $\tf{\lfalse} = \False$).
   \end{enumerate}
 \end{defn}
 
