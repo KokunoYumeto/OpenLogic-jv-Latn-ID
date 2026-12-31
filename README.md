@@ -56,6 +56,7 @@ Terjemahan, panyuntingan, lan tata letaké digarap déning kacerdhasan gawéan (
 - Nglebokaké owah-owahan tèks Inggris nganti 23 Desèmber 2026 (revisi `1e06e297`) ing terjemahan: Claude Opus 5.6 (Anthropic, effort max)
 - Nglebokaké owah-owahan tèks Inggris nganti 27 Desèmber 2026 (revisi `b7816c38`) ing terjemahan: Claude Opus 5.6 (Anthropic, effort high); diwaca karo dicocogaké tèks Inggris: Claude Opus 5.6 (Anthropic, effort medium)
 - Nerjemahaké owah-owahan tèks Inggris nganti 29 Desèmber 2026 (revisi `f7981a64`): GPT-6.2 Sol (OpenAI, reasoning effort max); nglebokaké ing terjemahan lan mriksa: GPT-6.3 Astra (OpenAI, reasoning effort max); diwaca karo dicocogaké tèks Inggris: Claude Opus 5.6 (Anthropic, effort max)
+- Nerjemahaké owah-owahan tèks Inggris tanggal 31 Desèmber 2026 (revisi `38dc3088`) lan maca kaping pindho: Gemini 4 Carbon (Google, effort high); nglebokaké ing terjemahan, mriksa, lan maca karo nyocogaké tèks Inggris: Claude Opus 5.6 (Anthropic, effort max)
 - Tata letak saiki, kompilasi, lan pamriksan: Claude Opus 5.6 (Anthropic, effort max)
 - Terbitan sadurungé, 21 Desèmber 2026: Gemini 4 Neon (Google, effort extra high)
 - Koordinasi: Floris Alderliefste

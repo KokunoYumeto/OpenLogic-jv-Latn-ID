@@ -68,8 +68,8 @@ $\Gamma \Proves !B$.}{}
 \item Anggepen $\Gamma_0 \cup \{!A\} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & asumsi \\
-2. & $\Gamma_1 \Proves !A$ & asumsi\\ 
+1. & $\Gamma_0 \cup \{!A\} \Proves \lfalse$ & asumsi \\*
+2. & $\Gamma_1 \Proves !A$ & asumsi\\*
 3. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & cut \\ 
 \end{derivation}
 
@@ -79,9 +79,9 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, mula $\Gamma \Proves \lfalse$.
 \item Anggepen $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & asumsi \\ 
+1. & $\Gamma_0 \cup\{\lnot !A\} \Proves \lfalse$ & asumsi \\*
 2. & $\Gamma_0 \Proves \lnot !A \lif \lfalse$ & Teorema Deduksi\\
-3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\ 
+3. & $\Gamma_0 \Proves (\lnot !A \lif \lfalse) \lif !A$ & Ax0\\*
 4. & $\Gamma_0 \Proves !A$ & MP 2, 3 \\ 
 \end{derivation}
 
@@ -89,11 +89,11 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, mula $\Gamma \Proves \lfalse$.
 $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & asumsi \\
+1. & $\Gamma_0 \cup\{!A\} \Proves \lfalse$ & asumsi \\*
 2. & $\Gamma_0 \Proves !A \lif \lfalse$ & Teorema Deduksi \\ 
 3. & $\Gamma_1 \cup \{\lnot !A \} \Proves \lfalse$ & asumsi\\ 
 4. & $\Gamma_0 \Proves (!A \lif \lfalse) \lif \lnot !A$ & Ax0\\ 
-5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\ 
+5. & $\Gamma_0 \Proves \lnot !A$ & MP 2, 4\\*
 6. & $\Gamma_0 \cup \Gamma_1 \Proves \lfalse$ & Cut 3, 5 \\
 \end{derivation}
 
@@ -109,8 +109,8 @@ $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$. Mula $\Gamma \Proves \lfalse$.
 Anggepen $\Gamma_0 \Proves !A$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A$ & asumsi \\ 
-2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\ 
+1. & $\Gamma_0 \Proves !A$ & asumsi \\*
+2. & $\Gamma_0 \Proves !A \lif (!A \lor !B)$ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\
 \end{derivation}
 
@@ -122,8 +122,8 @@ $\Gamma \Proves !B$ mèmper.}}
 Anggepen $\Gamma_0 \Proves !A \land !B$
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A \land !B$ & asumsi \\ 
-2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\ 
+1. & $\Gamma_0 \Proves !A \land !B$ & asumsi \\*
+2. & $\Gamma_0 \Proves (!A\land !B) \lif !A $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lor !B$ & MP 1, 2 \\ 
 \end{derivation}
 
@@ -138,8 +138,8 @@ uga nuduhaké yèn $\Gamma \Proves !B$.}}
 Anggepen $\Gamma_0 \Proves !A$ lan uga $\Gamma_0 \Proves !A \lif !B $.
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !A$ & asumsi \\ 
-2. & $\Gamma_0 \Proves !A \lif !B $ & asumsi\\ 
+1. & $\Gamma_0 \Proves !A$ & asumsi \\*
+2. & $\Gamma_0 \Proves !A \lif !B $ & asumsi\\*
 3. & $\Gamma_0 \Proves !B$ & MP 1, 2\\
 \end{derivation}
 
@@ -151,16 +151,16 @@ Amarga $\Gamma_0 \cup \Gamma_1 \subseteq \Gamma$, iki ateges $\Gamma
 anggepen $\Gamma \Proves \lnot !A$.
     
 \begin{derivation} 
-1. & $\Gamma_0 \Proves \lnot !A$ & asumsi \\ 
-2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\ 
+1. & $\Gamma_0 \Proves \lnot !A$ & asumsi \\*
+2. & $\Gamma_0 \Proves \lnot !A \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1,
 2\\ \end{derivation}
 
 Bukti kanggo $\Gamma \Proves !B$ mèmper:
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves !B$ & asumsi \\ 
-2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\ 
+1. & $\Gamma_0 \Proves !B$ & asumsi \\*
+2. & $\Gamma_0 \Proves !B \lif (!A \lif !B) $ & Ax0\\*
 3. & $\Gamma_0 \Proves !A \lif !B$ & MP 1, 2\\
 \end{derivation}}}
 
@@ -314,8 +314,8 @@ $\Proves \lforall[x][\Subst{!A}{x}{c}] \equiv
 \tagitem{prvAll} {Anggepen $\Gamma_0 \Proves \lforall[x][!A(x)]$.
 
 \begin{derivation} 
-1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & asumsi \\
-2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\ 
+1. & $\Gamma_0 \Proves \lforall[x][!A(x)]$ & asumsi \\*
+2. & $\Gamma_0 \Proves \lforall[x][!A(x)] \lif \Subst{!A}{t}{x}$ & Ax1 \\*
 3. & $\Gamma_0 \Proves \Subst{!A}{t}{x}$ & MP 1, 2 \\ 
 \end{derivation}}{}
 
