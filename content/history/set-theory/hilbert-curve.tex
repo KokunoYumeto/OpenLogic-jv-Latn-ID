@@ -102,7 +102,7 @@ disambungaké marang wates kothak nganggo garis !!{colorC}.
 Saiki kita weruh pola umum kanggo netepaké $h_{n+1}$ saka $h_n$.
 Pungkasané, kita netepaké kurva $h$ \emph{iku dhéwé} kanthi nimbang
 limit titik mbaka titik saka fungsi-fungsi kang urut iki, $h_1$, $h_2$,
-\dots\@ Tegesé, kanggo saben $x \in \unitsquare$:
+\dots\@ Tegesé, kanggo saben $x \in \unitline$:
 \begin{align*}
 	h(x) &= \lim_{n \rightarrow \infty} h_n(x)
 \end{align*} 
@@ -120,9 +120,12 @@ titik endi waé marang $h$ yaiku:
 \[
 \lim_{n \rightarrow \infty} 2^{(\frac{1}{2}-n)} = 0.
 \]
-Tegesé: saben titik ing $\unitsquare$ jaraké $0$ saka~$h$. Kanthi
-tembung liya, saben titik ing $\unitsquare$ dumunung \emph{ing} kurva
-iku. Dadi $h$ ngebaki bidang!{}
+Tegesé: saben titik ing $\unitsquare$ jaraké $0$ saka~$h$. Amarga
+$h$ kontinu (kaya kang bakal kita tuduhaké sedhéla manèh), mula saben
+titik ing $\unitsquare$ dumunung \emph{ing} kurva iku.\footnote{Jangkauan
+sawijining fungsi kontinu ing $\unitline$ iku himpunan katutup, lan
+titik kang jaraké~$0$ saka sawijining himpunan katutup iku anggota
+himpunan kasebut.} Dadi $h$ ngebaki bidang!{}
 
 Isih perlu dituduhaké yèn $h$ pancèn sawijining \emph{kurva}.
 Kanggo kuwi, kita kudu netepaké pangertèné. Definisi modhèren
@@ -135,33 +138,35 @@ Kurva yaiku pemetaan kontinu saka $\unitline$ menyang $\Real^2$.
 \end{defn}
 
 Definisi iki cukup intuitif: miturut pangertèn intuitif, kurva yaiku pemetaan
-kang ``lancar'' saka garis kanonik menyang bidang $\Real^2$. Fungsi kita,
+kang ``ora pedhot'' saka garis kanonik menyang bidang $\Real^2$. Fungsi kita,
 $h$, pancèn pemetaan
 saka $\unitline$ menyang $\Real^2$. Dadi kita mung kudu nuduhaké yèn $h$
 kontinu. Kontinuitas wis ditetepaké ing \olref[limits]{sec} nganggo notasi
 $\epsilon$/$\delta$. Kanthi basa saben dina, kita kepéngin mbuktèkaké
-perkara iki: \emph{Yèn sampeyan nemtokaké titik $p$ ing $\unitsquare$,
+perkara iki: \emph{Yèn sampeyan nemtokaké titik $x_0$ ing $\unitline$,
 bebarengan karo tingkat katlitèn $\epsilon$ endi waé kang dikarepaké,
-kita bisa nemu pérangan kabuka saka $\unitline$ saéngga, kanggo saben
+kita bisa nemu pérangan kabuka saka $\unitline$ ing sakupengé~$x_0$ saéngga, kanggo saben
 $x$ ing pérangan kabuka iku, $h(x)$ adohé ora nganti $\epsilon$
-saka $p$.}
+saka $h(x_0)$.}
 
-Dadi, anggepen $p$ lan $\epsilon$ wis ditemtokaké. Iki satemené padha
+Dadi, anggepen $x_0$ lan $\epsilon$ wis ditemtokaké. Tetepna $p = h(x_0)$. Iki satemené padha
 karo nggambar bunderan kang puseré $p$ lan radiusé $\epsilon$
 ing $\unitsquare$. (Bunderan iki bisa ngliwati wates
 $\unitsquare$, nanging kuwi ora dadi prakara.) Saiki élinga yèn nalika
 njlèntrèhaké fungsi $h_n$, kita nggambar kisi $2^n \times 2^n$
 ing $\unitsquare$. Cetha yèn, sepira waé ciliking $\epsilon$, ana $n$
-saéngga sawijining petak ing kisi $2^n \times 2^n$ ing $\unitsquare$
-mapan sakabèhé ing njero bunderan kang puseré $p$ lan
+saéngga ing kisi $2^n \times 2^n$ ing $\unitsquare$, saben petak
+kang ngemot $p$ mapan sakabèhé ing njero bunderan kang puseré $p$ lan
 radiusé $\epsilon$.
 
-Dadi, jupuken $n$ iku, lan anggepen $I$ pérangan kabuka paling gedhé
-saka $\unitline$ kang sakabèhé dipetakaké déning $h_n$ menyang petak
-kisi kang dimaksud. (Cetha yèn $(a,b)$ ana, amarga wis kita cathet yèn
-$h_n$ ngliwati saben petak ing kisi $2^n\times 2^n$.) Saiki cukup
-nuduhaké yèn, saben $x \in I$, titik $h(x)$ dumunung ing petak kisi
-kang padha iku. Lan kanggo \emph{iki}, cukup nuduhaké yèn $h_m(x)$
+Dadi, jupuken $n$ iku, lan anggepen $I$ pérangan kabuka saka $\unitline$ ing sakupengé~$x_0$ saéngga $h_n$
+metakaké sakabèhé $I$ menyang siji petak kisi utawa, yèn ing~$x_0$
+kurva $h_n$ lagi nyabrang wates antarané petak siji lan petak sabanjuré,
+sakabèhé $I$ menyang gabungané rong petak mau. Saiki cukup
+nuduhaké yèn, kanggo saben $x \in I$, titik $h(x)$ lan $h_n(x)$ dumunung ing
+petak kisi kang padha. (Kanggo $x = x_0$, iki nuduhaké yèn siji utawa
+rong petak kisi mau ngemot~$p$, mula kabèh petak mau mapan ing njero
+bunderan.) Lan kanggo \emph{iki}, cukup nuduhaké yèn $h_m(x)$
 dumunung ing petak kisi kang padha iku, kanggo saben $m > n$. Nanging
 iki cetha. Yèn kita nggatèkaké apa kang kedadéyan karo $h_m$ kanggo
 $m > n$, kita weruh yèn persis ``pérangan kang padha'' saka interval
